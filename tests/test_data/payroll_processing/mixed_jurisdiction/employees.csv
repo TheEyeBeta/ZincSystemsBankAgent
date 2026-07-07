@@ -1,0 +1,4 @@
+employee_id,full_name,jurisdiction,tax_code,bank_account,hourly_rate,standard_hours,start_date,end_date,department
+E901,Sara O'Donnell,IE,IE_STD,IE-BANK-901,24.00,40,2026-01-01,,Finance
+E902,Tom Bennett,UK,UK_STD,UK-BANK-902,21.00,40,2026-01-01,,Operations
+E903,Una Ryan,IE,IE_EMERG,IE-BANK-903,19.00,40,2026-01-01,,Support

@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "document_id": "clean-001",
+      "supplier_name": "Acme Office Supplies",
+      "invoice_number": "INV-1001",
+      "invoice_date": "2026-03-01",
+      "po_number": "PO-7788",
+      "expected_po_number": "PO-7788",
+      "net_amount": 100.0,
+      "vat_amount": 20.0,
+      "gross_amount": 120.0,
+      "vat_category": "standard",
+      "vat_rate": 0.2,
+      "document_type": "invoice",
+      "page_count": 1,
+      "raw_text": "Acme Office Supplies INV-1001 PO-7788",
+      "integration_mode": "success"
+    }
+  ]
+}

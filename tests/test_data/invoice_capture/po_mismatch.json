@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "document_id": "po-001",
+      "supplier_name": "Liffey Print Services",
+      "invoice_number": "INV-4001",
+      "invoice_date": "2026-03-04",
+      "po_number": "PO-9999",
+      "expected_po_number": "PO-7792",
+      "net_amount": 80.0,
+      "vat_amount": 16.0,
+      "gross_amount": 96.0,
+      "vat_category": "standard",
+      "vat_rate": 0.2,
+      "document_type": "invoice",
+      "page_count": 1,
+      "raw_text": "Liffey Print Services INV-4001",
+      "integration_mode": "success"
+    }
+  ]
+}

@@ -1,0 +1,2001 @@
+entry_date,supplier_name,invoice_reference,net_amount,vat_amount,gross_amount,status
+2026-03-27,Doyle Plumbing & Heating,BIL-78784,3942.08,906.68,4848.76,posted
+2026-03-22,Laois Metal Fabrication Supplies,PUR-23056,156.46,35.99,192.45,posted
+2026-03-19,Higgins Electrical Trade,SI-69182,4293.48,987.50,5288.48,gross_mismatch
+2026-03-12,Ryan Aggregates & Cement,BIL-90222,852.77,,1048.91,posted
+2026-03-19,,BIL-32331,3990.96,917.92,4908.88,supplier_missing
+2026-03-20,Doyle Plumbing & Heating,SI-17829,479.60,109.31,588.91,vat_mismatch
+2026-03-23,McCarthy Roofing Supplies,INV-72119,1400.00,322.00,1722.00,posted
+2026-03-03,Sullivan Plywood & Panels,SI-48974,4117.19,946.95,5064.14,posted
+2026-03-21,Galway Workshop Essentials,PUR-16450,2364.03,543.73,2907.76,posted
+2026-03-24,Kavanagh Industrial Fasteners,PUR-29970,2114.02,285.39,2399.41,posted
+2026-03-29,Cork Commercial Hardware,SI-60678,3677.09,845.73,4522.82,posted
+2026-03-30,Westmeath FastFix Industrial,ANM-68903,55617.71,0.00,55617.71,anomaly_flagged;vat_anomaly
+2026-03-17,Clancy Site Consumables,ANM-67769,121044.57,27840.25,148884.82,anomaly_flagged
+2026-03-21,Higgins Electrical Trade,INV-43314,3849.09,885.29,4734.38,posted
+2026-03-14,Kavanagh Industrial Fasteners,BIL-53429,1838.60,422.88,2261.48,vat_mismatch
+2026-03-14,Waterford Building Products,PUR-31162,2221.59,510.97,2732.56,posted
+2026-03-09,Meath Plant & Tool Hire,PUR-11906,2284.22,307.37,2591.59,vat_mismatch
+06/03/2026,Meath Plant & Tool Hire,SI-50468,1605.53,369.27,1974.80,date_format_error
+2026-03-14,Offaly Timber & Joinery,PUR-62615,1302.63,299.60,1602.23,posted
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12828,86579.34,19913.25,106492.59,anomaly_flagged
+2026-03-16,Wexford Fixing Solutions,INV-89732,1273.23,292.84,1566.07,posted
+2026-03-04,Tipperary Site Services,BIL-22757,3196.16,736.12,3932.28,vat_mismatch
+2026-03-16,Westmeath FastFix Industrial,INV-31322,1598.63,215.82,1814.45,posted
+2026-03-19,Galway Workshop Essentials,INV-75359,2186.28,0.00,2186.28,vat_anomaly
+2026-03-25,Kilkenny Trade Plastics,PUR-76072,$3435.15,$790.08,$4225.23,currency_issue
+2026-03-22,Donegal Trade Insulation,SI-64649,518.94,70.06,589.00,posted
+2026-03-09,Byrne Paints Ireland,BIL-52207,2970.23,683.15,3653.38,posted
+2026-03-09,Laois Metal Fabrication Supplies,INV-91327,311.55,71.66,383.21,posted
+2026-03-06,Kavanagh Industrial Fasteners,BIL-86434,1094.62,147.77,1242.39,posted
+2026-03-22,Brennan Steel & Fixings,,3846.14,519.23,4365.37,missing_reference
+2026-03-26,Nolan Safety Equipment,ANM-81903,97723.79,22476.47,120200.26,anomaly_flagged
+2026-03-01,Offaly Timber & Joinery,BIL-69473,$1255.89,$288.85,$1544.74,currency_issue
+2026-03-18,Brennan Steel & Fixings,ANM-37536,132224.64,30411.67,162636.31,anomaly_flagged
+2026-03-02,Walsh Kitchen & Bathroom Trade,PUR-69195,1778.30,409.01,2187.31,posted
+2026-03-29,Ryan Aggregates & Cement,PUR-24755,1050.75,241.67,1292.42,posted
+2026-03-27,,INV-55634,2375.84,546.44,2922.28,supplier_missing
+2026-03-27,O'Connell Electrical Wholesalers,BIL-66287,3456.97,795.10,4252.07,posted
+2026-03-21,Fitzpatrick Timber Merchants,PUR-78823,1010.18,0.00,1010.18,posted
+2026-03-16,Meath Plant & Tool Hire,INV-54355,3377.55,455.97,3833.52,posted
+2026-03-06,Liffey Trade Components,BIL-18446,2239.88,515.17,2751.05,gross_mismatch
+2026-03-17,Wexford Fixing Solutions,BIL-67514,3506.01,473.31,3979.32,posted
+2026-03-11,Galway Workshop Essentials,SI-41103,1475.17,339.29,1814.46,posted
+2026-03-22,Laois Metal Fabrication Supplies,BIL-72663,1443.21,331.94,1775.15,posted
+2026-03-10,Liffey Trade Components,ANM-22050,144336.01,0.00,144336.01,anomaly_flagged;vat_anomaly
+2026-03-23,Wexford Fixing Solutions,INV-51361,3024.28,695.58,3719.86,vat_mismatch
+2026-03-11,Offaly Timber & Joinery,BIL-77616,2426.69,558.14,2992.33,gross_mismatch
+2026-03-25,Byrne Paints Ireland,PUR-69195,1833.39,421.68,2255.07,posted
+2026/12/03,Fitzpatrick Timber Merchants,PUR-62430,2332.22,536.41,2868.63,date_format_error
+2026-03-16,Brennan Steel & Fixings,INV-31322,322.34,74.14,396.48,posted
+2026-03-05,Meath Plant & Tool Hire,ANM-89141,102152.52,23495.08,125647.60,anomaly_flagged
+2026-03-22,Wexford Fixing Solutions,INV-76298,3638.52,836.86,4471.38,gross_mismatch
+2026-03-13,Walsh Kitchen & Bathroom Trade,,2410.29,554.37,2964.66,missing_reference
+2026-03-06,Kavanagh Industrial Fasteners,BIL-98425,1427.04,197.65,1624.69,vat_mismatch
+2026-03-07,Offaly Timber & Joinery,,1710.41,393.39,2103.80,missing_reference
+2026-03-14,Clancy Site Consumables,PUR-84862,1683.64,387.24,2070.88,date_missing
+2026-03-11,Clancy Site Consumables,INV-16457,2468.39,567.73,3036.12,posted
+2026-03-28,Higgins Electrical Trade,BIL-25457,1562.99,364.49,1927.48,vat_mismatch
+2026-03-25,Waterford Building Products,ANM-92821,59279.82,13634.36,72914.18,anomaly_flagged
+2026-03-05,Murphy Building Supplies Ltd,INV-63862,3511.82,807.72,4319.54,date_missing
+2026-03-24,O'Connell Electrical Wholesalers,PUR-62430,417.05,95.92,512.97,posted
+2026-03-18,Byrne Paints Ireland,INV-54355,1076.01,247.48,1323.49,posted
+2026-03-23,Fitzpatrick Timber Merchants,INV-37307,656.07,150.90,806.97,posted
+2026-03-28,Limerick Contractors Depot,,4269.54,576.39,4845.93,missing_reference
+2026-03-30,Keane Hardware Distribution,BIL-79951,1930.60,444.04,2374.64,posted
+2026-03-19,Cork Commercial Hardware,BIL-35767,3305.07,0.00,3308.07,gross_mismatch
+2026-03-11,Byrne Paints Ireland,PUR-49368,4010.49,922.41,4932.90,posted
+2026-03-21,Wexford Fixing Solutions,PUR-46819,1526.71,206.11,1732.82,posted
+2026-03-12,Meath Plant & Tool Hire,BIL-50518,3350.64,770.65,4121.29,posted
+2026-03-11,Laois Metal Fabrication Supplies,ANM-88595,141907.68,32638.77,174546.45,anomaly_flagged
+2026-03-12,Meath Plant & Tool Hire,BIL-59686,2354.28,2.50,2356.78,vat_mismatch
+2026-03-12,Westmeath FastFix Industrial,INV-37307,4249.38,977.36,5226.74,posted
+2026-03-22,Wexford Fixing Solutions,ANM-48776,132259.98,0.00,132259.98,anomaly_flagged
+2026-03-16,Nolan Safety Equipment,PUR-69195,1084.52,249.44,1333.96,posted
+2026-03-10,Higgins Electrical Trade,INV-78102,3602.29,828.53,4430.82,posted
+2026-03-27,Keane Hardware Distribution,,4113.20,946.04,5059.24,missing_reference
+2026-03-24,Clancy Site Consumables,BIL-48534,2652.91,610.17,3263.08,posted
+2026-03-18,Walsh Kitchen & Bathroom Trade,INV-46940,1123.88,151.72,1275.60,posted
+2026-03-24,McCarthy Roofing Supplies,SI-51506,702.01,161.46,863.47,vat_mismatch
+2026-03-14,Moran Builders Merchanting,ANM-48598,55233.36,12703.67,67937.03,anomaly_flagged
+2026-03-17,Walsh Kitchen & Bathroom Trade,PUR-31162,1609.58,370.20,1979.78,posted
+2026-13-05,Liffey Trade Components,BIL-25488,627.60,144.35,771.95,date_format_error
+2026-03-07,Doyle Plumbing & Heating,,623.34,143.37,766.71,missing_reference
+2026-03-18,Doyle Plumbing & Heating,ANM-25733,77540.48,0.00,77540.48,anomaly_flagged;vat_anomaly
+2026-03-25,Brennan Steel & Fixings,INV-74842,673.66,154.94,828.60,posted
+2026-03-02,Walsh Kitchen & Bathroom Trade,,2214.89,509.42,2724.31,missing_reference
+2026-03-10,Westmeath FastFix Industrial,SI-14789,742.40,170.75,916.15,gross_mismatch
+2026-03-17,O'Connell Electrical Wholesalers,BIL-78784,1771.70,407.49,2179.19,posted
+2026-03-30,,INV-82838,2525.97,0.00,2525.97,supplier_missing
+2026-03-14,Brennan Steel & Fixings,PUR-81033,387.31,89.08,472.39,gross_mismatch
+2026-03-11,Keane Hardware Distribution,INV-43404,$1573.48,$0.00,$1573.48,currency_issue
+2026-03-09,Keane Hardware Distribution,ANM-29009,97903.41,22517.78,120421.19,anomaly_flagged
+2026-03-22,Ryan Aggregates & Cement,ANM-71415,78318.02,18013.14,96331.16,anomaly_flagged
+2026-03-17,O'Connell Electrical Wholesalers,BIL-61882,1549.30,356.34,1905.64,posted
+2026-03-11,Byrne Paints Ireland,,3732.65,0.00,3732.65,missing_reference;vat_anomaly
+2026-03-13,Walsh Kitchen & Bathroom Trade,BIL-50518,4183.45,962.19,5145.64,posted
+2026-03-23,Limerick Contractors Depot,,1969.98,453.10,2423.08,missing_reference
+2026-03-08,Byrne Paints Ireland,ANM-50117,62946.92,14477.79,77424.71,anomaly_flagged
+2026-03-06,Kavanagh Industrial Fasteners,PUR-51479,1993.57,458.52,2452.09,posted
+2026-03-23,Westmeath FastFix Industrial,ANM-34789,143448.46,32993.15,176441.61,anomaly_flagged
+2026-03-16,Higgins Electrical Trade,PUR-71201,1985.73,456.72,2442.45,posted
+2026-03-13,Tipperary Site Services,,2559.53,588.69,3148.22,missing_reference
+2026-03-07,Laois Metal Fabrication Supplies,SI-25999,2162.23,497.31,2667.04,gross_mismatch
+2026-03-19,Galway Workshop Essentials,ANM-67937,135599.85,0.00,135599.85,anomaly_flagged;vat_anomaly
+2026-03-18,McCarthy Roofing Supplies,BIL-14893,3697.03,850.32,4547.35,posted
+2026-03-02,Sullivan Plywood & Panels,ANM-68981,67208.84,15458.03,82666.87,anomaly_flagged
+2026-03-10,Meath Plant & Tool Hire,SI-80382,1159.57,266.70,1426.27,posted
+2026-03-20,Gallagher Tooling Ltd,PUR-62501,141.18,32.47,167.40,gross_mismatch
+2026-13-05,Keane Hardware Distribution,INV-64567,217.45,50.01,267.46,date_format_error
+2026-03-14,Tipperary Site Services,PUR-28491,1520.11,349.63,1869.74,posted
+2026/18/03,Cork Commercial Hardware,PUR-54698,1200.87,276.20,1477.07,date_format_error
+2026-03-17,Nolan Safety Equipment,BIL-87711,651.03,149.74,800.77,posted
+2026-03-18,Kilkenny Trade Plastics,SI-38564,2144.69,493.28,2631.72,gross_mismatch
+2026-03-16,O'Connell Electrical Wholesalers,PUR-95600,813.89,184.69,998.58,vat_mismatch
+2026-03-27,,INV-35840,3030.47,697.01,3727.48,supplier_missing
+2026-03-06,Offaly Timber & Joinery,ANM-13357,124846.82,0.00,124846.82,anomaly_flagged;vat_anomaly
+2026-03-16,McCarthy Roofing Supplies,SI-77363,2543.25,584.95,3135.70,gross_mismatch
+2026-03-26,Nolan Safety Equipment,SI-86961,1548.19,356.08,1904.27,posted
+2026-03-08,O'Connell Electrical Wholesalers,INV-16414,52.07,11.98,64.05,posted
+2026-03-28,Waterford Building Products,INV-88533,2100.52,483.12,2583.64,posted
+2026-03-25,Fitzpatrick Timber Merchants,PUR-19571,3644.87,838.32,4483.19,posted
+2026-03-18,Higgins Electrical Trade,BIL-93478,2125.32,488.82,2614.14,posted
+31-02-2026,Fitzpatrick Timber Merchants,PUR-96505,165.81,38.14,203.95,date_format_error
+2026-03-12,Clancy Site Consumables,,90.47,20.81,111.28,missing_reference
+2026-03-11,Westmeath FastFix Industrial,SI-41103,3767.28,866.47,4633.75,posted
+2026-03-12,Liffey Trade Components,INV-62875,1266.93,291.39,1558.32,posted
+2026-03-06,Laois Metal Fabrication Supplies,BIL-42927,1810.51,416.42,2226.93,posted
+2026-03-10,Nolan Safety Equipment,,3256.57,439.64,3696.21,missing_reference
+2026-03-28,Tipperary Site Services,INV-37307,3958.93,910.55,4869.48,posted
+2026-03-28,Sullivan Plywood & Panels,SI-14594,554.44,125.02,679.46,vat_mismatch
+2026-03-08,Galway Workshop Essentials,PUR-53446,3211.88,738.73,3944.36,gross_mismatch
+2026-03-20,Donegal Trade Insulation,PUR-72524,134.40,30.91,165.31,posted
+2026-03-08,Higgins Electrical Trade,SI-32265,2371.35,545.41,2916.76,posted
+2026-03-11,Ryan Aggregates & Cement,INV-29174,3786.63,0.00,3786.63,vat_anomaly
+2026-03-06,Westmeath FastFix Industrial,SI-22051,2602.07,598.48,3200.55,posted
+2026-03-06,Gallagher Tooling Ltd,PUR-64880,2472.94,568.78,3041.72,posted
+2026-03-29,Limerick Contractors Depot,SI-75039,2236.16,514.32,2750.48,posted
+2026-03-24,Higgins Electrical Trade,SI-60424,3861.23,888.08,4752.31,gross_mismatch
+2026-03-20,Meath Plant & Tool Hire,ANM-78898,119196.08,0.00,119196.08,anomaly_flagged;vat_anomaly
+2026-03-08,Brennan Steel & Fixings,ANM-92821,1903.56,437.82,2341.38,posted
+2026-03-21,Nolan Safety Equipment,SI-95776,734.46,0.00,734.46,posted
+2026-03-13,Galway Workshop Essentials,ANM-64756,140636.78,32346.46,172983.24,anomaly_flagged
+2026-03-14,Byrne Paints Ireland,BIL-81425,1136.18,261.32,1397.50,posted
+2026-03-13,Murphy Building Supplies Ltd,INV-76814,2097.82,482.50,2580.32,posted
+2026-03-11,Westmeath FastFix Industrial,SI-72816,4304.50,581.11,4885.61,posted
+2026-03-09,Higgins Electrical Trade,ANM-78853,87996.53,20239.20,108235.73,anomaly_flagged
+2026-03-06,McCarthy Roofing Supplies,INV-32997,1607.77,370.79,1978.56,vat_mismatch
+2026-03-09,Brennan Steel & Fixings,PUR-69003,3879.45,892.27,4771.72,posted
+2026-03-11,Gallagher Tooling Ltd,PUR-54598,402.47,0.00,402.47,posted
+2026-03-23,Ryan Aggregates & Cement,BIL-76028,3221.33,740.91,3962.24,posted
+2026-03-16,Sullivan Plywood & Panels,BIL-15441,660.10,151.82,811.92,posted
+2026-03-21,Kavanagh Industrial Fasteners,ANM-11763,126316.98,29052.91,155369.89,anomaly_flagged
+2026-03-16,Donegal Trade Insulation,INV-70373,2317.56,533.04,2846.60,gross_mismatch
+2026-03-28,Brennan Steel & Fixings,SI-10408,1143.66,263.04,1406.70,posted
+2026-03-23,Liffey Trade Components,,4490.04,1032.71,5522.75,missing_reference
+2026-03-24,Kilkenny Trade Plastics,,905.03,122.18,1027.21,missing_reference
+2026-03-16,Moran Builders Merchanting,INV-51969,3353.02,771.19,4124.21,posted
+2026-03-20,McCarthy Roofing Supplies,,1961.94,451.25,2413.19,missing_reference
+2026-03-07,McCarthy Roofing Supplies,BIL-59787,1335.42,307.15,1642.57,posted
+2026-03-26,Tipperary Site Services,PUR-80808,1805.87,415.35,2221.22,posted
+2026-03-13,,BIL-87986,2534.98,583.05,3118.03,supplier_missing
+2026-03-03,Westmeath FastFix Industrial,BIL-87153,389.79,89.65,486.94,gross_mismatch
+2026-03-04,Moran Builders Merchanting,PUR-59214,4179.02,,4743.19,posted
+2026-03-28,Westmeath FastFix Industrial,BIL-80159,975.73,224.42,1200.15,posted
+2026-03-12,Cork Commercial Hardware,BIL-14778,1839.69,0.00,1839.69,posted
+2026-03-17,Galway Workshop Essentials,PUR-39715,2777.65,638.86,3416.51,posted
+2026-03-01,Ryan Aggregates & Cement,INV-70473,3775.75,868.42,4644.17,posted
+2026-03-14,Sullivan Plywood & Panels,BIL-39842,4262.20,980.31,5242.51,posted
+2026-03-09,McCarthy Roofing Supplies,INV-39401,4283.81,985.28,5269.09,posted
+2026-03-27,Walsh Kitchen & Bathroom Trade,INV-48441,2552.10,586.98,3139.08,posted
+2026-03-08,Gallagher Tooling Ltd,BIL-93456,3892.09,895.18,4787.27,posted
+2026-03-23,Offaly Timber & Joinery,BIL-15441,573.16,131.83,704.99,posted
+2026-03-07,Galway Workshop Essentials,ANM-88886,102499.79,0.00,102499.79,anomaly_flagged;vat_anomaly
+2026-03-16,Moran Builders Merchanting,PUR-66142,2807.77,646.79,3454.56,vat_mismatch
+2026-03-25,Limerick Contractors Depot,PUR-83216,764.16,103.16,867.32,posted
+2026-03-14,,SI-12418,3519.97,809.59,4329.56,supplier_missing
+2026-03-09,Limerick Contractors Depot,BIL-65485,1458.76,335.51,1794.27,vat_mismatch
+2026-03-08,Ryan Aggregates & Cement,PUR-65990,1927.37,443.30,2370.67,posted
+03-24-2026,Higgins Electrical Trade,PUR-57916,2002.41,460.55,2462.96,date_format_error
+2026/05/03,Sullivan Plywood & Panels,PUR-76490,1399.40,321.86,1721.26,date_format_error
+2026-03-09,O'Connell Electrical Wholesalers,ANM-35875,146568.91,33710.85,180279.76,anomaly_flagged
+2026-03-27,Gallagher Tooling Ltd,PUR-44465,£851.20,£0.00,£851.20,currency_issue
+2026-03-18,Tipperary Site Services,INV-63862,2601.15,598.26,3199.41,posted
+2026-03-07,Fitzpatrick Timber Merchants,SI-82722,1967.64,452.56,2420.20,posted
+17/03/2026,Doyle Plumbing & Heating,INV-57747,3517.14,474.81,3991.95,date_format_error
+2026-03-22,Meath Plant & Tool Hire,BIL-81192,3115.96,716.67,3832.63,posted
+2026-03-07,Meath Plant & Tool Hire,ANM-84336,86946.20,19997.63,106943.83,anomaly_flagged
+2026-03-16,Brennan Steel & Fixings,INV-37307,420.53,96.72,517.25,posted
+2026-03-15,Westmeath FastFix Industrial,INV-59345,3681.49,846.74,4528.23,posted
+2026-03-13,,INV-58759,2917.91,0.00,2917.91,supplier_missing
+2026-03-21,Clancy Site Consumables,ANM-80551,103992.67,0.00,103992.67,anomaly_flagged;vat_anomaly
+2026-03-05,Walsh Kitchen & Bathroom Trade,SI-90381,3246.62,747.72,3994.34,vat_mismatch
+2026-03-11,O'Connell Electrical Wholesalers,BIL-90240,1711.41,393.62,2105.03,posted
+2026-03-28,Cork Commercial Hardware,PUR-34431,3181.39,731.72,3913.11,posted
+2026-03-14,Fitzpatrick Timber Merchants,SI-22435,3663.71,842.65,4506.36,posted
+2026-03-06,O'Connell Electrical Wholesalers,SI-41103,197.94,45.53,243.47,posted
+2026-03-17,Kavanagh Industrial Fasteners,ANM-78815,113264.17,26050.76,139314.93,anomaly_flagged
+2026-03-08,McCarthy Roofing Supplies,BIL-59686,3924.33,902.60,4826.93,posted
+2026-03-05,Ryan Aggregates & Cement,PUR-35133,2296.14,525.61,2821.75,vat_mismatch
+2026-03-19,Walsh Kitchen & Bathroom Trade,,1570.29,361.17,1931.46,missing_reference
+2026-03-15,Clancy Site Consumables,BIL-22503,574.23,132.07,706.30,posted
+2026-03-13,,SI-98030,1440.48,331.31,1771.79,supplier_missing
+2026-03-14,Fitzpatrick Timber Merchants,ANM-12844,141553.67,0.00,141553.67,anomaly_flagged;vat_anomaly
+2026-03-16,Higgins Electrical Trade,BIL-45332,1189.20,0.00,1185.20,gross_mismatch;vat_anomaly
+2026-03-14,Doyle Plumbing & Heating,INV-99036,1055.96,242.87,1298.83,posted
+2026-03-12,Cork Commercial Hardware,SI-50932,856.05,196.89,1052.94,posted
+2026-03-27,Brennan Steel & Fixings,INV-54349,£935.04,£215.06,£1150.10,currency_issue
+2026-03-06,Kilkenny Trade Plastics,INV-82838,1719.74,395.54,2115.28,posted
+2026-03-06,,PUR-80849,583.24,134.15,717.39,supplier_missing
+2026-03-09,Nolan Safety Equipment,ANM-39168,109422.63,25167.20,134589.83,anomaly_flagged
+2026-03-26,Sullivan Plywood & Panels,INV-74265,2537.25,583.57,3120.82,posted
+2026-03-05,Murphy Building Supplies Ltd,PUR-84267,894.52,205.74,1100.26,posted
+2026-03-22,O'Connell Electrical Wholesalers,PUR-12824,3333.66,447.54,3781.20,vat_mismatch
+2026-13-05,Donegal Trade Insulation,INV-39253,3753.95,0.00,3753.95,date_format_error
+2026-03-03,Meath Plant & Tool Hire,PUR-14260,2761.90,635.24,3393.14,gross_mismatch
+2026-03-20,Walsh Kitchen & Bathroom Trade,PUR-44465,3981.14,915.66,4896.80,posted
+2026-03-27,Tipperary Site Services,SI-53669,2646.92,608.79,3255.71,posted
+2026-03-15,Keane Hardware Distribution,ANM-31873,101864.16,23428.76,125292.92,anomaly_flagged
+2026-03-16,Meath Plant & Tool Hire,ANM-48593,142086.02,0.00,142086.02,anomaly_flagged;vat_anomaly
+2026-03-26,Ryan Aggregates & Cement,INV-66800,4359.13,1002.60,5357.73,gross_mismatch
+2026-03-08,Meath Plant & Tool Hire,SI-16569,2252.67,304.11,2556.78,posted
+2026-03-18,Donegal Trade Insulation,SI-82389,367.42,84.51,454.93,gross_mismatch
+2026-03-27,Cork Commercial Hardware,,536.70,0.00,536.70,missing_reference;vat_anomaly
+2026-03-12,Donegal Trade Insulation,ANM-33837,52460.94,0.00,52460.94,anomaly_flagged
+2026-03-25,Walsh Kitchen & Bathroom Trade,SI-17046,$136.51,$31.40,$167.91,currency_issue
+2026-03-14,Doyle Plumbing & Heating,ANM-21789,104202.08,23966.48,128168.56,anomaly_flagged
+2026-03-21,Meath Plant & Tool Hire,PUR-54449,4158.58,956.47,5115.05,posted
+2026-03-06,Offaly Timber & Joinery,PUR-43586,2212.66,298.71,2511.37,posted
+2026-03-11,Gallagher Tooling Ltd,ANM-99050,128494.94,29553.84,158048.78,anomaly_flagged
+2026-03-20,Fitzpatrick Timber Merchants,PUR-79482,3522.06,810.07,4328.13,gross_mismatch
+2026-03-14,Higgins Electrical Trade,SI-88002,4264.17,980.76,5244.93,posted
+2026-03-22,O'Connell Electrical Wholesalers,PUR-47258,485.28,0.00,485.28,posted
+2026-03-28,Higgins Electrical Trade,,556.25,127.94,684.19,missing_reference
+2026-03-09,Sullivan Plywood & Panels,INV-15482,$2991.80,$688.11,$3679.91,currency_issue
+2026-03-16,Clancy Site Consumables,BIL-81876,1454.04,0.00,1454.04,posted
+2026-03-21,Gallagher Tooling Ltd,ANM-18966,115165.47,26488.06,141653.53,anomaly_flagged
+2026-03-27,Brennan Steel & Fixings,SI-74005,£2764.70,£635.88,£3400.58,currency_issue
+2026-03-26,Higgins Electrical Trade,BIL-73357,3139.79,0.00,3139.79,posted
+2026-03-09,Laois Metal Fabrication Supplies,ANM-98915,67102.93,0.00,67102.93,anomaly_flagged;vat_anomaly
+2026-03-25,O'Connell Electrical Wholesalers,PUR-58828,684.58,157.45,842.03,posted
+2026-03-17,Offaly Timber & Joinery,ANM-67937,1934.47,444.93,2379.40,posted
+2026-03-26,,INV-36166,2852.80,656.14,3508.94,supplier_missing
+2026-03-23,Nolan Safety Equipment,SI-14567,4152.18,955.00,5107.18,posted
+2026-03-12,Doyle Plumbing & Heating,ANM-86220,102693.64,23619.54,126313.18,anomaly_flagged
+2026-03-04,,SI-33934,2620.15,0.00,2620.15,supplier_missing
+2026-03-01,Nolan Safety Equipment,BIL-41417,1481.81,340.82,1822.63,posted
+2026-03-08,,SI-24027,1690.97,388.92,2079.89,supplier_missing
+2026-03-04,Offaly Timber & Joinery,ANM-46529,121783.24,28010.15,149793.39,anomaly_flagged
+2026-03-24,Ryan Aggregates & Cement,INV-78090,4256.94,979.10,5236.04,posted
+2026-03-03,Wexford Fixing Solutions,PUR-83801,888.08,119.89,1003.97,gross_mismatch
+2026-03-20,Keane Hardware Distribution,SI-39672,4128.22,949.49,5077.71,posted
+2026-03-10,Cork Commercial Hardware,ANM-67937,3845.76,884.52,4730.28,posted
+2026-03-11,Byrne Paints Ireland,,1103.38,253.78,1357.16,missing_reference
+2026-03-14,Wexford Fixing Solutions,BIL-57907,4018.60,924.28,4942.88,posted
+2026-03-05,Kavanagh Industrial Fasteners,INV-55634,1936.03,445.29,2381.32,posted
+2026-03-24,,PUR-46675,4209.56,968.20,5177.76,supplier_missing
+2026-03-11,,INV-56089,1796.51,242.53,2039.04,supplier_missing
+2026-03-21,Limerick Contractors Depot,BIL-69143,3167.19,728.45,3895.64,posted
+2026-03-09,Laois Metal Fabrication Supplies,ANM-75754,107837.00,24802.51,132639.51,anomaly_flagged
+2026-03-09,Galway Workshop Essentials,ANM-27040,91015.56,20933.58,111949.14,anomaly_flagged
+2026-03-17,Sullivan Plywood & Panels,ANM-55394,102443.43,23561.99,126005.42,anomaly_flagged
+2026-03-12,Murphy Building Supplies Ltd,,2083.81,0.00,2083.81,missing_reference
+2026-13-05,Byrne Paints Ireland,PUR-34141,3180.76,731.57,3912.33,date_format_error
+2026-03-30,Moran Builders Merchanting,INV-41675,3133.28,720.65,3853.93,posted
+2026-03-09,Limerick Contractors Depot,SI-80633,2410.37,554.39,2964.76,posted
+2026-03-22,Waterford Building Products,SI-50015,748.98,172.27,921.25,posted
+2026-03-08,,PUR-38790,4398.39,1011.63,5410.02,supplier_missing
+2026-03-15,Kilkenny Trade Plastics,BIL-92553,897.87,206.51,1104.38,posted
+2026-03-24,Brennan Steel & Fixings,SI-79026,392.60,90.30,482.90,posted
+2026-03-07,Sullivan Plywood & Panels,SI-98488,3989.44,917.57,4907.01,posted
+2026-03-23,Cork Commercial Hardware,BIL-35750,2195.55,505.98,2701.53,vat_mismatch
+2026-03-20,Meath Plant & Tool Hire,SI-48342,1808.17,415.88,2224.05,posted
+2026-03-26,Gallagher Tooling Ltd,BIL-91493,3331.33,766.21,4097.54,posted
+2026-03-15,Fitzpatrick Timber Merchants,ANM-34621,69190.64,0.00,69190.64,anomaly_flagged;vat_anomaly
+2026-03-28,Kilkenny Trade Plastics,BIL-42127,276.93,63.69,334.37,gross_mismatch
+2026-03-03,Offaly Timber & Joinery,INV-88707,4092.88,941.36,5034.24,posted
+2026-03-26,Galway Workshop Essentials,PUR-19018,4306.44,990.48,5296.92,posted
+2026-03-24,Walsh Kitchen & Bathroom Trade,PUR-94440,4029.38,926.76,4956.14,posted
+2026-03-07,Moran Builders Merchanting,SI-64649,448.50,103.16,551.66,posted
+2026-03-13,Kilkenny Trade Plastics,INV-32069,£141.63,£32.57,£174.20,currency_issue
+2026-03-22,Meath Plant & Tool Hire,BIL-14830,1853.36,426.27,2279.63,posted
+2026-03-18,Galway Workshop Essentials,SI-88036,354.11,81.45,435.56,posted
+2026-03-26,Nolan Safety Equipment,PUR-20747,3745.45,861.45,4606.90,posted
+2026-03-03,Walsh Kitchen & Bathroom Trade,SI-44054,664.73,152.89,817.62,posted
+2026-03-22,Murphy Building Supplies Ltd,PUR-11808,1684.54,387.44,2071.98,posted
+2026-03-08,,SI-13165,4466.85,1027.38,5494.23,supplier_missing
+2026-03-09,Higgins Electrical Trade,ANM-87138,76570.58,17611.23,94181.81,anomaly_flagged
+2026-03-12,Limerick Contractors Depot,BIL-28664,556.36,128.96,685.32,vat_mismatch
+2026-03-11,Cork Commercial Hardware,,1237.38,284.60,1521.98,missing_reference
+2026-03-24,Murphy Building Supplies Ltd,BIL-59726,£4247.78,£0.00,£4247.78,currency_issue
+2026-03-16,Gallagher Tooling Ltd,ANM-18296,59572.82,13701.75,73274.57,anomaly_flagged
+2026-03-28,Wexford Fixing Solutions,BIL-54019,1370.20,315.15,1685.35,posted
+2026-03-07,Galway Workshop Essentials,INV-51899,395.15,90.88,486.03,posted
+2026-03-10,Offaly Timber & Joinery,SI-37718,£4015.31,£923.52,£4938.83,currency_issue
+2026-03-22,Limerick Contractors Depot,BIL-33908,3991.16,917.97,4909.13,posted
+2026-03-23,Clancy Site Consumables,SI-19617,3167.77,728.59,3896.36,posted
+2026-03-22,Murphy Building Supplies Ltd,PUR-33424,167.44,38.51,205.95,posted
+2026-03-05,Moran Builders Merchanting,BIL-15129,3139.20,722.02,3861.22,posted
+2026-03-21,Limerick Contractors Depot,ANM-22773,113277.80,0.00,113277.80,anomaly_flagged;vat_anomaly
+2026-03-25,Fitzpatrick Timber Merchants,INV-85708,2161.72,497.20,2652.67,gross_mismatch
+2026-03-23,Clancy Site Consumables,INV-20234,3376.03,776.49,4152.52,posted
+2026-03-22,Murphy Building Supplies Ltd,SI-43649,1402.10,322.48,1718.33,gross_mismatch
+2026-03-09,Limerick Contractors Depot,INV-32630,27.00,6.21,36.21,gross_mismatch
+31-02-2026,Gallagher Tooling Ltd,PUR-50645,2692.68,619.32,3312.00,date_format_error
+2026-03-24,Fitzpatrick Timber Merchants,ANM-93930,97404.18,22402.96,119807.14,anomaly_flagged
+2026-03-06,Higgins Electrical Trade,INV-65742,4186.99,963.01,5143.75,gross_mismatch
+2026-03-29,Doyle Plumbing & Heating,INV-27885,4285.75,985.72,5278.97,gross_mismatch
+2026-03-20,Sullivan Plywood & Panels,INV-77423,1716.64,394.83,2107.47,gross_mismatch
+2026-03-16,Offaly Timber & Joinery,ANM-38859,74679.21,17176.22,91855.43,anomaly_flagged
+2026-03-10,Moran Builders Merchanting,,2197.26,505.37,2702.63,missing_reference
+2026-03-16,Cork Commercial Hardware,PUR-63646,3120.98,717.83,3838.81,posted
+2026-03-23,Galway Workshop Essentials,SI-30202,4419.30,1015.44,5434.74,vat_mismatch
+2026-03-24,Walsh Kitchen & Bathroom Trade,PUR-69092,131.73,17.78,149.51,posted
+2026-03-19,Ryan Aggregates & Cement,BIL-57907,175.08,40.27,215.35,posted
+2026-03-26,Murphy Building Supplies Ltd,INV-32902,3644.78,838.30,4483.08,posted
+2026-03-12,Wexford Fixing Solutions,SI-79237,1607.82,217.06,1824.88,posted
+2026-03-14,Tipperary Site Services,SI-15107,4097.46,553.16,4646.62,gross_mismatch
+2026-03-05,Limerick Contractors Depot,BIL-81213,3257.20,749.16,4006.36,posted
+2026-13-05,Tipperary Site Services,PUR-63168,1531.28,352.19,1883.47,date_format_error
+2026-03-24,Nolan Safety Equipment,SI-74938,1642.64,378.81,2021.45,vat_mismatch
+2026-03-17,Sullivan Plywood & Panels,INV-26321,1263.96,0.00,1263.96,posted
+2026-03-25,Brennan Steel & Fixings,,2655.18,610.69,3265.87,missing_reference
+2026-03-30,Walsh Kitchen & Bathroom Trade,BIL-96379,3622.34,489.02,4111.36,posted
+2026-03-23,Brennan Steel & Fixings,INV-98928,677.87,155.91,833.78,posted
+2026-03-20,,BIL-50411,2022.46,465.17,2487.63,supplier_missing
+2026-03-23,Donegal Trade Insulation,SI-22530,445.58,101.48,547.06,vat_mismatch
+2026-03-14,Gallagher Tooling Ltd,PUR-52401,3170.37,729.19,3899.56,posted
+2026-03-30,Moran Builders Merchanting,PUR-42620,287.64,38.83,326.47,posted
+2026-03-27,Donegal Trade Insulation,SI-27335,4141.40,952.52,5096.92,gross_mismatch
+2026-03-08,Higgins Electrical Trade,,4178.40,961.03,5139.43,missing_reference
+2026-03-22,Offaly Timber & Joinery,SI-40522,615.82,141.64,757.46,posted
+2026-03-26,Walsh Kitchen & Bathroom Trade,SI-29638,4352.63,1001.10,5353.73,posted
+2026-03-12,Doyle Plumbing & Heating,BIL-75609,4194.61,0.00,4194.61,date_missing
+2026-03-05,Kavanagh Industrial Fasteners,SI-33396,3718.55,855.27,4573.82,posted
+2026-03-03,Doyle Plumbing & Heating,ANM-48598,3501.38,805.32,4306.70,posted
+2026-03-07,Galway Workshop Essentials,PUR-51078,1368.44,314.74,1683.18,posted
+2026-03-09,Tipperary Site Services,SI-13137,£918.09,£211.16,£1129.25,currency_issue
+2026-03-02,,PUR-40422,3828.34,880.52,4708.86,supplier_missing
+2026-03-17,Westmeath FastFix Industrial,,453.13,104.22,557.35,missing_reference
+2026-03-22,Limerick Contractors Depot,PUR-27553,1664.12,385.25,2049.37,vat_mismatch
+2026-03-20,Brennan Steel & Fixings,PUR-68849,4462.48,0.00,4462.48,vat_anomaly
+2026-03-25,Gallagher Tooling Ltd,INV-26468,1268.64,0.00,1268.64,vat_anomaly
+2026-03-10,Limerick Contractors Depot,BIL-43824,3685.71,847.71,4533.42,posted
+2026-03-16,Laois Metal Fabrication Supplies,PUR-64996,3817.97,878.13,4696.10,posted
+2026-03-16,Walsh Kitchen & Bathroom Trade,BIL-61518,1825.52,246.45,2071.97,posted
+2026-03-27,Liffey Trade Components,INV-21589,381.88,87.83,472.71,gross_mismatch
+2026-03-09,Waterford Building Products,INV-87562,836.99,192.51,1029.50,posted
+2026-03-28,Wexford Fixing Solutions,BIL-67653,1557.33,358.19,1923.02,gross_mismatch
+2026-03-22,Keane Hardware Distribution,,93.91,0.00,93.91,missing_reference
+2026-03-28,McCarthy Roofing Supplies,SI-43850,1102.87,0.00,1102.87,posted
+2026-03-27,Kilkenny Trade Plastics,ANM-78069,139404.13,32062.95,171467.08,anomaly_flagged
+2026-03-12,Limerick Contractors Depot,ANM-24359,131854.22,30326.47,162180.69,anomaly_flagged
+2026-03-17,Walsh Kitchen & Bathroom Trade,PUR-61213,84.05,0.00,84.05,posted
+2026-03-05,Brennan Steel & Fixings,BIL-59131,2909.11,669.10,3578.21,posted
+2026-03-21,Brennan Steel & Fixings,BIL-47126,842.25,193.72,1035.97,posted
+2026-03-09,Fitzpatrick Timber Merchants,ANM-13380,148743.13,34210.92,182954.05,anomaly_flagged
+2026-03-07,Murphy Building Supplies Ltd,BIL-59726,141.03,32.44,173.47,posted
+2026-03-13,Murphy Building Supplies Ltd,INV-53820,510.63,117.44,628.07,posted
+2026-03-20,Westmeath FastFix Industrial,INV-99357,1328.29,305.51,1633.80,posted
+2026-03-11,Brennan Steel & Fixings,BIL-27606,1279.72,294.34,1574.06,posted
+2026-03-13,Murphy Building Supplies Ltd,BIL-84282,3760.56,0.00,3760.56,vat_anomaly
+2026-03-20,Westmeath FastFix Industrial,SI-56729,4299.91,580.49,4880.40,posted
+07/03/2026,Sullivan Plywood & Panels,BIL-26939,3512.07,807.78,4319.85,date_format_error
+2026-03-27,Westmeath FastFix Industrial,,790.10,181.72,971.82,missing_reference
+2026-03-20,Keane Hardware Distribution,ANM-88839,98250.72,22597.67,120848.39,anomaly_flagged
+2026-03-22,Kilkenny Trade Plastics,BIL-17665,2642.00,607.66,3257.16,gross_mismatch
+2026-03-04,Gallagher Tooling Ltd,PUR-75815,4101.38,943.32,5044.70,posted
+2026-03-27,Higgins Electrical Trade,INV-99357,1516.40,348.77,1865.17,posted
+2026-03-15,Gallagher Tooling Ltd,SI-40951,290.47,66.81,357.28,posted
+2026-03-08,Limerick Contractors Depot,INV-24160,2989.66,687.62,3677.28,posted
+2026-03-21,Liffey Trade Components,SI-64998,1835.82,422.24,2258.06,posted
+2026-03-22,Waterford Building Products,PUR-14283,100.77,23.18,123.95,posted
+2026-03-08,Moran Builders Merchanting,ANM-91665,109093.09,25091.41,134184.50,anomaly_flagged
+2026-03-15,Doyle Plumbing & Heating,INV-98165,4363.13,0.00,4363.13,posted
+2026-03-06,,INV-81177,2015.33,463.53,2478.86,supplier_missing
+2026-03-19,Doyle Plumbing & Heating,SI-59500,181.01,40.63,221.64,vat_mismatch
+2026-03-23,Donegal Trade Insulation,SI-74188,2242.01,515.66,2757.67,posted
+2026-03-21,Kavanagh Industrial Fasteners,INV-58266,3225.21,432.90,3658.11,vat_mismatch
+2026-03-25,Brennan Steel & Fixings,INV-51361,1159.48,266.68,1426.16,posted
+2026-03-17,Waterford Building Products,BIL-58156,520.70,119.76,640.46,posted
+2026-03-21,Higgins Electrical Trade,SI-57400,620.15,142.63,762.78,posted
+2026-03-15,Laois Metal Fabrication Supplies,INV-96077,3585.24,824.61,4409.85,posted
+2026-03-28,Meath Plant & Tool Hire,BIL-49129,2004.96,0.00,1998.71,gross_mismatch
+2026-03-16,Galway Workshop Essentials,PUR-56410,4290.00,986.70,5276.70,posted
+2026-03-07,Brennan Steel & Fixings,BIL-80207,48.16,11.08,59.24,posted
+2026-03-20,Gallagher Tooling Ltd,BIL-24624,164.05,37.73,209.28,gross_mismatch
+2026-03-14,Brennan Steel & Fixings,INV-50453,£3130.33,£719.98,£3850.31,currency_issue
+2026-03-19,Galway Workshop Essentials,PUR-46875,1231.75,0.00,1231.75,posted
+2026-03-17,Liffey Trade Components,SI-10089,3570.65,821.25,4394.90,gross_mismatch
+2026-03-10,Donegal Trade Insulation,BIL-18564,1874.18,431.06,2305.24,posted
+2026-03-18,Westmeath FastFix Industrial,INV-22398,3830.03,880.91,4710.94,posted
+2026-03-25,Brennan Steel & Fixings,INV-99392,1245.75,286.52,1532.27,posted
+2026-03-19,Wexford Fixing Solutions,INV-25108,2648.60,609.18,3257.78,posted
+2026-03-06,Waterford Building Products,INV-92935,2922.94,672.28,3595.22,posted
+2026-03-04,Laois Metal Fabrication Supplies,PUR-52238,366.64,0.00,366.64,vat_anomaly
+2026-03-01,Gallagher Tooling Ltd,PUR-49787,950.50,223.62,1174.12,vat_mismatch
+2026-03-15,,SI-54831,895.85,206.05,1101.90,supplier_missing
+2026-03-23,Moran Builders Merchanting,SI-85108,3327.24,765.27,4092.51,posted
+2026-03-22,Liffey Trade Components,PUR-27088,2486.85,335.72,2822.57,posted
+2026-03-14,Clancy Site Consumables,PUR-82787,2189.73,503.64,2693.37,posted
+2026-03-23,Moran Builders Merchanting,PUR-80808,942.97,216.88,1159.85,posted
+2026-03-22,Donegal Trade Insulation,INV-23501,4369.50,1004.99,5370.49,gross_mismatch
+2026-03-24,Gallagher Tooling Ltd,SI-52845,1597.44,367.41,1964.85,posted
+2026-03-23,Wexford Fixing Solutions,,1494.94,343.84,1838.78,missing_reference
+2026-03-09,Kilkenny Trade Plastics,BIL-57758,3059.82,0.00,3059.82,vat_anomaly
+2026-03-09,Galway Workshop Essentials,INV-15482,3599.89,827.97,4427.86,posted
+2026-03-15,Keane Hardware Distribution,PUR-13132,3839.53,883.09,4718.62,gross_mismatch
+2026-03-09,Moran Builders Merchanting,INV-27001,686.94,158.00,844.94,posted
+2026-03-26,Waterford Building Products,BIL-70142,2930.36,673.98,3604.34,posted
+2026-03-07,Liffey Trade Components,INV-72495,333.11,76.62,409.73,posted
+2026-03-17,Byrne Paints Ireland,ANM-32118,76706.98,0.00,76706.98,anomaly_flagged
+2026-03-06,Limerick Contractors Depot,PUR-29970,662.35,152.34,814.69,posted
+2026-03-03,Fitzpatrick Timber Merchants,INV-27317,3575.29,822.32,4397.61,posted
+2026-03-17,McCarthy Roofing Supplies,PUR-74002,352.41,81.05,433.46,posted
+2026-03-25,Clancy Site Consumables,SI-15487,1666.63,383.32,2049.95,posted
+2026-03-20,,PUR-99951,3040.19,699.24,3739.43,supplier_missing
+2026-03-04,Wexford Fixing Solutions,INV-85520,895.04,205.86,1100.90,posted
+2026-03-22,Tipperary Site Services,SI-18794,3598.88,485.85,4084.73,posted
+2026-03-10,Higgins Electrical Trade,SI-72699,2974.70,684.18,3652.63,gross_mismatch
+2026-03-25,Gallagher Tooling Ltd,ANM-77609,80408.21,18493.89,98902.10,anomaly_flagged
+2026-03-27,Sullivan Plywood & Panels,INV-92910,3651.38,839.82,4498.70,gross_mismatch
+2026-03-09,Kilkenny Trade Plastics,BIL-12110,£3058.34,£703.42,£3761.76,currency_issue
+2026-03-24,Limerick Contractors Depot,INV-31322,71.63,16.47,88.10,posted
+2026-03-18,Tipperary Site Services,,2880.47,662.51,3542.98,missing_reference
+31-02-2026,O'Connell Electrical Wholesalers,PUR-93756,4454.61,601.37,5055.98,date_format_error
+2026-03-23,Laois Metal Fabrication Supplies,BIL-18925,2494.01,573.62,3067.63,posted
+2026-03-10,Brennan Steel & Fixings,,1512.60,347.90,1860.50,missing_reference
+2026-03-16,Doyle Plumbing & Heating,,290.28,66.76,357.04,missing_reference
+2026-03-21,Westmeath FastFix Industrial,ANM-25356,55528.22,0.00,55528.22,anomaly_flagged;vat_anomaly
+2026-03-05,Donegal Trade Insulation,,412.41,94.85,507.26,missing_reference
+2026-03-07,Moran Builders Merchanting,BIL-86188,2213.18,509.03,2725.21,gross_mismatch
+2026-03-12,Fitzpatrick Timber Merchants,PUR-56410,2832.86,651.56,3484.42,posted
+2026-03-25,Wexford Fixing Solutions,ANM-31938,102686.75,23617.95,126304.70,anomaly_flagged
+21/03/2026,Moran Builders Merchanting,BIL-65980,334.23,45.12,379.35,date_format_error
+2026-03-01,Waterford Building Products,INV-53656,2531.92,582.34,3114.26,posted
+2026-03-31,Liffey Trade Components,PUR-95956,2736.86,1.00,2737.86,vat_mismatch
+2026-13-05,McCarthy Roofing Supplies,SI-36877,788.20,181.29,969.49,date_format_error
+2026-03-18,Limerick Contractors Depot,INV-36951,2252.55,518.09,2770.64,posted
+2026-03-06,Donegal Trade Insulation,SI-85108,1303.79,299.87,1603.66,posted
+2026-03-23,Doyle Plumbing & Heating,PUR-14283,3958.41,910.43,4868.84,posted
+2026-03-21,Nolan Safety Equipment,ANM-11317,139929.46,0.00,139929.46,anomaly_flagged;vat_anomaly
+2026-03-23,Gallagher Tooling Ltd,SI-23098,908.15,208.87,1117.02,posted
+2026-03-10,Murphy Building Supplies Ltd,INV-85658,157.51,36.23,193.74,posted
+2026-03-13,,SI-10442,2288.11,526.27,2814.38,supplier_missing
+2026-03-08,Donegal Trade Insulation,SI-85683,3751.33,862.81,4614.14,posted
+2026-03-18,Fitzpatrick Timber Merchants,BIL-59686,2120.94,487.82,2608.76,posted
+2026-03-06,Galway Workshop Essentials,ANM-86220,4298.94,988.76,5287.70,posted
+2026-03-24,Keane Hardware Distribution,SI-17410,1982.87,456.06,2438.93,posted
+2026-03-13,Murphy Building Supplies Ltd,SI-15641,1152.14,264.99,1417.13,posted
+2026-03-03,Clancy Site Consumables,SI-64649,3820.78,0.00,3820.78,vat_anomaly
+2026-03-06,Meath Plant & Tool Hire,,4189.34,963.55,5152.89,missing_reference
+2026-03-04,Keane Hardware Distribution,PUR-91558,3504.42,0.00,3504.42,posted
+2026-03-03,Kilkenny Trade Plastics,INV-77423,3489.81,802.66,4292.47,posted
+2026-03-31,Walsh Kitchen & Bathroom Trade,INV-49071,$3135.21,$721.10,$3856.31,currency_issue
+2026-03-12,Sullivan Plywood & Panels,PUR-62430,222.48,0.00,222.48,vat_anomaly
+2026-03-07,Limerick Contractors Depot,INV-47140,37.49,8.62,42.11,gross_mismatch
+2026-03-14,Laois Metal Fabrication Supplies,PUR-91143,2973.87,402.47,3376.34,vat_mismatch
+2026-03-16,Keane Hardware Distribution,INV-78982,2479.53,570.29,3049.82,posted
+2026-03-08,Westmeath FastFix Industrial,PUR-22602,3806.06,875.39,4681.45,posted
+2026-03-22,Offaly Timber & Joinery,INV-58299,800.11,184.03,984.14,posted
+2026-03-12,Sullivan Plywood & Panels,PUR-64633,3817.58,878.04,4695.62,posted
+2026-03-16,Wexford Fixing Solutions,SI-13624,3850.97,885.72,4736.69,posted
+2026-03-12,,PUR-17530,4256.41,978.97,5235.38,supplier_missing
+2026-03-07,Walsh Kitchen & Bathroom Trade,INV-50076,378.31,87.01,465.32,posted
+2026-03-22,Laois Metal Fabrication Supplies,ANM-55640,50250.42,11557.60,61808.02,anomaly_flagged
+2026-03-17,Galway Workshop Essentials,INV-70415,2566.75,592.85,3159.60,vat_mismatch
+2026-03-13,Fitzpatrick Timber Merchants,SI-72920,4019.56,924.50,4944.06,posted
+2026-03-08,Keane Hardware Distribution,ANM-79084,134541.49,0.00,134541.49,anomaly_flagged
+2026-03-05,Byrne Paints Ireland,INV-24160,3787.14,0.00,3787.14,posted
+2026-03-25,Kilkenny Trade Plastics,SI-14571,3147.01,723.81,3870.82,posted
+2026-03-28,Sullivan Plywood & Panels,INV-51350,708.27,167.90,876.17,vat_mismatch
+2026-03-11,,SI-72449,1893.96,255.68,2149.64,supplier_missing
+2026-03-07,Limerick Contractors Depot,ANM-95080,86271.51,19842.45,106113.96,anomaly_flagged
+2026-03-19,Liffey Trade Components,INV-87651,$2161.33,$497.11,$2658.44,currency_issue
+2026-03-17,Meath Plant & Tool Hire,INV-43728,2853.26,385.19,3238.45,posted
+2026-03-26,Offaly Timber & Joinery,,3899.18,896.81,4795.99,missing_reference
+2026-03-25,Wexford Fixing Solutions,PUR-97107,3784.22,870.37,4654.59,posted
+2026-03-23,Tipperary Site Services,ANM-53056,57479.18,13220.21,70699.39,anomaly_flagged
+2026-03-10,Higgins Electrical Trade,BIL-40530,$1845.16,$424.39,$2269.55,currency_issue
+2026-03-25,Limerick Contractors Depot,PUR-40524,1822.10,419.08,2241.18,posted
+15/03/2026,Laois Metal Fabrication Supplies,PUR-79425,4010.57,541.43,4552.00,date_format_error
+2026-03-08,Nolan Safety Equipment,,1432.94,329.58,1762.52,missing_reference
+2026-03-27,Byrne Paints Ireland,PUR-67446,2039.25,469.03,2515.78,gross_mismatch
+2026-03-12,Laois Metal Fabrication Supplies,,3979.76,0.00,3979.76,missing_reference
+2026-03-28,Galway Workshop Essentials,BIL-69521,2581.52,593.75,3175.27,posted
+2026-03-18,Byrne Paints Ireland,ANM-77503,99452.23,22874.01,122326.24,anomaly_flagged
+2026-03-11,O'Connell Electrical Wholesalers,INV-96040,2781.57,639.76,3421.33,posted
+2026-03-02,,PUR-66856,1311.48,301.64,1613.12,supplier_missing
+2026-03-16,Galway Workshop Essentials,INV-68803,141.97,32.65,174.62,posted
+2026-03-21,Donegal Trade Insulation,INV-84971,4409.35,596.26,5005.61,vat_mismatch
+2026-03-06,Galway Workshop Essentials,INV-70317,4432.96,1019.58,5452.54,posted
+2026-03-20,Fitzpatrick Timber Merchants,BIL-95535,3188.60,730.88,3919.48,vat_mismatch
+2026-03-10,Nolan Safety Equipment,,748.61,101.06,849.67,missing_reference
+2026-03-15,Tipperary Site Services,BIL-43314,4315.68,0.00,4315.68,vat_anomaly
+2026-03-27,Byrne Paints Ireland,INV-61176,2572.24,591.62,3163.86,posted
+2026-03-14,Laois Metal Fabrication Supplies,ANM-16189,82722.73,19026.23,101748.96,anomaly_flagged
+2026-13-05,Laois Metal Fabrication Supplies,INV-92045,3371.03,775.34,4146.37,date_format_error
+2026-03-21,Higgins Electrical Trade,INV-96077,3816.90,877.89,4694.79,posted
+2026-03-26,Gallagher Tooling Ltd,INV-12235,2748.13,0.00,2748.13,vat_anomaly
+2026/18/03,Laois Metal Fabrication Supplies,BIL-10239,3200.23,736.05,3936.28,date_format_error
+2026-03-20,Cork Commercial Hardware,,3847.97,885.03,4733.00,missing_reference
+2026-03-25,Higgins Electrical Trade,PUR-83087,186.95,25.24,212.19,posted
+2026-03-05,Westmeath FastFix Industrial,BIL-46146,3632.23,0.00,3632.23,posted
+2026-03-15,Meath Plant & Tool Hire,PUR-26755,2948.01,678.04,3626.05,posted
+2026-03-07,,BIL-64798,3996.66,919.23,4915.89,supplier_missing
+2026-03-24,Limerick Contractors Depot,BIL-31076,£4137.93,£951.72,£5089.65,currency_issue
+2026-03-17,Byrne Paints Ireland,PUR-18067,3131.78,720.31,3855.09,gross_mismatch
+2026-03-16,Clancy Site Consumables,,231.25,53.19,284.44,missing_reference
+2026-03-16,O'Connell Electrical Wholesalers,PUR-85804,1566.14,360.21,1926.35,posted
+2026-03-05,Cork Commercial Hardware,ANM-56811,134910.06,0.00,134910.06,anomaly_flagged;vat_anomaly
+03-24-2026,Sullivan Plywood & Panels,BIL-18628,1070.05,246.11,1316.16,date_format_error
+2026-03-29,Kavanagh Industrial Fasteners,INV-74038,2144.65,289.53,2434.18,posted
+2026-13-05,Cork Commercial Hardware,BIL-97218,257.61,0.00,257.61,date_format_error
+2026-03-23,Laois Metal Fabrication Supplies,SI-74114,3934.93,905.03,4847.46,gross_mismatch
+2026-03-06,Murphy Building Supplies Ltd,ANM-23154,143726.50,33057.10,176783.60,anomaly_flagged
+2026-03-07,Cork Commercial Hardware,INV-66235,4220.48,970.71,5191.19,posted
+2026-03-05,Westmeath FastFix Industrial,SI-17999,3587.96,825.23,4413.19,posted
+2026-03-16,Meath Plant & Tool Hire,BIL-30631,2938.86,675.94,3614.80,posted
+2026-03-07,Moran Builders Merchanting,BIL-45713,2722.01,631.06,3353.07,vat_mismatch
+2026-03-12,Sullivan Plywood & Panels,PUR-57196,2804.13,0.00,2804.13,vat_anomaly
+2026-03-25,McCarthy Roofing Supplies,SI-45857,3469.98,468.45,3938.43,posted
+2026-03-19,Tipperary Site Services,BIL-83510,3667.56,843.54,4511.10,posted
+2026-03-04,Kavanagh Industrial Fasteners,INV-62378,1296.25,174.99,1471.24,posted
+2026-03-12,Fitzpatrick Timber Merchants,BIL-97317,3287.75,443.85,3731.60,posted
+2026-03-12,Wexford Fixing Solutions,INV-44818,1928.26,443.50,2371.76,posted
+2026-03-17,Keane Hardware Distribution,INV-27316,4002.10,920.48,4922.58,posted
+2026-03-15,Higgins Electrical Trade,INV-40510,3482.45,800.96,4283.41,posted
+2026-03-13,Nolan Safety Equipment,INV-91514,677.55,155.84,833.39,posted
+2026-03-24,Tipperary Site Services,SI-50525,$715.31,$164.52,$879.83,currency_issue
+2026-03-17,Tipperary Site Services,INV-14794,1639.98,377.20,2017.18,posted
+2026-03-06,Keane Hardware Distribution,BIL-71421,1330.02,305.90,1638.92,gross_mismatch
+2026-03-12,Kilkenny Trade Plastics,PUR-89052,574.52,132.14,706.66,posted
+2026-03-30,McCarthy Roofing Supplies,INV-31869,721.78,166.01,887.79,posted
+2026-03-14,,SI-69147,4185.40,962.64,5148.04,supplier_missing
+2026-03-07,Walsh Kitchen & Bathroom Trade,SI-49343,2290.11,526.73,2816.84,posted
+2026-03-14,,BIL-75640,1881.24,432.69,2313.93,supplier_missing
+2026-03-10,Moran Builders Merchanting,BIL-29721,1086.65,147.70,1234.35,vat_mismatch
+2026-03-09,Donegal Trade Insulation,SI-56077,1732.94,398.58,2131.52,posted
+2026-03-09,Murphy Building Supplies Ltd,SI-18071,$1522.51,$350.18,$1872.69,currency_issue
+2026-03-29,Galway Workshop Essentials,PUR-50232,428.04,98.45,526.49,posted
+2026-03-04,McCarthy Roofing Supplies,ANM-84515,137146.48,31543.69,168690.17,anomaly_flagged
+2026-03-19,Waterford Building Products,PUR-66343,3362.63,773.40,4136.03,posted
+2026-03-24,Brennan Steel & Fixings,SI-69031,3208.78,738.02,3949.80,gross_mismatch
+2026-03-26,Cork Commercial Hardware,ANM-77430,67150.53,0.00,67150.53,anomaly_flagged;vat_anomaly
+2026-03-17,O'Connell Electrical Wholesalers,ANM-97514,112289.43,25826.57,138116.00,anomaly_flagged
+2026-03-10,Higgins Electrical Trade,SI-44054,2914.20,670.27,3584.47,posted
+2026-03-26,Wexford Fixing Solutions,SI-88002,4385.36,1008.63,5393.99,posted
+2026-03-07,Offaly Timber & Joinery,,2712.45,623.86,3336.31,missing_reference
+2026-03-13,Offaly Timber & Joinery,ANM-16599,109794.11,0.00,109794.11,anomaly_flagged;vat_anomaly
+2026-03-22,Offaly Timber & Joinery,SI-19704,4342.58,998.79,5341.37,posted
+22/03/2026,Meath Plant & Tool Hire,PUR-23458,2739.79,630.15,3369.94,date_format_error
+2026-03-09,Sullivan Plywood & Panels,ANM-75523,146052.49,0.00,146052.49,anomaly_flagged
+2026-03-23,Galway Workshop Essentials,ANM-18023,115142.37,0.00,115142.37,anomaly_flagged;vat_anomaly
+2026-03-05,Gallagher Tooling Ltd,BIL-26710,£2673.80,£614.97,£3288.77,currency_issue
+2026-03-18,Murphy Building Supplies Ltd,INV-47741,432.69,100.52,533.21,vat_mismatch
+2026-03-09,Fitzpatrick Timber Merchants,SI-25373,3903.66,897.84,4801.50,posted
+2026-03-21,Cork Commercial Hardware,INV-41493,4295.54,579.90,4875.44,posted
+2026-03-11,Keane Hardware Distribution,PUR-81606,894.13,205.65,1099.78,posted
+2026-03-14,Murphy Building Supplies Ltd,PUR-56114,2019.16,0.00,2019.16,vat_anomaly
+2026-03-23,Meath Plant & Tool Hire,BIL-97497,4427.86,1018.41,5446.27,posted
+2026-03-09,,BIL-96887,239.86,0.00,239.86,supplier_missing
+2026-03-21,Murphy Building Supplies Ltd,INV-21519,3591.78,826.11,4417.89,posted
+2026-03-23,McCarthy Roofing Supplies,BIL-93337,187.79,43.19,230.98,posted
+2026-03-08,Murphy Building Supplies Ltd,ANM-51615,148456.58,34145.01,182601.59,anomaly_flagged
+2026-03-08,Meath Plant & Tool Hire,ANM-40523,106029.54,0.00,106029.54,anomaly_flagged;vat_anomaly
+2026-03-20,Laois Metal Fabrication Supplies,PUR-58741,1985.07,456.57,2441.64,posted
+2026-03-01,Moran Builders Merchanting,,3462.83,796.45,4259.28,missing_reference
+2026-03-06,Walsh Kitchen & Bathroom Trade,SI-67393,$967.31,$130.59,$1097.90,currency_issue
+2026-03-19,Limerick Contractors Depot,INV-74610,2277.59,523.85,2801.44,posted
+31-02-2026,Kilkenny Trade Plastics,PUR-92437,1956.48,449.99,2406.47,date_format_error
+2026-03-20,O'Connell Electrical Wholesalers,SI-16634,2650.21,609.55,3259.76,posted
+2026-03-26,Kavanagh Industrial Fasteners,,1216.30,279.75,1496.05,missing_reference
+2026-03-10,Sullivan Plywood & Panels,BIL-54984,1392.78,0.00,1392.78,posted
+2026-03-10,,INV-59526,2746.67,631.73,3378.40,supplier_missing
+2026-03-22,O'Connell Electrical Wholesalers,SI-49577,2371.85,545.53,2917.38,posted
+2026-03-08,Doyle Plumbing & Heating,BIL-60597,3725.49,856.86,4582.35,posted
+2026-03-11,Murphy Building Supplies Ltd,BIL-81459,$3245.87,$746.55,$3992.42,currency_issue
+2026-03-27,,INV-59090,1836.01,422.28,2258.29,supplier_missing
+2026-03-26,O'Connell Electrical Wholesalers,PUR-95778,3992.15,915.69,4907.84,vat_mismatch
+2026-03-30,Liffey Trade Components,ANM-72691,84290.12,19386.73,103676.85,anomaly_flagged
+2026-03-15,Liffey Trade Components,PUR-66005,1960.30,450.87,2411.17,posted
+2026-03-25,Keane Hardware Distribution,ANM-81954,126935.35,0.00,126935.35,anomaly_flagged;vat_anomaly
+2026-03-22,Wexford Fixing Solutions,ANM-20325,64802.31,14904.53,79706.84,anomaly_flagged
+2026-03-27,Fitzpatrick Timber Merchants,SI-46652,266.55,66.31,332.86,vat_mismatch
+2026-03-14,Donegal Trade Insulation,INV-26642,2792.09,376.93,3162.77,gross_mismatch
+2026-03-08,McCarthy Roofing Supplies,PUR-81152,3594.54,825.74,4420.28,vat_mismatch
+2026-03-14,Walsh Kitchen & Bathroom Trade,PUR-79569,122.93,28.27,151.20,posted
+2026-03-19,Kilkenny Trade Plastics,BIL-85716,2439.96,561.19,3001.15,posted
+2026-03-11,Tipperary Site Services,INV-37307,1793.13,412.42,2205.55,posted
+2026-03-16,Laois Metal Fabrication Supplies,BIL-77483,1234.92,284.03,1514.95,gross_mismatch
+2026-03-03,Gallagher Tooling Ltd,SI-87105,3124.92,718.73,3843.65,posted
+2026-03-26,Kavanagh Industrial Fasteners,SI-96304,3236.38,744.37,3980.75,posted
+2026-03-13,Byrne Paints Ireland,INV-62388,2591.17,600.97,3192.14,vat_mismatch
+2026-03-26,Kavanagh Industrial Fasteners,BIL-75757,2151.80,494.91,2646.71,posted
+2026-03-06,Moran Builders Merchanting,PUR-97411,3491.04,802.94,4301.48,gross_mismatch
+2026-03-15,Liffey Trade Components,INV-12500,$784.49,$180.43,$964.92,currency_issue
+2026-03-11,,BIL-72000,3405.70,783.31,4189.01,supplier_missing
+2026-03-30,Liffey Trade Components,SI-77363,990.00,227.70,1217.70,posted
+2026-03-14,Fitzpatrick Timber Merchants,INV-26468,4188.26,963.30,5151.56,posted
+24/03/2026,Byrne Paints Ireland,SI-35965,3331.21,766.18,4097.39,date_format_error
+2026-13-05,Donegal Trade Insulation,PUR-49769,4217.11,969.94,5187.05,date_format_error
+2026-03-20,Clancy Site Consumables,PUR-43363,4340.29,998.27,5338.56,posted
+2026-13-05,Waterford Building Products,INV-98072,1415.97,325.67,1741.64,date_format_error
+2026-03-23,Laois Metal Fabrication Supplies,PUR-49220,3504.84,0.00,3504.84,posted
+2026-03-27,Nolan Safety Equipment,PUR-64880,65.38,15.04,80.42,posted
+2026-03-15,Offaly Timber & Joinery,BIL-47485,1559.29,358.64,1917.93,posted
+2026-03-20,Kilkenny Trade Plastics,BIL-68720,2332.81,0.00,2332.81,posted
+2026-03-28,Meath Plant & Tool Hire,INV-57747,4178.78,564.14,4742.92,posted
+2026-03-12,Donegal Trade Insulation,,2149.79,494.45,2644.24,missing_reference
+2026-03-06,Limerick Contractors Depot,PUR-81497,1959.50,450.69,2410.19,posted
+2026-03-14,Tipperary Site Services,INV-16263,2229.99,512.90,2742.89,posted
+2026-03-30,Offaly Timber & Joinery,BIL-17190,4444.06,1022.13,5466.19,posted
+2026-03-02,Westmeath FastFix Industrial,ANM-27001,118480.34,27250.48,145730.82,anomaly_flagged
+2026-03-15,Liffey Trade Components,ANM-88428,86475.17,0.00,86475.17,anomaly_flagged;vat_anomaly
+2026-03-24,Doyle Plumbing & Heating,PUR-73744,3931.67,530.78,4462.45,posted
+2026-03-09,Doyle Plumbing & Heating,ANM-52799,70940.16,16316.24,87256.40,anomaly_flagged
+2026-03-10,Clancy Site Consumables,ANM-74868,103957.41,23910.20,127867.61,anomaly_flagged
+2026-03-02,Clancy Site Consumables,SI-15064,1666.32,383.25,2045.57,gross_mismatch
+2026-03-12,Meath Plant & Tool Hire,PUR-68388,2073.88,476.99,2550.87,posted
+2026-03-11,Fitzpatrick Timber Merchants,INV-96185,2201.49,511.34,2712.83,vat_mismatch
+2026-03-08,Donegal Trade Insulation,BIL-13876,3088.20,416.91,3505.11,posted
+2026-03-14,Wexford Fixing Solutions,ANM-55340,64056.97,14733.10,78790.07,anomaly_flagged
+2026-03-23,Meath Plant & Tool Hire,,896.01,206.08,1102.09,missing_reference
+2026-03-17,Tipperary Site Services,PUR-71653,1298.89,298.74,1597.63,posted
+2026-03-09,Offaly Timber & Joinery,,627.31,0.00,627.31,missing_reference;vat_anomaly
+2026-03-14,Wexford Fixing Solutions,SI-20635,1250.68,287.66,1538.34,date_missing
+2026-03-24,Keane Hardware Distribution,BIL-59441,3776.68,,4645.32,posted
+2026-03-28,Sullivan Plywood & Panels,INV-40025,2086.32,479.85,2559.92,gross_mismatch
+2026-03-19,Murphy Building Supplies Ltd,INV-20440,1740.59,400.34,2140.93,posted
+2026-03-07,Offaly Timber & Joinery,ANM-86220,879.93,202.38,1082.31,posted
+2026-03-11,Moran Builders Merchanting,BIL-72135,2204.69,507.08,2711.77,posted
+2026-03-25,Westmeath FastFix Industrial,SI-63682,3189.34,0.00,3189.34,vat_anomaly
+2026-03-18,Galway Workshop Essentials,ANM-23241,105889.53,24354.59,130244.12,anomaly_flagged
+2026-03-15,Liffey Trade Components,,1285.48,0.00,1285.48,missing_reference
+2026-03-04,Offaly Timber & Joinery,ANM-98676,134337.61,30897.65,165235.26,anomaly_flagged
+2026-03-07,Wexford Fixing Solutions,SI-25631,1896.81,436.27,2333.08,vat_mismatch
+2026-03-06,Brennan Steel & Fixings,SI-21439,£859.06,£197.58,£1056.64,currency_issue
+2026-03-09,Walsh Kitchen & Bathroom Trade,SI-44411,4217.30,969.98,5187.28,posted
+2026-03-23,Doyle Plumbing & Heating,SI-98495,275.11,37.14,312.25,vat_mismatch
+2026-03-20,Byrne Paints Ireland,PUR-87792,4040.00,929.20,4976.70,gross_mismatch
+2026-03-05,Meath Plant & Tool Hire,PUR-73236,$557.68,$0.00,$557.68,currency_issue;vat_anomaly
+2026-03-03,Offaly Timber & Joinery,SI-65851,3177.11,730.74,3907.85,posted
+2026-03-10,Meath Plant & Tool Hire,SI-24822,3139.06,423.77,3562.83,posted
+2026-03-10,Moran Builders Merchanting,PUR-27017,4342.36,998.74,5341.10,posted
+2026-03-03,Brennan Steel & Fixings,ANM-77613,60607.92,0.00,60607.92,anomaly_flagged;vat_anomaly
+2026-03-30,Kavanagh Industrial Fasteners,BIL-71583,280.20,66.95,347.15,vat_mismatch
+2026-03-26,Walsh Kitchen & Bathroom Trade,SI-58844,805.46,185.26,990.72,posted
+2026-03-18,Galway Workshop Essentials,SI-80396,2712.21,623.81,3336.02,posted
+2026-03-06,Cork Commercial Hardware,SI-11359,1847.86,425.01,2272.87,posted
+2026-03-19,Donegal Trade Insulation,INV-99412,3136.08,721.30,3857.38,posted
+2026-03-22,Murphy Building Supplies Ltd,ANM-97130,74750.28,17192.56,91942.84,anomaly_flagged
+2026-03-04,Cork Commercial Hardware,ANM-88485,87570.84,20141.29,107712.13,anomaly_flagged
+2026-03-24,Cork Commercial Hardware,PUR-76392,1946.35,447.66,2387.76,gross_mismatch
+2026-03-13,,INV-17818,3820.73,878.77,4699.50,supplier_missing
+2026-03-12,Doyle Plumbing & Heating,BIL-49719,4092.46,941.27,5027.48,gross_mismatch
+2026-03-10,Liffey Trade Components,BIL-56847,3209.68,743.23,3952.91,vat_mismatch
+2026-03-07,Liffey Trade Components,PUR-12133,803.13,185.72,988.85,vat_mismatch
+2026-03-04,Kavanagh Industrial Fasteners,,2249.15,517.30,2766.45,missing_reference
+2026-03-04,Kilkenny Trade Plastics,ANM-42655,133624.45,30733.62,164358.07,anomaly_flagged
+2026-03-29,Brennan Steel & Fixings,ANM-70247,136620.07,0.00,136620.07,anomaly_flagged;vat_anomaly
+2026-03-08,McCarthy Roofing Supplies,ANM-12175,72657.18,16711.15,89368.33,anomaly_flagged
+2026-03-07,Keane Hardware Distribution,BIL-43694,2374.76,0.00,2374.76,posted
+2026-03-18,Ryan Aggregates & Cement,ANM-42201,96563.73,22209.66,118773.39,anomaly_flagged
+2026-03-21,Limerick Contractors Depot,,135.27,31.11,166.38,missing_reference
+2026-03-06,Sullivan Plywood & Panels,SI-87224,4341.36,998.51,5339.87,posted
+2026-03-04,Wexford Fixing Solutions,INV-20911,3411.03,784.54,4195.57,posted
+2026-03-18,Gallagher Tooling Ltd,PUR-49769,2831.19,651.17,3482.36,posted
+2026-03-15,Higgins Electrical Trade,BIL-63988,1039.27,239.03,1278.30,posted
+2026-03-11,Higgins Electrical Trade,PUR-80349,301.88,69.43,378.81,gross_mismatch
+2026-03-09,Clancy Site Consumables,BIL-88063,1340.83,308.39,1649.22,posted
+2026-03-06,Keane Hardware Distribution,SI-41103,3360.79,772.98,4133.77,posted
+2026-03-13,Laois Metal Fabrication Supplies,SI-12425,554.19,74.82,629.01,date_missing
+2026-03-09,Moran Builders Merchanting,PUR-28918,346.66,82.23,428.89,vat_mismatch
+2026-03-18,Fitzpatrick Timber Merchants,ANM-88953,64377.74,0.00,64377.74,anomaly_flagged;vat_anomaly
+2026-03-28,Westmeath FastFix Industrial,ANM-33841,92487.97,21272.23,113760.20,anomaly_flagged
+2026-03-19,Gallagher Tooling Ltd,ANM-66512,92349.07,0.00,92349.07,anomaly_flagged;vat_anomaly
+2026-03-21,Higgins Electrical Trade,SI-76613,1324.80,304.70,1629.50,posted
+19/03/2026,Byrne Paints Ireland,BIL-68848,2238.33,514.82,2753.15,date_format_error
+2026-03-27,Laois Metal Fabrication Supplies,,2410.99,554.53,2965.52,missing_reference
+2026-03-28,Fitzpatrick Timber Merchants,BIL-29487,894.83,205.81,1100.64,posted
+2026-03-19,,PUR-82877,3521.95,810.05,4332.00,supplier_missing
+2026-03-13,Walsh Kitchen & Bathroom Trade,PUR-91902,4051.80,931.91,4983.71,posted
+2026-03-23,Meath Plant & Tool Hire,BIL-18006,2182.92,502.07,2684.99,posted
+2026-03-18,,INV-40142,1247.70,168.44,1416.14,supplier_missing
+2026-03-13,Clancy Site Consumables,SI-69402,3870.53,890.22,4768.25,gross_mismatch
+2026-03-11,Clancy Site Consumables,INV-91729,4370.60,1005.24,5375.84,posted
+2026-03-05,Moran Builders Merchanting,ANM-55394,2671.52,0.00,2671.52,vat_anomaly
+2026-03-24,Murphy Building Supplies Ltd,ANM-15543,121421.90,0.00,121421.90,anomaly_flagged;vat_anomaly
+2026-03-27,Nolan Safety Equipment,SI-22051,620.83,83.81,704.64,posted
+2026-03-15,McCarthy Roofing Supplies,SI-79026,3182.66,732.01,3914.67,posted
+2026-03-26,Murphy Building Supplies Ltd,BIL-33585,2165.76,498.12,2663.88,posted
+2026-03-10,Liffey Trade Components,SI-80705,845.15,194.38,1039.53,posted
+2026-03-11,Meath Plant & Tool Hire,ANM-76076,148749.72,0.00,148749.72,anomaly_flagged;vat_anomaly
+2026-03-08,Nolan Safety Equipment,PUR-95098,2095.04,481.86,2576.90,posted
+2026-03-30,Walsh Kitchen & Bathroom Trade,BIL-33111,1253.65,288.34,1541.99,date_missing
+2026-03-15,Kavanagh Industrial Fasteners,PUR-74948,1354.39,182.84,1537.23,posted
+2026-03-01,Gallagher Tooling Ltd,PUR-64302,4262.30,979.33,5241.63,vat_mismatch
+2026-03-16,Fitzpatrick Timber Merchants,SI-64649,408.65,93.99,502.64,posted
+2026-03-14,Offaly Timber & Joinery,SI-38657,618.25,142.20,754.20,gross_mismatch
+2026-03-13,Cork Commercial Hardware,ANM-20325,467.77,0.00,467.77,posted
+2026-03-21,Offaly Timber & Joinery,BIL-21194,4023.33,925.37,4942.45,gross_mismatch
+2026-03-20,Doyle Plumbing & Heating,SI-70659,184.08,0.00,177.83,gross_mismatch
+2026-03-04,Wexford Fixing Solutions,BIL-37965,4233.89,571.58,4805.47,posted
+2026-03-27,Nolan Safety Equipment,PUR-61213,2042.44,469.76,2512.20,posted
+2026-03-08,Kavanagh Industrial Fasteners,BIL-87908,264.91,60.93,325.84,posted
+2026-03-05,Wexford Fixing Solutions,SI-58426,3932.81,0.00,3932.81,posted
+2026-03-10,Ryan Aggregates & Cement,PUR-39821,2897.04,0.00,2897.04,vat_anomaly
+2026-03-17,Offaly Timber & Joinery,PUR-42199,3727.22,857.26,4584.48,posted
+2026-03-26,Cork Commercial Hardware,INV-21040,1662.34,382.34,2044.68,posted
+2026-03-31,Keane Hardware Distribution,PUR-23253,889.75,204.64,1090.39,gross_mismatch
+2026-03-13,O'Connell Electrical Wholesalers,BIL-97471,2601.63,598.37,3200.00,posted
+2026-03-22,Brennan Steel & Fixings,BIL-52836,1537.13,353.54,1890.67,posted
+2026-03-14,Moran Builders Merchanting,PUR-83973,3493.20,0.00,3493.20,posted
+2026-03-14,Offaly Timber & Joinery,INV-26764,2742.92,631.87,3374.79,vat_mismatch
+2026-03-26,Kilkenny Trade Plastics,ANM-23159,55227.71,0.00,55227.71,anomaly_flagged;vat_anomaly
+2026-03-15,Gallagher Tooling Ltd,,3754.96,863.64,4618.60,missing_reference
+2026-03-26,Laois Metal Fabrication Supplies,INV-54196,4243.35,975.97,5219.32,posted
+2026-03-20,Liffey Trade Components,SI-79782,3885.72,893.72,4773.19,gross_mismatch
+2026-03-16,Kilkenny Trade Plastics,ANM-38859,3905.10,898.17,4803.27,posted
+2026-03-17,Clancy Site Consumables,INV-56370,1256.58,286.51,1543.09,vat_mismatch
+2026/04/03,Meath Plant & Tool Hire,SI-41405,4339.41,998.06,5337.47,date_format_error
+2026-03-21,Liffey Trade Components,PUR-90269,963.12,0.00,963.12,vat_mismatch
+2026-03-16,Gallagher Tooling Ltd,INV-15077,372.54,85.68,458.22,posted
+2026-03-14,Liffey Trade Components,,3459.78,795.75,4255.53,missing_reference
+2026-03-15,Brennan Steel & Fixings,BIL-38494,4083.61,551.29,4634.90,posted
+2026-03-15,Byrne Paints Ireland,BIL-50687,1521.45,349.93,1871.38,posted
+2026-03-14,McCarthy Roofing Supplies,BIL-78040,557.53,128.23,685.76,posted
+2026-03-14,Galway Workshop Essentials,INV-97103,3538.45,813.84,4352.29,posted
+2026-03-24,Westmeath FastFix Industrial,BIL-37718,3428.12,788.47,4216.59,posted
+2026-03-05,Sullivan Plywood & Panels,BIL-75805,755.37,173.74,932.11,gross_mismatch
+2026-03-22,Meath Plant & Tool Hire,,2955.11,398.94,3354.05,missing_reference
+2026-03-15,Murphy Building Supplies Ltd,ANM-27188,110337.76,0.00,110337.76,anomaly_flagged;vat_anomaly
+2026-03-23,Walsh Kitchen & Bathroom Trade,ANM-82392,101552.03,23356.97,124909.00,anomaly_flagged
+2026-03-06,Liffey Trade Components,PUR-49391,1125.43,0.00,1125.43,posted
+2026-03-24,Kavanagh Industrial Fasteners,SI-92612,617.26,141.97,759.23,posted
+2026-03-08,Liffey Trade Components,BIL-64463,4068.15,935.67,5003.82,posted
+2026-03-21,Murphy Building Supplies Ltd,ANM-67750,129872.00,0.00,129872.00,anomaly_flagged
+2026-03-14,Keane Hardware Distribution,ANM-36787,65524.65,15070.67,80595.32,anomaly_flagged
+2026-03-22,Nolan Safety Equipment,PUR-61186,2797.96,643.53,3441.49,posted
+2026-03-10,Fitzpatrick Timber Merchants,BIL-33514,144.88,18.56,163.44,vat_mismatch
+2026-03-01,McCarthy Roofing Supplies,BIL-18446,3556.88,818.08,4374.96,posted
+2026-03-19,,INV-77824,1302.33,299.54,1601.87,supplier_missing
+2026-03-04,Waterford Building Products,ANM-76194,60095.08,13821.87,73916.95,anomaly_flagged
+2026-03-07,Murphy Building Supplies Ltd,ANM-73687,140888.86,32404.44,173293.30,anomaly_flagged
+2026-03-04,Meath Plant & Tool Hire,,1657.18,381.15,2038.33,missing_reference
+2026-03-05,Liffey Trade Components,ANM-37128,148278.30,34104.01,182382.31,anomaly_flagged
+2026-03-04,Donegal Trade Insulation,ANM-21490,92751.82,0.00,92751.82,anomaly_flagged;vat_anomaly
+2026-03-16,Higgins Electrical Trade,ANM-59065,72246.87,16616.78,88863.65,anomaly_flagged
+2026-03-21,Brennan Steel & Fixings,INV-88872,3961.26,534.77,4496.03,posted
+2026-03-08,Doyle Plumbing & Heating,ANM-31177,81486.68,18741.94,100228.62,anomaly_flagged
+2026-03-12,Galway Workshop Essentials,INV-90664,830.98,191.13,1022.11,posted
+2026-03-23,,PUR-76670,811.21,186.58,997.79,supplier_missing
+2026-03-25,Sullivan Plywood & Panels,ANM-50504,68881.87,15842.83,84724.70,anomaly_flagged
+2026-03-16,Liffey Trade Components,SI-33014,1889.20,434.52,2323.72,posted
+2026-03-25,Sullivan Plywood & Panels,PUR-11732,2716.08,366.67,3082.75,posted
+2026-03-06,Murphy Building Supplies Ltd,PUR-46875,912.14,209.79,1121.93,posted
+2026-03-11,Kilkenny Trade Plastics,,3505.57,806.28,4311.85,missing_reference
+2026-03-21,Kavanagh Industrial Fasteners,ANM-41999,126868.38,29179.73,156048.11,anomaly_flagged
+03-05-2026,Waterford Building Products,PUR-79592,2932.54,674.48,3607.02,date_format_error
+2026-03-29,Ryan Aggregates & Cement,SI-32449,2734.13,628.85,3362.98,posted
+2026-03-19,Donegal Trade Insulation,PUR-63966,1878.56,437.07,2315.63,vat_mismatch
+2026-03-24,Offaly Timber & Joinery,SI-77853,368.25,84.70,452.95,vat_mismatch
+2026/18/03,Westmeath FastFix Industrial,BIL-23029,1610.65,370.45,1981.10,date_format_error
+2026-03-13,Walsh Kitchen & Bathroom Trade,INV-86813,750.86,172.70,917.31,gross_mismatch
+2026-03-20,Galway Workshop Essentials,ANM-55640,4321.21,583.36,4904.57,posted
+2026-03-18,Moran Builders Merchanting,ANM-23029,80058.28,18413.40,98471.68,anomaly_flagged
+2026-03-18,Higgins Electrical Trade,ANM-34351,126819.62,0.00,126819.62,anomaly_flagged;vat_anomaly
+2026-03-08,Walsh Kitchen & Bathroom Trade,PUR-33689,£2648.76,£609.21,£3257.97,currency_issue
+2026-03-25,Clancy Site Consumables,PUR-28915,3022.96,695.28,3718.24,posted
+2026-03-03,Byrne Paints Ireland,SI-16993,3380.80,777.58,4158.38,vat_mismatch
+2026-03-22,McCarthy Roofing Supplies,BIL-57908,2832.18,651.40,3483.58,posted
+2026-03-08,Ryan Aggregates & Cement,SI-25270,1447.04,195.35,1642.39,posted
+2026-03-21,Kilkenny Trade Plastics,BIL-30514,4323.99,994.52,5318.51,posted
+2026-03-11,Byrne Paints Ireland,INV-15566,1047.06,240.82,1287.88,posted
+2026-03-20,Liffey Trade Components,INV-79862,1360.82,312.99,1673.81,posted
+2026-03-07,Gallagher Tooling Ltd,INV-21718,3961.80,911.21,4873.01,posted
+2026-03-11,Moran Builders Merchanting,BIL-62518,3324.79,764.70,4089.49,posted
+2026-03-15,Wexford Fixing Solutions,BIL-96156,2544.00,587.62,3131.62,vat_mismatch
+2026-03-18,Laois Metal Fabrication Supplies,PUR-12226,3930.42,528.11,4458.53,vat_mismatch
+2026-03-18,Sullivan Plywood & Panels,SI-85616,1363.90,0.00,1363.90,posted
+2026-03-08,Gallagher Tooling Ltd,SI-69512,43.51,5.87,49.38,posted
+2026-03-30,Keane Hardware Distribution,ANM-43170,148824.88,0.00,148824.88,anomaly_flagged;vat_anomaly
+2026-03-16,Murphy Building Supplies Ltd,PUR-25903,496.03,114.09,610.12,posted
+2026-03-08,Cork Commercial Hardware,SI-96614,1784.17,240.86,2025.03,posted
+2026-03-14,Cork Commercial Hardware,PUR-67807,976.34,224.56,1200.90,posted
+2026-03-18,Fitzpatrick Timber Merchants,ANM-65491,52297.30,12028.38,64325.68,anomaly_flagged
+2026-03-25,Laois Metal Fabrication Supplies,,537.31,123.58,660.89,missing_reference
+2026-03-02,Moran Builders Merchanting,ANM-21378,144599.51,33257.89,177857.40,anomaly_flagged
+2026-03-14,O'Connell Electrical Wholesalers,ANM-20429,141898.99,32636.77,174535.76,anomaly_flagged
+31-02-2026,Kavanagh Industrial Fasteners,SI-74643,4103.19,943.73,5046.92,date_format_error
+2026-03-08,Sullivan Plywood & Panels,INV-43556,3537.75,0.00,3537.75,vat_anomaly
+2026-03-27,Kavanagh Industrial Fasteners,INV-89879,344.56,79.25,423.81,posted
+2026-03-19,Walsh Kitchen & Bathroom Trade,PUR-45005,1399.03,,1720.81,posted
+2026-03-27,Doyle Plumbing & Heating,ANM-37436,93251.10,21447.75,114698.85,anomaly_flagged
+2026-03-15,Doyle Plumbing & Heating,PUR-27600,631.85,146.33,778.18,vat_mismatch
+2026-03-11,Fitzpatrick Timber Merchants,PUR-84452,2201.22,506.28,2707.50,posted
+2026-03-23,Ryan Aggregates & Cement,BIL-61347,3581.02,823.63,4404.65,posted
+2026-03-21,,PUR-71808,3386.62,778.92,4165.54,supplier_missing
+2026-03-15,Moran Builders Merchanting,SI-22530,2864.27,658.78,3523.05,posted
+2026-03-23,Donegal Trade Insulation,BIL-12994,2972.87,683.76,3656.63,posted
+2026-03-22,Sullivan Plywood & Panels,SI-75302,1377.57,190.97,1568.54,vat_mismatch
+2026-03-25,Sullivan Plywood & Panels,PUR-16089,1413.86,325.19,1739.05,posted
+2026-03-21,Gallagher Tooling Ltd,INV-89253,3844.38,884.21,4728.59,posted
+2026-03-13,Waterford Building Products,,1543.28,354.95,1898.23,missing_reference
+2026-03-10,Doyle Plumbing & Heating,INV-53109,1149.86,264.47,1421.83,gross_mismatch
+2026-03-16,Ryan Aggregates & Cement,INV-94599,3941.64,0.00,3941.64,vat_mismatch
+2026-03-04,Wexford Fixing Solutions,INV-60455,279.23,64.22,343.45,posted
+2026-03-11,Byrne Paints Ireland,PUR-74455,3393.11,780.42,4173.53,posted
+2026-03-04,Doyle Plumbing & Heating,ANM-68907,91413.85,0.00,91413.85,anomaly_flagged;vat_anomaly
+2026-03-25,O'Connell Electrical Wholesalers,PUR-26157,2409.87,554.27,2957.89,gross_mismatch
+2026-03-08,Fitzpatrick Timber Merchants,ANM-66063,72668.35,0.00,72668.35,anomaly_flagged;vat_anomaly
+2026-03-12,Offaly Timber & Joinery,SI-55612,4351.88,0.00,4351.88,posted
+2026-03-07,Ryan Aggregates & Cement,PUR-33749,799.27,0.00,799.27,posted
+2026-03-19,Sullivan Plywood & Panels,ANM-77283,122942.28,28276.72,151219.00,anomaly_flagged
+2026-03-24,Walsh Kitchen & Bathroom Trade,SI-61372,4376.17,,5382.69,posted
+2026-03-16,Sullivan Plywood & Panels,BIL-50518,3904.31,897.99,4802.30,posted
+2026-03-28,Laois Metal Fabrication Supplies,INV-12671,3519.09,0.00,3519.09,posted
+2026-03-25,Walsh Kitchen & Bathroom Trade,PUR-95435,1471.01,0.00,1471.01,posted
+2026-03-25,Kilkenny Trade Plastics,SI-53999,2365.43,544.05,2909.48,posted
+2026-03-30,Cork Commercial Hardware,,1705.58,392.28,2097.86,missing_reference
+2026-03-18,Galway Workshop Essentials,,3673.55,844.92,4518.47,missing_reference
+2026-03-05,McCarthy Roofing Supplies,PUR-77681,759.59,102.54,858.13,gross_mismatch
+2026-03-12,Offaly Timber & Joinery,BIL-20269,1030.45,237.00,1267.45,posted
+2026/08/03,Westmeath FastFix Industrial,PUR-82728,1057.65,243.26,1300.91,date_format_error
+2026-03-10,Offaly Timber & Joinery,PUR-98820,4332.13,996.39,5328.52,posted
+2026-03-17,Doyle Plumbing & Heating,ANM-76055,128064.02,29454.72,157518.74,anomaly_flagged
+2026-03-08,Laois Metal Fabrication Supplies,INV-71645,4472.56,1028.69,5504.25,gross_mismatch
+2026-03-11,Gallagher Tooling Ltd,BIL-72588,2361.74,543.20,2904.94,posted
+2026-03-09,O'Connell Electrical Wholesalers,INV-60610,767.44,0.00,767.44,posted
+2026-03-15,,BIL-81850,2872.31,660.63,3532.94,supplier_missing
+2026-03-13,Limerick Contractors Depot,BIL-94325,60.28,13.86,74.14,posted
+2026-03-05,Murphy Building Supplies Ltd,PUR-31454,$1618.00,$0.00,$1618.00,currency_issue
+2026-03-08,Doyle Plumbing & Heating,ANM-51675,106725.44,24546.85,131272.29,anomaly_flagged
+2026-03-04,Cork Commercial Hardware,,413.03,0.00,413.03,missing_reference
+2026-03-03,Sullivan Plywood & Panels,PUR-35522,2421.11,556.86,2971.72,gross_mismatch
+2026-03-13,Sullivan Plywood & Panels,SI-84527,2096.01,482.08,2578.09,posted
+2026-03-14,Meath Plant & Tool Hire,SI-12372,930.66,214.05,1144.71,posted
+2026-03-25,,BIL-96785,2937.52,675.63,3613.15,supplier_missing
+2026-03-11,Keane Hardware Distribution,,1904.28,437.98,2342.26,missing_reference
+2026-03-03,Clancy Site Consumables,SI-82072,$2647.25,$608.87,$3256.12,currency_issue
+2026-03-29,Byrne Paints Ireland,INV-13992,$3589.12,$825.50,$4414.62,currency_issue
+2026-03-05,Cork Commercial Hardware,PUR-68732,3901.28,896.29,4797.57,vat_mismatch
+2026-03-26,Ryan Aggregates & Cement,PUR-33345,3078.27,713.00,3791.27,vat_mismatch
+2026-03-30,Kilkenny Trade Plastics,PUR-49212,298.72,73.71,372.43,vat_mismatch
+2026-03-19,Laois Metal Fabrication Supplies,ANM-49084,52320.00,0.00,52320.00,anomaly_flagged;vat_anomaly
+11/03/2026,Tipperary Site Services,SI-18338,4008.47,0.00,4008.47,date_format_error;vat_anomaly
+2026-03-03,Galway Workshop Essentials,ANM-43459,100947.60,23217.95,124165.55,anomaly_flagged
+2026-03-24,Tipperary Site Services,PUR-83245,859.56,197.70,1051.01,gross_mismatch
+2026-03-23,Cork Commercial Hardware,BIL-17665,1741.43,400.53,2141.96,posted
+2026-03-16,Waterford Building Products,INV-60845,3442.59,791.80,4234.39,posted
+2026-03-08,Keane Hardware Distribution,PUR-79779,249.03,62.28,311.31,vat_mismatch
+2026-03-03,Offaly Timber & Joinery,BIL-76273,1215.12,164.04,1379.16,posted
+2026-03-08,Byrne Paints Ireland,SI-35161,2478.31,570.01,3048.32,posted
+2026-03-15,Cork Commercial Hardware,PUR-57804,1651.01,379.73,2030.74,posted
+2026/03/03,McCarthy Roofing Supplies,SI-43691,1173.70,269.95,1443.65,date_format_error
+2026-03-25,Moran Builders Merchanting,PUR-94247,2573.83,591.98,3165.81,posted
+2026-03-25,Brennan Steel & Fixings,INV-28642,2207.12,507.64,2714.76,posted
+2026-03-22,McCarthy Roofing Supplies,ANM-39058,88577.54,0.00,88577.54,anomaly_flagged;vat_anomaly
+2026-03-18,Doyle Plumbing & Heating,SI-76680,£2630.77,£605.08,£3235.85,currency_issue
+2026-03-27,Doyle Plumbing & Heating,ANM-93823,91050.19,20941.54,111991.73,anomaly_flagged
+2026-03-13,Westmeath FastFix Industrial,ANM-90713,79783.36,18350.17,98133.53,anomaly_flagged
+2026-03-12,Walsh Kitchen & Bathroom Trade,PUR-26335,1808.66,0.00,1808.66,vat_anomaly
+2026-03-09,Ryan Aggregates & Cement,BIL-55141,2536.56,583.41,3119.97,posted
+2026-03-15,Wexford Fixing Solutions,BIL-68720,3327.32,765.28,4092.60,posted
+2026-03-12,Galway Workshop Essentials,PUR-74360,1487.40,200.80,1688.20,posted
+2026-03-15,Limerick Contractors Depot,ANM-84336,4092.66,941.31,5033.97,posted
+2026-03-12,Donegal Trade Insulation,INV-33236,3574.75,482.59,4051.09,gross_mismatch
+2026-03-25,Nolan Safety Equipment,SI-75783,1865.20,434.00,2299.20,vat_mismatch
+2026-03-28,Fitzpatrick Timber Merchants,PUR-47176,4079.33,550.71,4630.04,posted
+2026-03-11,Higgins Electrical Trade,PUR-76660,3680.90,846.61,4535.01,gross_mismatch
+2026-03-18,Kilkenny Trade Plastics,,1273.22,171.88,1445.10,missing_reference
+2026-03-05,Kilkenny Trade Plastics,INV-89919,2069.98,476.10,2546.08,posted
+2026-03-19,McCarthy Roofing Supplies,,4349.01,1000.27,5349.28,missing_reference
+2026-03-07,Wexford Fixing Solutions,ANM-31791,58096.39,0.00,58096.39,anomaly_flagged
+2026-03-26,Tipperary Site Services,INV-16004,4165.07,957.97,5123.04,posted
+2026-03-07,Ryan Aggregates & Cement,PUR-93756,2180.31,501.47,2681.78,posted
+2026-03-23,Clancy Site Consumables,SI-11426,3178.39,731.03,3909.42,posted
+2026-03-10,Gallagher Tooling Ltd,ANM-44487,50999.87,11729.97,62729.84,anomaly_flagged
+2026-03-11,Laois Metal Fabrication Supplies,ANM-80551,4363.79,1003.67,5367.46,posted
+2026-03-24,Byrne Paints Ireland,BIL-81213,4406.43,1013.48,5419.91,posted
+2026-03-16,Ryan Aggregates & Cement,BIL-81616,£3116.29,£716.75,£3833.04,currency_issue
+2026-03-11,Wexford Fixing Solutions,BIL-64299,4138.61,950.88,5089.49,vat_mismatch
+2026-03-18,Laois Metal Fabrication Supplies,PUR-67686,3810.48,876.41,4686.89,posted
+2026-03-22,Nolan Safety Equipment,PUR-94247,2675.44,0.00,2675.44,posted
+2026-03-20,Byrne Paints Ireland,ANM-93961,125796.40,0.00,125796.40,anomaly_flagged
+2026-03-07,Murphy Building Supplies Ltd,,331.75,44.79,376.54,missing_reference
+2026-03-16,McCarthy Roofing Supplies,INV-88194,2922.52,0.00,2922.52,posted
+2026-03-13,Donegal Trade Insulation,ANM-27751,59723.51,13736.41,73459.92,anomaly_flagged
+2026-03-20,Nolan Safety Equipment,BIL-40732,4366.85,1005.38,5372.23,vat_mismatch
+10/03/2026,Meath Plant & Tool Hire,INV-40968,3768.65,866.79,4635.44,date_format_error
+2026-03-27,Cork Commercial Hardware,ANM-20325,3754.55,863.55,4618.10,posted
+2026-03-09,Offaly Timber & Joinery,PUR-17913,429.53,103.79,533.32,vat_mismatch
+2026-03-04,Offaly Timber & Joinery,PUR-89815,2297.65,528.46,2826.11,posted
+2026-03-15,Ryan Aggregates & Cement,BIL-11926,2431.48,559.24,2990.72,posted
+2026-03-06,Walsh Kitchen & Bathroom Trade,BIL-43277,2975.59,684.39,3659.98,posted
+2026-03-20,Wexford Fixing Solutions,INV-63211,2610.72,600.47,3211.19,posted
+2026-03-12,Sullivan Plywood & Panels,SI-44429,4382.71,591.67,4974.38,posted
+2026-03-21,Cork Commercial Hardware,BIL-76712,$2054.05,$472.43,$2526.48,currency_issue
+2026-03-02,Donegal Trade Insulation,ANM-21424,125315.66,28822.60,154138.26,anomaly_flagged
+2026-03-06,Keane Hardware Distribution,PUR-51565,3810.64,876.45,4687.09,posted
+2026-03-15,Higgins Electrical Trade,INV-11724,3403.44,782.79,4186.23,posted
+2026-03-13,Fitzpatrick Timber Merchants,PUR-60420,310.69,71.46,378.15,gross_mismatch
+2026-03-13,Murphy Building Supplies Ltd,BIL-43314,3394.61,780.76,4175.37,posted
+2026-03-04,Kavanagh Industrial Fasteners,PUR-92632,2838.86,652.94,3491.80,posted
+2026-03-15,Galway Workshop Essentials,,2993.97,688.61,3682.58,missing_reference
+2026-03-12,Kilkenny Trade Plastics,ANM-32126,56045.58,12890.48,68936.06,anomaly_flagged
+2026-03-07,Galway Workshop Essentials,INV-75457,3670.74,844.27,4515.01,posted
+2026-03-18,Waterford Building Products,INV-89550,1496.52,344.20,1840.72,posted
+2026-03-23,Fitzpatrick Timber Merchants,BIL-54694,2714.52,624.34,3338.86,posted
+2026-03-10,Fitzpatrick Timber Merchants,ANM-71560,146895.25,33785.91,180681.16,anomaly_flagged
+2026-03-23,Offaly Timber & Joinery,ANM-34813,102915.04,23670.46,126585.50,anomaly_flagged
+2026-03-23,Sullivan Plywood & Panels,,585.16,134.59,719.75,missing_reference
+2026-03-11,Cork Commercial Hardware,SI-49413,3920.11,902.63,4822.74,vat_mismatch
+09/03/2026,Kavanagh Industrial Fasteners,BIL-60265,2987.45,687.11,3674.56,date_format_error
+2026-03-25,Laois Metal Fabrication Supplies,SI-76862,3055.47,702.76,3758.23,date_missing
+2026-03-07,Liffey Trade Components,SI-82389,4467.60,1027.55,5495.15,posted
+2026-03-16,Liffey Trade Components,BIL-51081,465.77,107.13,572.90,posted
+2026-03-29,Donegal Trade Insulation,SI-30260,1765.68,0.00,1759.43,gross_mismatch
+2026-03-23,Nolan Safety Equipment,INV-42134,2918.83,394.04,3312.87,vat_mismatch
+2026-03-28,Laois Metal Fabrication Supplies,BIL-10136,1186.12,0.00,1186.12,posted
+2026-03-25,Offaly Timber & Joinery,PUR-71302,4127.56,0.00,4127.56,posted
+2026-03-27,Laois Metal Fabrication Supplies,,3091.02,710.93,3801.95,missing_reference
+2026-03-09,Ryan Aggregates & Cement,ANM-57887,147093.54,0.00,147093.54,anomaly_flagged;vat_anomaly
+2026-03-16,Wexford Fixing Solutions,ANM-46184,86488.18,19892.28,106380.46,anomaly_flagged
+2026-03-14,Clancy Site Consumables,INV-25763,798.77,183.72,982.49,posted
+2026-03-12,Sullivan Plywood & Panels,INV-80561,3016.17,693.72,3709.89,posted
+2026-03-13,Moran Builders Merchanting,PUR-16166,984.96,226.54,1211.50,posted
+2026/17/03,Clancy Site Consumables,INV-43401,3910.58,899.43,4810.01,date_format_error
+2026-03-10,Wexford Fixing Solutions,PUR-47461,2352.23,541.01,2893.24,posted
+2026-03-06,Galway Workshop Essentials,PUR-43475,1790.32,411.77,2202.09,posted
+2026-03-21,Walsh Kitchen & Bathroom Trade,BIL-62820,2867.51,659.53,3527.04,posted
+2026-03-22,Doyle Plumbing & Heating,INV-78194,526.90,0.00,526.90,posted
+2026-03-09,Moran Builders Merchanting,SI-66049,2776.25,638.54,3414.79,posted
+2026-03-27,Cork Commercial Hardware,SI-44057,37.57,8.64,46.21,posted
+2026-03-10,Sullivan Plywood & Panels,BIL-59726,780.78,0.00,780.78,posted
+03-08-2026,Donegal Trade Insulation,PUR-87128,1401.12,322.26,1723.38,date_format_error
+2026-03-21,Nolan Safety Equipment,SI-54450,788.14,0.00,788.14,posted
+2026-03-11,Waterford Building Products,INV-24367,3293.34,754.97,4048.31,vat_mismatch
+2026-03-26,Clancy Site Consumables,ANM-59232,138144.00,31773.12,169917.12,anomaly_flagged
+2026-03-13,Laois Metal Fabrication Supplies,SI-87105,1874.04,431.03,2305.07,posted
+2026-03-06,Moran Builders Merchanting,PUR-60133,1927.62,443.35,2370.97,posted
+2026-03-20,Brennan Steel & Fixings,ANM-58345,100431.01,23099.13,123530.14,anomaly_flagged
+2026-13-05,Tipperary Site Services,SI-54721,3939.06,0.00,3939.06,date_format_error
+2026-03-12,Cork Commercial Hardware,BIL-51882,1300.40,299.09,1599.49,posted
+2026-03-27,Keane Hardware Distribution,PUR-36879,3381.64,777.78,4159.42,posted
+2026-03-24,Wexford Fixing Solutions,PUR-35291,2798.49,377.80,3176.29,posted
+2026-03-27,Clancy Site Consumables,PUR-54598,1304.09,299.94,1604.03,posted
+2026-03-22,Nolan Safety Equipment,ANM-14460,121238.76,27884.91,149123.67,anomaly_flagged
+2026-03-15,Byrne Paints Ireland,SI-28697,1062.87,244.46,1307.33,posted
+2026-03-05,Limerick Contractors Depot,PUR-36694,3798.62,873.68,4675.30,gross_mismatch
+2026-03-09,Clancy Site Consumables,,3759.79,864.75,4624.54,missing_reference
+2026-03-06,,PUR-86495,2418.11,556.17,2974.28,supplier_missing
+2026-03-18,,SI-83422,1507.85,0.00,1507.85,supplier_missing;vat_anomaly
+2026-03-28,Nolan Safety Equipment,INV-72916,647.56,147.94,795.50,vat_mismatch
+2026-03-06,Clancy Site Consumables,SI-42162,2905.39,668.24,3573.63,posted
+2026-03-25,Cork Commercial Hardware,PUR-97595,1065.99,245.18,1311.17,posted
+2026-03-03,Offaly Timber & Joinery,ANM-68907,3579.66,823.32,4402.98,posted
+2026-03-13,Wexford Fixing Solutions,PUR-62202,933.92,214.80,1148.72,posted
+2026-03-05,Higgins Electrical Trade,SI-28234,1871.99,0.00,1867.99,gross_mismatch
+2026-03-12,Sullivan Plywood & Panels,PUR-82728,3266.42,751.28,4017.70,posted
+2026-03-24,Meath Plant & Tool Hire,SI-55677,3409.86,784.27,4194.13,posted
+2026-03-05,Clancy Site Consumables,ANM-29714,142223.14,32711.32,174934.46,anomaly_flagged
+2026-03-15,,SI-93604,1511.58,347.66,1859.24,supplier_missing
+2026-03-27,Donegal Trade Insulation,INV-20317,127.75,0.00,130.75,gross_mismatch
+2026-03-23,Brennan Steel & Fixings,SI-77115,2839.61,653.11,3492.72,posted
+2026-03-26,Wexford Fixing Solutions,ANM-16131,51018.64,11734.29,62752.93,anomaly_flagged
+2026-03-14,Nolan Safety Equipment,INV-16738,838.10,192.76,1030.86,vat_mismatch
+2026-03-15,Sullivan Plywood & Panels,INV-10899,2041.95,469.65,2511.60,posted
+2026-03-22,Gallagher Tooling Ltd,PUR-81993,3321.26,763.89,4085.15,posted
+2026-03-16,Laois Metal Fabrication Supplies,INV-51361,696.40,160.17,856.57,posted
+2026-03-26,Cork Commercial Hardware,ANM-73847,79740.09,0.00,79740.09,anomaly_flagged;vat_anomaly
+2026-03-14,Westmeath FastFix Industrial,ANM-68345,81032.43,18637.46,99669.89,anomaly_flagged
+2026-03-12,Laois Metal Fabrication Supplies,ANM-29674,58256.15,13398.91,71655.06,anomaly_flagged
+2026-03-13,Higgins Electrical Trade,INV-25108,3852.21,886.01,4738.22,posted
+2026-03-05,Byrne Paints Ireland,SI-25408,2914.87,670.42,3588.29,gross_mismatch
+2026-03-05,Ryan Aggregates & Cement,BIL-39935,2644.28,608.18,3252.46,posted
+21/03/2026,Keane Hardware Distribution,PUR-35625,2053.41,472.28,2525.69,date_format_error
+2026-03-12,Kilkenny Trade Plastics,SI-54976,4419.02,1016.37,5435.39,posted
+2026-03-28,Galway Workshop Essentials,SI-65225,$53.92,$12.40,$66.32,currency_issue
+2026-03-06,Kilkenny Trade Plastics,,2354.70,541.58,2896.28,missing_reference
+2026-03-07,Fitzpatrick Timber Merchants,PUR-33589,1576.40,362.57,1938.97,posted
+2026-03-22,Murphy Building Supplies Ltd,INV-47140,2079.35,478.25,2557.60,posted
+2026-03-22,Nolan Safety Equipment,INV-20266,650.45,149.60,800.05,posted
+2026-03-19,Nolan Safety Equipment,BIL-59131,182.57,41.99,224.56,posted
+2026-03-10,Nolan Safety Equipment,ANM-80503,124474.81,28629.21,153104.02,anomaly_flagged
+2026-03-10,Liffey Trade Components,PUR-65731,3424.21,787.57,4211.78,posted
+2026-03-07,McCarthy Roofing Supplies,SI-36877,1434.01,193.59,1627.60,posted
+2026-03-06,Kavanagh Industrial Fasteners,BIL-62820,2039.04,468.98,2508.02,posted
+2026-03-14,Clancy Site Consumables,BIL-59577,1620.14,372.63,1992.77,posted
+2026-03-11,Tipperary Site Services,PUR-97422,418.74,,418.74,posted
+2026-03-08,Moran Builders Merchanting,INV-79201,2443.64,329.89,2773.53,posted
+2026-03-18,Gallagher Tooling Ltd,PUR-83783,4258.58,979.47,5238.05,posted
+2026-03-09,Waterford Building Products,BIL-94134,$1308.75,$0.00,$1308.75,currency_issue
+2026-03-22,Doyle Plumbing & Heating,SI-87809,3313.66,762.14,4075.80,posted
+2026-03-08,Cork Commercial Hardware,BIL-43649,3203.99,736.92,3940.91,posted
+2026-03-03,Kavanagh Industrial Fasteners,ANM-28812,97909.02,22519.07,120428.09,anomaly_flagged
+2026-03-08,Galway Workshop Essentials,BIL-64301,1488.35,342.32,1830.67,vat_mismatch
+2026-03-28,Kavanagh Industrial Fasteners,PUR-31366,1494.29,343.69,1837.98,posted
+2026-03-25,Clancy Site Consumables,INV-12073,2869.42,659.97,3529.39,posted
+2026-03-22,Keane Hardware Distribution,SI-72121,1995.77,459.03,2454.80,posted
+2026-03-04,Limerick Contractors Depot,BIL-57055,547.75,125.98,676.73,gross_mismatch
+2026-03-23,Brennan Steel & Fixings,ANM-13551,73501.94,0.00,73501.94,anomaly_flagged;vat_anomaly
+2026-03-16,Offaly Timber & Joinery,ANM-11317,1605.79,216.78,1822.57,posted
+2026-03-16,Clancy Site Consumables,SI-63817,3357.92,772.32,4130.24,posted
+2026-03-18,Brennan Steel & Fixings,SI-78661,1196.39,161.51,1357.90,posted
+2026-03-09,Laois Metal Fabrication Supplies,SI-43157,4084.60,939.46,5024.06,posted
+2026-03-30,Westmeath FastFix Industrial,ANM-93898,102913.36,0.00,102913.36,anomaly_flagged;vat_anomaly
+2026-03-14,Westmeath FastFix Industrial,INV-68663,£1307.00,£300.61,£1607.61,currency_issue
+2026-03-30,Kavanagh Industrial Fasteners,PUR-88712,1736.59,234.44,1971.03,posted
+2026-03-26,Nolan Safety Equipment,BIL-86719,1540.69,354.36,1891.05,gross_mismatch
+2026-03-25,Tipperary Site Services,BIL-99432,2246.04,521.59,2767.63,vat_mismatch
+2026-03-23,O'Connell Electrical Wholesalers,,1755.73,403.82,2159.55,missing_reference
+2026-03-10,O'Connell Electrical Wholesalers,INV-91150,3564.13,819.75,4377.63,gross_mismatch
+2026-03-25,Donegal Trade Insulation,PUR-56013,1891.16,433.97,2325.13,vat_mismatch
+2026-03-22,Wexford Fixing Solutions,PUR-93873,4013.45,0.00,4020.95,gross_mismatch
+2026-03-30,Kilkenny Trade Plastics,PUR-98339,$143.79,$33.07,$176.86,currency_issue
+2026-03-20,Laois Metal Fabrication Supplies,PUR-68409,4124.69,948.68,5073.37,posted
+2026-03-25,Byrne Paints Ireland,BIL-79967,1275.65,293.40,1565.05,gross_mismatch
+2026-03-16,Waterford Building Products,ANM-29158,128134.93,29471.03,157605.96,anomaly_flagged
+2026-03-12,Limerick Contractors Depot,ANM-12947,62671.41,0.00,62671.41,anomaly_flagged;vat_anomaly
+2026-03-16,Wexford Fixing Solutions,PUR-83261,2951.35,676.31,3627.66,vat_mismatch
+2026-03-23,Tipperary Site Services,INV-94347,1364.48,313.83,1678.31,posted
+2026-03-26,Donegal Trade Insulation,PUR-94590,3838.09,518.14,4356.23,posted
+2026-03-10,Walsh Kitchen & Bathroom Trade,INV-53469,3374.74,776.19,4158.43,gross_mismatch
+2026-03-26,Keane Hardware Distribution,BIL-73090,$2720.44,$625.70,$3346.14,currency_issue
+2026-03-30,Sullivan Plywood & Panels,PUR-81570,3217.59,740.05,3951.39,gross_mismatch
+2026-03-05,Donegal Trade Insulation,INV-59641,1008.25,231.90,1240.15,posted
+2026-03-09,Kavanagh Industrial Fasteners,BIL-71217,2640.58,607.33,3247.91,posted
+2026-03-06,Ryan Aggregates & Cement,BIL-14680,317.82,73.10,390.92,posted
+2026-03-19,Cork Commercial Hardware,,3512.45,807.86,4320.31,missing_reference
+2026-03-22,Tipperary Site Services,INV-53077,3001.31,690.30,3691.61,posted
+2026-03-26,Kavanagh Industrial Fasteners,SI-40540,576.46,132.59,705.05,gross_mismatch
+2026-03-12,Fitzpatrick Timber Merchants,PUR-10108,988.11,133.39,1121.50,posted
+2026-03-18,Sullivan Plywood & Panels,ANM-83596,146156.39,0.00,146156.39,anomaly_flagged;vat_anomaly
+2026-03-11,Kilkenny Trade Plastics,INV-47209,512.19,117.80,629.99,posted
+2026-03-13,Gallagher Tooling Ltd,SI-53267,1064.77,244.90,1309.67,posted
+2026-03-25,Higgins Electrical Trade,INV-10932,2468.92,567.85,3036.77,posted
+2026-03-21,Donegal Trade Insulation,ANM-41781,77502.23,0.00,77502.23,anomaly_flagged;vat_anomaly
+2026-03-15,Higgins Electrical Trade,SI-79947,441.12,,542.58,posted
+2026-03-24,Nolan Safety Equipment,BIL-61768,1311.90,301.74,1613.64,posted
+2026-03-07,Gallagher Tooling Ltd,PUR-20727,279.40,64.26,343.66,posted
+2026-03-07,Fitzpatrick Timber Merchants,SI-40860,1337.21,307.56,1644.77,posted
+2026-03-31,Murphy Building Supplies Ltd,ANM-83620,103534.63,0.00,103534.63,anomaly_flagged;vat_anomaly
+2026-03-02,Sullivan Plywood & Panels,PUR-47599,2718.12,625.17,3343.29,posted
+2026-03-21,Donegal Trade Insulation,BIL-17190,505.05,0.00,505.05,posted
+2026-03-19,Sullivan Plywood & Panels,PUR-27760,1724.68,232.83,1957.51,posted
+2026-03-12,Limerick Contractors Depot,SI-63273,3627.93,834.42,4469.85,gross_mismatch
+2026-03-10,McCarthy Roofing Supplies,INV-64014,1143.50,263.01,1414.01,gross_mismatch
+2026-03-16,McCarthy Roofing Supplies,ANM-89910,55569.96,12781.09,68351.05,anomaly_flagged
+2026-03-22,Westmeath FastFix Industrial,SI-38282,1573.24,361.85,1935.09,posted
+2026-03-22,Brennan Steel & Fixings,ANM-26538,56644.28,13028.18,69672.46,anomaly_flagged
+2026-03-19,,BIL-87792,3927.25,903.27,4830.52,supplier_missing
+2026-03-14,Laois Metal Fabrication Supplies,INV-49783,2819.06,,3467.44,posted
+2026-03-23,O'Connell Electrical Wholesalers,ANM-25629,50229.86,11552.87,61782.73,anomaly_flagged
+2026-03-30,Kavanagh Industrial Fasteners,SI-74297,£2886.22,£663.83,£3550.05,currency_issue
+2026-03-02,Clancy Site Consumables,ANM-30604,64851.51,14915.85,79767.36,anomaly_flagged
+2026-03-19,Kilkenny Trade Plastics,PUR-65175,$4207.04,$967.62,$5174.66,currency_issue
+2026-03-23,,SI-12371,75.64,17.40,93.04,supplier_missing
+2026-03-11,,BIL-80949,2313.01,531.99,2845.00,supplier_missing
+2026-03-26,Limerick Contractors Depot,,3177.87,730.91,3908.78,missing_reference
+2026-03-07,Offaly Timber & Joinery,PUR-76284,3343.78,769.07,4112.85,posted
+2026-03-04,Kilkenny Trade Plastics,SI-86199,2402.91,557.67,2960.58,vat_mismatch
+2026-03-25,Doyle Plumbing & Heating,SI-30260,1651.53,379.85,2031.38,posted
+2026-03-18,Doyle Plumbing & Heating,,1304.12,299.95,1604.07,missing_reference
+2026-03-22,Nolan Safety Equipment,PUR-39533,2261.56,520.16,2789.22,gross_mismatch
+2026-13-05,Wexford Fixing Solutions,BIL-73311,181.20,41.68,222.88,date_format_error
+2026-03-22,Kavanagh Industrial Fasteners,,629.74,144.84,774.58,missing_reference
+2026-03-29,Doyle Plumbing & Heating,BIL-52518,1864.95,428.94,2293.89,posted
+2026-03-26,Kilkenny Trade Plastics,INV-10894,364.15,83.75,447.90,posted
+2026-03-13,Galway Workshop Essentials,INV-12448,1654.40,380.51,2034.91,posted
+2026-03-25,Waterford Building Products,PUR-50232,4181.43,961.73,5143.16,posted
+2026-03-24,Moran Builders Merchanting,ANM-44295,89228.78,20522.62,109751.40,anomaly_flagged
+2026-03-24,Meath Plant & Tool Hire,BIL-51453,3265.83,751.14,4016.97,posted
+2026-03-13,Ryan Aggregates & Cement,BIL-12110,1699.24,390.83,2090.07,posted
+2026-03-19,Fitzpatrick Timber Merchants,INV-87736,1019.42,5.00,1024.42,vat_mismatch
+2026-03-11,Brennan Steel & Fixings,SI-40038,851.65,195.88,1047.53,posted
+2026-03-24,McCarthy Roofing Supplies,PUR-30931,2748.74,632.21,3380.95,posted
+2026-03-17,Meath Plant & Tool Hire,PUR-88435,3920.41,901.69,4822.10,posted
+2026-03-15,Moran Builders Merchanting,INV-54210,1245.80,289.03,1534.83,vat_mismatch
+2026-03-20,Kavanagh Industrial Fasteners,ANM-18857,64931.24,0.00,64931.24,anomaly_flagged;vat_anomaly
+2026-03-14,Nolan Safety Equipment,PUR-54627,655.87,150.85,806.72,posted
+2026-03-05,Sullivan Plywood & Panels,PUR-25671,3551.96,816.95,4368.91,posted
+2026-03-09,Keane Hardware Distribution,,4037.73,928.68,4966.41,missing_reference
+2026-03-22,Clancy Site Consumables,INV-75457,422.76,0.00,422.76,vat_anomaly
+2026-03-19,McCarthy Roofing Supplies,SI-64854,2916.22,670.73,3586.95,vat_mismatch
+2026-03-08,Fitzpatrick Timber Merchants,,3463.15,796.52,4259.67,missing_reference
+2026-03-13,Tipperary Site Services,INV-62353,4011.54,922.65,4934.19,posted
+2026-03-23,Cork Commercial Hardware,PUR-15974,2870.89,0.00,2870.89,vat_anomaly
+2026-03-30,Meath Plant & Tool Hire,ANM-87452,106745.63,24551.49,131297.12,anomaly_flagged
+2026-03-07,Gallagher Tooling Ltd,SI-85616,4115.05,946.46,5061.51,posted
+31-02-2026,Sullivan Plywood & Panels,SI-24873,616.31,141.75,758.06,date_format_error
+2026-03-23,,BIL-37165,3758.71,864.50,4623.21,supplier_missing
+2026-03-17,Higgins Electrical Trade,BIL-85029,2584.83,594.51,3179.34,posted
+2026-03-07,,PUR-96523,484.99,111.55,596.54,supplier_missing
+2026-03-22,Walsh Kitchen & Bathroom Trade,SI-14728,2033.15,467.62,2500.77,posted
+2026-03-28,Tipperary Site Services,INV-23396,67.00,15.41,82.41,posted
+2026-03-21,Tipperary Site Services,BIL-11926,2915.55,670.58,3586.13,posted
+2026-03-13,Byrne Paints Ireland,BIL-47485,4458.33,1025.42,5483.75,posted
+2026-03-26,Liffey Trade Components,ANM-67012,105558.33,24278.42,129836.75,anomaly_flagged
+2026-03-09,Meath Plant & Tool Hire,ANM-39214,107534.73,0.00,107534.73,anomaly_flagged
+2026-03-11,Doyle Plumbing & Heating,PUR-72167,3027.36,696.29,3723.65,posted
+2026-03-01,Limerick Contractors Depot,PUR-15260,1177.30,270.78,1451.08,gross_mismatch
+2026-03-10,Wexford Fixing Solutions,ANM-12446,115687.35,26608.09,142295.44,anomaly_flagged
+2026-03-26,Moran Builders Merchanting,PUR-58059,3487.18,802.05,4289.23,posted
+2026-03-14,Offaly Timber & Joinery,PUR-74792,1110.77,255.48,1366.25,posted
+2026-03-30,Galway Workshop Essentials,INV-22347,4203.12,966.72,5169.84,posted
+2026-03-05,Nolan Safety Equipment,SI-16993,4013.18,541.78,4554.96,posted
+2026-03-14,Galway Workshop Essentials,SI-83011,2586.46,349.17,2935.63,posted
+2026-03-20,Keane Hardware Distribution,BIL-47364,1422.80,327.24,1750.04,posted
+2026-03-01,Clancy Site Consumables,ANM-35141,118366.39,27224.27,145590.66,anomaly_flagged
+2026-03-26,Brennan Steel & Fixings,PUR-26567,2141.35,492.51,2641.36,gross_mismatch
+2026-03-19,Brennan Steel & Fixings,,3142.58,0.00,3142.58,missing_reference;vat_anomaly
+2026-03-23,Brennan Steel & Fixings,ANM-97072,121067.15,27845.44,148912.59,anomaly_flagged
+2026-03-17,Waterford Building Products,ANM-49828,70158.27,0.00,70158.27,anomaly_flagged;vat_anomaly
+2026-03-10,Moran Builders Merchanting,BIL-97399,276.49,63.59,340.08,posted
+2026-03-12,McCarthy Roofing Supplies,PUR-24193,3940.21,906.25,4846.46,posted
+2026-03-14,Higgins Electrical Trade,,4434.88,1020.02,5454.90,missing_reference
+2026-03-21,Keane Hardware Distribution,INV-72119,4495.40,0.00,4495.40,posted
+2026-03-27,Donegal Trade Insulation,PUR-38482,2088.74,480.41,2569.15,posted
+2026-03-23,Gallagher Tooling Ltd,INV-43797,3191.65,734.08,3919.48,gross_mismatch
+2026-03-07,Byrne Paints Ireland,PUR-15478,4106.49,944.49,5050.98,posted
+2026-03-21,Offaly Timber & Joinery,ANM-32053,120053.39,0.00,120053.39,anomaly_flagged
+2026-03-12,Clancy Site Consumables,ANM-83332,140174.83,32240.21,172415.04,anomaly_flagged
+2026-03-16,Galway Workshop Essentials,BIL-33580,917.72,211.08,1128.80,posted
+2026-03-24,Gallagher Tooling Ltd,ANM-64466,135247.96,0.00,135247.96,anomaly_flagged;vat_anomaly
+2026-03-07,Waterford Building Products,ANM-29708,120484.40,0.00,120484.40,anomaly_flagged
+2026-03-19,Wexford Fixing Solutions,BIL-25457,582.17,133.90,716.07,posted
+2026-03-23,Byrne Paints Ireland,INV-28936,717.56,165.04,882.60,posted
+2026-03-12,Doyle Plumbing & Heating,SI-78471,1541.27,354.49,1895.76,posted
+2026-03-02,Walsh Kitchen & Bathroom Trade,INV-65786,607.18,137.15,744.33,vat_mismatch
+2026-03-15,Kavanagh Industrial Fasteners,PUR-27549,1834.19,0.00,1834.19,vat_anomaly
+2026-03-27,Keane Hardware Distribution,PUR-63911,3582.03,823.87,4405.90,posted
+03-03-2026,Cork Commercial Hardware,INV-34745,2023.82,465.48,2489.30,date_format_error
+2026-03-22,Sullivan Plywood & Panels,BIL-82897,1386.22,187.14,1567.11,gross_mismatch
+2026-03-21,Murphy Building Supplies Ltd,SI-26361,3540.01,814.20,4354.21,posted
+2026-03-13,Donegal Trade Insulation,INV-80815,536.15,125.81,661.96,vat_mismatch
+2026-03-07,Galway Workshop Essentials,ANM-33918,86237.92,19834.72,106072.64,anomaly_flagged
+2026-03-17,Nolan Safety Equipment,SI-53013,4460.99,1026.03,5487.02,posted
+2026-03-19,Sullivan Plywood & Panels,ANM-47194,100330.86,0.00,100330.86,anomaly_flagged;vat_anomaly
+2026-03-17,Meath Plant & Tool Hire,PUR-28842,2263.35,0.00,2263.35,vat_anomaly
+2026-03-23,Kavanagh Industrial Fasteners,INV-62438,139.17,0.00,139.17,posted
+2026-03-16,Sullivan Plywood & Panels,SI-51415,2898.88,666.74,3573.12,gross_mismatch
+2026-03-18,Gallagher Tooling Ltd,SI-63706,4029.20,926.72,4955.92,posted
+31-02-2026,Ryan Aggregates & Cement,BIL-79783,900.50,207.12,1107.62,date_format_error
+2026-03-15,Ryan Aggregates & Cement,INV-41675,3908.02,898.84,4806.86,posted
+2026-03-17,Laois Metal Fabrication Supplies,,730.44,168.00,898.44,missing_reference
+03-03-2026,Ryan Aggregates & Cement,SI-90218,4216.59,0.00,4216.59,date_format_error
+2026-03-26,Kilkenny Trade Plastics,PUR-62709,2758.90,634.55,3393.45,posted
+2026-03-15,Fitzpatrick Timber Merchants,INV-15319,3103.25,713.75,3817.00,posted
+2026-03-25,,SI-78985,3619.17,832.41,4451.58,supplier_missing
+2026-03-08,Laois Metal Fabrication Supplies,SI-82210,3359.95,0.00,3359.95,vat_anomaly
+2026-03-19,Liffey Trade Components,BIL-77616,532.23,0.00,532.23,vat_anomaly
+2026/08/03,Wexford Fixing Solutions,INV-63106,3927.83,903.40,4831.23,date_format_error
+2026-03-08,Meath Plant & Tool Hire,INV-34868,3684.67,847.47,4532.14,posted
+2026-03-03,Offaly Timber & Joinery,ANM-11044,120795.05,27782.86,148577.91,anomaly_flagged
+2026-03-25,Higgins Electrical Trade,ANM-72964,55278.19,12713.98,67992.17,anomaly_flagged
+2026-03-16,Walsh Kitchen & Bathroom Trade,BIL-70029,30.75,4.15,28.65,gross_mismatch
+2026-03-05,Westmeath FastFix Industrial,BIL-97453,3388.37,779.33,4167.70,posted
+2026-03-26,Murphy Building Supplies Ltd,PUR-38475,1971.38,453.42,2424.80,posted
+2026-03-12,Limerick Contractors Depot,PUR-29355,2067.44,278.10,2345.54,vat_mismatch
+2026-03-19,Gallagher Tooling Ltd,BIL-78784,3630.22,834.95,4465.17,posted
+2026-03-15,Doyle Plumbing & Heating,SI-64176,2537.12,583.54,3120.66,posted
+2026-03-15,Galway Workshop Essentials,ANM-91648,82949.31,19078.34,102027.65,anomaly_flagged
+2026-03-31,,INV-38617,816.34,187.76,1004.10,supplier_missing
+2026-03-07,Moran Builders Merchanting,SI-80081,2807.87,645.81,3453.68,posted
+03-06-2026,Westmeath FastFix Industrial,BIL-14135,2174.73,500.19,2674.92,date_format_error
+2026-03-04,Liffey Trade Components,PUR-69304,2383.50,548.21,2931.71,posted
+2026-03-20,Ryan Aggregates & Cement,BIL-16664,891.38,205.02,1096.40,posted
+2026-03-04,Kavanagh Industrial Fasteners,ANM-22050,3912.80,899.94,4812.74,posted
+2026-03-13,McCarthy Roofing Supplies,SI-89000,3322.93,764.27,4087.20,posted
+2026/24/03,Keane Hardware Distribution,BIL-99788,2873.54,0.00,2873.54,date_format_error
+2026-03-21,Offaly Timber & Joinery,ANM-14795,119400.49,27462.11,146862.60,anomaly_flagged
+2026-03-09,Waterford Building Products,BIL-18945,4323.36,994.37,5325.23,gross_mismatch
+2026-03-15,Kilkenny Trade Plastics,,1818.17,245.45,2063.62,missing_reference
+2026-03-07,Brennan Steel & Fixings,PUR-71866,2406.04,553.39,2959.43,posted
+2026-03-05,Ryan Aggregates & Cement,ANM-54986,51129.13,0.00,51129.13,anomaly_flagged;vat_anomaly
+2026-03-21,Brennan Steel & Fixings,INV-17181,202.12,46.49,248.61,posted
+2026-03-28,Tipperary Site Services,INV-66800,3790.19,871.74,4661.93,posted
+2026-03-17,O'Connell Electrical Wholesalers,ANM-54133,93861.16,0.00,93861.16,anomaly_flagged;vat_anomaly
+2026-03-12,Doyle Plumbing & Heating,INV-99942,2819.71,647.53,3467.24,vat_mismatch
+2026-03-24,Keane Hardware Distribution,BIL-91674,1685.80,387.73,2073.53,posted
+2026-03-11,McCarthy Roofing Supplies,BIL-45465,3021.37,694.92,3716.29,posted
+2026-03-24,Walsh Kitchen & Bathroom Trade,,1281.98,294.86,1576.84,missing_reference
+2026-03-17,Keane Hardware Distribution,,689.35,158.55,847.90,missing_reference
+2026-03-13,Moran Builders Merchanting,BIL-50197,1574.42,362.12,1936.54,posted
+2026-03-05,Donegal Trade Insulation,INV-78054,£3147.79,£723.99,£3871.78,currency_issue
+2026-03-09,McCarthy Roofing Supplies,ANM-65464,144863.62,0.00,144863.62,anomaly_flagged;vat_anomaly
+2026-03-02,Limerick Contractors Depot,BIL-13530,1497.11,344.34,1837.45,gross_mismatch
+2026-03-14,Nolan Safety Equipment,,86.27,0.00,86.27,missing_reference
+2026-03-22,Kavanagh Industrial Fasteners,BIL-29944,3350.75,769.67,4120.42,vat_mismatch
+2026-03-27,Byrne Paints Ireland,BIL-14865,3253.32,748.26,4001.58,posted
+2026-03-16,McCarthy Roofing Supplies,SI-62397,3271.81,441.69,3713.50,posted
+2026-03-22,Liffey Trade Components,PUR-88547,4164.35,957.80,5122.15,posted
+2026-03-02,Walsh Kitchen & Bathroom Trade,SI-42691,981.49,225.74,1207.23,posted
+2026-03-29,Galway Workshop Essentials,PUR-85349,2423.05,327.11,2750.16,posted
+2026-03-07,Murphy Building Supplies Ltd,INV-94982,4443.86,1022.09,5465.95,posted
+2026-03-30,Clancy Site Consumables,SI-12569,432.38,104.45,536.83,vat_mismatch
+2026-03-26,Galway Workshop Essentials,INV-82838,2557.80,345.30,2903.10,posted
+2026-03-12,O'Connell Electrical Wholesalers,PUR-69092,3064.37,704.81,3769.18,posted
+2026-03-06,Clancy Site Consumables,BIL-77878,2662.05,612.27,3277.32,gross_mismatch
+2026-03-13,Moran Builders Merchanting,ANM-83564,113713.09,0.00,113713.09,anomaly_flagged;vat_anomaly
+2026-03-12,Walsh Kitchen & Bathroom Trade,INV-78079,3734.88,859.02,4593.90,posted
+2026-03-16,Sullivan Plywood & Panels,PUR-80047,1428.87,328.64,1757.51,posted
+2026-03-24,Doyle Plumbing & Heating,SI-32536,2387.98,549.24,2937.22,posted
+2026-03-11,Kilkenny Trade Plastics,PUR-35622,1208.90,278.05,1482.95,gross_mismatch
+2026-03-07,Wexford Fixing Solutions,PUR-84967,2050.11,471.53,2521.64,posted
+2026-03-23,Moran Builders Merchanting,SI-70631,$462.72,$106.43,$569.15,currency_issue
+2026-03-08,Cork Commercial Hardware,PUR-71718,1505.89,346.35,1848.24,gross_mismatch
+2026-03-04,Waterford Building Products,INV-98554,1838.30,422.81,2261.11,posted
+2026-03-05,Ryan Aggregates & Cement,,3430.12,788.93,4219.05,missing_reference
+2026-03-03,Liffey Trade Components,SI-88142,3540.90,814.41,4351.31,gross_mismatch
+2026-03-02,McCarthy Roofing Supplies,ANM-33358,70431.79,16199.31,86631.10,anomaly_flagged
+2026-03-17,McCarthy Roofing Supplies,SI-14574,3956.70,910.04,4866.74,posted
+2026-03-24,Offaly Timber & Joinery,INV-14719,991.36,228.01,1219.37,posted
+2026-03-23,Clancy Site Consumables,INV-93122,£64.93,£14.93,£79.86,currency_issue
+2026-03-25,Byrne Paints Ireland,BIL-77630,4417.74,1016.08,5433.82,posted
+2026-03-24,Sullivan Plywood & Panels,BIL-77286,4099.12,942.80,5041.92,posted
+2026-03-12,Ryan Aggregates & Cement,PUR-26668,1542.79,354.84,1897.63,posted
+2026-03-09,Offaly Timber & Joinery,PUR-41889,1480.32,340.47,1820.79,posted
+2026-03-17,Wexford Fixing Solutions,INV-82228,4238.84,974.93,5213.77,posted
+2026-03-17,O'Connell Electrical Wholesalers,SI-75178,$1928.66,$443.59,$2372.25,currency_issue
+2026-03-23,Clancy Site Consumables,INV-48717,3739.55,860.10,4595.65,gross_mismatch
+2026-03-23,Murphy Building Supplies Ltd,BIL-57907,2766.28,636.24,3402.52,posted
+2026-03-25,Offaly Timber & Joinery,INV-15127,1929.20,443.72,2372.92,date_missing
+2026-03-04,Higgins Electrical Trade,ANM-88517,106218.49,24430.25,130648.74,anomaly_flagged
+2026-03-24,O'Connell Electrical Wholesalers,PUR-92999,3702.12,851.49,4549.61,gross_mismatch
+2026-03-09,McCarthy Roofing Supplies,PUR-42740,3253.71,748.35,4002.06,posted
+2026-03-15,Walsh Kitchen & Bathroom Trade,BIL-65972,£411.70,£94.69,£506.39,currency_issue
+2026-03-12,Wexford Fixing Solutions,INV-71645,2546.48,343.77,2890.25,posted
+03-03-2026,Meath Plant & Tool Hire,PUR-64521,3324.47,764.63,4089.10,date_format_error
+2026-03-28,Moran Builders Merchanting,BIL-37441,1117.88,257.11,1374.99,posted
+2026-03-19,Brennan Steel & Fixings,ANM-20325,2669.81,614.06,3283.87,posted
+2026-03-07,Meath Plant & Tool Hire,ANM-34894,74199.73,17065.94,91265.67,anomaly_flagged
+2026-03-03,Kilkenny Trade Plastics,INV-88254,2338.08,537.76,2875.84,posted
+2026-03-06,Kilkenny Trade Plastics,ANM-32415,54329.40,0.00,54329.40,anomaly_flagged;vat_anomaly
+03-10-2026,Gallagher Tooling Ltd,INV-99924,2627.47,604.32,3231.79,date_format_error
+2026-03-06,Fitzpatrick Timber Merchants,INV-46338,2481.21,575.68,3056.89,vat_mismatch
+2026-03-08,Ryan Aggregates & Cement,INV-54695,2462.64,566.41,3029.05,posted
+2026-03-14,Wexford Fixing Solutions,INV-31365,1022.76,235.23,1257.99,posted
+2026-03-24,Kilkenny Trade Plastics,SI-47495,2101.41,484.32,2585.73,vat_mismatch
+2026-03-28,O'Connell Electrical Wholesalers,SI-82056,3186.91,0.00,3186.91,posted
+2026-03-25,Keane Hardware Distribution,PUR-47686,2840.06,,3493.27,posted
+2026-03-26,Fitzpatrick Timber Merchants,BIL-96748,2748.12,632.07,3380.19,posted
+2026-03-21,Keane Hardware Distribution,PUR-26335,1888.57,434.37,2322.94,posted
+2026-03-21,Moran Builders Merchanting,SI-36856,2994.85,404.30,3399.15,posted
+2026-03-09,Kilkenny Trade Plastics,SI-38840,2435.06,5.00,2440.06,vat_mismatch
+2026-03-20,Clancy Site Consumables,ANM-13585,76477.35,17589.79,94067.14,anomaly_flagged
+2026-03-28,Murphy Building Supplies Ltd,SI-10093,2539.73,584.14,3123.87,posted
+03-02-2026,Sullivan Plywood & Panels,SI-24053,1278.14,293.97,1572.11,date_format_error
+2026-03-07,Keane Hardware Distribution,PUR-97170,431.54,99.25,530.79,posted
+2026-03-11,Walsh Kitchen & Bathroom Trade,PUR-47926,2591.45,348.85,2940.30,vat_mismatch
+2026-03-18,Fitzpatrick Timber Merchants,BIL-23426,1588.03,365.25,1953.28,posted
+2026-03-16,Westmeath FastFix Industrial,BIL-48780,165.53,38.07,203.60,posted
+2026-03-12,Offaly Timber & Joinery,BIL-15082,1327.68,305.37,1633.05,posted
+2026-03-06,Donegal Trade Insulation,SI-25819,4247.64,0.00,4247.64,posted
+2026-03-07,Nolan Safety Equipment,INV-37495,819.24,0.00,819.24,posted
+2026-03-27,Limerick Contractors Depot,INV-29839,1923.81,442.48,2366.29,posted
+2026-03-18,Moran Builders Merchanting,PUR-90023,1803.72,414.86,2218.58,posted
+2026-03-27,O'Connell Electrical Wholesalers,ANM-20325,1724.25,396.58,2120.83,posted
+2026-03-21,Nolan Safety Equipment,PUR-56558,941.21,213.98,1155.19,vat_mismatch
+2026-03-11,Doyle Plumbing & Heating,SI-19659,1683.90,387.30,2071.20,posted
+2026-03-18,O'Connell Electrical Wholesalers,BIL-24915,2085.49,477.16,2562.65,vat_mismatch
+2026-03-05,Moran Builders Merchanting,SI-49413,4185.89,565.10,4750.99,posted
+2026-03-22,Higgins Electrical Trade,PUR-41849,3470.77,798.28,4269.05,posted
+2026-03-19,Byrne Paints Ireland,BIL-81995,3173.85,729.99,3906.84,gross_mismatch
+2026-03-22,Sullivan Plywood & Panels,,376.30,0.00,376.30,missing_reference;vat_anomaly
+2026-03-13,Liffey Trade Components,SI-11604,4434.38,598.64,5033.02,posted
+2026-03-25,Kilkenny Trade Plastics,INV-97006,2348.88,540.24,2889.12,posted
+2026-03-21,Kavanagh Industrial Fasteners,ANM-51071,111793.99,25712.62,137506.61,anomaly_flagged
+2026-03-03,Liffey Trade Components,ANM-52973,129052.82,0.00,129052.82,anomaly_flagged;vat_anomaly
+2026-03-24,Meath Plant & Tool Hire,BIL-71670,1598.06,366.55,1964.61,vat_mismatch
+2026-03-28,Westmeath FastFix Industrial,PUR-51043,1498.24,344.60,1842.84,posted
+2026-03-22,Meath Plant & Tool Hire,,870.58,200.23,1070.81,missing_reference
+2026-03-22,Donegal Trade Insulation,ANM-43341,144947.01,33337.81,178284.82,anomaly_flagged
+2026-03-16,Moran Builders Merchanting,INV-24892,1837.06,422.52,2259.58,posted
+2026-03-06,Waterford Building Products,PUR-10126,2266.96,521.40,2788.36,posted
+2026-03-04,Wexford Fixing Solutions,,3622.96,489.10,4112.06,missing_reference
+2026-03-18,Keane Hardware Distribution,BIL-75782,895.54,205.97,1101.51,posted
+2026-03-11,Waterford Building Products,,1002.15,230.49,1232.64,missing_reference
+2026-03-20,Gallagher Tooling Ltd,PUR-37542,854.93,196.63,1051.56,posted
+2026-03-17,O'Connell Electrical Wholesalers,ANM-89680,109966.02,25292.18,135258.20,anomaly_flagged
+2026-03-04,Brennan Steel & Fixings,INV-28518,2752.19,2.50,2754.69,vat_mismatch
+2026-03-26,O'Connell Electrical Wholesalers,,3235.73,744.22,3979.95,missing_reference
+2026-03-09,,BIL-10389,4086.11,939.81,5025.92,supplier_missing
+03-04-2026,Galway Workshop Essentials,BIL-25269,3137.75,721.68,3859.43,date_format_error
+2026-03-03,Higgins Electrical Trade,BIL-77300,3962.45,911.36,4873.81,posted
+2026-13-05,Walsh Kitchen & Bathroom Trade,BIL-86504,602.90,138.67,741.57,date_format_error
+2026-03-28,Moran Builders Merchanting,INV-88792,283.30,65.16,348.46,posted
+2026-03-29,Brennan Steel & Fixings,INV-76298,309.89,71.27,381.16,posted
+2026-03-10,Meath Plant & Tool Hire,ANM-76734,143406.62,32983.52,176390.14,anomaly_flagged
+2026-03-10,Walsh Kitchen & Bathroom Trade,INV-89153,1096.08,253.10,1349.18,vat_mismatch
+2026-03-11,Byrne Paints Ireland,INV-50834,3181.83,731.82,3913.65,posted
+2026-03-22,Clancy Site Consumables,BIL-54110,2879.06,388.67,3267.73,posted
+2026-03-08,Moran Builders Merchanting,,2331.12,536.16,2867.28,missing_reference
+2026-03-18,Kavanagh Industrial Fasteners,,4438.10,1020.76,5458.86,missing_reference
+2026-03-27,Galway Workshop Essentials,SI-75039,4411.28,1014.59,5425.87,posted
+2026-03-13,,BIL-61266,1158.73,266.51,1425.24,supplier_missing
+2026-03-09,McCarthy Roofing Supplies,,2042.53,469.78,2512.31,missing_reference
+2026-03-21,Sullivan Plywood & Panels,INV-46122,1059.49,243.68,1303.17,posted
+2026-03-26,Doyle Plumbing & Heating,SI-36485,1461.08,197.25,1658.33,posted
+2026-03-17,Clancy Site Consumables,ANM-32468,117846.61,27104.72,144951.33,anomaly_flagged
+2026-03-14,O'Connell Electrical Wholesalers,INV-93482,1602.84,368.65,1971.49,posted
+2026-03-23,Offaly Timber & Joinery,ANM-31647,121628.69,27974.60,149603.29,anomaly_flagged
+2026-03-26,Kavanagh Industrial Fasteners,INV-91729,4448.12,0.00,4448.12,vat_anomaly
+2026-03-17,O'Connell Electrical Wholesalers,SI-64900,505.52,116.27,621.79,posted
+2026-03-09,Higgins Electrical Trade,BIL-79783,3564.38,819.81,4384.19,posted
+2026-03-23,Doyle Plumbing & Heating,INV-71840,2648.40,609.13,3260.53,gross_mismatch
+03-04-2026,Clancy Site Consumables,PUR-39405,1406.07,323.40,1729.47,date_format_error
+2026-03-09,Clancy Site Consumables,BIL-42662,1591.45,366.03,1957.48,posted
+2026-03-14,Donegal Trade Insulation,ANM-90041,61131.48,14060.24,75191.72,anomaly_flagged
+2026-03-08,Kilkenny Trade Plastics,,3628.03,834.45,4462.48,missing_reference
+2026-03-21,Ryan Aggregates & Cement,BIL-72864,2914.43,670.32,3584.75,posted
+2026-03-27,O'Connell Electrical Wholesalers,SI-71943,2133.38,490.68,2624.06,posted
+2026-03-22,Westmeath FastFix Industrial,BIL-11432,4435.60,1020.19,5455.79,vat_mismatch
+2026-03-20,Tipperary Site Services,,466.09,107.20,573.29,missing_reference
+2026-03-14,Galway Workshop Essentials,BIL-98107,$1344.14,$309.15,$1653.29,currency_issue
+2026-03-27,Liffey Trade Components,BIL-61343,1584.60,364.46,1949.06,posted
+2026-03-26,O'Connell Electrical Wholesalers,ANM-80487,108176.19,0.00,108176.19,anomaly_flagged
+2026/03/03,Waterford Building Products,INV-85056,4301.12,989.26,5290.38,date_format_error
+2026-03-29,Laois Metal Fabrication Supplies,,725.42,166.85,892.27,missing_reference
+2026-03-24,,SI-58686,42.90,9.87,52.77,supplier_missing
+2026-03-11,Moran Builders Merchanting,INV-37950,3070.73,414.55,3485.28,posted
+2026-03-16,Keane Hardware Distribution,ANM-13698,85681.19,19706.67,105387.86,anomaly_flagged
+2026-03-14,Moran Builders Merchanting,INV-69676,1959.49,450.68,2410.17,posted
+2026-03-17,Ryan Aggregates & Cement,BIL-72663,1992.74,458.33,2451.07,posted
+2026-03-05,Westmeath FastFix Industrial,SI-80324,658.40,151.43,809.83,posted
+2026-03-12,Cork Commercial Hardware,PUR-87946,2616.06,601.69,3217.75,posted
+2026-03-05,Brennan Steel & Fixings,SI-25204,2553.19,587.23,3140.42,posted
+2026-03-12,Galway Workshop Essentials,INV-46933,3211.05,736.04,3947.09,vat_mismatch
+2026-03-04,Donegal Trade Insulation,PUR-87849,1824.79,419.70,2244.49,posted
+2026-03-21,Kavanagh Industrial Fasteners,,2422.81,557.25,2980.06,missing_reference
+2026-03-16,Moran Builders Merchanting,INV-92903,3687.17,848.05,4535.22,posted
+2026-03-19,Kavanagh Industrial Fasteners,PUR-95005,£1368.43,£314.74,£1683.17,currency_issue
+2026-03-16,Laois Metal Fabrication Supplies,BIL-27583,3106.18,714.42,3820.60,posted
+2026-03-24,Ryan Aggregates & Cement,PUR-99754,974.39,224.11,1198.50,posted
+2026-03-26,Moran Builders Merchanting,INV-59932,3637.61,836.65,4474.26,posted
+2026-03-13,Waterford Building Products,ANM-75944,102945.86,0.00,102945.86,anomaly_flagged;vat_anomaly
+2026-03-03,Cork Commercial Hardware,INV-78913,276.11,63.51,339.62,posted
+2026-03-10,Galway Workshop Essentials,,1421.61,191.92,1613.53,missing_reference
+2026-03-26,Donegal Trade Insulation,BIL-50647,3953.36,538.70,4492.06,vat_mismatch
+2026-03-05,Nolan Safety Equipment,INV-20532,3368.17,5.00,3373.17,vat_mismatch
+2026-03-09,Kilkenny Trade Plastics,ANM-90242,136211.36,31328.61,167539.97,anomaly_flagged
+2026-03-13,Sullivan Plywood & Panels,ANM-75913,97260.68,0.00,97260.68,anomaly_flagged;vat_anomaly
+2026-03-13,,SI-97584,159.07,36.59,195.66,supplier_missing
+2026-03-10,O'Connell Electrical Wholesalers,PUR-24895,1571.32,361.40,1928.72,gross_mismatch
+2026-03-11,Galway Workshop Essentials,ANM-59752,149181.98,0.00,149181.98,anomaly_flagged;vat_anomaly
+2026-03-22,Limerick Contractors Depot,ANM-30125,96551.25,0.00,96551.25,anomaly_flagged;vat_anomaly
+2026-03-22,Sullivan Plywood & Panels,SI-29281,2773.12,374.37,3147.49,posted
+2026-03-15,Brennan Steel & Fixings,BIL-32597,2292.29,309.46,2597.75,gross_mismatch
+2026-03-23,O'Connell Electrical Wholesalers,PUR-30920,912.47,209.87,1122.34,posted
+2026-03-10,Westmeath FastFix Industrial,SI-92744,3955.89,909.85,4865.74,posted
+2026-03-15,Meath Plant & Tool Hire,PUR-35622,3125.82,421.99,3547.81,posted
+2026-03-19,Cork Commercial Hardware,BIL-49719,3704.84,0.00,3704.84,posted
+2026-03-27,Galway Workshop Essentials,PUR-14291,3990.92,,4529.69,posted
+2026-03-03,Cork Commercial Hardware,SI-80302,3906.35,898.46,4804.81,posted
+2026-03-23,Laois Metal Fabrication Supplies,ANM-93109,118595.28,27276.91,145872.19,anomaly_flagged
+2026-03-07,Donegal Trade Insulation,,120.98,16.33,137.31,missing_reference
+2026-03-17,Higgins Electrical Trade,PUR-85677,2592.30,596.23,3188.53,posted
+2026-03-08,Westmeath FastFix Industrial,BIL-31227,4046.56,930.71,4977.27,posted
+2026-03-21,Ryan Aggregates & Cement,BIL-76805,1446.37,0.00,1446.37,vat_anomaly
+2026-03-26,Fitzpatrick Timber Merchants,INV-53656,1341.83,308.62,1650.45,posted
+2026-03-22,Clancy Site Consumables,SI-53487,2440.20,561.25,3001.45,posted
+2026-03-15,Sullivan Plywood & Panels,PUR-99197,4062.50,933.38,4995.88,vat_mismatch
+2026-03-09,Tipperary Site Services,INV-38482,2108.16,284.60,2392.76,posted
+2026-03-21,Keane Hardware Distribution,BIL-73090,2425.78,557.93,2983.71,posted
+2026-03-18,Galway Workshop Essentials,ANM-50261,68979.92,0.00,68979.92,anomaly_flagged;vat_anomaly
+2026-03-21,McCarthy Roofing Supplies,PUR-81449,4086.29,939.85,5026.14,vat_mismatch
+2026-03-30,Meath Plant & Tool Hire,PUR-50448,2540.91,584.41,3125.32,posted
+2026-03-18,McCarthy Roofing Supplies,ANM-32985,66326.60,0.00,66326.60,anomaly_flagged;vat_anomaly
+2026-03-26,Sullivan Plywood & Panels,ANM-43459,659.51,151.69,811.20,posted
+2026-03-11,Ryan Aggregates & Cement,BIL-72907,2474.73,334.09,2808.82,posted
+2026-03-13,Higgins Electrical Trade,SI-54788,117.16,26.95,147.11,gross_mismatch
+2026-03-16,Ryan Aggregates & Cement,INV-29083,3221.62,740.97,3962.59,vat_mismatch
+2026-03-27,Byrne Paints Ireland,PUR-17848,3860.87,888.00,4748.87,posted
+2026-03-29,Laois Metal Fabrication Supplies,PUR-85864,2745.23,631.40,3376.63,posted
+2026-03-08,Moran Builders Merchanting,BIL-36546,3886.69,893.94,4780.63,posted
+2026-03-17,Liffey Trade Components,ANM-30406,77960.18,17930.84,95891.02,anomaly_flagged
+2026-03-19,Gallagher Tooling Ltd,INV-80883,1656.68,381.04,2037.72,posted
+2026-03-30,Laois Metal Fabrication Supplies,INV-35764,2996.29,689.15,3685.44,posted
+2026/08/03,Kavanagh Industrial Fasteners,PUR-90100,1143.82,263.08,1406.90,date_format_error
+2026-03-05,Clancy Site Consumables,BIL-53975,1174.77,270.20,1444.97,posted
+2026-03-18,Tipperary Site Services,PUR-96811,825.74,189.92,1015.66,posted
+2026-03-29,McCarthy Roofing Supplies,SI-28763,2338.52,537.86,2876.38,posted
+2026-03-17,Clancy Site Consumables,SI-57173,3795.48,872.96,4668.44,posted
+2026-03-26,Wexford Fixing Solutions,BIL-70338,4399.08,1011.79,5410.87,posted
+2026-03-21,Moran Builders Merchanting,PUR-34122,382.41,0.00,382.41,posted
+2026-03-25,Galway Workshop Essentials,ANM-28737,65787.97,15131.23,80919.20,anomaly_flagged
+2026-03-23,Galway Workshop Essentials,INV-98419,4039.78,545.37,4585.15,posted
+2026-03-14,Walsh Kitchen & Bathroom Trade,ANM-15580,80292.01,18467.16,98759.17,anomaly_flagged
+2026-03-22,Waterford Building Products,BIL-81711,£540.60,£124.34,£664.94,currency_issue
+2026-03-20,Nolan Safety Equipment,ANM-66320,86352.29,0.00,86352.29,anomaly_flagged;vat_anomaly
+2026-03-14,Byrne Paints Ireland,BIL-44913,4107.61,944.75,5052.36,date_missing
+2026-03-15,Nolan Safety Equipment,INV-10703,363.62,50.09,413.71,vat_mismatch
+2026-03-09,Liffey Trade Components,SI-89637,3876.64,891.63,4768.27,posted
+2026-03-10,Doyle Plumbing & Heating,,1171.07,269.35,1440.42,missing_reference
+2026-03-19,Westmeath FastFix Industrial,ANM-15078,126273.40,29042.88,155316.28,anomaly_flagged
+2026-03-15,Doyle Plumbing & Heating,SI-85152,2548.56,586.17,3134.73,posted
+2026-03-06,Galway Workshop Essentials,ANM-10788,139089.26,0.00,139089.26,anomaly_flagged;vat_anomaly
+2026-03-22,Westmeath FastFix Industrial,BIL-43992,3304.17,759.96,4064.13,posted
+2026-03-09,Ryan Aggregates & Cement,ANM-85090,97525.75,22430.92,119956.67,anomaly_flagged
+2026-03-17,Waterford Building Products,ANM-78350,75823.68,0.00,75823.68,anomaly_flagged;vat_anomaly
+03-14-2026,Gallagher Tooling Ltd,INV-32005,331.04,76.14,407.18,date_format_error
+2026-03-12,Meath Plant & Tool Hire,PUR-50821,1139.92,262.18,1395.85,gross_mismatch
+2026-03-05,Moran Builders Merchanting,SI-72456,2462.92,566.47,3029.39,posted
+2026-03-24,,INV-31072,2216.88,509.88,2726.76,supplier_missing
+2026-03-13,Sullivan Plywood & Panels,PUR-19816,2121.34,487.91,2603.00,gross_mismatch
+2026-03-14,Fitzpatrick Timber Merchants,INV-11070,2287.22,526.06,2813.28,posted
+2026-03-02,Gallagher Tooling Ltd,SI-47586,3502.98,805.69,4304.67,gross_mismatch
+2026-03-10,O'Connell Electrical Wholesalers,,2224.62,511.66,2736.28,missing_reference
+03-03-2026,Higgins Electrical Trade,PUR-10114,1903.49,437.80,2341.29,date_format_error
+2026-03-19,McCarthy Roofing Supplies,INV-27775,1547.37,355.90,1903.27,posted
+2026-03-11,Sullivan Plywood & Panels,ANM-84394,75868.28,17449.70,93317.98,anomaly_flagged
+2026-03-17,O'Connell Electrical Wholesalers,PUR-27114,3638.30,836.81,4475.11,posted
+2026-03-30,Kavanagh Industrial Fasteners,SI-25998,1972.49,0.00,1972.49,vat_anomaly
+2026-03-13,Murphy Building Supplies Ltd,PUR-31614,4308.18,990.88,5306.56,gross_mismatch
+2026-03-29,Brennan Steel & Fixings,ANM-33072,101517.98,0.00,101517.98,anomaly_flagged;vat_anomaly
+2026-03-26,Moran Builders Merchanting,ANM-97644,53090.99,0.00,53090.99,anomaly_flagged;vat_anomaly
+2026-03-05,Clancy Site Consumables,SI-30380,3447.85,790.51,4238.36,vat_mismatch
+2026-03-05,Donegal Trade Insulation,INV-48441,2998.06,689.55,3687.61,posted
+2026-03-15,Clancy Site Consumables,ANM-81995,51550.02,11856.50,63406.52,anomaly_flagged
+2026-03-04,Brennan Steel & Fixings,ANM-32318,107861.32,0.00,107861.32,anomaly_flagged;vat_anomaly
+2026-03-31,Liffey Trade Components,ANM-31653,62045.88,14270.55,76316.43,anomaly_flagged
+2026-03-18,Kilkenny Trade Plastics,INV-24782,4390.37,1009.79,5400.16,posted
+2026-03-06,Gallagher Tooling Ltd,PUR-99009,1140.65,264.85,1405.50,vat_mismatch
+2026-03-08,Galway Workshop Essentials,,3853.03,520.16,4373.19,missing_reference
+2026-03-24,Gallagher Tooling Ltd,ANM-96025,139531.67,32092.28,171623.95,anomaly_flagged
+2026-03-11,Waterford Building Products,BIL-76548,2210.33,508.38,2718.71,posted
+2026-03-11,Donegal Trade Insulation,BIL-17147,553.32,127.26,688.08,gross_mismatch
+10/03/2026,Keane Hardware Distribution,INV-35066,2746.44,631.68,3378.12,date_format_error
+2026-03-21,Brennan Steel & Fixings,ANM-82177,58125.63,13368.89,71494.52,anomaly_flagged
+2026-03-21,Fitzpatrick Timber Merchants,PUR-34861,3584.76,824.49,4409.25,posted
+2026-03-18,Wexford Fixing Solutions,PUR-38370,1158.96,266.56,1425.52,posted
+2026-03-14,Moran Builders Merchanting,ANM-67282,129276.55,29733.61,159010.16,anomaly_flagged
+2026-03-18,Offaly Timber & Joinery,BIL-99202,1394.35,320.70,1715.05,posted
+2026-03-14,Offaly Timber & Joinery,ANM-94289,134526.19,0.00,134526.19,anomaly_flagged;vat_anomaly
+2026-03-24,Wexford Fixing Solutions,ANM-93961,3122.48,718.17,3840.65,posted
+2026-03-17,Waterford Building Products,PUR-78791,3464.25,796.78,4268.53,gross_mismatch
+2026-03-20,Donegal Trade Insulation,,2496.80,574.26,3071.06,missing_reference
+2026-03-09,Moran Builders Merchanting,BIL-62542,3839.00,518.27,4357.27,vat_mismatch
+2026-03-26,Moran Builders Merchanting,INV-34729,597.68,137.47,735.15,posted
+2026-03-28,Nolan Safety Equipment,,4123.34,948.37,5071.71,missing_reference
+2026-03-12,Galway Workshop Essentials,SI-60434,924.38,212.61,1136.99,posted
+2026-03-08,Doyle Plumbing & Heating,ANM-94345,52959.95,12180.79,65140.74,anomaly_flagged
+2026-03-14,,SI-89097,1550.09,356.52,1906.61,supplier_missing
+2026-03-11,Wexford Fixing Solutions,ANM-29413,96201.83,22126.42,118328.25,anomaly_flagged
+2026-03-14,Wexford Fixing Solutions,PUR-47418,1326.68,179.10,1499.53,gross_mismatch
+2026-03-09,Laois Metal Fabrication Supplies,,1546.11,355.61,1901.72,missing_reference
+2026-03-14,Kavanagh Industrial Fasteners,INV-26825,1575.09,362.27,1944.86,gross_mismatch
+2026-03-28,Clancy Site Consumables,SI-81366,811.94,186.75,998.69,posted
+2026-03-21,Keane Hardware Distribution,PUR-82474,3597.84,827.50,4425.34,posted
+2026-03-18,Limerick Contractors Depot,SI-58174,4321.45,993.93,5315.38,posted
+2026-03-04,Fitzpatrick Timber Merchants,INV-93063,485.12,111.58,596.70,posted
+2026-03-21,Moran Builders Merchanting,BIL-78115,2286.40,311.16,2597.56,vat_mismatch
+2026-03-02,Donegal Trade Insulation,PUR-69003,591.07,79.79,670.86,posted
+2026-03-12,Kilkenny Trade Plastics,BIL-70833,3869.66,890.02,4759.68,posted
+2026-03-10,Cork Commercial Hardware,ANM-82220,79627.94,18314.43,97942.37,anomaly_flagged
+2026-03-19,Kavanagh Industrial Fasteners,BIL-67303,411.26,94.59,499.60,gross_mismatch
+2026-03-11,Murphy Building Supplies Ltd,BIL-83979,4472.31,1028.63,5500.94,posted
+2026-03-13,McCarthy Roofing Supplies,INV-59713,£869.21,£199.92,£1069.13,currency_issue
+2026-03-09,Murphy Building Supplies Ltd,ANM-84762,103645.71,0.00,103645.71,anomaly_flagged
+2026-13-05,Murphy Building Supplies Ltd,SI-56271,1550.02,356.50,1906.52,date_format_error
+2026-03-12,Liffey Trade Components,ANM-51011,56211.51,0.00,56211.51,anomaly_flagged;vat_anomaly
+2026-03-29,Kavanagh Industrial Fasteners,INV-67480,1764.77,238.24,2003.01,posted
+2026-03-30,Sullivan Plywood & Panels,SI-26575,3545.47,478.64,4031.61,gross_mismatch
+31-02-2026,Doyle Plumbing & Heating,SI-94510,2972.44,683.66,3656.10,date_format_error
+2026-03-24,Kilkenny Trade Plastics,BIL-50518,4042.65,929.81,4972.46,posted
+2026-03-07,O'Connell Electrical Wholesalers,ANM-19248,52989.45,12187.57,65177.02,anomaly_flagged
+2026-03-23,Keane Hardware Distribution,SI-39408,2142.75,492.83,2635.58,posted
+2026-03-28,Galway Workshop Essentials,PUR-90581,2491.00,572.93,3063.93,posted
+2026-03-11,O'Connell Electrical Wholesalers,ANM-66509,116602.89,0.00,116602.89,anomaly_flagged;vat_anomaly
+2026-03-22,Fitzpatrick Timber Merchants,SI-40333,£1265.55,£291.08,£1556.63,currency_issue
+2026-03-05,McCarthy Roofing Supplies,BIL-23853,315.24,72.51,387.75,posted
+2026-03-18,Doyle Plumbing & Heating,ANM-62941,73004.53,16791.04,89795.57,anomaly_flagged
+2026-03-27,Meath Plant & Tool Hire,BIL-68329,1463.86,336.69,1800.55,posted
+2026-03-06,Cork Commercial Hardware,INV-90649,1592.26,366.22,1958.48,posted
+2026-03-18,Byrne Paints Ireland,,1243.09,0.00,1243.09,missing_reference;vat_anomaly
+2026-03-06,Limerick Contractors Depot,INV-74970,1032.26,237.42,1269.68,posted
+2026-03-24,O'Connell Electrical Wholesalers,ANM-16822,82772.01,19037.56,101809.57,anomaly_flagged
+2026-03-07,Moran Builders Merchanting,SI-93101,£2025.71,£465.91,£2491.62,currency_issue
+2026-03-12,McCarthy Roofing Supplies,ANM-23029,395.73,91.02,486.75,posted
+2026-03-06,Murphy Building Supplies Ltd,PUR-59335,58.52,13.46,71.98,posted
+2026-03-05,Nolan Safety Equipment,PUR-47237,774.04,183.03,957.07,vat_mismatch
+2026-03-19,Moran Builders Merchanting,INV-96778,4288.58,986.37,5274.95,posted
+2026-03-25,Wexford Fixing Solutions,INV-93731,2217.96,510.13,2728.09,posted
+2026-03-25,McCarthy Roofing Supplies,SI-27335,4087.78,940.19,5027.97,posted
+2026-03-31,McCarthy Roofing Supplies,PUR-76275,$4460.07,$1025.82,$5485.89,currency_issue
+2026-03-26,Clancy Site Consumables,INV-66232,4116.90,946.89,5066.79,gross_mismatch
+2026-03-06,Clancy Site Consumables,INV-41269,860.26,197.86,1061.12,gross_mismatch
+2026-03-25,Kilkenny Trade Plastics,,965.34,222.03,1187.37,missing_reference
+2026-03-13,McCarthy Roofing Supplies,PUR-49212,801.60,184.37,985.97,posted
+2026-03-28,Offaly Timber & Joinery,ANM-66748,124910.75,0.00,124910.75,anomaly_flagged;vat_anomaly
+2026-03-16,Higgins Electrical Trade,PUR-42710,1299.87,298.97,1598.84,posted
+2026-03-05,Nolan Safety Equipment,SI-38676,1450.14,333.53,1783.67,posted
+2026-03-07,Kavanagh Industrial Fasteners,SI-11930,2340.33,543.28,2883.61,vat_mismatch
+2026-03-23,Sullivan Plywood & Panels,SI-73316,3946.51,907.70,4861.71,gross_mismatch
+2026-03-06,Liffey Trade Components,PUR-41593,607.57,139.74,750.31,gross_mismatch
+2026-03-14,Sullivan Plywood & Panels,INV-75794,364.54,49.21,413.75,date_missing
+2026-03-26,Cork Commercial Hardware,SI-74297,1143.93,154.43,1298.36,posted
+31-02-2026,Meath Plant & Tool Hire,SI-32871,3871.62,890.47,4762.09,date_format_error
+2026-03-18,Fitzpatrick Timber Merchants,SI-56047,4388.11,592.39,4980.50,posted
+2026-03-23,,PUR-15368,2697.14,620.34,3317.48,supplier_missing
+2026-03-25,Moran Builders Merchanting,BIL-67349,2922.45,0.00,2922.45,posted
+2026-03-27,Gallagher Tooling Ltd,PUR-16921,1848.84,425.23,2274.07,vat_mismatch
+2026-03-24,Sullivan Plywood & Panels,SI-97843,826.04,189.99,1016.03,posted
+2026-03-14,Doyle Plumbing & Heating,ANM-91015,113704.41,0.00,113704.41,anomaly_flagged;vat_anomaly
+2026-03-27,Fitzpatrick Timber Merchants,INV-53429,850.22,114.78,965.00,posted
+2026-03-26,McCarthy Roofing Supplies,,3074.65,415.08,3489.73,missing_reference
+2026-03-16,Liffey Trade Components,ANM-45574,114277.10,26283.73,140560.83,anomaly_flagged
+2026-03-25,Byrne Paints Ireland,ANM-80487,369.61,85.01,454.62,posted
+2026-03-23,Wexford Fixing Solutions,PUR-93581,2352.62,541.10,2893.72,posted
+2026-03-22,O'Connell Electrical Wholesalers,BIL-85875,89.78,0.00,89.78,vat_anomaly
+2026-03-16,Wexford Fixing Solutions,INV-52164,1924.74,442.69,2367.43,posted
+2026-03-08,Galway Workshop Essentials,BIL-30631,2582.13,593.89,3176.02,posted
+2026-03-24,,PUR-52639,3822.71,879.22,4701.93,supplier_missing
+2026-03-02,Offaly Timber & Joinery,INV-89432,783.06,180.10,963.16,posted
+2026-03-16,Offaly Timber & Joinery,BIL-73195,356.05,81.89,437.94,posted
+2026-03-05,Doyle Plumbing & Heating,BIL-54350,3780.10,510.31,4290.41,posted
+2026-03-23,McCarthy Roofing Supplies,PUR-25839,380.04,84.91,464.95,vat_mismatch
+2026-03-10,Limerick Contractors Depot,BIL-61343,2756.67,634.03,3390.70,posted
+2026-03-04,,INV-51227,2663.72,612.66,3276.38,supplier_missing
+2026-03-15,Ryan Aggregates & Cement,PUR-53210,2913.30,670.06,3583.36,posted
+2026-03-19,Waterford Building Products,BIL-37351,1192.96,161.05,1361.51,gross_mismatch
+2026-03-09,Brennan Steel & Fixings,BIL-49563,1689.77,387.65,2077.42,vat_mismatch
+2026-03-28,Kilkenny Trade Plastics,BIL-36817,72.40,16.65,96.55,gross_mismatch
+2026-03-14,Walsh Kitchen & Bathroom Trade,BIL-53473,2544.90,585.33,3130.23,posted
+2026-03-26,Fitzpatrick Timber Merchants,BIL-95460,2875.27,388.16,3263.43,posted
+2026-03-06,Kavanagh Industrial Fasteners,INV-68886,1688.60,388.38,2076.98,posted
+2026-03-27,Westmeath FastFix Industrial,ANM-31905,108330.00,24915.90,133245.90,anomaly_flagged
+2026-03-08,Laois Metal Fabrication Supplies,INV-56388,2688.27,362.92,3044.94,gross_mismatch
+31-02-2026,Waterford Building Products,BIL-24511,1447.34,332.89,1780.23,date_format_error
+2026-03-15,Walsh Kitchen & Bathroom Trade,ANM-49427,132768.28,0.00,132768.28,anomaly_flagged;vat_anomaly
+2026-03-07,Keane Hardware Distribution,,277.71,63.87,341.58,missing_reference
+2026-03-15,Murphy Building Supplies Ltd,PUR-50596,1403.97,322.91,1726.88,posted
+2026-03-13,Kilkenny Trade Plastics,PUR-18915,115.27,26.51,135.53,gross_mismatch
+2026-03-16,Clancy Site Consumables,SI-65159,1702.76,391.63,2094.39,posted
+10/03/2026,Wexford Fixing Solutions,INV-28656,238.74,54.91,293.65,date_format_error
+2026-03-06,Kilkenny Trade Plastics,BIL-26080,3686.96,850.50,4537.46,vat_mismatch
+2026-03-17,Gallagher Tooling Ltd,PUR-81696,4125.06,948.76,5073.82,posted
+2026-03-19,Doyle Plumbing & Heating,INV-70206,3679.19,846.21,4525.40,posted
+2026-03-08,Tipperary Site Services,SI-79563,3663.47,842.60,4506.07,posted
+2026-03-05,Kilkenny Trade Plastics,ANM-41273,73979.84,0.00,73979.84,anomaly_flagged;vat_anomaly
+2026-03-17,Murphy Building Supplies Ltd,PUR-28576,4263.46,978.10,5241.56,vat_mismatch
+2026-03-26,Tipperary Site Services,BIL-37122,1017.95,234.13,1252.08,posted
+2026-03-28,Meath Plant & Tool Hire,,3473.70,468.95,3942.65,missing_reference
+12/03/2026,Galway Workshop Essentials,INV-45392,1387.13,319.04,1706.17,date_format_error
+2026-03-03,Kavanagh Industrial Fasteners,INV-99357,3455.12,794.68,4249.80,posted
+2026-03-11,Waterford Building Products,BIL-22608,2347.50,538.93,2886.43,vat_mismatch
+2026-03-25,Sullivan Plywood & Panels,SI-76862,991.81,228.12,1219.93,posted
+2026-03-13,Sullivan Plywood & Panels,BIL-72551,3558.94,818.56,4377.50,posted
+2026-03-20,Kavanagh Industrial Fasteners,ANM-76165,112983.34,0.00,112983.34,anomaly_flagged;vat_anomaly
+2026-03-25,Laois Metal Fabrication Supplies,SI-30090,3235.49,0.00,3235.49,vat_anomaly
+2026-03-26,Westmeath FastFix Industrial,BIL-12917,985.97,226.77,1215.74,gross_mismatch
+2026-03-26,Wexford Fixing Solutions,PUR-47611,2058.88,473.54,2532.42,posted
+2026-03-19,Donegal Trade Insulation,PUR-21881,1163.66,157.09,1320.75,posted
+2026-03-05,Laois Metal Fabrication Supplies,SI-15192,3431.45,789.23,4220.68,posted
+2026-03-25,Higgins Electrical Trade,SI-11854,3799.34,873.85,4673.19,posted
+2026-03-13,Limerick Contractors Depot,BIL-38595,600.39,138.09,738.48,posted
+2026-03-13,,SI-39115,864.97,198.94,1063.91,supplier_missing
+2026-03-21,Murphy Building Supplies Ltd,SI-20894,$1680.43,$386.50,$2066.93,currency_issue
+2026-03-12,Higgins Electrical Trade,INV-27372,3999.78,919.95,4919.73,posted
+31-02-2026,Fitzpatrick Timber Merchants,SI-51380,3935.40,905.14,4840.54,date_format_error
+2026-03-15,Offaly Timber & Joinery,PUR-42955,1175.45,158.69,1327.89,gross_mismatch
+2026-03-27,Offaly Timber & Joinery,INV-14551,2589.77,595.65,3185.42,posted
+2026-03-03,Wexford Fixing Solutions,INV-55114,2683.29,617.16,3300.45,posted
+2026-03-07,Kavanagh Industrial Fasteners,INV-30784,64.71,12.38,77.09,vat_mismatch
+2026-03-26,O'Connell Electrical Wholesalers,,3009.64,692.22,3701.86,missing_reference
+2026-03-27,Waterford Building Products,,1639.85,377.17,2017.02,missing_reference
+2026-03-20,Walsh Kitchen & Bathroom Trade,PUR-12502,2621.24,602.89,3224.13,posted
+2026-03-20,Murphy Building Supplies Ltd,PUR-93698,691.92,0.00,691.92,posted
+2026-03-26,Laois Metal Fabrication Supplies,ANM-10476,102534.55,0.00,102534.55,anomaly_flagged;vat_anomaly
+2026-03-16,Byrne Paints Ireland,ANM-43477,63125.69,14518.91,77644.60,anomaly_flagged
+2026-03-13,Brennan Steel & Fixings,PUR-89845,3855.01,886.65,4741.66,posted
+2026-03-24,Keane Hardware Distribution,BIL-54046,3688.97,848.46,4537.43,posted
+2026-03-15,Kilkenny Trade Plastics,PUR-18338,2056.67,473.03,2529.70,posted
+2026-03-21,Liffey Trade Components,PUR-16959,919.05,124.07,1039.12,gross_mismatch
+2026-03-22,Nolan Safety Equipment,INV-70534,£1683.62,£0.00,£1683.62,currency_issue;vat_anomaly
+2026-03-17,Galway Workshop Essentials,PUR-60114,2528.41,581.53,3112.94,gross_mismatch
+2026-03-18,Moran Builders Merchanting,ANM-25510,110605.09,0.00,110605.09,anomaly_flagged;vat_anomaly
+2026-03-23,Waterford Building Products,SI-13112,2168.36,498.72,2667.08,posted
+2026-03-13,Fitzpatrick Timber Merchants,SI-11535,2007.62,461.75,2469.37,posted
+2026-03-29,Byrne Paints Ireland,SI-35586,4233.30,571.50,4804.80,posted
+2026-03-23,Ryan Aggregates & Cement,BIL-91024,2681.75,616.80,3298.55,posted
+2026-03-10,Walsh Kitchen & Bathroom Trade,ANM-46095,132368.80,30444.82,162813.62,anomaly_flagged
+26/03/2026,Clancy Site Consumables,PUR-29894,3569.71,821.03,4390.74,date_format_error
+2026-03-13,Donegal Trade Insulation,,3034.02,697.82,3731.84,missing_reference
+03-01-2026,Limerick Contractors Depot,PUR-43266,221.24,50.89,272.13,date_format_error
+2026-03-20,Doyle Plumbing & Heating,PUR-50448,1296.34,298.16,1594.50,posted
+2026-03-15,Kilkenny Trade Plastics,BIL-71670,576.85,132.68,709.53,posted
+2026-03-08,O'Connell Electrical Wholesalers,BIL-91036,3380.02,456.30,3836.32,posted
+2026-03-29,Kavanagh Industrial Fasteners,,3069.78,706.05,3775.83,missing_reference
+2026-03-10,Walsh Kitchen & Bathroom Trade,SI-98500,3225.04,741.76,3966.80,posted
+2026-03-16,Cork Commercial Hardware,SI-27688,812.48,186.87,999.35,posted
+2026-03-12,Wexford Fixing Solutions,SI-62096,1207.96,0.00,1207.96,posted
+2026-03-11,Offaly Timber & Joinery,SI-63798,640.90,147.41,782.06,gross_mismatch
+2026-03-14,Laois Metal Fabrication Supplies,PUR-80605,352.43,0.00,352.43,posted
+2026-03-20,Murphy Building Supplies Ltd,ANM-14157,142809.21,0.00,142809.21,anomaly_flagged;vat_anomaly
+2026-03-11,Offaly Timber & Joinery,INV-39904,939.13,0.00,939.13,vat_anomaly
+2026-03-13,Doyle Plumbing & Heating,SI-53563,$3989.16,$917.51,$4906.67,currency_issue
+2026-03-14,Keane Hardware Distribution,PUR-57660,2933.79,672.27,3606.06,vat_mismatch
+2026-03-27,Wexford Fixing Solutions,BIL-28007,4205.41,967.24,5172.65,posted
+2026-03-17,Ryan Aggregates & Cement,PUR-16921,1889.75,434.64,2324.39,posted
+2026-03-29,Keane Hardware Distribution,ANM-29158,4242.90,975.87,5218.77,posted
+2026-03-17,Brennan Steel & Fixings,INV-96077,3660.68,841.96,4502.64,posted
+2026-03-23,Cork Commercial Hardware,INV-67345,681.62,156.77,838.39,posted
+03-19-2026,Kilkenny Trade Plastics,PUR-71488,679.71,156.33,836.04,date_format_error
+2026-03-10,Walsh Kitchen & Bathroom Trade,SI-58314,4447.85,1023.01,5470.86,posted
+2026-03-21,Limerick Contractors Depot,SI-64896,1748.36,402.12,2150.48,posted
+2026/10/03,Galway Workshop Essentials,INV-43384,3766.00,866.18,4632.18,date_format_error
+2026-03-01,Kavanagh Industrial Fasteners,PUR-31060,1110.06,255.31,1365.37,posted
+31-02-2026,Limerick Contractors Depot,BIL-80783,2319.54,533.49,2853.03,date_format_error
+2026-03-25,Offaly Timber & Joinery,PUR-48512,2152.07,494.98,2647.05,posted
+2026-03-28,Doyle Plumbing & Heating,ANM-86064,144868.76,33319.81,178188.57,anomaly_flagged
+2026-03-07,Wexford Fixing Solutions,,2861.62,386.32,3247.94,missing_reference
+2026-03-25,Sullivan Plywood & Panels,ANM-33346,144724.14,33286.55,178010.69,anomaly_flagged
+2026-03-24,Murphy Building Supplies Ltd,INV-17807,75.72,17.42,93.14,posted
+2026-03-26,Nolan Safety Equipment,,937.27,0.00,937.27,missing_reference
+2026-03-17,Byrne Paints Ireland,SI-87553,3767.82,508.66,4276.48,posted
+2026-03-21,Moran Builders Merchanting,ANM-92812,125180.24,28791.46,153971.70,anomaly_flagged
+2026-03-26,Laois Metal Fabrication Supplies,INV-16738,3475.21,0.00,3475.21,posted
+2026-03-14,,INV-87104,1943.20,446.94,2390.14,supplier_missing
+2026-03-24,Sullivan Plywood & Panels,PUR-36694,1795.08,412.87,2207.95,posted
+2026-03-26,Tipperary Site Services,PUR-93987,397.41,91.40,488.81,posted
+2026-03-24,Galway Workshop Essentials,SI-58176,3480.03,800.41,4280.44,posted
+2026-03-11,Westmeath FastFix Industrial,INV-19065,4209.09,968.09,5177.18,posted
+2026-03-18,Ryan Aggregates & Cement,INV-88051,$1558.07,$358.36,$1916.43,currency_issue
+2026-03-23,Keane Hardware Distribution,ANM-55847,53536.02,12313.28,65849.30,anomaly_flagged
+2026-03-08,Walsh Kitchen & Bathroom Trade,ANM-98190,59767.62,13746.55,73514.17,anomaly_flagged
+2026-03-22,Doyle Plumbing & Heating,ANM-54986,2821.67,648.98,3470.65,posted
+2026-03-17,Moran Builders Merchanting,INV-60342,2340.03,538.21,2878.24,posted
+2026-03-07,Offaly Timber & Joinery,SI-34533,458.71,105.50,564.21,posted
+2026-03-25,Higgins Electrical Trade,,3366.00,774.18,4140.18,missing_reference
+2026-03-08,Fitzpatrick Timber Merchants,BIL-45456,3385.75,778.72,4164.47,posted
+2026-03-19,Moran Builders Merchanting,PUR-76002,1121.66,0.00,1121.66,date_missing
+2026-03-02,Galway Workshop Essentials,PUR-85349,41.17,9.47,50.64,posted
+2026-03-30,Brennan Steel & Fixings,BIL-15714,2397.07,0.00,2397.07,posted
+2026-03-09,Galway Workshop Essentials,SI-40909,2490.84,572.89,3063.73,posted
+2026-03-19,Murphy Building Supplies Ltd,BIL-61815,£741.27,£170.49,£911.76,currency_issue
+2026-03-12,Gallagher Tooling Ltd,INV-99351,3418.86,786.34,4205.20,posted
+2026-03-21,Gallagher Tooling Ltd,SI-34291,364.80,83.90,448.70,posted
+2026-03-11,Tipperary Site Services,BIL-28396,2308.21,530.89,2839.10,posted
+2026-03-13,Limerick Contractors Depot,INV-70606,1297.34,298.39,1595.73,posted
+2026-03-28,Liffey Trade Components,SI-40097,4270.62,0.00,4270.62,vat_anomaly
+2026-03-26,Sullivan Plywood & Panels,SI-15758,1767.38,406.50,2173.88,posted
+2026-03-14,Moran Builders Merchanting,BIL-50647,640.60,147.34,787.94,posted
+2026-03-24,Offaly Timber & Joinery,PUR-67166,2477.48,569.82,3047.30,posted
+2026/11/03,Westmeath FastFix Industrial,INV-84590,1868.04,429.65,2297.69,date_format_error
+2026-03-08,Waterford Building Products,,3983.51,537.77,4521.28,missing_reference
+2026-03-11,Donegal Trade Insulation,BIL-48562,3616.97,488.29,4105.26,vat_mismatch
+2026-03-23,Walsh Kitchen & Bathroom Trade,PUR-87792,1068.34,0.00,1068.34,posted
+2026-03-30,Byrne Paints Ireland,,138.70,31.90,170.60,missing_reference
+2026-03-10,Donegal Trade Insulation,INV-89535,2746.96,631.80,3378.76,posted
+2026-03-23,Moran Builders Merchanting,INV-65661,866.88,117.03,983.91,posted
+2026-03-18,Nolan Safety Equipment,BIL-15659,2922.84,672.25,3595.09,posted
+2026-03-24,Tipperary Site Services,ANM-31814,148414.26,0.00,148414.26,anomaly_flagged;vat_anomaly
+2026-03-22,Kavanagh Industrial Fasteners,BIL-20120,2072.46,476.67,2549.13,posted
+2026-03-14,Byrne Paints Ireland,PUR-14139,297.98,40.23,338.21,posted
+2026-03-28,Limerick Contractors Depot,BIL-16882,3085.20,709.60,3794.80,posted
+2026-03-09,Cork Commercial Hardware,ANM-51163,135264.62,0.00,135264.62,anomaly_flagged;vat_anomaly
+2026-03-27,Nolan Safety Equipment,INV-48316,945.32,217.42,1162.74,posted
+2026-03-18,Nolan Safety Equipment,INV-62072,1549.97,,1906.46,posted
+2026-03-21,Gallagher Tooling Ltd,PUR-15298,1989.70,457.63,2447.33,posted
+2026-03-05,Liffey Trade Components,SI-10442,4149.67,954.42,5104.09,posted
+2026-03-24,Clancy Site Consumables,INV-24414,2308.23,530.89,2839.12,posted
+2026-03-05,McCarthy Roofing Supplies,INV-41507,4129.71,949.83,5079.54,posted
+2026-03-18,Moran Builders Merchanting,PUR-76251,339.24,,339.24,posted
+2026-03-15,Tipperary Site Services,INV-98652,1517.38,349.00,1866.38,posted
+2026-03-06,Brennan Steel & Fixings,ANM-22604,101647.60,23378.95,125026.55,anomaly_flagged
+2026-03-07,Donegal Trade Insulation,ANM-77530,74961.20,17241.08,92202.28,anomaly_flagged
+2026-03-02,Kilkenny Trade Plastics,BIL-90120,3774.86,0.00,3774.86,posted
+2026-03-18,Liffey Trade Components,INV-25039,1269.03,0.00,1269.03,posted
+2026-03-22,Ryan Aggregates & Cement,SI-11316,3486.93,801.99,4288.92,posted
+2026-03-28,Wexford Fixing Solutions,BIL-90498,2297.93,529.52,2827.45,vat_mismatch
+2026-03-17,Waterford Building Products,INV-46029,1335.14,307.08,1649.72,gross_mismatch
+2026-03-05,Keane Hardware Distribution,PUR-21156,4443.08,1021.91,5464.99,posted
+2026-03-20,Cork Commercial Hardware,,3847.78,884.99,4732.77,missing_reference
+2026-03-16,Galway Workshop Essentials,INV-35944,680.28,156.46,836.74,posted
+2026-03-11,Brennan Steel & Fixings,ANM-70589,114590.53,26355.82,140946.35,anomaly_flagged
+2026-03-05,Clancy Site Consumables,SI-36117,4062.30,934.33,4999.63,gross_mismatch
+2026-03-07,Limerick Contractors Depot,ANM-54286,133269.64,30652.02,163921.66,anomaly_flagged
+2026-03-19,Westmeath FastFix Industrial,BIL-93402,3420.27,786.66,4206.93,posted
+2026-03-04,Moran Builders Merchanting,,734.51,168.94,903.45,missing_reference
+2026-03-20,Fitzpatrick Timber Merchants,INV-99221,3199.04,0.00,3195.04,gross_mismatch
+2026-03-11,Tipperary Site Services,BIL-52085,£681.93,£156.84,£838.77,currency_issue
+2026-03-09,Waterford Building Products,PUR-65683,4413.20,1015.04,5428.24,posted
+2026-03-23,Nolan Safety Equipment,PUR-83629,4346.51,998.70,5345.21,vat_mismatch
+2026-03-18,Galway Workshop Essentials,INV-67608,1948.33,448.12,2396.45,date_missing
+2026-03-28,Clancy Site Consumables,ANM-64491,136201.63,0.00,136201.63,anomaly_flagged;vat_anomaly
+2026-03-22,Clancy Site Consumables,,2465.97,0.00,2465.97,missing_reference
+2026-03-13,Clancy Site Consumables,INV-97495,4202.24,966.52,5168.76,posted
+2026-03-21,Keane Hardware Distribution,BIL-15962,1830.65,421.05,2251.70,posted
+2026-03-09,Clancy Site Consumables,ANM-85659,51792.95,11912.38,63705.33,anomaly_flagged
+2026-03-08,Keane Hardware Distribution,SI-62987,548.09,126.06,674.15,posted
+2026-03-26,,INV-69207,2510.99,577.53,3088.52,supplier_missing
+03-02-2026,Sullivan Plywood & Panels,INV-36201,2325.79,534.93,2860.72,date_format_error
+2026-03-14,Laois Metal Fabrication Supplies,ANM-26106,145182.90,0.00,145182.90,anomaly_flagged
+2026-03-23,Meath Plant & Tool Hire,SI-49353,3444.60,792.26,4236.86,posted
+2026-03-15,Byrne Paints Ireland,BIL-92280,3552.33,817.04,4369.37,posted
+2026-03-13,Donegal Trade Insulation,BIL-45288,2678.91,616.15,3295.06,posted
+2026-03-09,Westmeath FastFix Industrial,BIL-33390,3380.67,777.55,4158.22,posted
+2026-03-28,,INV-58135,744.04,171.13,915.17,supplier_missing
+2026-03-25,,INV-41515,3150.20,724.55,3874.75,supplier_missing
+2026-03-11,Murphy Building Supplies Ltd,BIL-56776,3815.74,877.62,4693.36,posted
+2026-03-18,Brennan Steel & Fixings,INV-66999,2971.14,683.36,3654.50,posted
+2026-03-19,Liffey Trade Components,SI-41543,3291.01,756.93,4047.94,posted
+2026-03-17,O'Connell Electrical Wholesalers,INV-79845,368.96,84.86,453.82,posted
+2026-03-02,Offaly Timber & Joinery,,4473.17,1028.83,5502.00,missing_reference
+2026-03-27,Nolan Safety Equipment,SI-50395,3434.31,789.89,4224.20,posted
+2026-13-05,McCarthy Roofing Supplies,PUR-87264,3366.30,774.25,4140.55,date_format_error
+2026-03-09,Laois Metal Fabrication Supplies,ANM-28463,72027.74,16566.38,88594.12,anomaly_flagged
+2026-03-20,,PUR-69822,2516.19,578.72,3094.91,supplier_missing
+2026-03-18,Westmeath FastFix Industrial,INV-99267,1643.26,377.95,2021.21,posted
+2026-03-30,Doyle Plumbing & Heating,SI-74734,2963.56,681.62,3645.18,posted
+2026-03-04,Tipperary Site Services,BIL-68848,1341.27,308.49,1649.76,posted
+2026-03-02,Clancy Site Consumables,BIL-18315,2491.18,572.97,3064.15,posted
+2026-03-21,,INV-54158,2481.96,570.85,3052.81,supplier_missing
+2026-03-07,Offaly Timber & Joinery,SI-46881,869.96,200.09,1070.05,posted
+2026-03-09,Kilkenny Trade Plastics,INV-31000,850.94,195.72,1054.16,gross_mismatch
+2026-03-24,Walsh Kitchen & Bathroom Trade,INV-83679,£3050.54,£701.62,£3752.16,currency_issue
+2026-03-11,Walsh Kitchen & Bathroom Trade,BIL-84064,2371.58,545.46,2917.04,posted
+2026-03-26,Byrne Paints Ireland,INV-15357,2946.67,677.73,3624.40,posted
+2026-03-09,Fitzpatrick Timber Merchants,,353.09,0.00,353.09,missing_reference;vat_anomaly
+2026-03-27,Cork Commercial Hardware,ANM-37924,71859.70,0.00,71859.70,anomaly_flagged;vat_anomaly
+2026-03-27,Murphy Building Supplies Ltd,PUR-35220,3416.98,788.41,4205.39,vat_mismatch
+2026-03-26,Limerick Contractors Depot,PUR-19972,$578.76,$133.11,$711.87,currency_issue
+2026-03-21,Moran Builders Merchanting,ANM-81822,82824.64,0.00,82824.64,anomaly_flagged
+2026-03-21,Donegal Trade Insulation,PUR-83726,3160.44,726.90,3887.34,posted
+2026-03-04,Murphy Building Supplies Ltd,PUR-93404,3978.83,0.00,3978.83,vat_anomaly
+2026-03-13,Byrne Paints Ireland,INV-63850,3753.93,504.28,4258.21,vat_mismatch
+2026-03-07,Walsh Kitchen & Bathroom Trade,INV-65065,2225.58,300.45,2522.03,gross_mismatch
+2026-03-20,Laois Metal Fabrication Supplies,PUR-10002,$841.19,$193.47,$1034.66,currency_issue
+2026-03-12,Tipperary Site Services,INV-58371,4130.49,557.62,4688.11,posted
+2026-03-19,Limerick Contractors Depot,SI-49385,2035.12,468.08,2503.20,posted
+2026-03-08,Westmeath FastFix Industrial,,3403.66,782.84,4186.50,missing_reference
+2026-03-24,Ryan Aggregates & Cement,BIL-27890,3453.32,794.26,4247.58,posted
+2026-03-24,Gallagher Tooling Ltd,PUR-90189,2578.85,593.14,3167.99,gross_mismatch
+2026-03-07,Fitzpatrick Timber Merchants,BIL-50647,2402.70,552.62,2955.32,posted
+2026-03-14,Brennan Steel & Fixings,INV-13450,£2296.96,£528.30,£2825.26,currency_issue
+2026-03-09,Waterford Building Products,BIL-24822,914.14,210.25,1124.39,posted
+2026-03-22,Limerick Contractors Depot,SI-48342,3080.48,708.51,3788.99,posted
+2026-03-27,Murphy Building Supplies Ltd,PUR-81226,2504.95,576.14,3081.09,posted
+2026-03-06,Offaly Timber & Joinery,ANM-75140,61731.51,0.00,61731.51,anomaly_flagged;vat_anomaly
+2026-03-12,Kavanagh Industrial Fasteners,INV-61974,1042.30,0.00,1042.30,posted
+2026-03-06,Nolan Safety Equipment,,4481.59,0.00,4481.59,missing_reference
+2026-03-19,Westmeath FastFix Industrial,BIL-86504,3108.29,714.91,3823.20,posted
+2026-03-09,Keane Hardware Distribution,ANM-80122,90758.67,0.00,90758.67,anomaly_flagged;vat_anomaly
+2026-03-02,O'Connell Electrical Wholesalers,SI-50701,3930.88,904.10,4834.98,posted
+2026-03-27,Higgins Electrical Trade,BIL-10368,3231.64,743.28,3974.92,posted
+2026-03-28,Offaly Timber & Joinery,BIL-43777,1269.79,292.05,1561.84,posted
+2026-03-16,Sullivan Plywood & Panels,SI-60064,3926.72,903.15,4829.87,posted
+2026-03-26,Byrne Paints Ireland,BIL-83996,£3748.41,£862.13,£4610.54,currency_issue
+2026-03-02,Gallagher Tooling Ltd,PUR-88479,952.93,128.65,1081.58,posted
+2026-03-20,McCarthy Roofing Supplies,PUR-79043,1054.93,242.63,1291.31,gross_mismatch
+2026-03-14,Tipperary Site Services,ANM-81198,126476.20,0.00,126476.20,anomaly_flagged;vat_anomaly
+2026-03-16,Tipperary Site Services,PUR-63329,3850.70,885.66,4736.36,posted
+2026-03-23,Byrne Paints Ireland,BIL-85289,$3166.27,$728.24,$3894.51,currency_issue
+2026-03-04,Galway Workshop Essentials,BIL-88621,613.73,140.16,753.89,vat_mismatch
+2026-03-25,Gallagher Tooling Ltd,SI-38281,1127.09,264.23,1391.32,vat_mismatch
+2026-03-25,Laois Metal Fabrication Supplies,PUR-33782,908.68,210.00,1118.68,vat_mismatch
+2026-03-13,,PUR-33226,3704.62,852.06,4556.68,supplier_missing
+2026-03-22,Westmeath FastFix Industrial,INV-66819,1679.48,386.28,2065.76,posted
+2026-03-24,Wexford Fixing Solutions,,4035.83,928.24,4964.07,missing_reference
+2026-03-05,Waterford Building Products,BIL-62542,3984.32,916.39,4900.71,posted
+2026-03-13,Waterford Building Products,PUR-76434,£1819.64,£418.52,£2238.16,currency_issue
+2026-03-26,Moran Builders Merchanting,SI-67872,2765.01,635.95,3400.96,posted
+2026-03-11,Kavanagh Industrial Fasteners,INV-74004,2490.50,572.82,3063.32,posted
+2026-03-15,Ryan Aggregates & Cement,ANM-55501,121744.96,0.00,121744.96,anomaly_flagged;vat_anomaly
+2026-03-27,,PUR-75310,459.40,105.66,565.06,supplier_missing
+2026-03-27,Sullivan Plywood & Panels,SI-57479,2258.99,519.57,2778.56,posted
+2026-03-11,Brennan Steel & Fixings,ANM-87624,145707.10,33512.63,179219.73,anomaly_flagged
+2026-03-26,Nolan Safety Equipment,ANM-91855,86787.88,19961.21,106749.09,anomaly_flagged
+2026-03-22,Donegal Trade Insulation,BIL-43427,2685.31,617.62,3296.68,gross_mismatch
+2026-03-06,Brennan Steel & Fixings,SI-13420,1034.54,,1272.48,posted
+12/03/2026,Sullivan Plywood & Panels,BIL-72087,2724.36,367.79,3092.15,date_format_error
+2026-03-07,Offaly Timber & Joinery,SI-58176,39.46,9.08,48.54,posted
+2026/18/03,Brennan Steel & Fixings,SI-58776,2123.26,488.35,2611.61,date_format_error
+2026-03-13,Limerick Contractors Depot,PUR-57067,4360.35,1002.88,5363.23,posted
+2026-03-07,Sullivan Plywood & Panels,,711.29,163.60,874.89,missing_reference
+2026-03-26,Waterford Building Products,PUR-88371,729.86,167.87,897.73,posted
+03-05-2026,Wexford Fixing Solutions,BIL-94169,218.37,0.00,218.37,date_format_error;vat_anomaly
+2026-03-19,Donegal Trade Insulation,PUR-34818,2473.47,568.90,3042.37,posted
+2026-03-13,Nolan Safety Equipment,INV-86179,2753.17,633.23,3386.40,posted
+2026-03-18,Offaly Timber & Joinery,SI-76007,854.54,196.54,1051.08,posted
+2026-03-22,McCarthy Roofing Supplies,INV-55642,3401.81,782.42,4177.98,gross_mismatch
+2026-03-20,Higgins Electrical Trade,BIL-24821,4400.55,1012.13,5412.68,posted
+2026-03-15,Clancy Site Consumables,PUR-50308,2223.31,300.15,2523.46,posted
+2026-03-09,Kilkenny Trade Plastics,SI-38261,£331.17,£44.71,£375.88,currency_issue
+2026-03-31,Donegal Trade Insulation,ANM-97343,99796.41,22953.17,122749.58,anomaly_flagged
+2026-03-06,Westmeath FastFix Industrial,PUR-26518,1994.84,458.81,2453.65,posted
+2026-03-26,Meath Plant & Tool Hire,INV-55600,976.12,224.51,1200.63,posted
+2026-03-08,Murphy Building Supplies Ltd,INV-84372,1149.87,264.47,1414.34,posted
+2026-03-11,Kilkenny Trade Plastics,SI-54715,848.22,114.51,956.48,gross_mismatch
+2026-03-21,Limerick Contractors Depot,INV-56459,2963.54,681.61,3638.90,gross_mismatch
+2026-03-07,Brennan Steel & Fixings,INV-55113,3299.95,758.99,4058.94,posted
+2026-03-22,Kilkenny Trade Plastics,PUR-81317,2411.65,553.68,2965.33,vat_mismatch
+2026-03-23,Sullivan Plywood & Panels,BIL-28092,$2702.48,$621.57,$3324.05,currency_issue
+2026-03-09,Kilkenny Trade Plastics,ANM-89774,76481.57,0.00,76481.57,anomaly_flagged;vat_anomaly
+2026-03-04,Waterford Building Products,INV-70554,3958.70,910.50,4869.20,posted
+2026-03-16,Brennan Steel & Fixings,INV-26164,£1310.52,£301.42,£1611.94,currency_issue
+2026-03-26,Higgins Electrical Trade,SI-84097,3412.31,789.83,4202.14,vat_mismatch
+2026-03-09,Keane Hardware Distribution,SI-67978,246.51,0.00,240.26,gross_mismatch;vat_anomaly
+2026-03-07,Kavanagh Industrial Fasteners,BIL-65593,1209.39,278.16,1487.55,posted
+2026-03-18,Walsh Kitchen & Bathroom Trade,INV-37052,2112.37,485.85,2598.22,posted
+2026-03-20,Fitzpatrick Timber Merchants,BIL-35110,58.05,13.35,71.40,posted
+2026-03-20,Galway Workshop Essentials,BIL-63053,1090.66,250.85,1341.51,posted
+2026-03-26,,INV-93324,4280.71,984.56,5265.27,supplier_missing
+2026-03-12,Meath Plant & Tool Hire,,4241.93,975.64,5217.57,missing_reference
+2026-03-13,Higgins Electrical Trade,INV-86907,£2118.62,£487.28,£2605.90,currency_issue
+2026-03-27,Byrne Paints Ireland,PUR-11918,2595.30,597.92,3193.22,vat_mismatch
+2026-03-18,Fitzpatrick Timber Merchants,SI-82983,2918.61,671.28,3589.89,posted
+2026-03-06,Limerick Contractors Depot,,1231.33,283.21,1514.54,missing_reference
+2026-03-12,Galway Workshop Essentials,PUR-76507,1540.15,1.00,1541.15,vat_mismatch
+2026-03-16,O'Connell Electrical Wholesalers,BIL-10954,1237.74,284.68,1522.42,posted
+2026-03-29,Meath Plant & Tool Hire,ANM-75523,4198.61,0.00,4198.61,posted
+2026-03-26,Limerick Contractors Depot,BIL-81674,1982.18,455.90,2438.08,posted
+2026-03-04,Murphy Building Supplies Ltd,SI-84988,731.31,167.20,898.51,vat_mismatch
+2026-03-18,Kilkenny Trade Plastics,ANM-79084,2909.13,669.10,3578.23,posted
+03-09-2026,Liffey Trade Components,BIL-46764,944.07,217.14,1161.21,date_format_error
+2026-03-24,Brennan Steel & Fixings,SI-81994,1759.90,404.78,2158.43,gross_mismatch
+2026-03-15,,BIL-30927,4469.76,1028.04,5497.80,supplier_missing
+2026-03-14,O'Connell Electrical Wholesalers,ANM-98899,55594.98,0.00,55594.98,anomaly_flagged
+2026-03-06,Wexford Fixing Solutions,BIL-62542,4229.74,972.84,5202.58,posted
+2026-03-27,McCarthy Roofing Supplies,INV-58413,2998.72,689.71,3688.43,posted
+2026-03-24,Byrne Paints Ireland,INV-51186,3571.06,821.34,4392.40,posted
+2026-03-16,Kilkenny Trade Plastics,INV-23328,1459.08,334.59,1793.67,vat_mismatch
+2026-03-29,Galway Workshop Essentials,BIL-79368,4498.94,1035.76,5534.70,vat_mismatch
+2026-03-09,Meath Plant & Tool Hire,PUR-55629,4055.47,549.99,4605.46,vat_mismatch
+2026-03-04,Donegal Trade Insulation,SI-87666,3648.86,839.24,4481.85,gross_mismatch
+2026-03-18,Gallagher Tooling Ltd,BIL-99693,2097.21,482.36,2579.57,posted
+2026-03-14,Donegal Trade Insulation,PUR-54598,4231.32,973.20,5204.52,posted
+2026-03-26,Limerick Contractors Depot,INV-66731,3308.01,760.84,4064.85,gross_mismatch
+2026-03-26,McCarthy Roofing Supplies,PUR-67066,$471.17,$108.37,$579.54,currency_issue
+2026-03-05,Murphy Building Supplies Ltd,BIL-27329,1458.61,196.91,1663.02,gross_mismatch
+2026-03-26,Clancy Site Consumables,,1951.18,448.77,2399.95,missing_reference
+2026-03-23,Gallagher Tooling Ltd,PUR-67681,1061.44,244.13,1299.32,gross_mismatch
+2026-03-22,Doyle Plumbing & Heating,ANM-78220,59267.66,0.00,59267.66,anomaly_flagged;vat_anomaly
+2026-03-13,Kilkenny Trade Plastics,ANM-62921,66444.07,15282.14,81726.21,anomaly_flagged
+2026-03-08,O'Connell Electrical Wholesalers,PUR-99841,2546.80,585.76,3132.56,posted
+2026-03-27,Ryan Aggregates & Cement,SI-62803,605.00,81.68,686.68,posted
+2026-03-28,Ryan Aggregates & Cement,ANM-44023,85254.80,0.00,85254.80,anomaly_flagged;vat_anomaly
+2026-03-16,Gallagher Tooling Ltd,PUR-17238,2785.76,640.72,3426.48,posted
+2026-03-06,Wexford Fixing Solutions,ANM-98676,3700.01,851.00,4551.01,posted
+2026-03-19,Nolan Safety Equipment,,3417.05,785.92,4202.97,missing_reference
+2026-03-23,,PUR-42960,887.01,204.01,1091.02,supplier_missing
+2026-03-10,Clancy Site Consumables,INV-45919,2299.33,528.85,2828.18,posted
+2026-03-08,Moran Builders Merchanting,PUR-41941,2916.42,675.78,3592.20,vat_mismatch
+2026-03-14,,INV-26471,4346.15,999.61,5345.76,supplier_missing
+2026-03-26,Fitzpatrick Timber Merchants,SI-85400,2625.65,603.90,3229.55,posted
+2026-03-22,Galway Workshop Essentials,SI-73072,499.81,114.96,610.77,gross_mismatch
+2026-03-30,Byrne Paints Ireland,BIL-67514,212.84,48.95,261.79,posted
+2026-03-14,Clancy Site Consumables,BIL-72375,2837.28,652.57,3489.85,posted
+2026-03-19,Gallagher Tooling Ltd,SI-85023,1460.66,333.45,1794.11,vat_mismatch
+2026-03-14,Donegal Trade Insulation,INV-91150,4420.87,1016.80,5437.67,posted
+2026-03-11,Galway Workshop Essentials,PUR-45147,$683.75,$157.26,$841.01,currency_issue
+2026-03-17,Cork Commercial Hardware,,1014.44,233.32,1247.76,missing_reference
+2026-03-14,Higgins Electrical Trade,PUR-68409,4233.72,973.76,5207.48,posted
+2026-03-17,Cork Commercial Hardware,INV-75359,4361.01,588.74,4949.75,posted
+2026-03-04,Brennan Steel & Fixings,PUR-71027,183.72,42.26,225.98,posted
+2026-03-18,Galway Workshop Essentials,BIL-58683,2393.54,550.51,2951.55,gross_mismatch
+2026-03-07,Gallagher Tooling Ltd,,1922.91,259.59,2182.50,missing_reference
+2026-03-22,Sullivan Plywood & Panels,ANM-81090,66119.10,15207.39,81326.49,anomaly_flagged
+2026-03-11,Sullivan Plywood & Panels,BIL-24824,3077.59,707.85,3785.44,posted
+2026-03-12,Brennan Steel & Fixings,PUR-75955,1378.76,317.11,1695.87,posted
+2026-03-14,Offaly Timber & Joinery,SI-59068,1987.06,457.02,2444.08,posted
+2026-03-27,Brennan Steel & Fixings,PUR-57976,3621.61,835.47,4457.08,vat_mismatch
+2026-03-26,,SI-83864,842.35,193.74,1036.09,supplier_missing
+2026-03-11,O'Connell Electrical Wholesalers,,2245.10,516.37,2761.47,missing_reference
+2026-03-11,Kilkenny Trade Plastics,SI-60678,1551.71,0.00,1551.71,posted
+2026-03-17,Nolan Safety Equipment,SI-43969,1234.92,284.03,1518.95,posted
+2026-03-07,Brennan Steel & Fixings,INV-94594,$3488.63,$802.38,$4291.01,currency_issue
+2026-03-11,Keane Hardware Distribution,PUR-26192,627.98,146.94,774.92,vat_mismatch
+2026-03-09,Clancy Site Consumables,,160.67,36.95,197.62,missing_reference
+2026-03-19,Waterford Building Products,BIL-81315,2756.78,634.06,3390.84,posted
+22/03/2026,O'Connell Electrical Wholesalers,PUR-16042,1383.59,0.00,1383.59,date_format_error
+2026-03-13,Kilkenny Trade Plastics,BIL-35064,3520.77,809.78,4330.55,posted
+2026-03-09,Waterford Building Products,INV-55380,3855.78,886.83,4742.61,posted
+2026-03-21,Wexford Fixing Solutions,INV-53433,1755.14,403.68,2158.82,posted
+2026-03-24,Nolan Safety Equipment,INV-89475,3109.82,419.83,3529.65,posted
+2026-03-25,Nolan Safety Equipment,ANM-87814,50989.34,0.00,50989.34,anomaly_flagged;vat_anomaly
+2026-03-08,Westmeath FastFix Industrial,INV-16386,3686.15,847.81,4533.96,posted
+2026-03-13,Laois Metal Fabrication Supplies,BIL-99052,2116.14,486.71,2602.85,posted
+2026/18/03,Meath Plant & Tool Hire,BIL-35148,1537.29,353.58,1890.87,date_format_error
+2026-03-27,Byrne Paints Ireland,BIL-57196,665.32,153.02,821.34,gross_mismatch
+2026-03-21,Keane Hardware Distribution,INV-42501,1437.92,330.72,1776.14,gross_mismatch
+2026-03-05,Walsh Kitchen & Bathroom Trade,ANM-77873,94093.75,0.00,94093.75,anomaly_flagged;vat_anomaly
+2026-03-19,Tipperary Site Services,SI-13482,209.01,45.57,254.58,vat_mismatch
+31-02-2026,Laois Metal Fabrication Supplies,BIL-22977,2868.23,659.69,3527.92,date_format_error
+2026-03-24,Wexford Fixing Solutions,PUR-52936,3542.33,814.74,4357.07,posted
+2026-03-29,Laois Metal Fabrication Supplies,INV-97621,3798.23,873.59,4671.82,posted
+2026-03-21,Offaly Timber & Joinery,PUR-81993,353.47,0.00,353.47,posted
+2026-03-08,Fitzpatrick Timber Merchants,SI-70301,1547.97,356.03,1904.00,posted
+2026-03-21,Limerick Contractors Depot,ANM-26201,61954.66,0.00,61954.66,anomaly_flagged;vat_anomaly
+2026-03-10,Cork Commercial Hardware,ANM-79099,101976.00,23454.48,125430.48,anomaly_flagged
+2026-03-11,Cork Commercial Hardware,PUR-54246,4083.54,0.00,4083.54,posted
+2026-03-15,Murphy Building Supplies Ltd,ANM-57732,124176.73,0.00,124176.73,anomaly_flagged
+2026-03-10,Kilkenny Trade Plastics,,1895.12,255.84,2150.96,missing_reference
+2026-03-06,Galway Workshop Essentials,ANM-78032,77816.62,0.00,77816.62,anomaly_flagged;vat_anomaly
+2026-03-08,Keane Hardware Distribution,PUR-91204,3665.23,843.00,4508.23,posted
+2026-03-10,Limerick Contractors Depot,INV-85378,2369.14,544.90,2914.04,posted
+2026-03-14,Offaly Timber & Joinery,BIL-36839,1422.10,327.08,1749.18,posted
+2026-03-14,Ryan Aggregates & Cement,,1739.68,400.13,2139.81,missing_reference
+2026-03-09,Gallagher Tooling Ltd,SI-24975,£3432.57,£789.49,£4222.06,currency_issue
+2026-03-08,O'Connell Electrical Wholesalers,ANM-98206,104863.02,24118.49,128981.51,anomaly_flagged
+03-25-2026,Doyle Plumbing & Heating,INV-30536,2293.94,527.61,2821.55,date_format_error
+2026-03-08,Walsh Kitchen & Bathroom Trade,PUR-51930,1797.48,410.92,2208.40,vat_mismatch
+2026-03-21,Moran Builders Merchanting,SI-43168,£1122.41,£258.15,£1380.56,currency_issue
+2026-03-23,Keane Hardware Distribution,ANM-34160,144014.83,33123.41,177138.24,anomaly_flagged
+2026-03-12,Westmeath FastFix Industrial,ANM-79657,92089.79,0.00,92089.79,anomaly_flagged
+2026-03-18,Meath Plant & Tool Hire,BIL-21563,3545.28,0.00,3545.28,posted
+2026-03-25,Offaly Timber & Joinery,PUR-47599,736.22,169.33,905.55,posted
+2026-03-25,Galway Workshop Essentials,SI-54616,3953.88,533.77,4487.65,posted
+2026-03-19,Nolan Safety Equipment,PUR-61031,1662.82,224.48,1890.30,gross_mismatch
+2026-03-07,McCarthy Roofing Supplies,SI-83232,1177.92,270.92,1448.84,posted
+2026-03-24,Ryan Aggregates & Cement,PUR-28440,2867.77,659.59,3527.36,posted
+2026-03-29,,BIL-79573,2426.07,558.00,2984.07,supplier_missing
+2026-03-15,Meath Plant & Tool Hire,ANM-48871,108256.51,24899.00,133155.51,anomaly_flagged
+31-02-2026,Fitzpatrick Timber Merchants,BIL-43111,755.03,173.66,928.69,date_format_error
+2026-03-21,Donegal Trade Insulation,INV-98369,2306.56,530.51,2844.57,gross_mismatch
+2026-03-03,Ryan Aggregates & Cement,INV-94648,3367.15,774.44,4141.59,posted
+2026-03-05,Moran Builders Merchanting,,1685.95,387.77,2073.72,missing_reference
+2026-03-25,Tipperary Site Services,BIL-96863,4107.27,944.67,5051.94,posted
+2026-03-21,Murphy Building Supplies Ltd,BIL-59498,£1503.88,£345.89,£1849.77,currency_issue
+2026-03-13,Nolan Safety Equipment,ANM-53514,143509.94,33007.29,176517.23,anomaly_flagged
+2026-03-10,Liffey Trade Components,INV-25493,4343.52,0.00,4343.52,posted
+2026-03-27,Meath Plant & Tool Hire,,738.80,169.92,908.72,missing_reference
+2026-03-04,Waterford Building Products,SI-82585,1196.48,272.69,1469.17,vat_mismatch
+2026-03-23,Wexford Fixing Solutions,PUR-90100,3771.69,867.49,4639.18,posted
+2026-03-26,,BIL-49965,4079.25,938.23,5017.48,supplier_missing
+31-02-2026,Byrne Paints Ireland,BIL-27578,2587.84,349.36,2937.20,date_format_error
+2026-03-08,Clancy Site Consumables,SI-59231,862.08,198.28,1060.36,posted
+2026-03-21,,BIL-67861,4364.15,1003.75,5367.90,supplier_missing
+2026-03-18,Kavanagh Industrial Fasteners,ANM-24393,146762.09,0.00,146762.09,anomaly_flagged;vat_anomaly
+2026-13-05,Ryan Aggregates & Cement,SI-65781,3058.22,703.39,3761.61,date_format_error
+2026-03-18,Walsh Kitchen & Bathroom Trade,PUR-68555,4124.14,948.55,5080.19,gross_mismatch
+2026-03-21,Walsh Kitchen & Bathroom Trade,SI-66489,4397.05,1011.32,5408.37,posted
+2026-03-15,Nolan Safety Equipment,SI-89033,2438.98,329.26,2768.24,posted
+2026-03-06,Kavanagh Industrial Fasteners,SI-55963,4487.43,1032.11,5522.54,gross_mismatch
+2026-03-17,Offaly Timber & Joinery,INV-24184,2181.68,499.29,2680.97,vat_mismatch
+2026-03-29,Murphy Building Supplies Ltd,PUR-87537,1949.81,263.22,2213.03,posted
+2026-03-07,Wexford Fixing Solutions,SI-91068,2542.18,584.70,3122.88,gross_mismatch
+2026-03-14,Murphy Building Supplies Ltd,INV-25455,621.53,147.95,769.48,vat_mismatch
+2026-03-19,O'Connell Electrical Wholesalers,INV-33971,47.51,10.93,65.94,gross_mismatch
+2026-03-10,Cork Commercial Hardware,ANM-68991,68893.56,0.00,68893.56,anomaly_flagged;vat_anomaly
+2026-03-17,Laois Metal Fabrication Supplies,ANM-31938,1011.92,232.74,1244.66,posted
+2026-03-07,Limerick Contractors Depot,,3174.64,428.58,3603.22,missing_reference
+2026-03-23,Gallagher Tooling Ltd,ANM-22674,117312.91,0.00,117312.91,anomaly_flagged;vat_anomaly
+08/03/2026,Liffey Trade Components,PUR-24966,585.00,134.55,719.55,date_format_error
+2026-03-14,Keane Hardware Distribution,SI-43850,1430.24,328.96,1759.20,posted
+2026-03-05,Byrne Paints Ireland,INV-42430,90.46,18.31,108.77,vat_mismatch
+2026-03-12,Walsh Kitchen & Bathroom Trade,INV-99011,1688.22,388.29,2076.51,posted
+2026-03-09,Clancy Site Consumables,SI-29792,1466.75,337.35,1804.10,posted
+2026-03-23,Westmeath FastFix Industrial,SI-15604,2993.96,688.61,3685.57,gross_mismatch
+2026-03-09,Doyle Plumbing & Heating,PUR-13714,1744.60,401.26,2145.86,posted
+2026-03-19,Moran Builders Merchanting,PUR-45051,118.91,27.35,146.26,posted
+2026-03-08,Liffey Trade Components,PUR-90226,4048.14,931.07,4979.21,posted
+2026-13-05,Liffey Trade Components,BIL-67003,534.45,122.92,657.37,date_format_error
+2026/07/03,Galway Workshop Essentials,SI-92412,2941.91,676.64,3618.55,date_format_error
+04/03/2026,Kavanagh Industrial Fasteners,SI-88340,417.26,95.97,513.23,date_format_error
+2026-03-04,Kilkenny Trade Plastics,PUR-24834,3340.84,768.39,4109.23,posted
+2026-03-06,Gallagher Tooling Ltd,BIL-76758,4050.64,934.15,4984.79,vat_mismatch
+2026-03-28,Fitzpatrick Timber Merchants,SI-39607,2213.81,509.18,2722.99,posted
+2026-03-20,Waterford Building Products,INV-17584,840.48,193.31,1033.79,posted
+2026-03-09,Moran Builders Merchanting,ANM-10890,92691.85,21319.13,114010.98,anomaly_flagged
+2026-03-06,Ryan Aggregates & Cement,SI-55689,2506.94,576.60,3083.54,posted
+2026-03-04,Sullivan Plywood & Panels,INV-19668,743.98,171.12,915.10,posted
+2026-03-28,Westmeath FastFix Industrial,PUR-75801,1869.62,430.01,2299.63,vat_mismatch
+2026-03-05,Wexford Fixing Solutions,BIL-25552,1706.22,392.43,2098.65,posted
+2026-03-18,Byrne Paints Ireland,ANM-25871,117083.60,26929.23,144012.83,anomaly_flagged
+2026-03-09,Ryan Aggregates & Cement,BIL-70155,1437.60,0.00,1437.60,posted
+2026-03-29,Doyle Plumbing & Heating,INV-55250,£2988.76,£687.41,£3676.17,currency_issue
+2026-03-20,Westmeath FastFix Industrial,BIL-20145,3377.41,776.80,4147.96,gross_mismatch
+2026-03-21,Westmeath FastFix Industrial,PUR-22361,2747.64,631.96,3379.60,posted
+2026-03-23,Keane Hardware Distribution,BIL-47374,4155.83,954.84,5110.67,vat_mismatch
+2026-03-23,Kavanagh Industrial Fasteners,BIL-26707,34.41,7.91,42.32,posted
+2026-03-17,Tipperary Site Services,ANM-70226,66062.93,15194.47,81257.40,anomaly_flagged
+2026-03-08,Tipperary Site Services,PUR-63591,767.83,176.60,944.43,posted
+2026-03-13,Higgins Electrical Trade,SI-15007,145.72,31.02,176.74,vat_mismatch
+2026-03-27,Meath Plant & Tool Hire,SI-54293,3484.53,801.44,4285.97,posted
+2026-03-08,Brennan Steel & Fixings,ANM-60275,75419.78,0.00,75419.78,anomaly_flagged;vat_anomaly
+2026-03-23,Donegal Trade Insulation,BIL-88578,2773.42,0.00,2773.42,posted
+2026-03-25,Doyle Plumbing & Heating,INV-93401,2867.01,659.41,3526.42,posted
+2026-03-17,Murphy Building Supplies Ltd,ANM-44597,125924.32,0.00,125924.32,anomaly_flagged;vat_anomaly
+2026-03-14,Cork Commercial Hardware,PUR-31411,1280.52,175.37,1455.89,vat_mismatch
+2026-03-10,Donegal Trade Insulation,INV-53433,393.19,53.08,446.27,posted
+2026-03-16,Nolan Safety Equipment,PUR-14214,2889.70,390.11,3273.56,gross_mismatch
+2026-03-14,Cork Commercial Hardware,PUR-61944,3070.67,706.25,3776.92,vat_mismatch
+2026-03-14,Westmeath FastFix Industrial,INV-50299,891.87,205.13,1097.00,posted
+2026-03-10,Gallagher Tooling Ltd,SI-89303,1753.43,,2156.72,posted
+2026-03-04,Walsh Kitchen & Bathroom Trade,ANM-22050,2384.87,548.52,2933.39,posted
+2026-03-06,Tipperary Site Services,SI-74661,4245.12,574.09,4819.21,vat_mismatch
+2026-03-04,Walsh Kitchen & Bathroom Trade,INV-74268,1294.25,297.68,1591.93,posted
+2026-03-09,Walsh Kitchen & Bathroom Trade,SI-59502,2522.51,580.18,3102.69,posted
+2026-03-24,Wexford Fixing Solutions,,3153.21,0.00,3153.21,missing_reference
+2026-03-23,Clancy Site Consumables,SI-25249,1624.94,373.74,1998.68,posted
+2026-03-21,O'Connell Electrical Wholesalers,PUR-89806,2017.05,272.30,2296.85,gross_mismatch
+2026-03-08,McCarthy Roofing Supplies,BIL-23548,3764.16,865.76,4629.92,posted
+2026-03-09,McCarthy Roofing Supplies,SI-35999,1981.79,453.31,2435.10,vat_mismatch
+2026-03-09,Keane Hardware Distribution,ANM-49828,2446.69,562.74,3009.43,posted
+2026-03-23,Sullivan Plywood & Panels,INV-60973,$782.91,$0.00,$782.91,currency_issue;vat_anomaly
+2026-03-08,Moran Builders Merchanting,PUR-34485,2631.53,605.25,3236.78,posted
+2026-03-28,Galway Workshop Essentials,PUR-42018,1042.48,239.77,1282.25,posted
+2026-03-15,Murphy Building Supplies Ltd,PUR-52306,326.39,80.07,406.46,vat_mismatch

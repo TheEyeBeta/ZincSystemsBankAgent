@@ -1,0 +1,2001 @@
+entry_date,supplier_name,invoice_reference,net_amount,vat_amount,gross_amount,status
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,93465.43,0.00,93465.43,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,61186.91,14072.99,75259.90,flagged
+2026-03-04,Keane Hardware Distribution,ANM-92196,53314.58,0.00,53314.58,flagged
+2026-03-20,Meath Plant & Tool Hire,ANM-58238,128826.73,29630.15,158456.88,flagged
+2026-03-06,Keane Hardware Distribution,ANM-28502,140379.51,32287.29,172666.80,flagged
+2026-03-13,Sullivan Plywood & Panels,ANM-80687,135428.64,0.00,135428.64,flagged
+2026-03-04,Cork Commercial Hardware,ANM-33048,61247.05,14086.82,75333.87,flagged
+2026-03-02,Gallagher Tooling Ltd,ANM-83795,89348.93,20550.25,109899.18,flagged
+2026-03-18,Byrne Paints Ireland,ANM-41196,108140.85,24872.40,133013.25,flagged
+2026-03-02,Keane Hardware Distribution,ANM-32483,133282.72,0.00,133282.72,flagged
+2026-03-09,Byrne Paints Ireland,ANM-10967,101344.88,23309.32,124654.20,flagged
+2026-03-21,Westmeath FastFix Industrial,ANM-23199,61491.23,0.00,61491.23,flagged
+2026-03-25,Cork Commercial Hardware,ANM-45627,112703.03,25921.70,138624.73,flagged
+2026-03-20,Westmeath FastFix Industrial,ANM-25631,57602.39,0.00,57602.39,flagged
+2026-03-13,Ryan Aggregates & Cement,ANM-60782,78433.92,18039.80,96473.72,flagged
+2026-03-16,Wexford Fixing Solutions,ANM-97947,52555.00,12087.65,64642.65,flagged
+2026-03-06,Byrne Paints Ireland,ANM-80983,135860.90,31248.01,167108.91,flagged
+2026-03-05,Murphy Building Supplies Ltd,ANM-88987,149942.69,0.00,149942.69,flagged
+2026-03-11,Liffey Trade Components,ANM-33473,142668.96,32813.86,175482.82,flagged
+2026-03-16,O'Connell Electrical Wholesalers,ANM-89447,111304.02,0.00,111304.02,flagged
+2026-03-01,Clancy Site Consumables,ANM-60478,85271.73,0.00,85271.73,flagged
+2026-03-24,Higgins Electrical Trade,ANM-23916,92160.48,0.00,92160.48,flagged
+2026-03-12,Doyle Plumbing & Heating,ANM-97757,112147.02,0.00,112147.02,flagged
+2026-03-17,Sullivan Plywood & Panels,ANM-56199,92434.14,21259.85,113693.99,flagged
+2026-03-18,Liffey Trade Components,ANM-93830,145700.70,33511.16,179211.86,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,70800.24,0.00,70800.24,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,146901.54,0.00,146901.54,flagged
+2026-03-23,Doyle Plumbing & Heating,ANM-49712,108162.26,0.00,108162.26,flagged
+2026-03-05,Tipperary Site Services,ANM-67295,92716.85,21324.88,114041.73,flagged
+2026-03-12,Walsh Kitchen & Bathroom Trade,ANM-69125,62835.24,14452.11,77287.35,flagged
+2026-03-18,Galway Workshop Essentials,ANM-17632,91734.96,21099.04,112834.00,flagged
+2026-03-13,Limerick Contractors Depot,ANM-64412,75733.53,0.00,75733.53,flagged
+2026-03-22,Murphy Building Supplies Ltd,ANM-85993,105999.26,0.00,105999.26,flagged
+2026-03-03,Walsh Kitchen & Bathroom Trade,ANM-46383,104711.13,0.00,104711.13,flagged
+2026-03-16,Wexford Fixing Solutions,ANM-17328,60240.51,13855.32,74095.83,flagged
+2026-03-19,O'Connell Electrical Wholesalers,ANM-14745,124938.59,28735.88,153674.47,flagged
+2026-03-04,Higgins Electrical Trade,ANM-20770,118393.90,27230.60,145624.50,flagged
+2026-03-24,Offaly Timber & Joinery,ANM-44081,112222.85,25811.26,138034.11,flagged
+2026-03-17,Tipperary Site Services,ANM-31683,102996.93,23689.29,126686.22,flagged
+2026-03-18,Tipperary Site Services,ANM-96012,85631.85,19695.33,105327.18,flagged
+2026-03-13,Keane Hardware Distribution,ANM-98948,135485.16,31161.59,166646.75,flagged
+2026-03-20,Keane Hardware Distribution,ANM-35912,104518.63,24039.28,128557.91,flagged
+2026-03-04,Higgins Electrical Trade,ANM-40217,76004.26,17480.98,93485.24,flagged
+2026-03-28,Brennan Steel & Fixings,ANM-58831,132543.65,0.00,132543.65,flagged
+2026-03-02,Murphy Building Supplies Ltd,ANM-57372,80032.66,18407.51,98440.17,flagged
+2026-03-08,Brennan Steel & Fixings,ANM-30661,122584.27,0.00,122584.27,flagged
+2026-03-22,Gallagher Tooling Ltd,ANM-38085,59356.63,13652.02,73008.65,flagged
+2026-03-05,Ryan Aggregates & Cement,ANM-47584,96649.15,0.00,96649.15,flagged
+2026-03-19,Cork Commercial Hardware,ANM-40600,76005.48,0.00,76005.48,flagged
+2026-03-27,Nolan Safety Equipment,ANM-36563,64552.62,14847.10,79399.72,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,137247.21,0.00,137247.21,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,85554.57,19677.55,105232.12,flagged
+2026-03-08,Moran Builders Merchanting,ANM-26959,55617.24,0.00,55617.24,flagged
+2026-03-16,Kavanagh Industrial Fasteners,ANM-29767,136189.63,31323.61,167513.24,flagged
+2026-03-28,Fitzpatrick Timber Merchants,ANM-66368,58268.17,13401.68,71669.85,flagged
+2026-03-21,Tipperary Site Services,ANM-26457,58227.12,0.00,58227.12,flagged
+2026-03-12,Wexford Fixing Solutions,ANM-96497,85515.84,19668.64,105184.48,flagged
+2026-03-26,Donegal Trade Insulation,ANM-26033,75840.82,0.00,75840.82,flagged
+2026-03-20,Kilkenny Trade Plastics,ANM-54125,80206.91,18447.59,98654.50,flagged
+2026-03-06,Murphy Building Supplies Ltd,ANM-58580,102462.05,23566.27,126028.32,flagged
+2026-03-26,Westmeath FastFix Industrial,ANM-71114,67710.88,0.00,67710.88,flagged
+2026-03-28,Kavanagh Industrial Fasteners,ANM-39147,135038.61,31058.88,166097.49,flagged
+2026-03-08,Ryan Aggregates & Cement,ANM-99061,142659.79,32811.75,175471.54,flagged
+2026-03-20,Meath Plant & Tool Hire,ANM-51660,144999.92,0.00,144999.92,flagged
+2026-03-05,O'Connell Electrical Wholesalers,ANM-39377,98532.62,22662.50,121195.12,flagged
+2026-03-12,Offaly Timber & Joinery,ANM-87544,117441.49,0.00,117441.49,flagged
+2026-03-24,Offaly Timber & Joinery,ANM-14775,82659.57,19011.70,101671.27,flagged
+2026-03-24,Nolan Safety Equipment,ANM-11471,70718.15,16265.17,86983.32,flagged
+2026-03-19,Tipperary Site Services,ANM-55001,143751.04,33062.74,176813.78,flagged
+2026-03-28,Westmeath FastFix Industrial,ANM-55522,105730.25,24317.96,130048.21,flagged
+2026-03-21,Higgins Electrical Trade,ANM-80464,105173.18,24189.83,129363.01,flagged
+2026-03-26,Keane Hardware Distribution,ANM-98644,74631.02,17165.13,91796.15,flagged
+2026-03-03,Sullivan Plywood & Panels,ANM-48761,90521.23,20819.88,111341.11,flagged
+2026-03-21,Higgins Electrical Trade,ANM-20508,136085.36,31299.63,167384.99,flagged
+2026-03-11,Cork Commercial Hardware,ANM-75348,93831.24,21581.19,115412.43,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,94612.76,0.00,94612.76,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,70528.64,0.00,70528.64,flagged
+2026-03-28,Sullivan Plywood & Panels,ANM-49995,62684.22,0.00,62684.22,flagged
+2026-03-21,Higgins Electrical Trade,ANM-59304,85014.57,19553.35,104567.92,flagged
+2026-03-21,Nolan Safety Equipment,ANM-66501,78548.94,0.00,78548.94,flagged
+2026-03-17,Offaly Timber & Joinery,ANM-32089,106093.68,24401.55,130495.23,flagged
+2026-03-14,Higgins Electrical Trade,ANM-15280,125900.38,28957.09,154857.47,flagged
+2026-03-20,Cork Commercial Hardware,ANM-65109,65021.41,0.00,65021.41,flagged
+2026-03-21,Murphy Building Supplies Ltd,ANM-59905,50155.72,11535.82,61691.54,flagged
+2026-03-19,O'Connell Electrical Wholesalers,ANM-28960,136162.03,31317.27,167479.30,flagged
+2026-03-02,Higgins Electrical Trade,ANM-79739,106567.76,24510.58,131078.34,flagged
+2026-03-05,Limerick Contractors Depot,ANM-65041,114012.08,26222.78,140234.86,flagged
+2026-03-17,Doyle Plumbing & Heating,ANM-49085,108797.99,0.00,108797.99,flagged
+2026-03-05,Murphy Building Supplies Ltd,ANM-32414,148363.30,34123.56,182486.86,flagged
+2026-03-03,Byrne Paints Ireland,ANM-61110,58226.15,13392.01,71618.16,flagged
+2026-03-05,Liffey Trade Components,ANM-43290,74516.71,17138.84,91655.55,flagged
+2026-03-22,McCarthy Roofing Supplies,ANM-45971,88528.20,20361.49,108889.69,flagged
+2026-03-02,Donegal Trade Insulation,ANM-59218,107968.00,24832.64,132800.64,flagged
+2026-03-25,Sullivan Plywood & Panels,ANM-57444,97556.19,0.00,97556.19,flagged
+2026-03-02,Sullivan Plywood & Panels,ANM-87551,142672.76,32814.73,175487.49,flagged
+2026-03-14,Gallagher Tooling Ltd,ANM-13831,105783.53,0.00,105783.53,flagged
+2026-03-06,Ryan Aggregates & Cement,ANM-59876,143400.85,0.00,143400.85,flagged
+2026-03-17,Donegal Trade Insulation,ANM-36480,127425.65,29307.90,156733.55,flagged
+2026-03-24,Walsh Kitchen & Bathroom Trade,ANM-81039,93860.21,21587.85,115448.06,flagged
+2026-03-27,Moran Builders Merchanting,ANM-73081,142480.86,32770.60,175251.46,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,102974.99,23684.25,126659.24,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,130182.33,0.00,130182.33,flagged
+2026-03-22,Murphy Building Supplies Ltd,ANM-36110,83998.09,0.00,83998.09,flagged
+2026-03-03,Nolan Safety Equipment,ANM-14514,128055.13,29452.68,157507.81,flagged
+2026-03-20,Galway Workshop Essentials,ANM-34780,143377.71,32976.87,176354.58,flagged
+2026-03-14,Donegal Trade Insulation,ANM-20907,96340.62,0.00,96340.62,flagged
+2026-03-08,McCarthy Roofing Supplies,ANM-64290,107492.17,24723.20,132215.37,flagged
+2026-03-21,McCarthy Roofing Supplies,ANM-34291,59042.95,0.00,59042.95,flagged
+2026-03-29,Westmeath FastFix Industrial,ANM-36178,85814.49,19737.33,105551.82,flagged
+2026-03-27,Meath Plant & Tool Hire,ANM-94549,140932.45,32414.46,173346.91,flagged
+2026-03-06,Laois Metal Fabrication Supplies,ANM-33966,54117.33,0.00,54117.33,flagged
+2026-03-06,Kilkenny Trade Plastics,ANM-98956,92470.28,0.00,92470.28,flagged
+2026-03-09,Kilkenny Trade Plastics,ANM-28939,64581.64,14853.78,79435.42,flagged
+2026-03-23,Higgins Electrical Trade,ANM-32395,60847.94,13995.03,74842.97,flagged
+2026-03-12,Keane Hardware Distribution,ANM-21590,145096.84,33372.27,178469.11,flagged
+2026-03-04,McCarthy Roofing Supplies,ANM-95992,109747.02,25241.81,134988.83,flagged
+2026-03-10,Laois Metal Fabrication Supplies,ANM-38593,108004.00,24840.92,132844.92,flagged
+2026-03-06,Offaly Timber & Joinery,ANM-70261,136687.35,31438.09,168125.44,flagged
+2026-03-12,Cork Commercial Hardware,ANM-15694,117987.42,0.00,117987.42,flagged
+2026-03-21,Clancy Site Consumables,ANM-53916,82947.85,0.00,82947.85,flagged
+2026-03-25,Cork Commercial Hardware,ANM-59750,116328.68,0.00,116328.68,flagged
+2026-03-25,Brennan Steel & Fixings,ANM-97782,101190.66,23273.85,124464.51,flagged
+2026-03-23,Galway Workshop Essentials,ANM-95269,104609.15,24060.10,128669.25,flagged
+2026-03-15,Moran Builders Merchanting,ANM-12748,108138.38,0.00,108138.38,flagged
+2026-03-27,Cork Commercial Hardware,ANM-73309,139833.86,32161.79,171995.65,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,69050.99,15881.73,84932.72,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,112622.24,25903.12,138525.36,flagged
+2026-03-24,Clancy Site Consumables,ANM-10775,148350.63,0.00,148350.63,flagged
+2026-03-28,Kilkenny Trade Plastics,ANM-11640,82645.97,0.00,82645.97,flagged
+2026-03-21,Galway Workshop Essentials,ANM-33918,117363.60,26993.63,144357.23,flagged
+2026-03-22,Gallagher Tooling Ltd,ANM-66485,104932.51,0.00,104932.51,flagged
+2026-03-14,O'Connell Electrical Wholesalers,ANM-85071,62492.75,14373.33,76866.08,flagged
+2026-03-04,Donegal Trade Insulation,ANM-43632,87530.52,0.00,87530.52,flagged
+2026-03-24,Nolan Safety Equipment,ANM-20788,122835.67,28252.20,151087.87,flagged
+2026-03-18,Gallagher Tooling Ltd,ANM-49897,82029.78,18866.85,100896.63,flagged
+2026-03-06,Moran Builders Merchanting,ANM-32837,87996.63,20239.22,108235.85,flagged
+2026-03-10,Kavanagh Industrial Fasteners,ANM-25285,137465.27,31617.01,169082.28,flagged
+2026-03-05,Sullivan Plywood & Panels,ANM-21813,102573.50,23591.91,126165.41,flagged
+2026-03-27,Clancy Site Consumables,ANM-99940,148383.97,34128.31,182512.28,flagged
+2026-03-07,McCarthy Roofing Supplies,ANM-41276,91204.34,20977.00,112181.34,flagged
+2026-03-16,Offaly Timber & Joinery,ANM-26736,51084.07,11749.34,62833.41,flagged
+2026-03-22,McCarthy Roofing Supplies,ANM-78158,93425.26,21487.81,114913.07,flagged
+2026-03-25,Kilkenny Trade Plastics,ANM-65305,139083.55,31989.22,171072.77,flagged
+2026-03-18,Meath Plant & Tool Hire,ANM-94078,69510.98,15987.53,85498.51,flagged
+2026-03-18,Wexford Fixing Solutions,ANM-43194,78537.19,18063.55,96600.74,flagged
+2026-03-03,Waterford Building Products,ANM-49903,86202.51,19826.58,106029.09,flagged
+2026-03-04,Kavanagh Industrial Fasteners,ANM-82218,122440.98,28161.43,150602.41,flagged
+2026-03-29,Sullivan Plywood & Panels,ANM-80020,98968.61,22762.78,121731.39,flagged
+2026-03-03,Waterford Building Products,ANM-83542,88195.93,20285.06,108480.99,flagged
+2026-03-13,Tipperary Site Services,ANM-36204,74664.08,0.00,74664.08,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,108631.21,0.00,108631.21,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,57778.03,13288.95,71066.98,flagged
+2026-03-07,Moran Builders Merchanting,ANM-14387,76264.03,0.00,76264.03,flagged
+2026-03-15,Ryan Aggregates & Cement,ANM-66284,125380.10,0.00,125380.10,flagged
+2026-03-18,Liffey Trade Components,ANM-12178,75297.23,17318.36,92615.59,flagged
+2026-03-12,Higgins Electrical Trade,ANM-87634,81518.97,18749.36,100268.33,flagged
+2026-03-21,Keane Hardware Distribution,ANM-98370,52989.95,0.00,52989.95,flagged
+2026-03-19,Keane Hardware Distribution,ANM-28192,123281.69,0.00,123281.69,flagged
+2026-03-15,Moran Builders Merchanting,ANM-67773,77556.46,0.00,77556.46,flagged
+2026-03-10,Sullivan Plywood & Panels,ANM-35650,136845.21,31474.40,168319.61,flagged
+2026-03-25,Kilkenny Trade Plastics,ANM-64618,88432.39,20339.45,108771.84,flagged
+2026-03-05,McCarthy Roofing Supplies,ANM-22318,64709.42,0.00,64709.42,flagged
+2026-03-16,Galway Workshop Essentials,ANM-27747,90632.04,20845.37,111477.41,flagged
+2026-03-21,Liffey Trade Components,ANM-85545,76113.31,17506.06,93619.37,flagged
+2026-03-09,Wexford Fixing Solutions,ANM-53118,53004.40,12191.01,65195.41,flagged
+2026-03-16,O'Connell Electrical Wholesalers,ANM-29706,94769.35,21796.95,116566.30,flagged
+2026-03-21,Brennan Steel & Fixings,ANM-99789,104898.54,0.00,104898.54,flagged
+2026-03-08,Clancy Site Consumables,ANM-31083,112290.09,25826.72,138116.81,flagged
+2026-03-03,McCarthy Roofing Supplies,ANM-63445,59041.40,0.00,59041.40,flagged
+2026-03-15,Byrne Paints Ireland,ANM-18924,123362.37,28373.35,151735.72,flagged
+2026-03-09,Doyle Plumbing & Heating,ANM-23188,126449.86,29083.47,155533.33,flagged
+2026-03-10,Byrne Paints Ireland,ANM-58850,68111.15,0.00,68111.15,flagged
+2026-03-17,Laois Metal Fabrication Supplies,ANM-93607,80637.80,18546.69,99184.49,flagged
+2026-03-21,Laois Metal Fabrication Supplies,ANM-19583,117529.53,27031.79,144561.32,flagged
+2026-03-18,Higgins Electrical Trade,ANM-86570,122370.53,28145.22,150515.75,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,61345.02,14109.35,75454.37,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,148491.06,34152.94,182644.00,flagged
+2026-03-26,Limerick Contractors Depot,ANM-60694,136678.47,0.00,136678.47,flagged
+2026-03-15,Clancy Site Consumables,ANM-11399,138122.54,0.00,138122.54,flagged
+2026-03-23,Ryan Aggregates & Cement,ANM-36105,61784.58,0.00,61784.58,flagged
+2026-03-23,Ryan Aggregates & Cement,ANM-23195,95703.29,22011.76,117715.05,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-96606,101350.35,23310.58,124660.93,flagged
+2026-03-03,Cork Commercial Hardware,ANM-64315,84258.03,0.00,84258.03,flagged
+2026-03-18,Walsh Kitchen & Bathroom Trade,ANM-52320,131793.29,0.00,131793.29,flagged
+2026-03-12,Keane Hardware Distribution,ANM-75400,96524.72,22200.69,118725.41,flagged
+2026-03-03,Brennan Steel & Fixings,ANM-88093,62665.97,14413.17,77079.14,flagged
+2026-03-17,Offaly Timber & Joinery,ANM-58968,112883.37,0.00,112883.37,flagged
+2026-03-29,O'Connell Electrical Wholesalers,ANM-98760,73225.59,16841.89,90067.48,flagged
+2026-03-14,O'Connell Electrical Wholesalers,ANM-62873,94533.76,0.00,94533.76,flagged
+2026-03-15,Ryan Aggregates & Cement,ANM-38514,64527.35,14841.29,79368.64,flagged
+2026-03-07,Nolan Safety Equipment,ANM-21909,108095.40,0.00,108095.40,flagged
+2026-03-18,Westmeath FastFix Industrial,ANM-20453,79062.38,18184.35,97246.73,flagged
+2026-03-25,Kilkenny Trade Plastics,ANM-29466,133516.16,30708.72,164224.88,flagged
+2026-03-03,Tipperary Site Services,ANM-42604,107745.67,0.00,107745.67,flagged
+2026-03-26,Kilkenny Trade Plastics,ANM-46734,80902.45,0.00,80902.45,flagged
+2026-03-03,Fitzpatrick Timber Merchants,ANM-60220,104636.57,24066.41,128702.98,flagged
+2026-03-07,Nolan Safety Equipment,ANM-39515,108175.59,0.00,108175.59,flagged
+2026-03-18,Brennan Steel & Fixings,ANM-59318,98211.76,0.00,98211.76,flagged
+2026-03-08,Ryan Aggregates & Cement,ANM-81605,69629.41,0.00,69629.41,flagged
+2026-03-05,Doyle Plumbing & Heating,ANM-11068,72742.59,0.00,72742.59,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,79739.30,18340.04,98079.34,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,76389.49,17569.58,93959.07,flagged
+2026-03-23,Keane Hardware Distribution,ANM-90514,132008.70,0.00,132008.70,flagged
+2026-03-15,Galway Workshop Essentials,ANM-75097,140589.67,0.00,140589.67,flagged
+2026-03-06,Ryan Aggregates & Cement,ANM-33022,120223.51,0.00,120223.51,flagged
+2026-03-21,Moran Builders Merchanting,ANM-32042,108487.96,24952.23,133440.19,flagged
+2026-03-26,Keane Hardware Distribution,ANM-81915,83984.95,0.00,83984.95,flagged
+2026-03-06,Cork Commercial Hardware,ANM-96726,60777.81,13978.90,74756.71,flagged
+2026-03-07,Kavanagh Industrial Fasteners,ANM-13330,123687.86,28448.21,152136.07,flagged
+2026-03-10,Gallagher Tooling Ltd,ANM-11753,148009.83,34042.26,182052.09,flagged
+2026-03-07,Kilkenny Trade Plastics,ANM-83585,103094.44,23711.72,126806.16,flagged
+2026-03-16,Byrne Paints Ireland,ANM-63715,117147.02,0.00,117147.02,flagged
+2026-03-24,Murphy Building Supplies Ltd,ANM-93954,140241.90,32255.64,172497.54,flagged
+2026-03-11,Walsh Kitchen & Bathroom Trade,ANM-50094,148222.04,34091.07,182313.11,flagged
+2026-03-14,Higgins Electrical Trade,ANM-30954,98619.06,22682.38,121301.44,flagged
+2026-03-04,Gallagher Tooling Ltd,ANM-33774,86469.96,19888.09,106358.05,flagged
+2026-03-11,Fitzpatrick Timber Merchants,ANM-70926,137930.10,31723.92,169654.02,flagged
+2026-03-11,Byrne Paints Ireland,ANM-73638,84620.15,19462.63,104082.78,flagged
+2026-03-01,Tipperary Site Services,ANM-31635,63036.90,14498.49,77535.39,flagged
+2026-03-22,Ryan Aggregates & Cement,ANM-32958,109728.81,0.00,109728.81,flagged
+2026-03-06,Ryan Aggregates & Cement,ANM-44461,114982.54,26445.98,141428.52,flagged
+2026-03-18,O'Connell Electrical Wholesalers,ANM-89935,149639.83,34417.16,184056.99,flagged
+2026-03-19,Cork Commercial Hardware,ANM-22801,59015.00,13573.45,72588.45,flagged
+2026-03-19,Liffey Trade Components,ANM-33855,53089.44,12210.57,65300.01,flagged
+2026-03-17,Kavanagh Industrial Fasteners,ANM-25423,77631.23,0.00,77631.23,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,118173.99,0.00,118173.99,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,62246.92,14316.79,76563.71,flagged
+2026-03-25,McCarthy Roofing Supplies,ANM-92980,135814.12,0.00,135814.12,flagged
+2026-03-09,Westmeath FastFix Industrial,ANM-44795,91077.99,0.00,91077.99,flagged
+2026-03-20,Westmeath FastFix Industrial,ANM-94615,116182.57,0.00,116182.57,flagged
+2026-03-03,Offaly Timber & Joinery,ANM-14962,82028.00,0.00,82028.00,flagged
+2026-03-14,Westmeath FastFix Industrial,ANM-15190,104931.02,24134.13,129065.15,flagged
+2026-03-05,Moran Builders Merchanting,ANM-71213,73075.46,16807.36,89882.82,flagged
+2026-03-24,Murphy Building Supplies Ltd,ANM-86895,130085.50,0.00,130085.50,flagged
+2026-03-04,Limerick Contractors Depot,ANM-97840,141058.55,32443.47,173502.02,flagged
+2026-03-01,Laois Metal Fabrication Supplies,ANM-31211,123632.49,28435.47,152067.96,flagged
+2026-03-04,Byrne Paints Ireland,ANM-66601,133998.35,0.00,133998.35,flagged
+2026-03-16,Kavanagh Industrial Fasteners,ANM-38533,116755.41,26853.74,143609.15,flagged
+2026-03-17,Ryan Aggregates & Cement,ANM-62177,66859.14,15377.60,82236.74,flagged
+2026-03-23,Murphy Building Supplies Ltd,ANM-42229,67758.97,15584.56,83343.53,flagged
+2026-03-03,Offaly Timber & Joinery,ANM-52171,146250.66,33637.65,179888.31,flagged
+2026-03-08,Fitzpatrick Timber Merchants,ANM-57878,143634.55,33035.95,176670.50,flagged
+2026-03-03,Offaly Timber & Joinery,ANM-62010,101585.90,23364.76,124950.66,flagged
+2026-03-05,Kavanagh Industrial Fasteners,ANM-34733,112104.48,25784.03,137888.51,flagged
+2026-03-24,O'Connell Electrical Wholesalers,ANM-76159,140980.74,0.00,140980.74,flagged
+2026-03-04,Fitzpatrick Timber Merchants,ANM-72594,139761.43,32145.13,171906.56,flagged
+2026-03-17,Wexford Fixing Solutions,ANM-24309,148355.20,34121.70,182476.90,flagged
+2026-03-03,Limerick Contractors Depot,ANM-52198,52265.11,0.00,52265.11,flagged
+2026-03-21,Waterford Building Products,ANM-94617,97828.73,0.00,97828.73,flagged
+2026-03-11,Higgins Electrical Trade,ANM-21942,87212.62,20058.90,107271.52,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,80626.42,0.00,80626.42,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,149224.90,34321.73,183546.63,flagged
+2026-03-15,Meath Plant & Tool Hire,ANM-19177,57921.45,0.00,57921.45,flagged
+2026-03-11,Keane Hardware Distribution,ANM-19641,67566.24,15540.24,83106.48,flagged
+2026-03-17,Gallagher Tooling Ltd,ANM-32142,86576.88,0.00,86576.88,flagged
+2026-03-10,Wexford Fixing Solutions,ANM-82837,109242.13,25125.69,134367.82,flagged
+2026-03-26,Clancy Site Consumables,ANM-81759,100759.00,23174.57,123933.57,flagged
+2026-03-21,Cork Commercial Hardware,ANM-63558,138874.20,31941.07,170815.27,flagged
+2026-03-13,Kavanagh Industrial Fasteners,ANM-73268,57103.11,0.00,57103.11,flagged
+2026-03-13,Ryan Aggregates & Cement,ANM-66856,74489.33,17132.55,91621.88,flagged
+2026-03-13,Offaly Timber & Joinery,ANM-61509,124020.34,0.00,124020.34,flagged
+2026-03-25,Cork Commercial Hardware,ANM-88314,83240.69,19145.36,102386.05,flagged
+2026-03-20,Clancy Site Consumables,ANM-29262,117692.02,27069.16,144761.18,flagged
+2026-03-11,Meath Plant & Tool Hire,ANM-22087,59064.23,0.00,59064.23,flagged
+2026-03-24,Walsh Kitchen & Bathroom Trade,ANM-95230,72230.55,16613.03,88843.58,flagged
+2026-03-24,Meath Plant & Tool Hire,ANM-76373,62545.50,14385.47,76930.97,flagged
+2026-03-09,Westmeath FastFix Industrial,ANM-60543,103043.43,23699.99,126743.42,flagged
+2026-03-27,Galway Workshop Essentials,ANM-70747,101163.18,23267.53,124430.71,flagged
+2026-03-17,Wexford Fixing Solutions,ANM-26313,71502.31,16445.53,87947.84,flagged
+2026-03-22,Meath Plant & Tool Hire,ANM-82587,64002.66,14720.61,78723.27,flagged
+2026-03-07,McCarthy Roofing Supplies,ANM-95057,51880.97,0.00,51880.97,flagged
+2026-03-02,Westmeath FastFix Industrial,ANM-75891,50619.30,11642.44,62261.74,flagged
+2026-03-24,Laois Metal Fabrication Supplies,ANM-42848,78646.51,18088.70,96735.21,flagged
+2026-03-25,Limerick Contractors Depot,ANM-11866,142660.49,32811.91,175472.40,flagged
+2026-03-21,Westmeath FastFix Industrial,ANM-48083,56844.45,13074.22,69918.67,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,110088.10,25320.26,135408.36,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,146317.66,33653.06,179970.72,flagged
+2026-03-25,Kavanagh Industrial Fasteners,ANM-40562,88335.26,0.00,88335.26,flagged
+2026-03-09,Murphy Building Supplies Ltd,ANM-88134,131932.26,0.00,131932.26,flagged
+2026-03-17,Brennan Steel & Fixings,ANM-30406,109906.81,25278.57,135185.38,flagged
+2026-03-24,O'Connell Electrical Wholesalers,ANM-32240,106277.11,24443.74,130720.85,flagged
+2026-03-07,Tipperary Site Services,ANM-95691,61315.55,14102.58,75418.13,flagged
+2026-03-09,Cork Commercial Hardware,ANM-98037,81032.40,18637.45,99669.85,flagged
+2026-03-12,Galway Workshop Essentials,ANM-54875,69528.58,0.00,69528.58,flagged
+2026-03-25,Doyle Plumbing & Heating,ANM-31192,52902.26,12167.52,65069.78,flagged
+2026-03-04,Nolan Safety Equipment,ANM-24470,128890.21,29644.75,158534.96,flagged
+2026-03-14,Murphy Building Supplies Ltd,ANM-14386,72411.17,16654.57,89065.74,flagged
+2026-03-27,Walsh Kitchen & Bathroom Trade,ANM-14611,105808.45,24335.94,130144.39,flagged
+2026-03-11,Fitzpatrick Timber Merchants,ANM-29572,113480.93,26100.61,139581.54,flagged
+2026-03-10,Brennan Steel & Fixings,ANM-39401,135109.98,31075.30,166185.28,flagged
+2026-03-16,Kilkenny Trade Plastics,ANM-79528,79957.82,18390.30,98348.12,flagged
+2026-03-16,Laois Metal Fabrication Supplies,ANM-42613,77265.71,0.00,77265.71,flagged
+2026-03-03,Moran Builders Merchanting,ANM-29561,137236.05,0.00,137236.05,flagged
+2026-03-10,Meath Plant & Tool Hire,ANM-68208,94174.96,0.00,94174.96,flagged
+2026-03-14,Galway Workshop Essentials,ANM-48796,140899.80,32406.95,173306.75,flagged
+2026-03-09,Donegal Trade Insulation,ANM-21284,80378.48,0.00,80378.48,flagged
+2026-03-06,Brennan Steel & Fixings,ANM-41748,62331.99,14336.36,76668.35,flagged
+2026-03-02,Liffey Trade Components,ANM-18394,101032.82,0.00,101032.82,flagged
+2026-03-15,Clancy Site Consumables,ANM-42474,54857.65,12617.26,67474.91,flagged
+2026-03-20,Cork Commercial Hardware,ANM-24591,87402.76,20102.63,107505.39,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,103963.94,23911.71,127875.65,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,137215.66,31559.60,168775.26,flagged
+2026-03-09,Kilkenny Trade Plastics,ANM-69622,71402.46,0.00,71402.46,flagged
+2026-03-13,Gallagher Tooling Ltd,ANM-57680,66683.08,15337.11,82020.19,flagged
+2026-03-24,Keane Hardware Distribution,ANM-19281,107097.42,24632.41,131729.83,flagged
+2026-03-11,Laois Metal Fabrication Supplies,ANM-17700,70612.98,16240.99,86853.97,flagged
+2026-03-16,Doyle Plumbing & Heating,ANM-16906,55496.82,0.00,55496.82,flagged
+2026-03-10,Cork Commercial Hardware,ANM-49636,144185.32,0.00,144185.32,flagged
+2026-03-01,Donegal Trade Insulation,ANM-62218,149064.32,34284.79,183349.11,flagged
+2026-03-03,Offaly Timber & Joinery,ANM-43462,145411.70,33444.69,178856.39,flagged
+2026-03-28,Byrne Paints Ireland,ANM-70064,128049.91,0.00,128049.91,flagged
+2026-03-06,Galway Workshop Essentials,ANM-78449,102463.99,23566.72,126030.71,flagged
+2026-03-23,Brennan Steel & Fixings,ANM-17321,116257.94,26739.33,142997.27,flagged
+2026-03-05,Limerick Contractors Depot,ANM-98908,105021.38,24154.92,129176.30,flagged
+2026-03-02,Nolan Safety Equipment,ANM-96470,121996.03,28059.09,150055.12,flagged
+2026-03-11,Keane Hardware Distribution,ANM-65173,148668.54,0.00,148668.54,flagged
+2026-03-06,Limerick Contractors Depot,ANM-10938,103889.95,23894.69,127784.64,flagged
+2026-03-05,Kilkenny Trade Plastics,ANM-49724,99409.41,22864.16,122273.57,flagged
+2026-03-03,Waterford Building Products,ANM-93559,91179.49,20971.28,112150.77,flagged
+2026-03-11,Kilkenny Trade Plastics,ANM-27099,53217.95,0.00,53217.95,flagged
+2026-03-22,Murphy Building Supplies Ltd,ANM-98878,147344.46,33889.23,181233.69,flagged
+2026-03-12,Galway Workshop Essentials,ANM-36037,108374.89,0.00,108374.89,flagged
+2026-03-25,Sullivan Plywood & Panels,ANM-45949,52227.77,12012.39,64240.16,flagged
+2026-03-15,Laois Metal Fabrication Supplies,ANM-56617,54695.59,0.00,54695.59,flagged
+2026-03-23,Meath Plant & Tool Hire,ANM-35779,128154.44,0.00,128154.44,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,111166.24,25568.24,136734.48,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,149065.01,0.00,149065.01,flagged
+2026-03-14,Nolan Safety Equipment,ANM-49398,122627.89,0.00,122627.89,flagged
+2026-03-08,Murphy Building Supplies Ltd,ANM-80627,66065.21,15195.00,81260.21,flagged
+2026-03-13,Donegal Trade Insulation,ANM-48517,79133.19,0.00,79133.19,flagged
+2026-03-20,Moran Builders Merchanting,ANM-83193,133994.27,30818.68,164812.95,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-97875,148903.66,34247.84,183151.50,flagged
+2026-03-24,Galway Workshop Essentials,ANM-87831,67304.15,15479.95,82784.10,flagged
+2026-03-07,Tipperary Site Services,ANM-45079,88273.86,20302.99,108576.85,flagged
+2026-03-11,Keane Hardware Distribution,ANM-37348,101548.68,23356.20,124904.88,flagged
+2026-03-28,Cork Commercial Hardware,ANM-59883,56389.75,12969.64,69359.39,flagged
+2026-03-14,Cork Commercial Hardware,ANM-85956,92300.57,0.00,92300.57,flagged
+2026-03-06,Walsh Kitchen & Bathroom Trade,ANM-74906,145711.49,0.00,145711.49,flagged
+2026-03-28,Meath Plant & Tool Hire,ANM-36796,51651.82,0.00,51651.82,flagged
+2026-03-13,O'Connell Electrical Wholesalers,ANM-61837,138970.53,31963.22,170933.75,flagged
+2026-03-08,Donegal Trade Insulation,ANM-38300,64016.26,14723.74,78740.00,flagged
+2026-03-22,Murphy Building Supplies Ltd,ANM-32586,110198.05,25345.55,135543.60,flagged
+2026-03-04,Gallagher Tooling Ltd,ANM-12687,141584.32,32564.39,174148.71,flagged
+2026-03-08,Murphy Building Supplies Ltd,ANM-15618,75175.33,17290.33,92465.66,flagged
+2026-03-07,Meath Plant & Tool Hire,ANM-35060,95048.80,0.00,95048.80,flagged
+2026-03-26,Galway Workshop Essentials,ANM-85187,76503.99,17595.92,94099.91,flagged
+2026-03-05,Ryan Aggregates & Cement,ANM-94489,126752.40,29153.05,155905.45,flagged
+2026-03-20,Ryan Aggregates & Cement,ANM-41846,122643.39,28207.98,150851.37,flagged
+2026-03-26,Walsh Kitchen & Bathroom Trade,ANM-69220,90297.56,20768.44,111066.00,flagged
+2026-03-11,Donegal Trade Insulation,ANM-12931,62435.88,0.00,62435.88,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,133447.02,0.00,133447.02,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,72820.71,16748.76,89569.47,flagged
+2026-03-15,Higgins Electrical Trade,ANM-63049,85184.47,0.00,85184.47,flagged
+2026-03-01,Murphy Building Supplies Ltd,ANM-60616,70281.07,0.00,70281.07,flagged
+2026-03-13,Kilkenny Trade Plastics,ANM-25612,82612.63,19000.90,101613.53,flagged
+2026-03-26,Murphy Building Supplies Ltd,ANM-22866,75053.50,0.00,75053.50,flagged
+2026-03-18,Westmeath FastFix Industrial,ANM-28484,120157.12,27636.14,147793.26,flagged
+2026-03-17,Murphy Building Supplies Ltd,ANM-68916,88767.16,20416.45,109183.61,flagged
+2026-03-08,O'Connell Electrical Wholesalers,ANM-19418,93349.73,21470.44,114820.17,flagged
+2026-03-04,Wexford Fixing Solutions,ANM-38617,146489.91,0.00,146489.91,flagged
+2026-03-22,Limerick Contractors Depot,ANM-49859,134770.57,30997.23,165767.80,flagged
+2026-03-05,Sullivan Plywood & Panels,ANM-54587,109167.01,25108.41,134275.42,flagged
+2026-03-13,Moran Builders Merchanting,ANM-44949,52163.86,0.00,52163.86,flagged
+2026-03-28,Kavanagh Industrial Fasteners,ANM-21305,147153.58,33845.32,180998.90,flagged
+2026-03-14,Kilkenny Trade Plastics,ANM-31320,85639.72,0.00,85639.72,flagged
+2026-03-15,Cork Commercial Hardware,ANM-90263,115822.57,26639.19,142461.76,flagged
+2026-03-09,Tipperary Site Services,ANM-97144,78293.75,0.00,78293.75,flagged
+2026-03-04,Byrne Paints Ireland,ANM-52459,120129.16,0.00,120129.16,flagged
+2026-03-24,Laois Metal Fabrication Supplies,ANM-95200,129855.83,29866.84,159722.67,flagged
+2026-03-24,Keane Hardware Distribution,ANM-18058,132027.28,30366.27,162393.55,flagged
+2026-03-11,Wexford Fixing Solutions,ANM-65524,51809.37,11916.16,63725.53,flagged
+2026-03-13,Cork Commercial Hardware,ANM-10569,142139.22,32692.02,174831.24,flagged
+2026-03-24,Walsh Kitchen & Bathroom Trade,ANM-84079,86995.55,20008.98,107004.53,flagged
+2026-03-11,Keane Hardware Distribution,ANM-58222,130986.52,30126.90,161113.42,flagged
+2026-03-20,Westmeath FastFix Industrial,ANM-38865,86699.86,0.00,86699.86,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,112888.15,25964.27,138852.42,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,79512.16,18287.80,97799.96,flagged
+2026-03-04,Moran Builders Merchanting,ANM-56411,121370.77,0.00,121370.77,flagged
+2026-03-21,Sullivan Plywood & Panels,ANM-53103,65851.80,15145.91,80997.71,flagged
+2026-03-18,Clancy Site Consumables,ANM-78935,65404.01,0.00,65404.01,flagged
+2026-03-27,O'Connell Electrical Wholesalers,ANM-22821,115353.74,0.00,115353.74,flagged
+2026-03-06,Byrne Paints Ireland,ANM-60143,83886.97,0.00,83886.97,flagged
+2026-03-25,Walsh Kitchen & Bathroom Trade,ANM-58111,51018.54,0.00,51018.54,flagged
+2026-03-19,Cork Commercial Hardware,ANM-83258,67614.34,0.00,67614.34,flagged
+2026-03-14,Higgins Electrical Trade,ANM-59560,68513.07,0.00,68513.07,flagged
+2026-03-09,Gallagher Tooling Ltd,ANM-51728,76529.91,17601.88,94131.79,flagged
+2026-03-08,Westmeath FastFix Industrial,ANM-93820,131149.77,30164.45,161314.22,flagged
+2026-03-08,Walsh Kitchen & Bathroom Trade,ANM-66132,102328.94,0.00,102328.94,flagged
+2026-03-07,Tipperary Site Services,ANM-41136,138155.11,31775.68,169930.79,flagged
+2026-03-06,Wexford Fixing Solutions,ANM-47601,82323.52,18934.41,101257.93,flagged
+2026-03-12,Higgins Electrical Trade,ANM-30204,123129.07,28319.69,151448.76,flagged
+2026-03-24,Westmeath FastFix Industrial,ANM-52248,124340.05,28598.21,152938.26,flagged
+2026-03-19,Fitzpatrick Timber Merchants,ANM-24663,53105.29,12214.22,65319.51,flagged
+2026-03-08,Limerick Contractors Depot,ANM-83098,118769.15,27316.90,146086.05,flagged
+2026-03-12,Wexford Fixing Solutions,ANM-58135,117156.84,26946.07,144102.91,flagged
+2026-03-05,Donegal Trade Insulation,ANM-13151,79722.90,18336.27,98059.17,flagged
+2026-03-07,Offaly Timber & Joinery,ANM-88111,92159.57,21196.70,113356.27,flagged
+2026-03-23,Liffey Trade Components,ANM-36626,72664.07,0.00,72664.07,flagged
+2026-03-13,Clancy Site Consumables,ANM-99446,95544.26,21975.18,117519.44,flagged
+2026-03-06,Meath Plant & Tool Hire,ANM-14066,59927.00,13783.21,73710.21,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,140555.54,32327.77,172883.31,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,133702.72,30751.63,164454.35,flagged
+2026-03-17,Ryan Aggregates & Cement,ANM-44010,57491.67,0.00,57491.67,flagged
+2026-03-19,Clancy Site Consumables,ANM-79262,106757.61,24554.25,131311.86,flagged
+2026-03-18,Clancy Site Consumables,ANM-39961,63378.99,0.00,63378.99,flagged
+2026-03-06,Ryan Aggregates & Cement,ANM-56733,106336.35,24457.36,130793.71,flagged
+2026-03-20,Byrne Paints Ireland,ANM-26938,62162.00,0.00,62162.00,flagged
+2026-03-26,Wexford Fixing Solutions,ANM-91665,67523.76,0.00,67523.76,flagged
+2026-03-17,Laois Metal Fabrication Supplies,ANM-17170,82393.72,18950.56,101344.28,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-40550,54044.89,0.00,54044.89,flagged
+2026-03-22,Walsh Kitchen & Bathroom Trade,ANM-93568,124219.93,28570.58,152790.51,flagged
+2026-03-25,Ryan Aggregates & Cement,ANM-39607,98576.36,22672.56,121248.92,flagged
+2026-03-22,Laois Metal Fabrication Supplies,ANM-51870,77934.94,17925.04,95859.98,flagged
+2026-03-08,Wexford Fixing Solutions,ANM-73473,72693.24,16719.45,89412.69,flagged
+2026-03-27,Laois Metal Fabrication Supplies,ANM-54613,101355.46,23311.76,124667.22,flagged
+2026-03-19,Kavanagh Industrial Fasteners,ANM-77423,63396.18,14581.12,77977.30,flagged
+2026-03-16,Kavanagh Industrial Fasteners,ANM-28894,52204.64,0.00,52204.64,flagged
+2026-03-11,Sullivan Plywood & Panels,ANM-50110,111396.27,0.00,111396.27,flagged
+2026-03-14,Higgins Electrical Trade,ANM-31669,143190.26,32933.76,176124.02,flagged
+2026-03-17,Cork Commercial Hardware,ANM-42380,77050.81,17721.69,94772.50,flagged
+2026-03-06,Keane Hardware Distribution,ANM-84071,132817.06,0.00,132817.06,flagged
+2026-03-09,Kavanagh Industrial Fasteners,ANM-35297,112939.84,0.00,112939.84,flagged
+2026-03-05,Galway Workshop Essentials,ANM-53952,96953.71,22299.35,119253.06,flagged
+2026-03-12,Tipperary Site Services,ANM-96288,65333.45,15026.69,80360.14,flagged
+2026-03-23,Sullivan Plywood & Panels,ANM-80429,113843.55,26184.02,140027.57,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,88700.23,0.00,88700.23,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,79327.46,18245.32,97572.78,flagged
+2026-03-11,Waterford Building Products,ANM-82600,82869.41,0.00,82869.41,flagged
+2026-03-18,McCarthy Roofing Supplies,ANM-69803,144735.01,0.00,144735.01,flagged
+2026-03-13,Moran Builders Merchanting,ANM-77216,68188.65,15683.39,83872.04,flagged
+2026-03-25,Higgins Electrical Trade,ANM-31551,149696.05,0.00,149696.05,flagged
+2026-03-27,Brennan Steel & Fixings,ANM-51721,138619.15,31882.40,170501.55,flagged
+2026-03-12,Doyle Plumbing & Heating,ANM-72549,145379.13,0.00,145379.13,flagged
+2026-03-25,Westmeath FastFix Industrial,ANM-79470,111146.26,25563.64,136709.90,flagged
+2026-03-05,Wexford Fixing Solutions,ANM-44352,125889.70,28954.63,154844.33,flagged
+2026-03-06,Galway Workshop Essentials,ANM-42373,58954.98,0.00,58954.98,flagged
+2026-03-18,Limerick Contractors Depot,ANM-32496,104140.01,23952.20,128092.21,flagged
+2026-03-24,Murphy Building Supplies Ltd,ANM-88567,133087.48,30610.12,163697.60,flagged
+2026-03-12,Donegal Trade Insulation,ANM-56961,106020.69,0.00,106020.69,flagged
+2026-03-25,Laois Metal Fabrication Supplies,ANM-71444,110356.47,25381.99,135738.46,flagged
+2026-03-23,Moran Builders Merchanting,ANM-37186,116999.86,26909.97,143909.83,flagged
+2026-03-05,Higgins Electrical Trade,ANM-97520,136585.00,31414.55,167999.55,flagged
+2026-03-04,Higgins Electrical Trade,ANM-78959,147029.80,0.00,147029.80,flagged
+2026-03-22,Cork Commercial Hardware,ANM-75097,134870.10,0.00,134870.10,flagged
+2026-03-25,Laois Metal Fabrication Supplies,ANM-95319,134860.90,0.00,134860.90,flagged
+2026-03-17,Ryan Aggregates & Cement,ANM-78101,127988.03,29437.25,157425.28,flagged
+2026-03-17,Walsh Kitchen & Bathroom Trade,ANM-38177,96892.19,22285.20,119177.39,flagged
+2026-03-15,Ryan Aggregates & Cement,ANM-47935,69945.37,0.00,69945.37,flagged
+2026-03-16,Fitzpatrick Timber Merchants,ANM-63081,77633.33,17855.67,95489.00,flagged
+2026-03-14,Murphy Building Supplies Ltd,ANM-91683,93427.44,21488.31,114915.75,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,127680.38,0.00,127680.38,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,80531.90,0.00,80531.90,flagged
+2026-03-18,Kavanagh Industrial Fasteners,ANM-57866,136292.00,0.00,136292.00,flagged
+2026-03-21,Cork Commercial Hardware,ANM-11731,89995.71,20699.01,110694.72,flagged
+2026-03-12,Nolan Safety Equipment,ANM-49768,63253.53,0.00,63253.53,flagged
+2026-03-12,Liffey Trade Components,ANM-45368,50402.95,11592.68,61995.63,flagged
+2026-03-22,Ryan Aggregates & Cement,ANM-48651,86151.29,19814.80,105966.09,flagged
+2026-03-03,McCarthy Roofing Supplies,ANM-92422,87189.08,0.00,87189.08,flagged
+2026-03-10,Keane Hardware Distribution,ANM-13140,58760.67,13514.95,72275.62,flagged
+2026-03-23,Ryan Aggregates & Cement,ANM-87771,75060.11,0.00,75060.11,flagged
+2026-03-17,Sullivan Plywood & Panels,ANM-71976,128514.98,29558.45,158073.43,flagged
+2026-03-08,Galway Workshop Essentials,ANM-42120,59275.90,0.00,59275.90,flagged
+2026-03-04,Offaly Timber & Joinery,ANM-94611,147430.81,0.00,147430.81,flagged
+2026-03-27,O'Connell Electrical Wholesalers,ANM-10878,71016.26,16333.74,87350.00,flagged
+2026-03-27,Murphy Building Supplies Ltd,ANM-31152,115828.55,0.00,115828.55,flagged
+2026-03-19,Higgins Electrical Trade,ANM-39113,124691.97,28679.15,153371.12,flagged
+2026-03-26,Byrne Paints Ireland,ANM-94974,87229.41,0.00,87229.41,flagged
+2026-03-24,Westmeath FastFix Industrial,ANM-99908,119101.94,0.00,119101.94,flagged
+2026-03-20,Liffey Trade Components,ANM-28451,68091.18,15660.97,83752.15,flagged
+2026-03-22,Westmeath FastFix Industrial,ANM-21050,114472.80,26328.74,140801.54,flagged
+2026-03-29,Waterford Building Products,ANM-16076,141737.76,32599.68,174337.44,flagged
+2026-03-22,Limerick Contractors Depot,ANM-39718,112082.98,25779.09,137862.07,flagged
+2026-03-28,Kavanagh Industrial Fasteners,ANM-11413,135453.02,0.00,135453.02,flagged
+2026-03-29,O'Connell Electrical Wholesalers,ANM-10444,112505.04,0.00,112505.04,flagged
+2026-03-16,Nolan Safety Equipment,ANM-20044,111240.38,0.00,111240.38,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,135271.11,0.00,135271.11,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,98325.95,22614.97,120940.92,flagged
+2026-03-03,Nolan Safety Equipment,ANM-46471,114010.30,0.00,114010.30,flagged
+2026-03-09,Nolan Safety Equipment,ANM-82216,65776.68,0.00,65776.68,flagged
+2026-03-20,Walsh Kitchen & Bathroom Trade,ANM-66608,117967.79,27132.59,145100.38,flagged
+2026-03-06,Waterford Building Products,ANM-64233,114110.16,0.00,114110.16,flagged
+2026-03-07,Wexford Fixing Solutions,ANM-79966,54601.02,12558.23,67159.25,flagged
+2026-03-25,Murphy Building Supplies Ltd,ANM-94830,115647.53,26598.93,142246.46,flagged
+2026-03-10,Doyle Plumbing & Heating,ANM-31953,100925.75,23212.92,124138.67,flagged
+2026-03-06,Westmeath FastFix Industrial,ANM-27273,111670.08,0.00,111670.08,flagged
+2026-03-20,Kavanagh Industrial Fasteners,ANM-77970,98557.99,22668.34,121226.33,flagged
+2026-03-13,Fitzpatrick Timber Merchants,ANM-47308,85744.13,0.00,85744.13,flagged
+2026-03-10,Sullivan Plywood & Panels,ANM-34806,146208.65,33627.99,179836.64,flagged
+2026-03-21,Kavanagh Industrial Fasteners,ANM-68905,57530.00,13231.90,70761.90,flagged
+2026-03-12,Laois Metal Fabrication Supplies,ANM-96000,97749.71,0.00,97749.71,flagged
+2026-03-23,Westmeath FastFix Industrial,ANM-20499,123332.94,28366.58,151699.52,flagged
+2026-03-15,Fitzpatrick Timber Merchants,ANM-46829,84766.43,19496.28,104262.71,flagged
+2026-03-12,Doyle Plumbing & Heating,ANM-67193,136066.83,0.00,136066.83,flagged
+2026-03-24,Waterford Building Products,ANM-36511,136024.00,31285.52,167309.52,flagged
+2026-03-16,Fitzpatrick Timber Merchants,ANM-83902,53844.31,12384.19,66228.50,flagged
+2026-03-15,Byrne Paints Ireland,ANM-71744,67047.68,15420.97,82468.65,flagged
+2026-03-29,Walsh Kitchen & Bathroom Trade,ANM-75823,133875.80,30791.43,164667.23,flagged
+2026-03-24,Meath Plant & Tool Hire,ANM-28870,110280.05,0.00,110280.05,flagged
+2026-03-13,Byrne Paints Ireland,ANM-16985,134481.49,30930.74,165412.23,flagged
+2026-03-15,Fitzpatrick Timber Merchants,ANM-42298,61089.22,0.00,61089.22,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,125580.63,0.00,125580.63,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,124638.79,28666.92,153305.71,flagged
+2026-03-27,Laois Metal Fabrication Supplies,ANM-73836,113993.50,0.00,113993.50,flagged
+2026-03-01,Meath Plant & Tool Hire,ANM-81357,60009.61,13802.21,73811.82,flagged
+2026-03-06,Gallagher Tooling Ltd,ANM-91943,107847.74,24804.98,132652.72,flagged
+2026-03-04,Cork Commercial Hardware,ANM-60382,131618.29,30272.21,161890.50,flagged
+2026-03-24,Wexford Fixing Solutions,ANM-59603,95930.59,22064.04,117994.63,flagged
+2026-03-10,Liffey Trade Components,ANM-81930,103276.91,0.00,103276.91,flagged
+2026-03-20,Keane Hardware Distribution,ANM-91826,102686.76,23617.95,126304.71,flagged
+2026-03-04,Wexford Fixing Solutions,ANM-20364,129103.00,29693.69,158796.69,flagged
+2026-03-06,Laois Metal Fabrication Supplies,ANM-63111,122721.75,28226.00,150947.75,flagged
+2026-03-07,Limerick Contractors Depot,ANM-10798,63764.73,14665.89,78430.62,flagged
+2026-03-07,Clancy Site Consumables,ANM-69635,60618.72,13942.31,74561.03,flagged
+2026-03-14,Gallagher Tooling Ltd,ANM-37690,78923.82,0.00,78923.82,flagged
+2026-03-04,Cork Commercial Hardware,ANM-79306,100595.51,23136.97,123732.48,flagged
+2026-03-20,Tipperary Site Services,ANM-77580,73688.89,16948.44,90637.33,flagged
+2026-03-06,Waterford Building Products,ANM-92741,117124.41,0.00,117124.41,flagged
+2026-03-09,Byrne Paints Ireland,ANM-39924,74772.56,17197.69,91970.25,flagged
+2026-03-24,Tipperary Site Services,ANM-72342,130123.41,29928.38,160051.79,flagged
+2026-03-29,Sullivan Plywood & Panels,ANM-42595,67512.67,15527.91,83040.58,flagged
+2026-03-16,Tipperary Site Services,ANM-40942,89004.52,20471.04,109475.56,flagged
+2026-03-13,Limerick Contractors Depot,ANM-39514,67218.26,15460.20,82678.46,flagged
+2026-03-13,Sullivan Plywood & Panels,ANM-29715,93702.11,0.00,93702.11,flagged
+2026-03-16,Meath Plant & Tool Hire,ANM-61049,84042.78,19329.84,103372.62,flagged
+2026-03-27,Byrne Paints Ireland,ANM-59441,70250.68,16157.66,86408.34,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,63082.36,14508.94,77591.30,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,89799.92,20653.98,110453.90,flagged
+2026-03-12,Higgins Electrical Trade,ANM-45760,133851.17,0.00,133851.17,flagged
+2026-03-09,Keane Hardware Distribution,ANM-26451,110755.77,0.00,110755.77,flagged
+2026-03-07,Brennan Steel & Fixings,ANM-70669,51810.70,11916.46,63727.16,flagged
+2026-03-07,Kavanagh Industrial Fasteners,ANM-46933,132620.30,0.00,132620.30,flagged
+2026-03-27,Donegal Trade Insulation,ANM-64924,142305.02,32730.15,175035.17,flagged
+2026-03-24,Higgins Electrical Trade,ANM-70185,58811.44,0.00,58811.44,flagged
+2026-03-08,Laois Metal Fabrication Supplies,ANM-19957,139709.16,0.00,139709.16,flagged
+2026-03-15,Nolan Safety Equipment,ANM-16155,89231.51,20523.25,109754.76,flagged
+2026-03-14,Nolan Safety Equipment,ANM-47182,116800.26,26864.06,143664.32,flagged
+2026-03-05,Galway Workshop Essentials,ANM-88594,91815.43,21117.55,112932.98,flagged
+2026-03-08,O'Connell Electrical Wholesalers,ANM-65902,75799.19,17433.81,93233.00,flagged
+2026-03-12,Moran Builders Merchanting,ANM-88805,100637.07,0.00,100637.07,flagged
+2026-03-28,Galway Workshop Essentials,ANM-81702,131825.90,30319.96,162145.86,flagged
+2026-03-12,Kavanagh Industrial Fasteners,ANM-26105,76963.15,17701.52,94664.67,flagged
+2026-03-14,Clancy Site Consumables,ANM-12548,87618.60,0.00,87618.60,flagged
+2026-03-21,Doyle Plumbing & Heating,ANM-31166,137054.60,0.00,137054.60,flagged
+2026-03-14,Kavanagh Industrial Fasteners,ANM-30658,54545.72,0.00,54545.72,flagged
+2026-03-16,Higgins Electrical Trade,ANM-28078,87631.44,20155.23,107786.67,flagged
+2026-03-11,Higgins Electrical Trade,ANM-30781,57800.45,0.00,57800.45,flagged
+2026-03-12,Kilkenny Trade Plastics,ANM-44768,58573.26,13471.85,72045.11,flagged
+2026-03-26,Kilkenny Trade Plastics,ANM-93561,106671.77,24534.51,131206.28,flagged
+2026-03-12,Moran Builders Merchanting,ANM-52722,87832.92,20201.57,108034.49,flagged
+2026-03-18,Ryan Aggregates & Cement,ANM-13493,147231.32,33863.20,181094.52,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,130634.62,30045.96,160680.58,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,148171.35,34079.41,182250.76,flagged
+2026-03-07,Limerick Contractors Depot,ANM-97810,91878.34,0.00,91878.34,flagged
+2026-03-05,Byrne Paints Ireland,ANM-80014,93320.94,0.00,93320.94,flagged
+2026-03-15,Tipperary Site Services,ANM-68875,87595.29,20146.92,107742.21,flagged
+2026-03-06,Offaly Timber & Joinery,ANM-84283,142561.52,0.00,142561.52,flagged
+2026-03-09,Tipperary Site Services,ANM-86443,82816.62,19047.82,101864.44,flagged
+2026-03-14,Moran Builders Merchanting,ANM-56620,108861.08,25038.05,133899.13,flagged
+2026-03-05,Galway Workshop Essentials,ANM-41408,138927.68,31953.37,170881.05,flagged
+2026-03-18,Galway Workshop Essentials,ANM-77404,132707.55,30522.74,163230.29,flagged
+2026-03-23,Brennan Steel & Fixings,ANM-23278,120437.01,27700.51,148137.52,flagged
+2026-03-03,Laois Metal Fabrication Supplies,ANM-82180,132741.52,30530.55,163272.07,flagged
+2026-03-17,Donegal Trade Insulation,ANM-91867,97044.87,22320.32,119365.19,flagged
+2026-03-11,Offaly Timber & Joinery,ANM-30011,79527.39,0.00,79527.39,flagged
+2026-03-14,Moran Builders Merchanting,ANM-67867,85125.07,19578.77,104703.84,flagged
+2026-03-18,Moran Builders Merchanting,ANM-53954,96005.26,22081.21,118086.47,flagged
+2026-03-14,Fitzpatrick Timber Merchants,ANM-69048,77720.53,17875.72,95596.25,flagged
+2026-03-03,Walsh Kitchen & Bathroom Trade,ANM-73773,123309.12,28361.10,151670.22,flagged
+2026-03-23,O'Connell Electrical Wholesalers,ANM-63156,139541.91,32094.64,171636.55,flagged
+2026-03-11,Laois Metal Fabrication Supplies,ANM-96920,72718.17,16725.18,89443.35,flagged
+2026-03-27,Clancy Site Consumables,ANM-94475,119188.24,27413.30,146601.54,flagged
+2026-03-13,Gallagher Tooling Ltd,ANM-13737,113413.96,0.00,113413.96,flagged
+2026-03-03,Laois Metal Fabrication Supplies,ANM-56564,137250.73,0.00,137250.73,flagged
+2026-03-18,Liffey Trade Components,ANM-92073,74423.93,17117.50,91541.43,flagged
+2026-03-08,Donegal Trade Insulation,ANM-96288,119724.61,27536.66,147261.27,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,133064.47,30604.83,163669.30,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,141666.34,32583.26,174249.60,flagged
+2026-03-20,Higgins Electrical Trade,ANM-69175,74084.91,0.00,74084.91,flagged
+2026-03-22,Waterford Building Products,ANM-51021,80700.32,18561.07,99261.39,flagged
+2026-03-07,Walsh Kitchen & Bathroom Trade,ANM-24751,146634.21,33725.87,180360.08,flagged
+2026-03-27,Murphy Building Supplies Ltd,ANM-97051,85541.03,19674.44,105215.47,flagged
+2026-03-05,Westmeath FastFix Industrial,ANM-49794,89643.46,20618.00,110261.46,flagged
+2026-03-19,Murphy Building Supplies Ltd,ANM-37989,99512.16,0.00,99512.16,flagged
+2026-03-09,Nolan Safety Equipment,ANM-52083,64203.83,0.00,64203.83,flagged
+2026-03-09,Limerick Contractors Depot,ANM-94098,79885.71,0.00,79885.71,flagged
+2026-03-10,Higgins Electrical Trade,ANM-42174,124639.26,28667.03,153306.29,flagged
+2026-03-09,Wexford Fixing Solutions,ANM-22253,124347.83,28600.00,152947.83,flagged
+2026-03-08,Kavanagh Industrial Fasteners,ANM-75981,61072.84,14046.75,75119.59,flagged
+2026-03-08,Waterford Building Products,ANM-86172,136704.53,0.00,136704.53,flagged
+2026-03-06,Offaly Timber & Joinery,ANM-46994,107630.33,24754.98,132385.31,flagged
+2026-03-29,Brennan Steel & Fixings,ANM-56035,103884.47,23893.43,127777.90,flagged
+2026-03-21,Moran Builders Merchanting,ANM-71058,138965.55,31962.08,170927.63,flagged
+2026-03-04,Liffey Trade Components,ANM-94883,84454.31,0.00,84454.31,flagged
+2026-03-24,Byrne Paints Ireland,ANM-45294,76249.03,17537.28,93786.31,flagged
+2026-03-05,Ryan Aggregates & Cement,ANM-98314,120242.26,27655.72,147897.98,flagged
+2026-03-05,Brennan Steel & Fixings,ANM-59128,134912.02,31029.76,165941.78,flagged
+2026-03-10,Wexford Fixing Solutions,ANM-24103,143266.59,0.00,143266.59,flagged
+2026-03-03,Kilkenny Trade Plastics,ANM-92769,130760.46,30074.91,160835.37,flagged
+2026-03-26,O'Connell Electrical Wholesalers,ANM-70054,147636.33,0.00,147636.33,flagged
+2026-03-08,Gallagher Tooling Ltd,ANM-26381,147828.54,0.00,147828.54,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,108764.84,25015.91,133780.75,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,123443.87,0.00,123443.87,flagged
+2026-03-24,Liffey Trade Components,ANM-14403,139352.20,0.00,139352.20,flagged
+2026-03-07,Fitzpatrick Timber Merchants,ANM-72761,99618.88,22912.34,122531.22,flagged
+2026-03-18,Limerick Contractors Depot,ANM-73696,88836.40,0.00,88836.40,flagged
+2026-03-12,Ryan Aggregates & Cement,ANM-41861,138394.35,31830.70,170225.05,flagged
+2026-03-27,Cork Commercial Hardware,ANM-82272,83527.90,19211.42,102739.32,flagged
+2026-03-28,Waterford Building Products,ANM-32194,65131.42,14980.23,80111.65,flagged
+2026-03-09,Westmeath FastFix Industrial,ANM-80751,114348.33,26300.12,140648.45,flagged
+2026-03-12,Keane Hardware Distribution,ANM-72430,76921.72,17692.00,94613.72,flagged
+2026-03-19,Walsh Kitchen & Bathroom Trade,ANM-70112,83485.05,19201.56,102686.61,flagged
+2026-03-21,Wexford Fixing Solutions,ANM-27852,70168.62,16138.78,86307.40,flagged
+2026-03-16,Donegal Trade Insulation,ANM-72776,85200.52,19596.12,104796.64,flagged
+2026-03-22,Kavanagh Industrial Fasteners,ANM-52773,109844.57,25264.25,135108.82,flagged
+2026-03-20,Sullivan Plywood & Panels,ANM-88817,80691.51,18559.05,99250.56,flagged
+2026-03-15,Fitzpatrick Timber Merchants,ANM-18279,136117.57,0.00,136117.57,flagged
+2026-03-22,Waterford Building Products,ANM-24543,135786.10,31230.80,167016.90,flagged
+2026-03-16,Walsh Kitchen & Bathroom Trade,ANM-31880,55148.01,12684.04,67832.05,flagged
+2026-03-08,Nolan Safety Equipment,ANM-76948,122758.36,28234.42,150992.78,flagged
+2026-03-06,Cork Commercial Hardware,ANM-18578,130597.18,30037.35,160634.53,flagged
+2026-03-11,Donegal Trade Insulation,ANM-90349,52089.65,0.00,52089.65,flagged
+2026-03-19,Walsh Kitchen & Bathroom Trade,ANM-89642,115297.95,26518.53,141816.48,flagged
+2026-03-15,Kilkenny Trade Plastics,ANM-33086,92525.22,21280.80,113806.02,flagged
+2026-03-21,Murphy Building Supplies Ltd,ANM-61837,136903.04,0.00,136903.04,flagged
+2026-03-13,Higgins Electrical Trade,ANM-36756,93041.64,0.00,93041.64,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,117728.21,27077.49,144805.70,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,83004.05,0.00,83004.05,flagged
+2026-03-21,Limerick Contractors Depot,ANM-99828,119242.10,0.00,119242.10,flagged
+2026-03-23,Byrne Paints Ireland,ANM-44223,64783.21,14900.14,79683.35,flagged
+2026-03-29,O'Connell Electrical Wholesalers,ANM-20684,118906.89,0.00,118906.89,flagged
+2026-03-04,Fitzpatrick Timber Merchants,ANM-45750,71416.99,0.00,71416.99,flagged
+2026-03-10,Higgins Electrical Trade,ANM-36155,62891.51,0.00,62891.51,flagged
+2026-03-09,Kavanagh Industrial Fasteners,ANM-87293,79461.68,18276.19,97737.87,flagged
+2026-03-12,Fitzpatrick Timber Merchants,ANM-76100,56831.40,0.00,56831.40,flagged
+2026-03-04,Byrne Paints Ireland,ANM-86027,124828.53,0.00,124828.53,flagged
+2026-03-02,Kavanagh Industrial Fasteners,ANM-75761,71800.90,0.00,71800.90,flagged
+2026-03-20,Cork Commercial Hardware,ANM-12927,120638.15,27746.77,148384.92,flagged
+2026-03-13,Liffey Trade Components,ANM-76490,58402.17,0.00,58402.17,flagged
+2026-03-06,Keane Hardware Distribution,ANM-90379,130633.38,0.00,130633.38,flagged
+2026-03-27,Clancy Site Consumables,ANM-87929,127307.83,29280.80,156588.63,flagged
+2026-03-08,McCarthy Roofing Supplies,ANM-10589,57295.96,13178.07,70474.03,flagged
+2026-03-18,Moran Builders Merchanting,ANM-41285,133247.24,0.00,133247.24,flagged
+2026-03-20,Brennan Steel & Fixings,ANM-99269,103456.92,23795.09,127252.01,flagged
+2026-03-06,Brennan Steel & Fixings,ANM-37295,138093.33,0.00,138093.33,flagged
+2026-03-07,Liffey Trade Components,ANM-36849,109158.28,25106.40,134264.68,flagged
+2026-03-10,Wexford Fixing Solutions,ANM-61193,121914.79,28040.40,149955.19,flagged
+2026-03-20,O'Connell Electrical Wholesalers,ANM-82213,146932.79,33794.54,180727.33,flagged
+2026-03-17,Higgins Electrical Trade,ANM-40279,113340.97,26068.42,139409.39,flagged
+2026-03-06,O'Connell Electrical Wholesalers,ANM-31817,101642.51,23377.78,125020.29,flagged
+2026-03-02,Liffey Trade Components,ANM-52919,132645.35,30508.43,163153.78,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,66747.33,15351.89,82099.22,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,94055.50,21632.77,115688.27,flagged
+2026-03-12,Westmeath FastFix Industrial,ANM-13490,131102.96,0.00,131102.96,flagged
+2026-03-18,Keane Hardware Distribution,ANM-74259,84971.62,19543.47,104515.09,flagged
+2026-03-16,Ryan Aggregates & Cement,ANM-22655,69137.53,15901.63,85039.16,flagged
+2026-03-14,Kavanagh Industrial Fasteners,ANM-68193,68667.11,0.00,68667.11,flagged
+2026-03-25,Liffey Trade Components,ANM-76945,136913.96,31490.21,168404.17,flagged
+2026-03-22,Moran Builders Merchanting,ANM-76774,120372.71,27685.72,148058.43,flagged
+2026-03-19,Tipperary Site Services,ANM-88657,81259.62,18689.71,99949.33,flagged
+2026-03-06,Gallagher Tooling Ltd,ANM-87767,149736.54,34439.40,184175.94,flagged
+2026-03-20,Kavanagh Industrial Fasteners,ANM-93235,81317.73,18703.08,100020.81,flagged
+2026-03-01,Clancy Site Consumables,ANM-94229,142795.52,32842.97,175638.49,flagged
+2026-03-04,Offaly Timber & Joinery,ANM-44611,108681.50,24996.75,133678.25,flagged
+2026-03-15,Westmeath FastFix Industrial,ANM-55957,149707.50,34432.73,184140.23,flagged
+2026-03-20,Clancy Site Consumables,ANM-20995,96546.30,22205.65,118751.95,flagged
+2026-03-24,Donegal Trade Insulation,ANM-33434,69991.13,0.00,69991.13,flagged
+2026-03-21,Brennan Steel & Fixings,ANM-38688,144085.57,0.00,144085.57,flagged
+2026-03-04,Liffey Trade Components,ANM-67455,117068.66,26925.79,143994.45,flagged
+2026-03-19,Liffey Trade Components,ANM-90127,93736.29,21559.35,115295.64,flagged
+2026-03-13,Gallagher Tooling Ltd,ANM-66253,62680.21,14416.45,77096.66,flagged
+2026-03-11,Wexford Fixing Solutions,ANM-56087,78998.36,0.00,78998.36,flagged
+2026-03-08,Walsh Kitchen & Bathroom Trade,ANM-39145,58000.46,13340.11,71340.57,flagged
+2026-03-03,Brennan Steel & Fixings,ANM-38933,58965.91,13562.16,72528.07,flagged
+2026-03-09,Moran Builders Merchanting,ANM-16004,95151.83,0.00,95151.83,flagged
+2026-03-22,Donegal Trade Insulation,ANM-17953,107934.02,0.00,107934.02,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,99138.71,22801.90,121940.61,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,51176.79,11770.66,62947.45,flagged
+2026-03-07,Liffey Trade Components,ANM-43554,59834.93,0.00,59834.93,flagged
+2026-03-27,Nolan Safety Equipment,ANM-40834,54686.46,0.00,54686.46,flagged
+2026-03-18,Nolan Safety Equipment,ANM-90461,96579.47,0.00,96579.47,flagged
+2026-03-06,Gallagher Tooling Ltd,ANM-73923,98067.59,22555.55,120623.14,flagged
+2026-03-07,Gallagher Tooling Ltd,ANM-90776,132317.57,30433.04,162750.61,flagged
+2026-03-17,Keane Hardware Distribution,ANM-31315,67519.37,15529.46,83048.83,flagged
+2026-03-08,Kavanagh Industrial Fasteners,ANM-97238,92469.19,21267.91,113737.10,flagged
+2026-03-27,Meath Plant & Tool Hire,ANM-67614,147106.65,0.00,147106.65,flagged
+2026-03-28,Wexford Fixing Solutions,ANM-50771,148610.64,0.00,148610.64,flagged
+2026-03-08,Cork Commercial Hardware,ANM-28972,56894.87,0.00,56894.87,flagged
+2026-03-08,Sullivan Plywood & Panels,ANM-16673,141295.41,32497.94,173793.35,flagged
+2026-03-15,Keane Hardware Distribution,ANM-89439,56800.53,0.00,56800.53,flagged
+2026-03-10,Cork Commercial Hardware,ANM-29208,108950.05,25058.51,134008.56,flagged
+2026-03-21,O'Connell Electrical Wholesalers,ANM-41275,125939.73,28966.14,154905.87,flagged
+2026-03-13,Higgins Electrical Trade,ANM-31586,127921.31,0.00,127921.31,flagged
+2026-03-25,Waterford Building Products,ANM-62678,136600.99,0.00,136600.99,flagged
+2026-03-24,McCarthy Roofing Supplies,ANM-72843,98707.56,22702.74,121410.30,flagged
+2026-03-23,Walsh Kitchen & Bathroom Trade,ANM-41707,121039.60,27839.11,148878.71,flagged
+2026-03-05,Doyle Plumbing & Heating,ANM-82887,117838.41,0.00,117838.41,flagged
+2026-03-18,Gallagher Tooling Ltd,ANM-49533,121173.83,27869.98,149043.81,flagged
+2026-03-18,Cork Commercial Hardware,ANM-61760,69632.44,16015.46,85647.90,flagged
+2026-03-19,Ryan Aggregates & Cement,ANM-67269,82342.18,18938.70,101280.88,flagged
+2026-03-14,Meath Plant & Tool Hire,ANM-46739,98617.45,22682.01,121299.46,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,145747.99,33522.04,179270.03,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,127238.90,0.00,127238.90,flagged
+2026-03-17,Liffey Trade Components,ANM-52316,93634.76,0.00,93634.76,flagged
+2026-03-22,Ryan Aggregates & Cement,ANM-87928,128156.06,0.00,128156.06,flagged
+2026-03-22,Doyle Plumbing & Heating,ANM-30894,72586.25,16694.84,89281.09,flagged
+2026-03-14,Kavanagh Industrial Fasteners,ANM-58473,66027.26,0.00,66027.26,flagged
+2026-03-26,Walsh Kitchen & Bathroom Trade,ANM-32382,78105.80,17964.33,96070.13,flagged
+2026-03-07,Murphy Building Supplies Ltd,ANM-61448,87515.28,20128.51,107643.79,flagged
+2026-03-02,Limerick Contractors Depot,ANM-10800,53831.34,12381.21,66212.55,flagged
+2026-03-27,Brennan Steel & Fixings,ANM-19705,107028.61,0.00,107028.61,flagged
+2026-03-18,Byrne Paints Ireland,ANM-11781,71889.27,16534.53,88423.80,flagged
+2026-03-08,Offaly Timber & Joinery,ANM-85351,142683.74,32817.26,175501.00,flagged
+2026-03-25,Murphy Building Supplies Ltd,ANM-73308,122185.81,28102.74,150288.55,flagged
+2026-03-13,Fitzpatrick Timber Merchants,ANM-46021,112695.16,25919.89,138615.05,flagged
+2026-03-04,O'Connell Electrical Wholesalers,ANM-69653,127529.33,0.00,127529.33,flagged
+2026-03-12,Sullivan Plywood & Panels,ANM-88930,132332.26,30436.42,162768.68,flagged
+2026-03-04,Keane Hardware Distribution,ANM-31804,105179.76,24191.34,129371.10,flagged
+2026-03-17,Brennan Steel & Fixings,ANM-76203,130405.57,0.00,130405.57,flagged
+2026-03-25,O'Connell Electrical Wholesalers,ANM-25433,113658.56,26141.47,139800.03,flagged
+2026-03-09,Gallagher Tooling Ltd,ANM-81737,142254.50,0.00,142254.50,flagged
+2026-03-13,Galway Workshop Essentials,ANM-22367,131363.16,30213.53,161576.69,flagged
+2026-03-21,Wexford Fixing Solutions,ANM-92696,76673.27,17634.85,94308.12,flagged
+2026-03-01,Higgins Electrical Trade,ANM-42853,85314.96,19622.44,104937.40,flagged
+2026-03-07,Doyle Plumbing & Heating,ANM-41177,141773.01,32607.79,174380.80,flagged
+2026-03-11,Sullivan Plywood & Panels,ANM-62721,136994.87,31508.82,168503.69,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,114193.74,26264.56,140458.30,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,140698.90,32360.75,173059.65,flagged
+2026-03-11,Doyle Plumbing & Heating,ANM-55586,134006.82,0.00,134006.82,flagged
+2026-03-17,Westmeath FastFix Industrial,ANM-26110,130838.35,30092.82,160931.17,flagged
+2026-03-27,Cork Commercial Hardware,ANM-96879,146116.92,0.00,146116.92,flagged
+2026-03-24,Liffey Trade Components,ANM-51184,147893.32,0.00,147893.32,flagged
+2026-03-07,Moran Builders Merchanting,ANM-50766,122626.71,28204.14,150830.85,flagged
+2026-03-03,Nolan Safety Equipment,ANM-94777,115621.44,26592.93,142214.37,flagged
+2026-03-24,Nolan Safety Equipment,ANM-65650,128325.07,0.00,128325.07,flagged
+2026-03-07,Galway Workshop Essentials,ANM-98100,127047.28,29220.87,156268.15,flagged
+2026-03-26,Limerick Contractors Depot,ANM-68646,94950.54,21838.62,116789.16,flagged
+2026-03-01,Cork Commercial Hardware,ANM-83875,122001.09,28060.25,150061.34,flagged
+2026-03-22,Moran Builders Merchanting,ANM-70497,87275.72,0.00,87275.72,flagged
+2026-03-29,Nolan Safety Equipment,ANM-59558,149983.54,34496.21,184479.75,flagged
+2026-03-06,Tipperary Site Services,ANM-57473,59826.71,13760.14,73586.85,flagged
+2026-03-05,Murphy Building Supplies Ltd,ANM-25422,135119.13,31077.40,166196.53,flagged
+2026-03-10,Galway Workshop Essentials,ANM-10116,81601.98,18768.46,100370.44,flagged
+2026-03-22,Sullivan Plywood & Panels,ANM-81041,149471.23,34378.38,183849.61,flagged
+2026-03-18,Limerick Contractors Depot,ANM-58866,56795.75,0.00,56795.75,flagged
+2026-03-07,Nolan Safety Equipment,ANM-42649,135806.14,31235.41,167041.55,flagged
+2026-03-07,Gallagher Tooling Ltd,ANM-46282,78732.26,18108.42,96840.68,flagged
+2026-03-19,Doyle Plumbing & Heating,ANM-62094,138892.12,31945.19,170837.31,flagged
+2026-03-17,Brennan Steel & Fixings,ANM-39791,67063.92,0.00,67063.92,flagged
+2026-03-03,Cork Commercial Hardware,ANM-57554,110278.18,25363.98,135642.16,flagged
+2026-03-01,Gallagher Tooling Ltd,ANM-89587,134443.66,30922.04,165365.70,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,95505.09,21966.17,117471.26,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,63120.73,0.00,63120.73,flagged
+2026-03-25,Meath Plant & Tool Hire,ANM-72484,120853.92,0.00,120853.92,flagged
+2026-03-28,Kavanagh Industrial Fasteners,ANM-55357,61312.86,14101.96,75414.82,flagged
+2026-03-15,Sullivan Plywood & Panels,ANM-58911,135658.91,31201.55,166860.46,flagged
+2026-03-23,Walsh Kitchen & Bathroom Trade,ANM-36783,63778.28,0.00,63778.28,flagged
+2026-03-12,Wexford Fixing Solutions,ANM-28650,53355.22,0.00,53355.22,flagged
+2026-03-20,Sullivan Plywood & Panels,ANM-22897,131390.48,0.00,131390.48,flagged
+2026-03-21,Clancy Site Consumables,ANM-75072,147417.86,33906.11,181323.97,flagged
+2026-03-19,Donegal Trade Insulation,ANM-74444,128596.36,29577.16,158173.52,flagged
+2026-03-02,Kavanagh Industrial Fasteners,ANM-15512,57376.85,13196.68,70573.53,flagged
+2026-03-19,Waterford Building Products,ANM-31136,130727.94,30067.43,160795.37,flagged
+2026-03-25,Brennan Steel & Fixings,ANM-84073,134276.53,0.00,134276.53,flagged
+2026-03-14,Murphy Building Supplies Ltd,ANM-94734,96776.17,22258.52,119034.69,flagged
+2026-03-27,Murphy Building Supplies Ltd,ANM-51927,60011.06,13802.54,73813.60,flagged
+2026-03-26,Nolan Safety Equipment,ANM-11747,54326.95,12495.20,66822.15,flagged
+2026-03-21,Fitzpatrick Timber Merchants,ANM-44427,135059.19,31063.61,166122.80,flagged
+2026-03-10,Nolan Safety Equipment,ANM-48539,97249.47,22367.38,119616.85,flagged
+2026-03-18,Higgins Electrical Trade,ANM-53693,116552.13,26806.99,143359.12,flagged
+2026-03-26,Donegal Trade Insulation,ANM-49080,88932.92,20454.57,109387.49,flagged
+2026-03-09,Waterford Building Products,ANM-73498,104836.33,24112.36,128948.69,flagged
+2026-03-22,Kavanagh Industrial Fasteners,ANM-45522,136595.68,31417.01,168012.69,flagged
+2026-03-11,Ryan Aggregates & Cement,ANM-65463,94428.22,0.00,94428.22,flagged
+2026-03-21,Liffey Trade Components,ANM-76213,110130.66,0.00,110130.66,flagged
+2026-03-17,Nolan Safety Equipment,ANM-59154,142680.26,0.00,142680.26,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,55414.57,0.00,55414.57,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,70441.07,16201.45,86642.52,flagged
+2026-03-09,Gallagher Tooling Ltd,ANM-72191,57617.42,0.00,57617.42,flagged
+2026-03-17,Kavanagh Industrial Fasteners,ANM-28861,92536.81,21283.47,113820.28,flagged
+2026-03-18,Donegal Trade Insulation,ANM-98991,52363.95,12043.71,64407.66,flagged
+2026-03-21,Walsh Kitchen & Bathroom Trade,ANM-37029,149006.59,0.00,149006.59,flagged
+2026-03-17,Higgins Electrical Trade,ANM-55135,60965.88,14022.15,74988.03,flagged
+2026-03-03,Waterford Building Products,ANM-78962,88370.74,20325.27,108696.01,flagged
+2026-03-24,Cork Commercial Hardware,ANM-95668,102181.65,0.00,102181.65,flagged
+2026-03-23,Laois Metal Fabrication Supplies,ANM-58834,119993.75,0.00,119993.75,flagged
+2026-03-15,Doyle Plumbing & Heating,ANM-52341,77052.93,0.00,77052.93,flagged
+2026-03-06,Keane Hardware Distribution,ANM-26094,82972.06,19083.57,102055.63,flagged
+2026-03-21,Donegal Trade Insulation,ANM-15365,59306.34,0.00,59306.34,flagged
+2026-03-04,Murphy Building Supplies Ltd,ANM-37658,98654.65,22690.57,121345.22,flagged
+2026-03-20,Fitzpatrick Timber Merchants,ANM-77998,138549.32,31866.34,170415.66,flagged
+2026-03-15,Kilkenny Trade Plastics,ANM-84394,62787.94,14441.23,77229.17,flagged
+2026-03-11,Fitzpatrick Timber Merchants,ANM-84744,86471.91,0.00,86471.91,flagged
+2026-03-26,Clancy Site Consumables,ANM-29575,127663.72,29362.66,157026.38,flagged
+2026-03-08,Murphy Building Supplies Ltd,ANM-49595,121721.04,27995.84,149716.88,flagged
+2026-03-16,O'Connell Electrical Wholesalers,ANM-98491,101645.87,0.00,101645.87,flagged
+2026-03-15,Moran Builders Merchanting,ANM-45220,74263.01,17080.49,91343.50,flagged
+2026-03-24,Kilkenny Trade Plastics,ANM-37883,142784.32,32840.39,175624.71,flagged
+2026-03-12,Donegal Trade Insulation,ANM-74375,92194.05,21204.63,113398.68,flagged
+2026-03-26,Clancy Site Consumables,ANM-16154,79462.08,0.00,79462.08,flagged
+2026-03-24,Moran Builders Merchanting,ANM-67396,97915.89,0.00,97915.89,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,132493.49,30473.50,162966.99,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,68023.61,15645.43,83669.04,flagged
+2026-03-14,Brennan Steel & Fixings,ANM-38479,129586.95,0.00,129586.95,flagged
+2026-03-26,Murphy Building Supplies Ltd,ANM-58424,84282.34,19384.94,103667.28,flagged
+2026-03-06,Waterford Building Products,ANM-52823,100884.24,23203.38,124087.62,flagged
+2026-03-13,Sullivan Plywood & Panels,ANM-47340,83364.23,19173.77,102538.00,flagged
+2026-03-15,Sullivan Plywood & Panels,ANM-72504,132895.61,0.00,132895.61,flagged
+2026-03-25,Ryan Aggregates & Cement,ANM-93278,85631.89,0.00,85631.89,flagged
+2026-03-13,McCarthy Roofing Supplies,ANM-16070,90878.16,0.00,90878.16,flagged
+2026-03-10,Higgins Electrical Trade,ANM-48759,58895.67,0.00,58895.67,flagged
+2026-03-08,Kilkenny Trade Plastics,ANM-88834,88956.32,0.00,88956.32,flagged
+2026-03-26,Donegal Trade Insulation,ANM-15987,107530.46,0.00,107530.46,flagged
+2026-03-09,Tipperary Site Services,ANM-26037,79506.61,18286.52,97793.13,flagged
+2026-03-06,Keane Hardware Distribution,ANM-72690,52921.31,12171.90,65093.21,flagged
+2026-03-07,Fitzpatrick Timber Merchants,ANM-63718,138059.99,31753.80,169813.79,flagged
+2026-03-16,Kilkenny Trade Plastics,ANM-31959,54794.41,12602.71,67397.12,flagged
+2026-03-24,O'Connell Electrical Wholesalers,ANM-54368,69163.87,15907.69,85071.56,flagged
+2026-03-04,Doyle Plumbing & Heating,ANM-95430,79022.22,18175.11,97197.33,flagged
+2026-03-28,Kilkenny Trade Plastics,ANM-58774,78130.47,17970.01,96100.48,flagged
+2026-03-25,Limerick Contractors Depot,ANM-24058,121547.15,27955.84,149502.99,flagged
+2026-03-06,Clancy Site Consumables,ANM-66501,134398.16,30911.58,165309.74,flagged
+2026-03-08,Walsh Kitchen & Bathroom Trade,ANM-83993,50720.90,11665.81,62386.71,flagged
+2026-03-07,Limerick Contractors Depot,ANM-35960,101788.99,23411.47,125200.46,flagged
+2026-03-19,Nolan Safety Equipment,ANM-61537,50248.23,0.00,50248.23,flagged
+2026-03-07,Kavanagh Industrial Fasteners,ANM-35074,138222.09,31791.08,170013.17,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,149586.02,34404.78,183990.80,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,116434.38,26779.91,143214.29,flagged
+2026-03-21,Brennan Steel & Fixings,ANM-77331,120976.15,0.00,120976.15,flagged
+2026-03-10,Waterford Building Products,ANM-58786,107926.21,0.00,107926.21,flagged
+2026-03-13,Murphy Building Supplies Ltd,ANM-62305,131523.27,30250.35,161773.62,flagged
+2026-03-15,Waterford Building Products,ANM-97490,138195.07,31784.87,169979.94,flagged
+2026-03-19,Gallagher Tooling Ltd,ANM-12795,95927.03,22063.22,117990.25,flagged
+2026-03-21,Higgins Electrical Trade,ANM-23089,145342.05,0.00,145342.05,flagged
+2026-03-19,Doyle Plumbing & Heating,ANM-85689,139216.09,32019.70,171235.79,flagged
+2026-03-09,Higgins Electrical Trade,ANM-32487,108129.89,24869.87,132999.76,flagged
+2026-03-14,Higgins Electrical Trade,ANM-54442,133233.75,30643.76,163877.51,flagged
+2026-03-18,O'Connell Electrical Wholesalers,ANM-91993,66143.02,15212.89,81355.91,flagged
+2026-03-25,Laois Metal Fabrication Supplies,ANM-83306,86430.61,0.00,86430.61,flagged
+2026-03-12,Brennan Steel & Fixings,ANM-92724,96703.13,22241.72,118944.85,flagged
+2026-03-28,Wexford Fixing Solutions,ANM-94636,98690.59,0.00,98690.59,flagged
+2026-03-16,Moran Builders Merchanting,ANM-48106,99865.42,22969.05,122834.47,flagged
+2026-03-19,Higgins Electrical Trade,ANM-96052,68264.20,0.00,68264.20,flagged
+2026-03-02,Kavanagh Industrial Fasteners,ANM-47197,127491.84,29323.12,156814.96,flagged
+2026-03-04,Wexford Fixing Solutions,ANM-27074,87890.79,20214.88,108105.67,flagged
+2026-03-11,Gallagher Tooling Ltd,ANM-60700,65008.44,14951.94,79960.38,flagged
+2026-03-24,Offaly Timber & Joinery,ANM-28796,82000.00,0.00,82000.00,flagged
+2026-03-15,Higgins Electrical Trade,ANM-41215,82964.66,19081.87,102046.53,flagged
+2026-03-02,Moran Builders Merchanting,ANM-59915,118858.46,27337.45,146195.91,flagged
+2026-03-26,McCarthy Roofing Supplies,ANM-95872,74418.92,17116.35,91535.27,flagged
+2026-03-21,Higgins Electrical Trade,ANM-24594,98327.66,22615.36,120943.02,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,111658.07,25681.36,137339.43,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,113651.08,0.00,113651.08,flagged
+2026-03-05,Higgins Electrical Trade,ANM-86355,105658.52,0.00,105658.52,flagged
+2026-03-26,Brennan Steel & Fixings,ANM-45402,114062.00,0.00,114062.00,flagged
+2026-03-24,Kavanagh Industrial Fasteners,ANM-69160,78250.13,17997.53,96247.66,flagged
+2026-03-03,McCarthy Roofing Supplies,ANM-36938,56745.40,0.00,56745.40,flagged
+2026-03-23,Wexford Fixing Solutions,ANM-64002,111437.85,25630.71,137068.56,flagged
+2026-03-21,Doyle Plumbing & Heating,ANM-14726,75568.00,0.00,75568.00,flagged
+2026-03-21,McCarthy Roofing Supplies,ANM-95280,55451.02,0.00,55451.02,flagged
+2026-03-24,Cork Commercial Hardware,ANM-90741,147881.32,34012.70,181894.02,flagged
+2026-03-25,Westmeath FastFix Industrial,ANM-30460,110372.25,25385.62,135757.87,flagged
+2026-03-08,Clancy Site Consumables,ANM-16658,96268.46,22141.75,118410.21,flagged
+2026-03-10,Sullivan Plywood & Panels,ANM-49714,72067.65,0.00,72067.65,flagged
+2026-03-04,Wexford Fixing Solutions,ANM-49570,63746.18,0.00,63746.18,flagged
+2026-03-20,Doyle Plumbing & Heating,ANM-99339,141713.92,0.00,141713.92,flagged
+2026-03-17,Wexford Fixing Solutions,ANM-35768,122048.32,0.00,122048.32,flagged
+2026-03-26,Byrne Paints Ireland,ANM-31784,148164.88,0.00,148164.88,flagged
+2026-03-16,Ryan Aggregates & Cement,ANM-98438,107274.33,24673.10,131947.43,flagged
+2026-03-02,Walsh Kitchen & Bathroom Trade,ANM-95573,116468.35,26787.72,143256.07,flagged
+2026-03-29,Byrne Paints Ireland,ANM-86340,69766.58,16046.31,85812.89,flagged
+2026-03-12,Gallagher Tooling Ltd,ANM-71295,120624.50,27743.64,148368.14,flagged
+2026-03-07,Kavanagh Industrial Fasteners,ANM-33036,98493.72,0.00,98493.72,flagged
+2026-03-14,O'Connell Electrical Wholesalers,ANM-52379,133834.18,0.00,133834.18,flagged
+2026-03-09,Galway Workshop Essentials,ANM-35658,79384.34,18258.40,97642.74,flagged
+2026-03-14,Meath Plant & Tool Hire,ANM-50386,135587.12,0.00,135587.12,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,59833.50,13761.71,73595.21,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,108531.02,24962.13,133493.15,flagged
+2026-03-16,Liffey Trade Components,ANM-86960,50531.37,0.00,50531.37,flagged
+2026-03-12,Brennan Steel & Fixings,ANM-37133,101986.13,23456.81,125442.94,flagged
+2026-03-17,Walsh Kitchen & Bathroom Trade,ANM-17427,86118.65,19807.29,105925.94,flagged
+2026-03-12,Fitzpatrick Timber Merchants,ANM-72832,50060.37,11513.89,61574.26,flagged
+2026-03-10,Walsh Kitchen & Bathroom Trade,ANM-68677,132125.41,30388.84,162514.25,flagged
+2026-03-14,Moran Builders Merchanting,ANM-52542,102482.82,0.00,102482.82,flagged
+2026-03-09,Brennan Steel & Fixings,ANM-32761,79652.79,0.00,79652.79,flagged
+2026-03-17,Limerick Contractors Depot,ANM-10341,117790.68,0.00,117790.68,flagged
+2026-03-28,Limerick Contractors Depot,ANM-62069,83437.57,0.00,83437.57,flagged
+2026-03-25,Ryan Aggregates & Cement,ANM-48574,104393.88,24010.59,128404.47,flagged
+2026-03-08,Walsh Kitchen & Bathroom Trade,ANM-54799,98377.64,0.00,98377.64,flagged
+2026-03-08,O'Connell Electrical Wholesalers,ANM-96841,64880.44,14922.50,79802.94,flagged
+2026-03-03,Tipperary Site Services,ANM-89707,140339.98,32278.20,172618.18,flagged
+2026-03-05,Limerick Contractors Depot,ANM-13544,75555.32,17377.72,92933.04,flagged
+2026-03-05,McCarthy Roofing Supplies,ANM-77306,126092.87,29001.36,155094.23,flagged
+2026-03-05,Gallagher Tooling Ltd,ANM-85995,106552.35,24507.04,131059.39,flagged
+2026-03-22,Keane Hardware Distribution,ANM-32218,147499.43,33924.87,181424.30,flagged
+2026-03-18,Tipperary Site Services,ANM-53114,74936.34,0.00,74936.34,flagged
+2026-03-13,Clancy Site Consumables,ANM-37621,68621.21,15782.88,84404.09,flagged
+2026-03-07,Waterford Building Products,ANM-41331,136619.84,31422.56,168042.40,flagged
+2026-03-13,Laois Metal Fabrication Supplies,ANM-50480,143605.04,33029.16,176634.20,flagged
+2026-03-26,Brennan Steel & Fixings,ANM-29611,62476.79,14369.66,76846.45,flagged
+2026-03-17,Wexford Fixing Solutions,ANM-23790,110137.53,25331.63,135469.16,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,134005.40,30821.24,164826.64,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,114119.15,0.00,114119.15,flagged
+2026-03-05,Westmeath FastFix Industrial,ANM-60226,70673.10,0.00,70673.10,flagged
+2026-03-05,Keane Hardware Distribution,ANM-59050,82944.45,0.00,82944.45,flagged
+2026-03-26,Sullivan Plywood & Panels,ANM-96910,52776.75,12138.65,64915.40,flagged
+2026-03-21,Westmeath FastFix Industrial,ANM-97200,146383.83,0.00,146383.83,flagged
+2026-03-20,Tipperary Site Services,ANM-89000,93407.56,21483.74,114891.30,flagged
+2026-03-27,Westmeath FastFix Industrial,ANM-88527,53388.27,0.00,53388.27,flagged
+2026-03-26,Tipperary Site Services,ANM-42210,111279.75,0.00,111279.75,flagged
+2026-03-17,O'Connell Electrical Wholesalers,ANM-30690,103126.20,23719.03,126845.23,flagged
+2026-03-14,Wexford Fixing Solutions,ANM-71059,114805.21,0.00,114805.21,flagged
+2026-03-23,Kavanagh Industrial Fasteners,ANM-35004,112642.24,0.00,112642.24,flagged
+2026-03-11,Keane Hardware Distribution,ANM-38162,62746.19,14431.62,77177.81,flagged
+2026-03-20,Keane Hardware Distribution,ANM-95798,134887.26,31024.07,165911.33,flagged
+2026-03-07,Moran Builders Merchanting,ANM-51174,61366.71,14114.34,75481.05,flagged
+2026-03-07,Clancy Site Consumables,ANM-29805,63091.33,14511.01,77602.34,flagged
+2026-03-10,Kavanagh Industrial Fasteners,ANM-90905,100293.49,23067.50,123360.99,flagged
+2026-03-14,Byrne Paints Ireland,ANM-86961,59835.35,13762.13,73597.48,flagged
+2026-03-03,Ryan Aggregates & Cement,ANM-36346,107018.77,24614.32,131633.09,flagged
+2026-03-21,Laois Metal Fabrication Supplies,ANM-54198,148239.32,34095.04,182334.36,flagged
+2026-03-18,Galway Workshop Essentials,ANM-13626,136890.42,31484.80,168375.22,flagged
+2026-03-16,Donegal Trade Insulation,ANM-94875,74333.48,0.00,74333.48,flagged
+2026-03-06,Offaly Timber & Joinery,ANM-19530,69967.04,0.00,69967.04,flagged
+2026-03-24,Liffey Trade Components,ANM-61913,66591.23,0.00,66591.23,flagged
+2026-03-20,Ryan Aggregates & Cement,ANM-59670,136069.09,31295.89,167364.98,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,66956.09,0.00,66956.09,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,91424.49,21027.63,112452.12,flagged
+2026-03-24,Offaly Timber & Joinery,ANM-66522,68989.78,0.00,68989.78,flagged
+2026-03-13,Fitzpatrick Timber Merchants,ANM-98384,126612.50,0.00,126612.50,flagged
+2026-03-08,Keane Hardware Distribution,ANM-35283,71922.90,0.00,71922.90,flagged
+2026-03-05,Higgins Electrical Trade,ANM-20175,129048.71,29681.20,158729.91,flagged
+2026-03-12,Wexford Fixing Solutions,ANM-32037,97277.37,0.00,97277.37,flagged
+2026-03-18,Tipperary Site Services,ANM-47000,135529.12,31171.70,166700.82,flagged
+2026-03-21,Sullivan Plywood & Panels,ANM-80692,120231.56,27653.26,147884.82,flagged
+2026-03-07,Meath Plant & Tool Hire,ANM-49350,101816.06,23417.69,125233.75,flagged
+2026-03-16,Donegal Trade Insulation,ANM-51079,105659.01,24301.57,129960.58,flagged
+2026-03-08,Westmeath FastFix Industrial,ANM-34185,110402.80,0.00,110402.80,flagged
+2026-03-18,Nolan Safety Equipment,ANM-38020,50465.27,0.00,50465.27,flagged
+2026-03-18,Laois Metal Fabrication Supplies,ANM-13416,85330.94,19626.12,104957.06,flagged
+2026-03-14,Wexford Fixing Solutions,ANM-94054,71207.42,16377.71,87585.13,flagged
+2026-03-09,Cork Commercial Hardware,ANM-25385,141258.11,32489.37,173747.48,flagged
+2026-03-05,Kilkenny Trade Plastics,ANM-94614,53128.17,0.00,53128.17,flagged
+2026-03-08,Westmeath FastFix Industrial,ANM-36104,121703.94,0.00,121703.94,flagged
+2026-03-13,Waterford Building Products,ANM-42740,143597.42,0.00,143597.42,flagged
+2026-03-19,Moran Builders Merchanting,ANM-11437,83100.82,19113.19,102214.01,flagged
+2026-03-10,Meath Plant & Tool Hire,ANM-59451,71084.67,0.00,71084.67,flagged
+2026-03-25,Ryan Aggregates & Cement,ANM-18726,95602.22,21988.51,117590.73,flagged
+2026-03-28,Cork Commercial Hardware,ANM-91448,100165.36,0.00,100165.36,flagged
+2026-03-06,Moran Builders Merchanting,ANM-79401,145708.41,33512.93,179221.34,flagged
+2026-03-12,Laois Metal Fabrication Supplies,ANM-78761,113980.56,0.00,113980.56,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,141133.25,0.00,141133.25,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,96858.12,22277.37,119135.49,flagged
+2026-03-06,Laois Metal Fabrication Supplies,ANM-67765,131140.14,0.00,131140.14,flagged
+2026-03-20,Limerick Contractors Depot,ANM-22586,109967.85,25292.61,135260.46,flagged
+2026-03-22,Keane Hardware Distribution,ANM-88749,116067.42,0.00,116067.42,flagged
+2026-03-27,O'Connell Electrical Wholesalers,ANM-99179,119082.62,27389.00,146471.62,flagged
+2026-03-19,Kavanagh Industrial Fasteners,ANM-14039,66807.21,0.00,66807.21,flagged
+2026-03-21,Donegal Trade Insulation,ANM-12138,94241.93,21675.64,115917.57,flagged
+2026-03-22,Tipperary Site Services,ANM-93993,58161.95,0.00,58161.95,flagged
+2026-03-10,Fitzpatrick Timber Merchants,ANM-55350,65889.14,15154.50,81043.64,flagged
+2026-03-19,Laois Metal Fabrication Supplies,ANM-16870,131596.25,0.00,131596.25,flagged
+2026-03-28,Galway Workshop Essentials,ANM-50799,110302.60,0.00,110302.60,flagged
+2026-03-19,Kavanagh Industrial Fasteners,ANM-12342,69325.01,0.00,69325.01,flagged
+2026-03-13,Liffey Trade Components,ANM-62864,106941.72,0.00,106941.72,flagged
+2026-03-26,Westmeath FastFix Industrial,ANM-40631,125155.40,28785.74,153941.14,flagged
+2026-03-23,Murphy Building Supplies Ltd,ANM-11258,50908.59,11708.98,62617.57,flagged
+2026-03-04,Kilkenny Trade Plastics,ANM-62278,106063.81,24394.68,130458.49,flagged
+2026-03-05,Clancy Site Consumables,ANM-29576,116404.60,26773.06,143177.66,flagged
+2026-03-07,Kilkenny Trade Plastics,ANM-98160,62784.02,0.00,62784.02,flagged
+2026-03-09,Cork Commercial Hardware,ANM-91459,87719.36,0.00,87719.36,flagged
+2026-03-27,Kavanagh Industrial Fasteners,ANM-39772,77462.03,17816.27,95278.30,flagged
+2026-03-12,Tipperary Site Services,ANM-63195,116278.91,26744.15,143023.06,flagged
+2026-03-28,Brennan Steel & Fixings,ANM-53562,50953.27,11719.25,62672.52,flagged
+2026-03-10,Sullivan Plywood & Panels,ANM-39353,115983.61,26676.23,142659.84,flagged
+2026-03-09,Brennan Steel & Fixings,ANM-24641,140964.43,32421.82,173386.25,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,120047.00,27610.81,147657.81,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,83954.27,19309.48,103263.75,flagged
+2026-03-25,Clancy Site Consumables,ANM-23836,99391.54,0.00,99391.54,flagged
+2026-03-17,Donegal Trade Insulation,ANM-45740,140351.02,32280.73,172631.75,flagged
+2026-03-04,Gallagher Tooling Ltd,ANM-66795,105087.31,24170.08,129257.39,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-76030,79540.82,18294.39,97835.21,flagged
+2026-03-03,Waterford Building Products,ANM-67616,144532.38,0.00,144532.38,flagged
+2026-03-26,Kilkenny Trade Plastics,ANM-85140,89666.22,20623.23,110289.45,flagged
+2026-03-10,Gallagher Tooling Ltd,ANM-21121,130084.30,0.00,130084.30,flagged
+2026-03-16,Limerick Contractors Depot,ANM-26739,76640.67,0.00,76640.67,flagged
+2026-03-04,Waterford Building Products,ANM-41298,76319.62,17553.51,93873.13,flagged
+2026-03-03,Nolan Safety Equipment,ANM-41736,59455.83,13674.84,73130.67,flagged
+2026-03-06,Westmeath FastFix Industrial,ANM-75250,75458.51,0.00,75458.51,flagged
+2026-03-16,Westmeath FastFix Industrial,ANM-73849,99233.02,0.00,99233.02,flagged
+2026-03-22,Kilkenny Trade Plastics,ANM-22622,143484.62,33001.46,176486.08,flagged
+2026-03-25,Kavanagh Industrial Fasteners,ANM-42912,105779.59,24329.31,130108.90,flagged
+2026-03-02,Moran Builders Merchanting,ANM-34632,100960.50,23220.92,124181.42,flagged
+2026-03-07,Brennan Steel & Fixings,ANM-66732,90538.80,20823.92,111362.72,flagged
+2026-03-21,Walsh Kitchen & Bathroom Trade,ANM-82676,142191.98,0.00,142191.98,flagged
+2026-03-22,Nolan Safety Equipment,ANM-71181,134301.96,0.00,134301.96,flagged
+2026-03-20,Clancy Site Consumables,ANM-99083,118694.06,0.00,118694.06,flagged
+2026-03-11,Laois Metal Fabrication Supplies,ANM-98302,94384.51,21708.44,116092.95,flagged
+2026-03-21,Cork Commercial Hardware,ANM-16743,81068.41,18645.73,99714.14,flagged
+2026-03-09,Clancy Site Consumables,ANM-54028,88821.22,20428.88,109250.10,flagged
+2026-03-07,Limerick Contractors Depot,ANM-34016,93489.69,0.00,93489.69,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,109379.47,25157.28,134536.75,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,62602.35,14398.54,77000.89,flagged
+2026-03-03,Ryan Aggregates & Cement,ANM-62641,142065.39,0.00,142065.39,flagged
+2026-03-09,Clancy Site Consumables,ANM-28115,88267.64,0.00,88267.64,flagged
+2026-03-17,Meath Plant & Tool Hire,ANM-95632,55244.24,0.00,55244.24,flagged
+2026-03-04,Offaly Timber & Joinery,ANM-60273,127746.51,29381.70,157128.21,flagged
+2026-03-14,Meath Plant & Tool Hire,ANM-17123,112029.61,25766.81,137796.42,flagged
+2026-03-07,Fitzpatrick Timber Merchants,ANM-45830,80713.92,18564.20,99278.12,flagged
+2026-03-04,Westmeath FastFix Industrial,ANM-38892,114841.56,0.00,114841.56,flagged
+2026-03-18,Walsh Kitchen & Bathroom Trade,ANM-85034,59796.31,13753.15,73549.46,flagged
+2026-03-02,Higgins Electrical Trade,ANM-69127,79594.12,18306.65,97900.77,flagged
+2026-03-15,Gallagher Tooling Ltd,ANM-88877,97563.07,0.00,97563.07,flagged
+2026-03-17,Murphy Building Supplies Ltd,ANM-82547,101117.94,0.00,101117.94,flagged
+2026-03-20,Cork Commercial Hardware,ANM-28109,56636.05,13026.29,69662.34,flagged
+2026-03-21,Limerick Contractors Depot,ANM-42661,141356.22,0.00,141356.22,flagged
+2026-03-04,Nolan Safety Equipment,ANM-78149,122911.10,0.00,122911.10,flagged
+2026-03-13,Keane Hardware Distribution,ANM-37106,54741.00,0.00,54741.00,flagged
+2026-03-15,Liffey Trade Components,ANM-60900,119202.69,27416.62,146619.31,flagged
+2026-03-18,Cork Commercial Hardware,ANM-22482,149922.00,34482.06,184404.06,flagged
+2026-03-03,Laois Metal Fabrication Supplies,ANM-54939,51552.64,11857.11,63409.75,flagged
+2026-03-18,Brennan Steel & Fixings,ANM-13075,52646.48,12108.69,64755.17,flagged
+2026-03-15,Wexford Fixing Solutions,ANM-39042,77623.38,0.00,77623.38,flagged
+2026-03-26,Brennan Steel & Fixings,ANM-36585,124041.32,28529.50,152570.82,flagged
+2026-03-22,Tipperary Site Services,ANM-74449,72730.31,16727.97,89458.28,flagged
+2026-03-10,Kavanagh Industrial Fasteners,ANM-67165,133895.46,30795.96,164691.42,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,122007.89,0.00,122007.89,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,93935.92,21605.26,115541.18,flagged
+2026-03-17,Brennan Steel & Fixings,ANM-83426,134628.20,0.00,134628.20,flagged
+2026-03-18,Meath Plant & Tool Hire,ANM-86679,94058.88,21633.54,115692.42,flagged
+2026-03-12,Moran Builders Merchanting,ANM-50678,83118.56,19117.27,102235.83,flagged
+2026-03-11,Brennan Steel & Fixings,ANM-25271,122846.95,28254.80,151101.75,flagged
+2026-03-10,Nolan Safety Equipment,ANM-83521,106449.31,0.00,106449.31,flagged
+2026-03-17,Laois Metal Fabrication Supplies,ANM-68717,62694.16,14419.66,77113.82,flagged
+2026-03-18,Waterford Building Products,ANM-91364,130278.50,29964.06,160242.56,flagged
+2026-03-04,Wexford Fixing Solutions,ANM-46456,118492.85,27253.36,145746.21,flagged
+2026-03-06,Keane Hardware Distribution,ANM-69403,102192.07,0.00,102192.07,flagged
+2026-03-25,Fitzpatrick Timber Merchants,ANM-34871,92879.61,0.00,92879.61,flagged
+2026-03-15,Nolan Safety Equipment,ANM-21159,90287.33,20766.09,111053.42,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-87631,141148.60,32464.18,173612.78,flagged
+2026-03-20,Sullivan Plywood & Panels,ANM-95792,135579.05,31183.18,166762.23,flagged
+2026-03-04,Byrne Paints Ireland,ANM-28192,101822.62,23419.20,125241.82,flagged
+2026-03-02,Murphy Building Supplies Ltd,ANM-78433,68957.92,15860.32,84818.24,flagged
+2026-03-22,Limerick Contractors Depot,ANM-81387,55008.04,12651.85,67659.89,flagged
+2026-03-25,Offaly Timber & Joinery,ANM-24564,86273.45,19842.89,106116.34,flagged
+2026-03-08,Kilkenny Trade Plastics,ANM-11187,95785.46,22030.66,117816.12,flagged
+2026-03-07,Limerick Contractors Depot,ANM-46267,57371.56,0.00,57371.56,flagged
+2026-03-13,Galway Workshop Essentials,ANM-99131,67378.04,15496.95,82874.99,flagged
+2026-03-23,O'Connell Electrical Wholesalers,ANM-25632,147186.51,33852.90,181039.41,flagged
+2026-03-03,Keane Hardware Distribution,ANM-27326,61427.37,14128.30,75555.67,flagged
+2026-03-25,Westmeath FastFix Industrial,ANM-24464,67844.20,0.00,67844.20,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,95701.31,0.00,95701.31,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,57242.33,13165.74,70408.07,flagged
+2026-03-08,Offaly Timber & Joinery,ANM-67273,140919.37,0.00,140919.37,flagged
+2026-03-07,Tipperary Site Services,ANM-76764,84224.61,0.00,84224.61,flagged
+2026-03-07,Gallagher Tooling Ltd,ANM-60058,102058.47,0.00,102058.47,flagged
+2026-03-23,Meath Plant & Tool Hire,ANM-74009,90180.20,20741.45,110921.65,flagged
+2026-03-23,Murphy Building Supplies Ltd,ANM-29945,65266.71,0.00,65266.71,flagged
+2026-03-22,Higgins Electrical Trade,ANM-20292,61467.81,14137.60,75605.41,flagged
+2026-03-05,Brennan Steel & Fixings,ANM-39580,74189.67,17063.62,91253.29,flagged
+2026-03-15,Brennan Steel & Fixings,ANM-64289,130300.03,29969.01,160269.04,flagged
+2026-03-16,Laois Metal Fabrication Supplies,ANM-64979,105177.19,24190.75,129367.94,flagged
+2026-03-27,Fitzpatrick Timber Merchants,ANM-98339,112018.51,25764.26,137782.77,flagged
+2026-03-22,Keane Hardware Distribution,ANM-44829,77996.03,17939.09,95935.12,flagged
+2026-03-28,Byrne Paints Ireland,ANM-43238,80243.13,18455.92,98699.05,flagged
+2026-03-18,O'Connell Electrical Wholesalers,ANM-25366,99308.12,22840.87,122148.99,flagged
+2026-03-08,McCarthy Roofing Supplies,ANM-35445,55559.00,12778.57,68337.57,flagged
+2026-03-03,Gallagher Tooling Ltd,ANM-49951,145557.85,33478.31,179036.16,flagged
+2026-03-26,Keane Hardware Distribution,ANM-32392,63667.81,14643.60,78311.41,flagged
+2026-03-14,Fitzpatrick Timber Merchants,ANM-47044,115728.57,26617.57,142346.14,flagged
+2026-03-26,Wexford Fixing Solutions,ANM-24862,77279.35,17774.25,95053.60,flagged
+2026-03-11,Brennan Steel & Fixings,ANM-84471,143967.58,33112.54,177080.12,flagged
+2026-03-05,Higgins Electrical Trade,ANM-84790,72401.99,0.00,72401.99,flagged
+2026-03-02,Wexford Fixing Solutions,ANM-30119,77629.86,0.00,77629.86,flagged
+2026-03-25,Byrne Paints Ireland,ANM-96565,138567.60,0.00,138567.60,flagged
+2026-03-02,O'Connell Electrical Wholesalers,ANM-27641,88105.87,20264.35,108370.22,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,147126.95,33839.20,180966.15,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,94684.25,21777.38,116461.63,flagged
+2026-03-26,Meath Plant & Tool Hire,ANM-65285,128329.20,0.00,128329.20,flagged
+2026-03-11,Westmeath FastFix Industrial,ANM-46008,88536.71,20363.44,108900.15,flagged
+2026-03-05,Keane Hardware Distribution,ANM-42812,94722.93,21786.27,116509.20,flagged
+2026-03-12,Laois Metal Fabrication Supplies,ANM-23001,143035.83,32898.24,175934.07,flagged
+2026-03-08,Sullivan Plywood & Panels,ANM-19166,99143.40,22802.98,121946.38,flagged
+2026-03-27,Kilkenny Trade Plastics,ANM-74140,109289.20,25136.52,134425.72,flagged
+2026-03-20,Cork Commercial Hardware,ANM-70038,117341.56,26988.56,144330.12,flagged
+2026-03-23,Laois Metal Fabrication Supplies,ANM-87718,135291.93,31117.14,166409.07,flagged
+2026-03-15,Ryan Aggregates & Cement,ANM-48773,138283.45,31805.19,170088.64,flagged
+2026-03-26,Cork Commercial Hardware,ANM-79530,126391.62,0.00,126391.62,flagged
+2026-03-11,Galway Workshop Essentials,ANM-41327,147887.52,0.00,147887.52,flagged
+2026-03-06,Doyle Plumbing & Heating,ANM-49831,127327.43,0.00,127327.43,flagged
+2026-03-06,Keane Hardware Distribution,ANM-43455,104441.43,0.00,104441.43,flagged
+2026-03-29,Wexford Fixing Solutions,ANM-66611,121996.38,28059.17,150055.55,flagged
+2026-03-27,Donegal Trade Insulation,ANM-88057,83363.59,19173.63,102537.22,flagged
+2026-03-10,Keane Hardware Distribution,ANM-96026,132878.34,30562.02,163440.36,flagged
+2026-03-25,McCarthy Roofing Supplies,ANM-87541,95323.13,21924.32,117247.45,flagged
+2026-03-12,Doyle Plumbing & Heating,ANM-59217,108177.15,0.00,108177.15,flagged
+2026-03-27,O'Connell Electrical Wholesalers,ANM-61029,61942.62,14246.80,76189.42,flagged
+2026-03-27,Moran Builders Merchanting,ANM-42453,114000.81,26220.19,140221.00,flagged
+2026-03-20,Kavanagh Industrial Fasteners,ANM-85042,79494.81,0.00,79494.81,flagged
+2026-03-25,Waterford Building Products,ANM-28706,79443.30,0.00,79443.30,flagged
+2026-03-15,Sullivan Plywood & Panels,ANM-72367,115162.52,26487.38,141649.90,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,73863.23,16988.54,90851.77,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,84556.11,0.00,84556.11,flagged
+2026-03-28,Byrne Paints Ireland,ANM-75640,85260.83,0.00,85260.83,flagged
+2026-03-08,Clancy Site Consumables,ANM-59754,117681.20,27066.68,144747.88,flagged
+2026-03-08,Fitzpatrick Timber Merchants,ANM-24510,56379.58,12967.30,69346.88,flagged
+2026-03-15,Moran Builders Merchanting,ANM-63364,128317.21,29512.96,157830.17,flagged
+2026-03-18,Galway Workshop Essentials,ANM-70501,104219.65,23970.52,128190.17,flagged
+2026-03-08,Meath Plant & Tool Hire,ANM-26456,93983.84,0.00,93983.84,flagged
+2026-03-05,Laois Metal Fabrication Supplies,ANM-70355,86775.91,0.00,86775.91,flagged
+2026-03-18,Westmeath FastFix Industrial,ANM-41687,102420.17,0.00,102420.17,flagged
+2026-03-04,Byrne Paints Ireland,ANM-91704,91977.65,21154.86,113132.51,flagged
+2026-03-29,Higgins Electrical Trade,ANM-49177,65742.75,15120.83,80863.58,flagged
+2026-03-19,McCarthy Roofing Supplies,ANM-89339,80038.67,18408.89,98447.56,flagged
+2026-03-25,Offaly Timber & Joinery,ANM-13550,122702.18,0.00,122702.18,flagged
+2026-03-04,Offaly Timber & Joinery,ANM-13893,119306.53,27440.50,146747.03,flagged
+2026-03-23,Meath Plant & Tool Hire,ANM-23145,123489.47,0.00,123489.47,flagged
+2026-03-29,Kavanagh Industrial Fasteners,ANM-27587,113414.26,26085.28,139499.54,flagged
+2026-03-10,Laois Metal Fabrication Supplies,ANM-88522,142222.80,0.00,142222.80,flagged
+2026-03-11,Waterford Building Products,ANM-31947,88321.45,20313.93,108635.38,flagged
+2026-03-23,Donegal Trade Insulation,ANM-91275,134997.00,31049.31,166046.31,flagged
+2026-03-15,Westmeath FastFix Industrial,ANM-56919,59883.04,13773.10,73656.14,flagged
+2026-03-25,Laois Metal Fabrication Supplies,ANM-98901,113772.03,26167.57,139939.60,flagged
+2026-03-28,Sullivan Plywood & Panels,ANM-95409,95112.37,21875.85,116988.22,flagged
+2026-03-01,Murphy Building Supplies Ltd,ANM-76854,134544.55,30945.25,165489.80,flagged
+2026-03-15,Limerick Contractors Depot,ANM-72661,134189.25,30863.53,165052.78,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,109949.88,25288.47,135238.35,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,85821.62,19738.97,105560.59,flagged
+2026-03-21,Limerick Contractors Depot,ANM-33470,51602.33,0.00,51602.33,flagged
+2026-03-03,Kavanagh Industrial Fasteners,ANM-37126,115336.00,26527.28,141863.28,flagged
+2026-03-09,Doyle Plumbing & Heating,ANM-83156,76020.47,17484.71,93505.18,flagged
+2026-03-03,Westmeath FastFix Industrial,ANM-98555,113770.08,26167.12,139937.20,flagged
+2026-03-12,Sullivan Plywood & Panels,ANM-60150,134496.96,30934.30,165431.26,flagged
+2026-03-07,Higgins Electrical Trade,ANM-62445,139426.48,0.00,139426.48,flagged
+2026-03-08,O'Connell Electrical Wholesalers,ANM-46108,124881.63,0.00,124881.63,flagged
+2026-03-15,Wexford Fixing Solutions,ANM-80156,100736.48,0.00,100736.48,flagged
+2026-03-23,Waterford Building Products,ANM-97665,67818.96,15598.36,83417.32,flagged
+2026-03-17,Ryan Aggregates & Cement,ANM-90208,133955.43,30809.75,164765.18,flagged
+2026-03-02,Kavanagh Industrial Fasteners,ANM-14934,113355.32,26071.72,139427.04,flagged
+2026-03-03,Limerick Contractors Depot,ANM-46261,90054.86,20712.62,110767.48,flagged
+2026-03-18,Brennan Steel & Fixings,ANM-51280,59745.14,13741.38,73486.52,flagged
+2026-03-23,Liffey Trade Components,ANM-75796,55058.22,12663.39,67721.61,flagged
+2026-03-27,Liffey Trade Components,ANM-98143,92062.46,21174.37,113236.83,flagged
+2026-03-05,Walsh Kitchen & Bathroom Trade,ANM-98999,127232.97,29263.58,156496.55,flagged
+2026-03-13,Limerick Contractors Depot,ANM-31569,75930.08,17463.92,93394.00,flagged
+2026-03-23,Laois Metal Fabrication Supplies,ANM-20418,122643.70,28208.05,150851.75,flagged
+2026-03-13,Clancy Site Consumables,ANM-18308,97951.48,0.00,97951.48,flagged
+2026-03-02,Meath Plant & Tool Hire,ANM-44164,60595.36,13936.93,74532.29,flagged
+2026-03-10,Limerick Contractors Depot,ANM-63285,125868.68,28949.80,154818.48,flagged
+2026-03-26,Wexford Fixing Solutions,ANM-38930,76223.45,17531.39,93754.84,flagged
+2026-03-22,Ryan Aggregates & Cement,ANM-55905,129395.39,29760.94,159156.33,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,67444.12,0.00,67444.12,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,111430.25,25628.96,137059.21,flagged
+2026-03-06,Liffey Trade Components,ANM-59031,149020.76,0.00,149020.76,flagged
+2026-03-27,Moran Builders Merchanting,ANM-86518,58606.19,13479.42,72085.61,flagged
+2026-03-24,McCarthy Roofing Supplies,ANM-82211,83104.12,19113.95,102218.07,flagged
+2026-03-20,Fitzpatrick Timber Merchants,ANM-14923,65544.96,15075.34,80620.30,flagged
+2026-03-14,Cork Commercial Hardware,ANM-30751,74316.73,17092.85,91409.58,flagged
+2026-03-12,Waterford Building Products,ANM-37026,125993.13,28978.42,154971.55,flagged
+2026-03-25,Waterford Building Products,ANM-74879,68105.82,0.00,68105.82,flagged
+2026-03-27,Waterford Building Products,ANM-94199,145290.93,0.00,145290.93,flagged
+2026-03-07,Keane Hardware Distribution,ANM-69778,114539.70,26344.13,140883.83,flagged
+2026-03-02,Doyle Plumbing & Heating,ANM-26903,75855.83,0.00,75855.83,flagged
+2026-03-05,Offaly Timber & Joinery,ANM-67646,109930.63,0.00,109930.63,flagged
+2026-03-01,Offaly Timber & Joinery,ANM-60582,135427.02,0.00,135427.02,flagged
+2026-03-25,Laois Metal Fabrication Supplies,ANM-93422,110312.36,25371.84,135684.20,flagged
+2026-03-20,Moran Builders Merchanting,ANM-97838,126918.42,29191.24,156109.66,flagged
+2026-03-09,Kavanagh Industrial Fasteners,ANM-92211,115357.67,26532.26,141889.93,flagged
+2026-03-26,Wexford Fixing Solutions,ANM-17533,133614.52,0.00,133614.52,flagged
+2026-03-25,Fitzpatrick Timber Merchants,ANM-67961,100736.78,0.00,100736.78,flagged
+2026-03-11,Wexford Fixing Solutions,ANM-36807,146482.21,33690.91,180173.12,flagged
+2026-03-18,Meath Plant & Tool Hire,ANM-11116,50075.08,11517.27,61592.35,flagged
+2026-03-08,Waterford Building Products,ANM-84822,127154.04,29245.43,156399.47,flagged
+2026-03-21,McCarthy Roofing Supplies,ANM-63598,53280.93,0.00,53280.93,flagged
+2026-03-13,Brennan Steel & Fixings,ANM-16299,120752.30,27773.03,148525.33,flagged
+2026-03-17,Offaly Timber & Joinery,ANM-69739,148219.70,34090.53,182310.23,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,92437.11,21260.54,113697.65,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,146580.77,0.00,146580.77,flagged
+2026-03-18,Offaly Timber & Joinery,ANM-70168,64552.01,0.00,64552.01,flagged
+2026-03-07,Limerick Contractors Depot,ANM-85634,54997.95,12649.53,67647.48,flagged
+2026-03-10,Cork Commercial Hardware,ANM-46915,75969.06,0.00,75969.06,flagged
+2026-03-08,Westmeath FastFix Industrial,ANM-97141,102677.20,23615.76,126292.96,flagged
+2026-03-01,McCarthy Roofing Supplies,ANM-39344,79775.69,18348.41,98124.10,flagged
+2026-03-11,Limerick Contractors Depot,ANM-58889,129749.48,0.00,129749.48,flagged
+2026-03-14,Byrne Paints Ireland,ANM-44731,90951.52,20918.85,111870.37,flagged
+2026-03-09,Westmeath FastFix Industrial,ANM-57209,144837.77,33312.69,178150.46,flagged
+2026-03-13,Galway Workshop Essentials,ANM-66680,103471.29,23798.40,127269.69,flagged
+2026-03-12,Galway Workshop Essentials,ANM-92668,59432.46,13669.47,73101.93,flagged
+2026-03-17,Byrne Paints Ireland,ANM-51297,148935.75,34255.22,183190.97,flagged
+2026-03-07,Galway Workshop Essentials,ANM-52744,99492.10,22883.18,122375.28,flagged
+2026-03-04,Byrne Paints Ireland,ANM-45503,107882.52,24812.98,132695.50,flagged
+2026-03-13,Moran Builders Merchanting,ANM-76963,146129.93,33609.88,179739.81,flagged
+2026-03-11,Ryan Aggregates & Cement,ANM-87928,103184.85,0.00,103184.85,flagged
+2026-03-11,Clancy Site Consumables,ANM-90885,97981.14,22535.66,120516.80,flagged
+2026-03-14,Wexford Fixing Solutions,ANM-78656,86238.81,0.00,86238.81,flagged
+2026-03-18,Murphy Building Supplies Ltd,ANM-46690,103405.02,23783.15,127188.17,flagged
+2026-03-11,Kavanagh Industrial Fasteners,ANM-53633,128835.53,29632.17,158467.70,flagged
+2026-03-21,Meath Plant & Tool Hire,ANM-71405,134388.20,30909.29,165297.49,flagged
+2026-03-19,Keane Hardware Distribution,ANM-76300,135977.13,31274.74,167251.87,flagged
+2026-03-23,Galway Workshop Essentials,ANM-94675,62238.92,14314.95,76553.87,flagged
+2026-03-19,Murphy Building Supplies Ltd,ANM-61954,147295.18,33877.89,181173.07,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,52923.45,12172.39,65095.84,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,67554.70,15537.58,83092.28,flagged
+2026-03-24,Waterford Building Products,ANM-47915,72997.60,0.00,72997.60,flagged
+2026-03-05,Cork Commercial Hardware,ANM-13582,87128.37,20039.53,107167.90,flagged
+2026-03-05,Westmeath FastFix Industrial,ANM-47130,106710.67,24543.45,131254.12,flagged
+2026-03-07,Walsh Kitchen & Bathroom Trade,ANM-10651,93613.98,21531.22,115145.20,flagged
+2026-03-14,Gallagher Tooling Ltd,ANM-80777,79656.97,0.00,79656.97,flagged
+2026-03-24,Moran Builders Merchanting,ANM-95983,52974.17,12184.06,65158.23,flagged
+2026-03-22,Nolan Safety Equipment,ANM-19740,134344.36,30899.20,165243.56,flagged
+2026-03-01,Galway Workshop Essentials,ANM-10524,56713.83,0.00,56713.83,flagged
+2026-03-22,Walsh Kitchen & Bathroom Trade,ANM-54537,68910.53,15849.42,84759.95,flagged
+2026-03-07,Murphy Building Supplies Ltd,ANM-44975,123747.56,28461.94,152209.50,flagged
+2026-03-02,Westmeath FastFix Industrial,ANM-17297,90471.12,20808.36,111279.48,flagged
+2026-03-22,McCarthy Roofing Supplies,ANM-13328,104502.18,0.00,104502.18,flagged
+2026-03-05,Brennan Steel & Fixings,ANM-45937,93016.33,21393.76,114410.09,flagged
+2026-03-11,Kavanagh Industrial Fasteners,ANM-55526,132722.88,0.00,132722.88,flagged
+2026-03-25,Doyle Plumbing & Heating,ANM-25032,116788.66,0.00,116788.66,flagged
+2026-03-16,Fitzpatrick Timber Merchants,ANM-71115,148676.64,34195.63,182872.27,flagged
+2026-03-09,Kilkenny Trade Plastics,ANM-88445,129006.86,0.00,129006.86,flagged
+2026-03-18,Wexford Fixing Solutions,ANM-10363,144276.66,33183.63,177460.29,flagged
+2026-03-27,Higgins Electrical Trade,ANM-96021,133280.31,30654.47,163934.78,flagged
+2026-03-22,Moran Builders Merchanting,ANM-34379,74906.32,17228.45,92134.77,flagged
+2026-03-26,McCarthy Roofing Supplies,ANM-75607,68404.69,15733.08,84137.77,flagged
+2026-03-01,Offaly Timber & Joinery,ANM-20034,52794.56,12142.75,64937.31,flagged
+2026-03-18,Gallagher Tooling Ltd,ANM-88889,95727.31,22017.28,117744.59,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,107005.05,24611.16,131616.21,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,52852.15,12155.99,65008.14,flagged
+2026-03-05,Doyle Plumbing & Heating,ANM-79118,60389.20,0.00,60389.20,flagged
+2026-03-26,Donegal Trade Insulation,ANM-46649,70734.88,16269.02,87003.90,flagged
+2026-03-13,Laois Metal Fabrication Supplies,ANM-70111,122170.68,28099.26,150269.94,flagged
+2026-03-15,McCarthy Roofing Supplies,ANM-82967,123132.42,28320.46,151452.88,flagged
+2026-03-20,Brennan Steel & Fixings,ANM-94955,68431.49,15739.24,84170.73,flagged
+2026-03-26,Laois Metal Fabrication Supplies,ANM-91038,108193.32,24884.46,133077.78,flagged
+2026-03-17,Wexford Fixing Solutions,ANM-56099,75658.49,17401.45,93059.94,flagged
+2026-03-12,Higgins Electrical Trade,ANM-98423,112345.84,25839.54,138185.38,flagged
+2026-03-02,Nolan Safety Equipment,ANM-31185,100064.13,0.00,100064.13,flagged
+2026-03-14,Fitzpatrick Timber Merchants,ANM-66705,50618.72,0.00,50618.72,flagged
+2026-03-02,Walsh Kitchen & Bathroom Trade,ANM-50973,98585.15,0.00,98585.15,flagged
+2026-03-20,Clancy Site Consumables,ANM-44299,113181.85,26031.83,139213.68,flagged
+2026-03-10,Meath Plant & Tool Hire,ANM-19480,83149.34,19124.35,102273.69,flagged
+2026-03-20,Cork Commercial Hardware,ANM-14961,62070.37,14276.19,76346.56,flagged
+2026-03-24,Doyle Plumbing & Heating,ANM-63433,115520.96,26569.82,142090.78,flagged
+2026-03-23,Limerick Contractors Depot,ANM-34185,72270.92,16622.31,88893.23,flagged
+2026-03-12,Kavanagh Industrial Fasteners,ANM-29102,88873.43,20440.89,109314.32,flagged
+2026-03-20,Meath Plant & Tool Hire,ANM-49451,61755.07,14203.67,75958.74,flagged
+2026-03-20,Kavanagh Industrial Fasteners,ANM-39825,112058.27,25773.40,137831.67,flagged
+2026-03-20,Cork Commercial Hardware,ANM-32381,92522.25,21280.12,113802.37,flagged
+2026-03-07,Clancy Site Consumables,ANM-58282,149991.10,0.00,149991.10,flagged
+2026-03-18,Kilkenny Trade Plastics,ANM-39461,96832.79,0.00,96832.79,flagged
+2026-03-15,Doyle Plumbing & Heating,ANM-37194,82933.01,19074.59,102007.60,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,76531.74,17602.30,94134.04,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,52041.68,11969.59,64011.27,flagged
+2026-03-25,Brennan Steel & Fixings,ANM-31755,135052.30,0.00,135052.30,flagged
+2026-03-05,Sullivan Plywood & Panels,ANM-28874,110259.96,0.00,110259.96,flagged
+2026-03-17,McCarthy Roofing Supplies,ANM-25411,130805.04,30085.16,160890.20,flagged
+2026-03-15,Byrne Paints Ireland,ANM-16241,56731.83,0.00,56731.83,flagged
+2026-03-22,Byrne Paints Ireland,ANM-77020,126396.12,29071.11,155467.23,flagged
+2026-03-21,Tipperary Site Services,ANM-56819,141370.33,0.00,141370.33,flagged
+2026-03-01,Meath Plant & Tool Hire,ANM-21686,129230.77,29723.08,158953.85,flagged
+2026-03-18,Westmeath FastFix Industrial,ANM-14376,50581.67,11633.78,62215.45,flagged
+2026-03-22,Fitzpatrick Timber Merchants,ANM-64886,59872.97,13770.78,73643.75,flagged
+2026-03-08,Ryan Aggregates & Cement,ANM-44685,147391.21,33899.98,181291.19,flagged
+2026-03-28,Galway Workshop Essentials,ANM-82587,68134.27,15670.88,83805.15,flagged
+2026-03-16,McCarthy Roofing Supplies,ANM-50930,144539.18,33244.01,177783.19,flagged
+2026-03-23,Wexford Fixing Solutions,ANM-12466,76015.59,0.00,76015.59,flagged
+2026-03-25,Limerick Contractors Depot,ANM-88321,132866.76,0.00,132866.76,flagged
+2026-03-27,Doyle Plumbing & Heating,ANM-80931,113597.23,26127.36,139724.59,flagged
+2026-03-21,Fitzpatrick Timber Merchants,ANM-73056,75922.81,17462.25,93385.06,flagged
+2026-03-16,Ryan Aggregates & Cement,ANM-60589,132018.96,0.00,132018.96,flagged
+2026-03-16,Ryan Aggregates & Cement,ANM-48962,123175.11,0.00,123175.11,flagged
+2026-03-04,Cork Commercial Hardware,ANM-87891,148130.54,34070.02,182200.56,flagged
+2026-03-20,Limerick Contractors Depot,ANM-88508,94306.64,0.00,94306.64,flagged
+2026-03-01,Liffey Trade Components,ANM-24387,131946.44,30347.68,162294.12,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-40697,72247.27,16616.87,88864.14,flagged
+2026-03-22,Doyle Plumbing & Heating,ANM-24243,69125.60,15898.89,85024.49,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,92631.95,21305.35,113937.30,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,81083.95,18649.31,99733.26,flagged
+2026-03-25,Kavanagh Industrial Fasteners,ANM-91794,125967.52,0.00,125967.52,flagged
+2026-03-03,Offaly Timber & Joinery,ANM-80673,101082.46,23248.97,124331.43,flagged
+2026-03-10,Tipperary Site Services,ANM-23338,144296.43,33188.18,177484.61,flagged
+2026-03-13,Liffey Trade Components,ANM-34366,112573.20,0.00,112573.20,flagged
+2026-03-07,Donegal Trade Insulation,ANM-64626,148159.00,0.00,148159.00,flagged
+2026-03-06,Ryan Aggregates & Cement,ANM-40017,99363.85,22853.69,122217.54,flagged
+2026-03-17,Laois Metal Fabrication Supplies,ANM-27738,69102.45,0.00,69102.45,flagged
+2026-03-11,Donegal Trade Insulation,ANM-57768,105434.92,24250.03,129684.95,flagged
+2026-03-04,Wexford Fixing Solutions,ANM-97881,135409.90,0.00,135409.90,flagged
+2026-03-19,Nolan Safety Equipment,ANM-59390,76400.12,0.00,76400.12,flagged
+2026-03-26,Fitzpatrick Timber Merchants,ANM-41956,110720.82,25465.79,136186.61,flagged
+2026-03-11,Kavanagh Industrial Fasteners,ANM-36455,54676.05,12575.49,67251.54,flagged
+2026-03-04,Offaly Timber & Joinery,ANM-30472,97618.16,22452.18,120070.34,flagged
+2026-03-23,Byrne Paints Ireland,ANM-64764,102747.12,0.00,102747.12,flagged
+2026-03-23,Offaly Timber & Joinery,ANM-10530,78019.39,17944.46,95963.85,flagged
+2026-03-27,Gallagher Tooling Ltd,ANM-67439,119447.57,27472.94,146920.51,flagged
+2026-03-10,Gallagher Tooling Ltd,ANM-17044,55365.48,0.00,55365.48,flagged
+2026-03-08,Gallagher Tooling Ltd,ANM-26125,105130.56,24180.03,129310.59,flagged
+2026-03-27,Tipperary Site Services,ANM-48275,127616.30,29351.75,156968.05,flagged
+2026-03-07,Ryan Aggregates & Cement,ANM-29690,78316.78,18012.86,96329.64,flagged
+2026-03-07,Walsh Kitchen & Bathroom Trade,ANM-64173,75824.54,0.00,75824.54,flagged
+2026-03-18,Tipperary Site Services,ANM-36643,116143.86,0.00,116143.86,flagged
+2026-03-04,Gallagher Tooling Ltd,ANM-57163,123012.75,28292.93,151305.68,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,143632.30,0.00,143632.30,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,104462.43,24026.36,128488.79,flagged
+2026-03-22,Fitzpatrick Timber Merchants,ANM-73695,146357.12,0.00,146357.12,flagged
+2026-03-24,Waterford Building Products,ANM-55395,92601.52,0.00,92601.52,flagged
+2026-03-09,Waterford Building Products,ANM-76217,66828.15,15370.47,82198.62,flagged
+2026-03-17,Liffey Trade Components,ANM-20464,115918.31,0.00,115918.31,flagged
+2026-03-03,Kavanagh Industrial Fasteners,ANM-57317,105440.68,24251.36,129692.04,flagged
+2026-03-11,Donegal Trade Insulation,ANM-67807,141136.21,32461.33,173597.54,flagged
+2026-03-05,Kavanagh Industrial Fasteners,ANM-15124,92866.29,21359.25,114225.54,flagged
+2026-03-25,Wexford Fixing Solutions,ANM-24592,106565.83,24510.14,131075.97,flagged
+2026-03-03,Westmeath FastFix Industrial,ANM-21387,119826.49,0.00,119826.49,flagged
+2026-03-03,Doyle Plumbing & Heating,ANM-11181,121691.09,27988.95,149680.04,flagged
+2026-03-21,Higgins Electrical Trade,ANM-37448,109460.47,0.00,109460.47,flagged
+2026-03-27,Moran Builders Merchanting,ANM-14050,58321.61,13413.97,71735.58,flagged
+2026-03-16,Clancy Site Consumables,ANM-31347,87343.46,0.00,87343.46,flagged
+2026-03-21,O'Connell Electrical Wholesalers,ANM-94786,89995.67,20699.00,110694.67,flagged
+2026-03-02,Byrne Paints Ireland,ANM-30614,60532.39,13922.45,74454.84,flagged
+2026-03-26,Limerick Contractors Depot,ANM-13592,71728.97,16497.66,88226.63,flagged
+2026-03-10,Galway Workshop Essentials,ANM-16711,55298.35,12718.62,68016.97,flagged
+2026-03-23,Tipperary Site Services,ANM-32897,138521.14,31859.86,170381.00,flagged
+2026-03-17,Moran Builders Merchanting,ANM-22832,138152.72,0.00,138152.72,flagged
+2026-03-05,Gallagher Tooling Ltd,ANM-13739,99911.07,0.00,99911.07,flagged
+2026-03-03,Offaly Timber & Joinery,ANM-42202,104763.23,24095.54,128858.77,flagged
+2026-03-27,Clancy Site Consumables,ANM-90794,100894.55,23205.75,124100.30,flagged
+2026-03-17,Liffey Trade Components,ANM-70710,71716.82,16494.87,88211.69,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,103674.73,23845.19,127519.92,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,51235.28,11784.11,63019.39,flagged
+2026-03-20,Liffey Trade Components,ANM-40682,61965.61,0.00,61965.61,flagged
+2026-03-14,Sullivan Plywood & Panels,ANM-83263,108067.79,0.00,108067.79,flagged
+2026-03-10,Waterford Building Products,ANM-93692,100610.23,23140.35,123750.58,flagged
+2026-03-02,Tipperary Site Services,ANM-77724,90693.00,20859.39,111552.39,flagged
+2026-03-25,Nolan Safety Equipment,ANM-73087,54048.43,0.00,54048.43,flagged
+2026-03-16,Donegal Trade Insulation,ANM-38361,114000.37,26220.09,140220.46,flagged
+2026-03-28,Limerick Contractors Depot,ANM-68743,68291.63,15707.07,83998.70,flagged
+2026-03-08,Offaly Timber & Joinery,ANM-31123,147211.11,0.00,147211.11,flagged
+2026-03-28,Laois Metal Fabrication Supplies,ANM-65331,59318.59,13643.28,72961.87,flagged
+2026-03-14,Limerick Contractors Depot,ANM-25557,95294.46,21917.73,117212.19,flagged
+2026-03-23,Tipperary Site Services,ANM-21892,70889.19,16304.51,87193.70,flagged
+2026-03-01,Moran Builders Merchanting,ANM-18687,57080.22,0.00,57080.22,flagged
+2026-03-06,Murphy Building Supplies Ltd,ANM-80226,127870.40,29410.19,157280.59,flagged
+2026-03-24,Kilkenny Trade Plastics,ANM-35708,65126.35,14979.06,80105.41,flagged
+2026-03-16,Kilkenny Trade Plastics,ANM-14617,122945.87,28277.55,151223.42,flagged
+2026-03-15,Donegal Trade Insulation,ANM-10118,70998.86,16329.74,87328.60,flagged
+2026-03-10,Sullivan Plywood & Panels,ANM-43052,148432.32,0.00,148432.32,flagged
+2026-03-25,Waterford Building Products,ANM-64906,110141.62,25332.57,135474.19,flagged
+2026-03-25,Liffey Trade Components,ANM-40649,140190.15,32243.73,172433.88,flagged
+2026-03-29,Gallagher Tooling Ltd,ANM-27022,122908.10,28268.86,151176.96,flagged
+2026-03-06,Wexford Fixing Solutions,ANM-50353,99561.06,0.00,99561.06,flagged
+2026-03-05,Keane Hardware Distribution,ANM-83396,141908.76,32639.01,174547.77,flagged
+2026-03-17,Wexford Fixing Solutions,ANM-29419,105726.95,24317.20,130044.15,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,72993.88,16788.59,89782.47,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,61523.82,14150.48,75674.30,flagged
+2026-03-07,Limerick Contractors Depot,ANM-37847,112928.41,0.00,112928.41,flagged
+2026-03-04,Clancy Site Consumables,ANM-48384,146112.26,0.00,146112.26,flagged
+2026-03-12,Limerick Contractors Depot,ANM-72363,88670.42,20394.20,109064.62,flagged
+2026-03-22,Clancy Site Consumables,ANM-92066,121232.36,27883.44,149115.80,flagged
+2026-03-09,Westmeath FastFix Industrial,ANM-81061,91727.45,21097.31,112824.76,flagged
+2026-03-27,Higgins Electrical Trade,ANM-32840,79302.23,18239.51,97541.74,flagged
+2026-03-14,Fitzpatrick Timber Merchants,ANM-85704,80957.97,18620.33,99578.30,flagged
+2026-03-07,Wexford Fixing Solutions,ANM-40797,106094.72,24401.79,130496.51,flagged
+2026-03-21,Waterford Building Products,ANM-67470,71945.85,16547.55,88493.40,flagged
+2026-03-14,Murphy Building Supplies Ltd,ANM-96611,91608.90,21070.05,112678.95,flagged
+2026-03-08,Limerick Contractors Depot,ANM-84999,72949.42,16778.37,89727.79,flagged
+2026-03-13,Brennan Steel & Fixings,ANM-48871,146864.38,0.00,146864.38,flagged
+2026-03-02,Tipperary Site Services,ANM-69111,110437.41,25400.60,135838.01,flagged
+2026-03-25,Meath Plant & Tool Hire,ANM-73292,129524.86,29790.72,159315.58,flagged
+2026-03-07,Cork Commercial Hardware,ANM-79145,131097.77,0.00,131097.77,flagged
+2026-03-05,Kilkenny Trade Plastics,ANM-96746,117341.11,26988.46,144329.57,flagged
+2026-03-07,Offaly Timber & Joinery,ANM-53332,101067.14,23245.44,124312.58,flagged
+2026-03-23,Higgins Electrical Trade,ANM-10058,149370.33,34355.18,183725.51,flagged
+2026-03-05,Nolan Safety Equipment,ANM-41829,132290.14,30426.73,162716.87,flagged
+2026-03-15,Laois Metal Fabrication Supplies,ANM-66359,109976.60,0.00,109976.60,flagged
+2026-03-17,Higgins Electrical Trade,ANM-10879,55169.68,12689.03,67858.71,flagged
+2026-03-24,Moran Builders Merchanting,ANM-79104,87861.94,20208.25,108070.19,flagged
+2026-03-27,Higgins Electrical Trade,ANM-87902,137378.83,0.00,137378.83,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,106443.54,0.00,106443.54,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,116914.21,26890.27,143804.48,flagged
+2026-03-08,Byrne Paints Ireland,ANM-59012,122396.05,0.00,122396.05,flagged
+2026-03-09,Waterford Building Products,ANM-26570,62007.81,0.00,62007.81,flagged
+2026-03-27,Wexford Fixing Solutions,ANM-36431,59713.93,13734.20,73448.13,flagged
+2026-03-07,Tipperary Site Services,ANM-14000,132710.53,0.00,132710.53,flagged
+2026-03-21,Kilkenny Trade Plastics,ANM-90830,75169.90,0.00,75169.90,flagged
+2026-03-24,Kilkenny Trade Plastics,ANM-39706,91845.80,21124.53,112970.33,flagged
+2026-03-21,Waterford Building Products,ANM-90443,91900.76,21137.17,113037.93,flagged
+2026-03-03,Wexford Fixing Solutions,ANM-16340,135891.59,31255.07,167146.66,flagged
+2026-03-15,Nolan Safety Equipment,ANM-15920,57582.10,0.00,57582.10,flagged
+2026-03-05,Offaly Timber & Joinery,ANM-69472,133769.19,30766.91,164536.10,flagged
+2026-03-18,McCarthy Roofing Supplies,ANM-24018,56152.75,12915.13,69067.88,flagged
+2026-03-23,Liffey Trade Components,ANM-32298,63293.27,14557.45,77850.72,flagged
+2026-03-07,Brennan Steel & Fixings,ANM-20204,138558.22,31868.39,170426.61,flagged
+2026-03-08,Doyle Plumbing & Heating,ANM-71228,58831.48,13531.24,72362.72,flagged
+2026-03-27,Nolan Safety Equipment,ANM-62857,93928.87,21603.64,115532.51,flagged
+2026-03-17,Keane Hardware Distribution,ANM-14739,57693.72,13269.56,70963.28,flagged
+2026-03-24,Kilkenny Trade Plastics,ANM-96368,95031.50,21857.25,116888.75,flagged
+2026-03-25,Brennan Steel & Fixings,ANM-81249,95130.14,21879.93,117010.07,flagged
+2026-03-28,Nolan Safety Equipment,ANM-44023,125197.15,0.00,125197.15,flagged
+2026-03-19,Fitzpatrick Timber Merchants,ANM-78445,87764.47,0.00,87764.47,flagged
+2026-03-21,Kilkenny Trade Plastics,ANM-96364,148230.60,34093.04,182323.64,flagged
+2026-03-09,Westmeath FastFix Industrial,ANM-72310,81647.41,18778.90,100426.31,flagged
+2026-03-24,Higgins Electrical Trade,ANM-77588,95294.80,21917.80,117212.60,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,113082.31,26008.93,139091.24,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,95533.58,21972.72,117506.30,flagged
+2026-03-13,McCarthy Roofing Supplies,ANM-83393,117187.59,0.00,117187.59,flagged
+2026-03-15,McCarthy Roofing Supplies,ANM-58036,108294.04,24907.63,133201.67,flagged
+2026-03-21,Walsh Kitchen & Bathroom Trade,ANM-87360,54696.05,12580.09,67276.14,flagged
+2026-03-23,Gallagher Tooling Ltd,ANM-64233,51233.22,0.00,51233.22,flagged
+2026-03-04,Liffey Trade Components,ANM-61426,118655.65,0.00,118655.65,flagged
+2026-03-16,O'Connell Electrical Wholesalers,ANM-17464,133805.28,30775.21,164580.49,flagged
+2026-03-17,Donegal Trade Insulation,ANM-22106,68740.98,0.00,68740.98,flagged
+2026-03-03,McCarthy Roofing Supplies,ANM-15856,125099.00,28772.77,153871.77,flagged
+2026-03-16,Liffey Trade Components,ANM-73618,72936.51,0.00,72936.51,flagged
+2026-03-04,Doyle Plumbing & Heating,ANM-20043,110135.97,25331.27,135467.24,flagged
+2026-03-19,Clancy Site Consumables,ANM-70720,145664.56,33502.85,179167.41,flagged
+2026-03-11,Donegal Trade Insulation,ANM-31443,85877.53,19751.83,105629.36,flagged
+2026-03-11,Keane Hardware Distribution,ANM-47805,144337.82,33197.70,177535.52,flagged
+2026-03-10,Offaly Timber & Joinery,ANM-45740,66521.06,15299.84,81820.90,flagged
+2026-03-13,Nolan Safety Equipment,ANM-94693,117697.87,0.00,117697.87,flagged
+2026-03-13,McCarthy Roofing Supplies,ANM-52359,94329.52,21695.79,116025.31,flagged
+2026-03-20,Ryan Aggregates & Cement,ANM-21447,116157.04,26716.12,142873.16,flagged
+2026-03-16,Brennan Steel & Fixings,ANM-73804,59130.90,13600.11,72731.01,flagged
+2026-03-05,Offaly Timber & Joinery,ANM-14423,129283.70,29735.25,159018.95,flagged
+2026-03-20,Meath Plant & Tool Hire,ANM-53430,140421.77,0.00,140421.77,flagged
+2026-03-21,Moran Builders Merchanting,ANM-17886,139810.85,32156.50,171967.35,flagged
+2026-03-18,Donegal Trade Insulation,ANM-59671,93287.09,0.00,93287.09,flagged
+2026-03-21,McCarthy Roofing Supplies,ANM-46831,132200.61,0.00,132200.61,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,112684.05,25917.33,138601.38,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,55789.58,12831.60,68621.18,flagged
+2026-03-25,Sullivan Plywood & Panels,ANM-44374,73807.50,0.00,73807.50,flagged
+2026-03-26,Donegal Trade Insulation,ANM-51491,78170.12,0.00,78170.12,flagged
+2026-03-12,Fitzpatrick Timber Merchants,ANM-29806,95652.26,0.00,95652.26,flagged
+2026-03-04,McCarthy Roofing Supplies,ANM-14626,69688.36,0.00,69688.36,flagged
+2026-03-23,Doyle Plumbing & Heating,ANM-21483,149125.82,34298.94,183424.76,flagged
+2026-03-02,Nolan Safety Equipment,ANM-71180,100715.60,23164.59,123880.19,flagged
+2026-03-06,Wexford Fixing Solutions,ANM-36595,123539.88,0.00,123539.88,flagged
+2026-03-06,Laois Metal Fabrication Supplies,ANM-53555,149823.97,34459.51,184283.48,flagged
+2026-03-11,Doyle Plumbing & Heating,ANM-52625,140643.58,0.00,140643.58,flagged
+2026-03-11,Meath Plant & Tool Hire,ANM-71719,56819.36,13068.45,69887.81,flagged
+2026-03-15,Murphy Building Supplies Ltd,ANM-39148,74568.28,17150.70,91718.98,flagged
+2026-03-15,Waterford Building Products,ANM-63230,55564.28,12779.78,68344.06,flagged
+2026-03-23,Keane Hardware Distribution,ANM-45645,95638.23,0.00,95638.23,flagged
+2026-03-03,Murphy Building Supplies Ltd,ANM-74171,113804.13,26174.95,139979.08,flagged
+2026-03-07,Westmeath FastFix Industrial,ANM-18234,57998.91,13339.75,71338.66,flagged
+2026-03-28,Liffey Trade Components,ANM-32736,65430.32,15048.97,80479.29,flagged
+2026-03-18,Waterford Building Products,ANM-50779,135426.86,31148.18,166575.04,flagged
+2026-03-13,Meath Plant & Tool Hire,ANM-62946,119648.84,27519.23,147168.07,flagged
+2026-03-21,Murphy Building Supplies Ltd,ANM-29623,134619.01,30962.37,165581.38,flagged
+2026-03-20,Cork Commercial Hardware,ANM-67020,129795.17,29852.89,159648.06,flagged
+2026-03-06,Laois Metal Fabrication Supplies,ANM-90763,107765.97,24786.17,132552.14,flagged
+2026-03-23,Tipperary Site Services,ANM-77003,62719.00,0.00,62719.00,flagged
+2026-03-08,Westmeath FastFix Industrial,ANM-19873,52135.27,11991.11,64126.38,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,82872.55,0.00,82872.55,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,89601.22,20608.28,110209.50,flagged
+2026-03-06,Doyle Plumbing & Heating,ANM-69981,111340.92,0.00,111340.92,flagged
+2026-03-06,Laois Metal Fabrication Supplies,ANM-20492,68423.84,0.00,68423.84,flagged
+2026-03-04,Meath Plant & Tool Hire,ANM-26874,60003.76,13800.86,73804.62,flagged
+2026-03-02,Laois Metal Fabrication Supplies,ANM-30890,90564.45,0.00,90564.45,flagged
+2026-03-17,Keane Hardware Distribution,ANM-15184,78554.21,0.00,78554.21,flagged
+2026-03-16,O'Connell Electrical Wholesalers,ANM-24935,109439.97,25171.19,134611.16,flagged
+2026-03-28,Gallagher Tooling Ltd,ANM-26925,97644.61,0.00,97644.61,flagged
+2026-03-26,Tipperary Site Services,ANM-66869,65921.07,15161.85,81082.92,flagged
+2026-03-09,Gallagher Tooling Ltd,ANM-46643,121016.09,27833.70,148849.79,flagged
+2026-03-15,Murphy Building Supplies Ltd,ANM-51326,50081.80,11518.81,61600.61,flagged
+2026-03-24,Brennan Steel & Fixings,ANM-73468,93887.60,0.00,93887.60,flagged
+2026-03-04,Westmeath FastFix Industrial,ANM-53656,144549.86,33246.47,177796.33,flagged
+2026-03-24,Doyle Plumbing & Heating,ANM-46144,76009.14,0.00,76009.14,flagged
+2026-03-11,Laois Metal Fabrication Supplies,ANM-65906,89498.51,20584.66,110083.17,flagged
+2026-03-24,Wexford Fixing Solutions,ANM-26795,73108.97,16815.06,89924.03,flagged
+2026-03-17,Byrne Paints Ireland,ANM-52145,110468.07,25407.66,135875.73,flagged
+2026-03-09,Higgins Electrical Trade,ANM-29980,130683.14,30057.12,160740.26,flagged
+2026-03-14,Clancy Site Consumables,ANM-47594,129618.42,29812.24,159430.66,flagged
+2026-03-03,Meath Plant & Tool Hire,ANM-18373,109115.29,25096.52,134211.81,flagged
+2026-03-25,Tipperary Site Services,ANM-36124,103264.99,0.00,103264.99,flagged
+2026-03-11,Donegal Trade Insulation,ANM-41641,113599.01,0.00,113599.01,flagged
+2026-03-10,Moran Builders Merchanting,ANM-73820,135185.85,31092.75,166278.60,flagged
+2026-03-19,Nolan Safety Equipment,ANM-45730,74102.87,17043.66,91146.53,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,102570.64,23591.25,126161.89,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,103309.49,23761.18,127070.67,flagged
+2026-03-25,Nolan Safety Equipment,ANM-24872,66096.57,0.00,66096.57,flagged
+2026-03-10,Westmeath FastFix Industrial,ANM-32462,112639.89,25907.17,138547.06,flagged
+2026-03-28,Offaly Timber & Joinery,ANM-57935,125259.14,28809.60,154068.74,flagged
+2026-03-14,Galway Workshop Essentials,ANM-78806,87917.93,0.00,87917.93,flagged
+2026-03-10,Waterford Building Products,ANM-24534,83251.77,0.00,83251.77,flagged
+2026-03-10,Galway Workshop Essentials,ANM-86824,129476.20,29779.53,159255.73,flagged
+2026-03-25,Laois Metal Fabrication Supplies,ANM-15299,115316.51,26522.80,141839.31,flagged
+2026-03-16,Doyle Plumbing & Heating,ANM-47505,80980.83,18625.59,99606.42,flagged
+2026-03-08,Laois Metal Fabrication Supplies,ANM-32599,140002.53,0.00,140002.53,flagged
+2026-03-04,Limerick Contractors Depot,ANM-35403,70484.79,16211.50,86696.29,flagged
+2026-03-08,Offaly Timber & Joinery,ANM-16714,143537.51,0.00,143537.51,flagged
+2026-03-24,Kilkenny Trade Plastics,ANM-77653,84270.50,19382.22,103652.72,flagged
+2026-03-20,Offaly Timber & Joinery,ANM-39446,87843.03,0.00,87843.03,flagged
+2026-03-14,Galway Workshop Essentials,ANM-29900,85293.27,19617.45,104910.72,flagged
+2026-03-04,Laois Metal Fabrication Supplies,ANM-74071,122456.99,28165.11,150622.10,flagged
+2026-03-20,Waterford Building Products,ANM-94225,120630.02,27744.90,148374.92,flagged
+2026-03-09,Laois Metal Fabrication Supplies,ANM-24457,123182.94,0.00,123182.94,flagged
+2026-03-23,Higgins Electrical Trade,ANM-94050,94747.25,21791.87,116539.12,flagged
+2026-03-03,Cork Commercial Hardware,ANM-65740,91013.76,20933.16,111946.92,flagged
+2026-03-18,O'Connell Electrical Wholesalers,ANM-19841,109917.25,25280.97,135198.22,flagged
+2026-03-02,Westmeath FastFix Industrial,ANM-44352,129183.41,29712.18,158895.59,flagged
+2026-03-04,Keane Hardware Distribution,ANM-79385,75453.64,17354.34,92807.98,flagged
+2026-03-22,O'Connell Electrical Wholesalers,ANM-61479,75413.40,17345.08,92758.48,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,112382.81,0.00,112382.81,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,60640.83,0.00,60640.83,flagged
+2026-03-21,Brennan Steel & Fixings,ANM-62280,77934.24,0.00,77934.24,flagged
+2026-03-20,Galway Workshop Essentials,ANM-48301,138368.73,0.00,138368.73,flagged
+2026-03-26,Gallagher Tooling Ltd,ANM-61333,68918.32,15851.21,84769.53,flagged
+2026-03-26,Cork Commercial Hardware,ANM-43734,79535.61,0.00,79535.61,flagged
+2026-03-25,Tipperary Site Services,ANM-97801,109196.48,0.00,109196.48,flagged
+2026-03-24,Gallagher Tooling Ltd,ANM-83686,88275.81,0.00,88275.81,flagged
+2026-03-15,Kilkenny Trade Plastics,ANM-12871,140428.27,32298.50,172726.77,flagged
+2026-03-04,Byrne Paints Ireland,ANM-84282,147682.36,33966.94,181649.30,flagged
+2026-03-10,Laois Metal Fabrication Supplies,ANM-17129,67356.87,15492.08,82848.95,flagged
+2026-03-20,Gallagher Tooling Ltd,ANM-48435,106520.57,24499.73,131020.30,flagged
+2026-03-04,Offaly Timber & Joinery,ANM-95268,67852.38,15606.05,83458.43,flagged
+2026-03-20,Offaly Timber & Joinery,ANM-89089,50465.93,11607.16,62073.09,flagged
+2026-03-04,Fitzpatrick Timber Merchants,ANM-12489,54857.15,12617.14,67474.29,flagged
+2026-03-24,Murphy Building Supplies Ltd,ANM-91562,95247.82,21907.00,117154.82,flagged
+2026-03-16,Galway Workshop Essentials,ANM-63630,79211.69,18218.69,97430.38,flagged
+2026-03-01,Ryan Aggregates & Cement,ANM-99508,97941.67,22526.58,120468.25,flagged
+2026-03-04,Ryan Aggregates & Cement,ANM-77638,118298.31,27208.61,145506.92,flagged
+2026-03-17,Brennan Steel & Fixings,ANM-61210,85336.40,19627.37,104963.77,flagged
+2026-03-18,Meath Plant & Tool Hire,ANM-47264,71412.85,0.00,71412.85,flagged
+2026-03-06,Waterford Building Products,ANM-23832,132956.92,30580.09,163537.01,flagged
+2026-03-16,Sullivan Plywood & Panels,ANM-61381,64919.33,14931.45,79850.78,flagged
+2026-03-16,Clancy Site Consumables,ANM-59700,91450.55,21033.63,112484.18,flagged
+2026-03-24,Nolan Safety Equipment,ANM-59094,122229.24,28112.73,150341.97,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,127694.76,0.00,127694.76,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,66181.85,15221.83,81403.68,flagged
+2026-03-04,Limerick Contractors Depot,ANM-32349,93761.07,0.00,93761.07,flagged
+2026-03-23,Keane Hardware Distribution,ANM-33399,85834.91,19742.03,105576.94,flagged
+2026-03-17,Walsh Kitchen & Bathroom Trade,ANM-23195,59325.63,13644.89,72970.52,flagged
+2026-03-18,Walsh Kitchen & Bathroom Trade,ANM-18354,140517.97,0.00,140517.97,flagged
+2026-03-11,Cork Commercial Hardware,ANM-72837,124734.90,0.00,124734.90,flagged
+2026-03-18,Higgins Electrical Trade,ANM-49709,137363.02,31593.49,168956.51,flagged
+2026-03-12,Waterford Building Products,ANM-76028,84291.48,19387.04,103678.52,flagged
+2026-03-09,Moran Builders Merchanting,ANM-81613,60331.79,13876.31,74208.10,flagged
+2026-03-03,Donegal Trade Insulation,ANM-38794,103794.24,23872.68,127666.92,flagged
+2026-03-09,Doyle Plumbing & Heating,ANM-83671,51068.79,11745.82,62814.61,flagged
+2026-03-19,Wexford Fixing Solutions,ANM-84858,125989.55,28977.60,154967.15,flagged
+2026-03-24,Kilkenny Trade Plastics,ANM-50336,60858.82,13997.53,74856.35,flagged
+2026-03-27,Kilkenny Trade Plastics,ANM-72924,96321.47,22153.94,118475.41,flagged
+2026-03-02,Waterford Building Products,ANM-84813,61117.63,14057.05,75174.68,flagged
+2026-03-20,McCarthy Roofing Supplies,ANM-63103,77010.09,0.00,77010.09,flagged
+2026-03-23,Doyle Plumbing & Heating,ANM-30500,118122.91,27168.27,145291.18,flagged
+2026-03-13,Offaly Timber & Joinery,ANM-91945,95604.71,21989.08,117593.79,flagged
+2026-03-18,Kavanagh Industrial Fasteners,ANM-13765,86762.66,0.00,86762.66,flagged
+2026-03-25,Galway Workshop Essentials,ANM-54822,70832.50,16291.48,87123.98,flagged
+2026-03-16,Gallagher Tooling Ltd,ANM-55776,66624.06,0.00,66624.06,flagged
+2026-03-26,Waterford Building Products,ANM-38873,55724.25,0.00,55724.25,flagged
+2026-03-14,Westmeath FastFix Industrial,ANM-54628,108987.27,25067.07,134054.34,flagged
+2026-03-15,Westmeath FastFix Industrial,ANM-46331,63569.66,14621.02,78190.68,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,82542.69,0.00,82542.69,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,76826.46,0.00,76826.46,flagged
+2026-03-18,Galway Workshop Essentials,ANM-56906,106792.53,0.00,106792.53,flagged
+2026-03-17,Byrne Paints Ireland,ANM-58192,61473.54,0.00,61473.54,flagged
+2026-03-11,Offaly Timber & Joinery,ANM-60355,67454.18,15514.46,82968.64,flagged
+2026-03-13,Higgins Electrical Trade,ANM-16107,75620.18,17392.64,93012.82,flagged
+2026-03-23,Doyle Plumbing & Heating,ANM-51596,108777.36,25018.79,133796.15,flagged
+2026-03-21,O'Connell Electrical Wholesalers,ANM-36933,68515.26,15758.51,84273.77,flagged
+2026-03-13,Meath Plant & Tool Hire,ANM-14206,99540.64,22894.35,122434.99,flagged
+2026-03-29,Limerick Contractors Depot,ANM-42207,116562.12,26809.29,143371.41,flagged
+2026-03-03,Wexford Fixing Solutions,ANM-82192,55517.40,0.00,55517.40,flagged
+2026-03-20,Offaly Timber & Joinery,ANM-75013,71495.88,16444.05,87939.93,flagged
+2026-03-18,Waterford Building Products,ANM-54186,101825.38,23419.84,125245.22,flagged
+2026-03-08,Ryan Aggregates & Cement,ANM-44425,104867.93,24119.62,128987.55,flagged
+2026-03-01,Clancy Site Consumables,ANM-71818,114244.38,0.00,114244.38,flagged
+2026-03-14,Limerick Contractors Depot,ANM-60159,112004.40,0.00,112004.40,flagged
+2026-03-04,Westmeath FastFix Industrial,ANM-52422,112805.59,25945.29,138750.88,flagged
+2026-03-26,Byrne Paints Ireland,ANM-31429,109899.10,25276.79,135175.89,flagged
+2026-03-18,Walsh Kitchen & Bathroom Trade,ANM-58510,123578.30,28423.01,152001.31,flagged
+2026-03-16,Wexford Fixing Solutions,ANM-27461,98009.35,22542.15,120551.50,flagged
+2026-03-09,Clancy Site Consumables,ANM-23311,136383.04,31368.10,167751.14,flagged
+2026-03-19,Kilkenny Trade Plastics,ANM-73244,59607.91,0.00,59607.91,flagged
+2026-03-20,Byrne Paints Ireland,ANM-63695,58777.01,0.00,58777.01,flagged
+2026-03-22,McCarthy Roofing Supplies,ANM-43307,119577.09,0.00,119577.09,flagged
+2026-03-14,Laois Metal Fabrication Supplies,ANM-87142,60035.64,13808.20,73843.84,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,66335.91,15257.26,81593.17,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,144430.50,33219.02,177649.52,flagged
+2026-03-14,Liffey Trade Components,ANM-56486,80737.11,0.00,80737.11,flagged
+2026-03-08,Gallagher Tooling Ltd,ANM-89339,114009.35,26222.15,140231.50,flagged
+2026-03-19,Doyle Plumbing & Heating,ANM-83020,60942.21,14016.71,74958.92,flagged
+2026-03-18,Keane Hardware Distribution,ANM-47919,139250.08,32027.52,171277.60,flagged
+2026-03-26,Tipperary Site Services,ANM-85532,105684.80,0.00,105684.80,flagged
+2026-03-17,Westmeath FastFix Industrial,ANM-98675,119254.52,27428.54,146683.06,flagged
+2026-03-07,Clancy Site Consumables,ANM-25086,106287.66,24446.16,130733.82,flagged
+2026-03-13,Walsh Kitchen & Bathroom Trade,ANM-58167,73034.81,16798.01,89832.82,flagged
+2026-03-10,Nolan Safety Equipment,ANM-23025,101963.75,23451.66,125415.41,flagged
+2026-03-24,Meath Plant & Tool Hire,ANM-66018,128079.78,29458.35,157538.13,flagged
+2026-03-23,O'Connell Electrical Wholesalers,ANM-28359,125579.11,28883.20,154462.31,flagged
+2026-03-27,O'Connell Electrical Wholesalers,ANM-54767,137965.37,0.00,137965.37,flagged
+2026-03-18,Gallagher Tooling Ltd,ANM-56528,91690.87,21088.90,112779.77,flagged
+2026-03-27,Laois Metal Fabrication Supplies,ANM-13363,109140.51,25102.32,134242.83,flagged
+2026-03-04,Moran Builders Merchanting,ANM-35960,52708.90,12123.05,64831.95,flagged
+2026-03-09,Limerick Contractors Depot,ANM-69773,108442.52,0.00,108442.52,flagged
+2026-03-21,Wexford Fixing Solutions,ANM-12904,142134.05,0.00,142134.05,flagged
+2026-03-12,Offaly Timber & Joinery,ANM-64108,101129.98,23259.90,124389.88,flagged
+2026-03-25,Liffey Trade Components,ANM-75987,149644.48,0.00,149644.48,flagged
+2026-03-18,Donegal Trade Insulation,ANM-71326,134291.75,30887.10,165178.85,flagged
+2026-03-22,Doyle Plumbing & Heating,ANM-79330,86881.44,19982.73,106864.17,flagged
+2026-03-14,Byrne Paints Ireland,ANM-56095,111634.97,0.00,111634.97,flagged
+2026-03-19,Murphy Building Supplies Ltd,ANM-75590,149848.12,34465.07,184313.19,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,146507.14,0.00,146507.14,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,75180.15,17291.43,92471.58,flagged
+2026-03-21,Fitzpatrick Timber Merchants,ANM-28233,63482.84,0.00,63482.84,flagged
+2026-03-16,Kavanagh Industrial Fasteners,ANM-92850,82618.20,19002.19,101620.39,flagged
+2026-03-09,Waterford Building Products,ANM-46509,122615.53,0.00,122615.53,flagged
+2026-03-03,Offaly Timber & Joinery,ANM-56809,77260.90,17770.01,95030.91,flagged
+2026-03-29,Moran Builders Merchanting,ANM-87917,65235.40,0.00,65235.40,flagged
+2026-03-04,Nolan Safety Equipment,ANM-13186,119809.27,27556.13,147365.40,flagged
+2026-03-18,Donegal Trade Insulation,ANM-98971,101288.40,0.00,101288.40,flagged
+2026-03-21,Galway Workshop Essentials,ANM-42836,112399.56,0.00,112399.56,flagged
+2026-03-06,O'Connell Electrical Wholesalers,ANM-43636,64173.61,0.00,64173.61,flagged
+2026-03-04,Tipperary Site Services,ANM-22582,84450.82,19423.69,103874.51,flagged
+2026-03-05,Waterford Building Products,ANM-16627,112568.10,25890.66,138458.76,flagged
+2026-03-02,Ryan Aggregates & Cement,ANM-36259,60189.63,13843.61,74033.24,flagged
+2026-03-23,Galway Workshop Essentials,ANM-31106,88951.69,0.00,88951.69,flagged
+2026-03-13,Galway Workshop Essentials,ANM-76085,83115.62,0.00,83115.62,flagged
+2026-03-04,Sullivan Plywood & Panels,ANM-21896,136751.46,31452.84,168204.30,flagged
+2026-03-27,Sullivan Plywood & Panels,ANM-33965,138691.67,0.00,138691.67,flagged
+2026-03-29,Meath Plant & Tool Hire,ANM-95150,58508.21,13456.89,71965.10,flagged
+2026-03-13,McCarthy Roofing Supplies,ANM-37397,145455.81,0.00,145455.81,flagged
+2026-03-19,Meath Plant & Tool Hire,ANM-34463,114932.80,26434.54,141367.34,flagged
+2026-03-21,Sullivan Plywood & Panels,ANM-88457,99418.49,0.00,99418.49,flagged
+2026-03-04,Byrne Paints Ireland,ANM-42762,93857.97,21587.33,115445.30,flagged
+2026-03-10,Donegal Trade Insulation,ANM-73219,84168.73,0.00,84168.73,flagged
+2026-03-05,Sullivan Plywood & Panels,ANM-97674,96000.91,22080.21,118081.12,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,114606.25,26359.44,140965.69,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,130509.81,0.00,130509.81,flagged
+2026-03-06,Keane Hardware Distribution,ANM-20636,64415.09,0.00,64415.09,flagged
+2026-03-28,Cork Commercial Hardware,ANM-83672,52201.01,12006.23,64207.24,flagged
+2026-03-11,Moran Builders Merchanting,ANM-37892,103283.94,0.00,103283.94,flagged
+2026-03-21,Liffey Trade Components,ANM-63298,133152.83,0.00,133152.83,flagged
+2026-03-21,Cork Commercial Hardware,ANM-42781,81625.38,18773.84,100399.22,flagged
+2026-03-02,Waterford Building Products,ANM-28858,70264.25,16160.78,86425.03,flagged
+2026-03-02,Kavanagh Industrial Fasteners,ANM-76458,128361.98,29523.26,157885.24,flagged
+2026-03-25,Kilkenny Trade Plastics,ANM-70329,124236.77,28574.46,152811.23,flagged
+2026-03-26,Keane Hardware Distribution,ANM-90487,149060.79,34283.98,183344.77,flagged
+2026-03-14,Kilkenny Trade Plastics,ANM-64596,147273.54,33872.91,181146.45,flagged
+2026-03-25,Cork Commercial Hardware,ANM-91675,126395.19,29070.89,155466.08,flagged
+2026-03-16,Gallagher Tooling Ltd,ANM-65401,117279.89,26974.37,144254.26,flagged
+2026-03-12,Sullivan Plywood & Panels,ANM-27251,142644.85,0.00,142644.85,flagged
+2026-03-18,Wexford Fixing Solutions,ANM-44632,101634.74,23375.99,125010.73,flagged
+2026-03-01,Brennan Steel & Fixings,ANM-66095,90518.63,0.00,90518.63,flagged
+2026-03-23,Nolan Safety Equipment,ANM-98203,104912.62,24129.90,129042.52,flagged
+2026-03-06,Doyle Plumbing & Heating,ANM-85112,99544.12,22895.15,122439.27,flagged
+2026-03-04,Fitzpatrick Timber Merchants,ANM-77168,145903.94,33557.91,179461.85,flagged
+2026-03-08,Donegal Trade Insulation,ANM-24677,53700.67,12351.15,66051.82,flagged
+2026-03-26,Nolan Safety Equipment,ANM-57372,89159.08,20506.59,109665.67,flagged
+2026-03-23,Clancy Site Consumables,ANM-69712,68419.00,15736.37,84155.37,flagged
+2026-03-14,Cork Commercial Hardware,ANM-66650,119235.43,0.00,119235.43,flagged
+2026-03-22,Ryan Aggregates & Cement,ANM-79155,55361.85,0.00,55361.85,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,125034.74,28757.99,153792.73,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,126831.24,29171.19,156002.43,flagged
+2026-03-19,Keane Hardware Distribution,ANM-74940,63317.46,0.00,63317.46,flagged
+2026-03-25,Laois Metal Fabrication Supplies,ANM-94261,139854.76,32166.59,172021.35,flagged
+2026-03-17,Kilkenny Trade Plastics,ANM-57102,115187.11,0.00,115187.11,flagged
+2026-03-25,Kavanagh Industrial Fasteners,ANM-39611,63830.11,0.00,63830.11,flagged
+2026-03-10,Byrne Paints Ireland,ANM-80850,85393.60,19640.53,105034.13,flagged
+2026-03-23,Keane Hardware Distribution,ANM-74635,77789.30,17891.54,95680.84,flagged
+2026-03-25,Higgins Electrical Trade,ANM-44983,118403.35,0.00,118403.35,flagged
+2026-03-10,Moran Builders Merchanting,ANM-13686,60053.35,13812.27,73865.62,flagged
+2026-03-25,Nolan Safety Equipment,ANM-66148,61656.07,14180.90,75836.97,flagged
+2026-03-26,Westmeath FastFix Industrial,ANM-10515,104946.92,24137.79,129084.71,flagged
+2026-03-04,Sullivan Plywood & Panels,ANM-60792,140873.31,32400.86,173274.17,flagged
+2026-03-11,McCarthy Roofing Supplies,ANM-47083,82085.60,18879.69,100965.29,flagged
+2026-03-24,Nolan Safety Equipment,ANM-31068,124632.33,0.00,124632.33,flagged
+2026-03-06,Doyle Plumbing & Heating,ANM-70997,121830.44,28021.00,149851.44,flagged
+2026-03-22,Meath Plant & Tool Hire,ANM-65992,128432.70,0.00,128432.70,flagged
+2026-03-19,Fitzpatrick Timber Merchants,ANM-59932,134183.54,30862.21,165045.75,flagged
+2026-03-10,Cork Commercial Hardware,ANM-33448,61052.32,14042.03,75094.35,flagged
+2026-03-11,Liffey Trade Components,ANM-13983,115875.15,26651.28,142526.43,flagged
+2026-03-17,Clancy Site Consumables,ANM-91930,118512.99,27257.99,145770.98,flagged
+2026-03-25,Galway Workshop Essentials,ANM-11993,130501.47,0.00,130501.47,flagged
+2026-03-06,Higgins Electrical Trade,ANM-23403,130362.71,0.00,130362.71,flagged
+2026-03-23,O'Connell Electrical Wholesalers,ANM-68022,89997.43,0.00,89997.43,flagged
+2026-03-29,Fitzpatrick Timber Merchants,ANM-76608,70031.28,16107.19,86138.47,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,131403.64,30222.84,161626.48,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,128530.35,29561.98,158092.33,flagged
+2026-03-06,Galway Workshop Essentials,ANM-11336,137072.61,0.00,137072.61,flagged
+2026-03-13,Keane Hardware Distribution,ANM-84504,77231.01,0.00,77231.01,flagged
+2026-03-19,Tipperary Site Services,ANM-88290,140246.82,32256.77,172503.59,flagged
+2026-03-08,Higgins Electrical Trade,ANM-35044,131364.94,30213.94,161578.88,flagged
+2026-03-04,Laois Metal Fabrication Supplies,ANM-68788,111094.04,25551.63,136645.67,flagged
+2026-03-11,Higgins Electrical Trade,ANM-10776,118332.91,0.00,118332.91,flagged
+2026-03-22,Brennan Steel & Fixings,ANM-87258,132388.25,30449.30,162837.55,flagged
+2026-03-13,Offaly Timber & Joinery,ANM-96590,117858.40,27107.43,144965.83,flagged
+2026-03-21,Tipperary Site Services,ANM-83552,130821.71,30088.99,160910.70,flagged
+2026-03-17,Kilkenny Trade Plastics,ANM-57505,53037.82,12198.70,65236.52,flagged
+2026-03-10,Cork Commercial Hardware,ANM-88042,131136.80,30161.46,161298.26,flagged
+2026-03-27,Wexford Fixing Solutions,ANM-73805,67218.48,0.00,67218.48,flagged
+2026-03-19,Kavanagh Industrial Fasteners,ANM-52827,132082.42,30378.96,162461.38,flagged
+2026-03-27,Sullivan Plywood & Panels,ANM-10892,50900.45,11707.10,62607.55,flagged
+2026-03-04,Ryan Aggregates & Cement,ANM-65036,67083.11,15429.12,82512.23,flagged
+2026-03-09,Brennan Steel & Fixings,ANM-22818,104156.99,23956.11,128113.10,flagged
+2026-03-05,Kilkenny Trade Plastics,ANM-42558,79577.86,18302.91,97880.77,flagged
+2026-03-06,Galway Workshop Essentials,ANM-68848,67351.63,15490.87,82842.50,flagged
+2026-03-25,Laois Metal Fabrication Supplies,ANM-33289,78676.65,18095.63,96772.28,flagged
+2026-03-06,Higgins Electrical Trade,ANM-66916,74959.20,0.00,74959.20,flagged
+2026-03-22,Donegal Trade Insulation,ANM-63344,120657.29,27751.18,148408.47,flagged
+2026-03-12,Moran Builders Merchanting,ANM-98146,96775.29,22258.32,119033.61,flagged
+2026-03-04,Westmeath FastFix Industrial,ANM-87704,102644.33,23608.20,126252.53,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,142931.57,32874.26,175805.83,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,62336.35,0.00,62336.35,flagged
+2026-03-15,Offaly Timber & Joinery,ANM-10543,146021.72,0.00,146021.72,flagged
+2026-03-17,Offaly Timber & Joinery,ANM-81031,116698.53,0.00,116698.53,flagged
+2026-03-18,Tipperary Site Services,ANM-66867,110093.01,0.00,110093.01,flagged
+2026-03-24,Nolan Safety Equipment,ANM-93494,149760.02,0.00,149760.02,flagged
+2026-03-03,Doyle Plumbing & Heating,ANM-90595,112005.71,25761.31,137767.02,flagged
+2026-03-13,Donegal Trade Insulation,ANM-85413,143103.26,0.00,143103.26,flagged
+2026-03-26,Clancy Site Consumables,ANM-24320,136760.72,0.00,136760.72,flagged
+2026-03-02,Nolan Safety Equipment,ANM-85307,89152.01,20504.96,109656.97,flagged
+2026-03-17,Donegal Trade Insulation,ANM-29361,97655.84,22460.84,120116.68,flagged
+2026-03-18,Wexford Fixing Solutions,ANM-51828,54520.91,0.00,54520.91,flagged
+2026-03-09,Galway Workshop Essentials,ANM-76861,55008.42,12651.94,67660.36,flagged
+2026-03-09,Westmeath FastFix Industrial,ANM-59878,120054.28,27612.48,147666.76,flagged
+2026-03-23,Meath Plant & Tool Hire,ANM-53192,134804.75,31005.09,165809.84,flagged
+2026-03-28,Fitzpatrick Timber Merchants,ANM-14613,128525.04,0.00,128525.04,flagged
+2026-03-17,Tipperary Site Services,ANM-99628,127004.87,0.00,127004.87,flagged
+2026-03-10,Donegal Trade Insulation,ANM-54612,81788.88,18811.44,100600.32,flagged
+2026-03-23,Keane Hardware Distribution,ANM-61895,71023.88,0.00,71023.88,flagged
+2026-03-22,Higgins Electrical Trade,ANM-76178,122004.16,0.00,122004.16,flagged
+2026-03-19,O'Connell Electrical Wholesalers,ANM-85352,95754.31,22023.49,117777.80,flagged
+2026-03-28,Clancy Site Consumables,ANM-61554,139237.76,0.00,139237.76,flagged
+2026-03-21,Laois Metal Fabrication Supplies,ANM-39161,125970.54,0.00,125970.54,flagged
+2026-03-10,Kavanagh Industrial Fasteners,ANM-45477,55015.19,0.00,55015.19,flagged
+2026-03-25,Walsh Kitchen & Bathroom Trade,ANM-47909,135826.32,31240.05,167066.37,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,143726.42,0.00,143726.42,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,141712.19,32593.80,174305.99,flagged
+2026-03-28,Wexford Fixing Solutions,ANM-47958,92683.86,0.00,92683.86,flagged
+2026-03-26,Gallagher Tooling Ltd,ANM-70212,77901.00,17917.23,95818.23,flagged
+2026-03-09,Westmeath FastFix Industrial,ANM-36984,63554.65,14617.57,78172.22,flagged
+2026-03-16,Byrne Paints Ireland,ANM-79141,138676.76,31895.65,170572.41,flagged
+2026-03-18,Nolan Safety Equipment,ANM-25193,117140.17,0.00,117140.17,flagged
+2026-03-25,Byrne Paints Ireland,ANM-81541,83163.16,19127.53,102290.69,flagged
+2026-03-02,Clancy Site Consumables,ANM-27133,71437.98,16430.74,87868.72,flagged
+2026-03-05,Limerick Contractors Depot,ANM-41990,71641.56,16477.56,88119.12,flagged
+2026-03-24,Brennan Steel & Fixings,ANM-66931,97596.25,22447.14,120043.39,flagged
+2026-03-15,Limerick Contractors Depot,ANM-59718,148186.57,34082.91,182269.48,flagged
+2026-03-27,McCarthy Roofing Supplies,ANM-36589,62250.67,0.00,62250.67,flagged
+2026-03-08,Laois Metal Fabrication Supplies,ANM-43919,87636.67,20156.43,107793.10,flagged
+2026-03-19,Wexford Fixing Solutions,ANM-91919,148032.77,34047.54,182080.31,flagged
+2026-03-17,McCarthy Roofing Supplies,ANM-23269,122621.90,0.00,122621.90,flagged
+2026-03-15,Meath Plant & Tool Hire,ANM-58142,147371.53,33895.45,181266.98,flagged
+2026-03-14,Waterford Building Products,ANM-42178,126867.08,29179.43,156046.51,flagged
+2026-03-11,Murphy Building Supplies Ltd,ANM-70458,59856.41,0.00,59856.41,flagged
+2026-03-20,Clancy Site Consumables,ANM-15724,107064.56,24624.85,131689.41,flagged
+2026-03-13,Offaly Timber & Joinery,ANM-39974,54919.03,12631.38,67550.41,flagged
+2026-03-19,Higgins Electrical Trade,ANM-21616,143120.91,32917.81,176038.72,flagged
+2026-03-15,Higgins Electrical Trade,ANM-29968,60269.66,0.00,60269.66,flagged
+2026-03-14,Clancy Site Consumables,ANM-99150,134791.24,0.00,134791.24,flagged
+2026-03-08,Offaly Timber & Joinery,ANM-97257,146412.51,0.00,146412.51,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,92389.44,21249.57,113639.01,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,51419.58,11826.50,63246.08,flagged
+2026-03-25,Tipperary Site Services,ANM-57429,100817.86,0.00,100817.86,flagged
+2026-03-21,Nolan Safety Equipment,ANM-89260,60730.26,13967.96,74698.22,flagged
+2026-03-08,Keane Hardware Distribution,ANM-67722,125478.69,28860.10,154338.79,flagged
+2026-03-02,Ryan Aggregates & Cement,ANM-34386,89376.94,0.00,89376.94,flagged
+2026-03-06,Nolan Safety Equipment,ANM-59760,119664.12,0.00,119664.12,flagged
+2026-03-08,Galway Workshop Essentials,ANM-90011,58215.76,0.00,58215.76,flagged
+2026-03-16,Laois Metal Fabrication Supplies,ANM-77213,145793.27,33532.45,179325.72,flagged
+2026-03-26,Donegal Trade Insulation,ANM-19764,118580.42,0.00,118580.42,flagged
+2026-03-12,Ryan Aggregates & Cement,ANM-95044,132177.81,30400.90,162578.71,flagged
+2026-03-19,Gallagher Tooling Ltd,ANM-57543,51990.07,11957.72,63947.79,flagged
+2026-03-03,Galway Workshop Essentials,ANM-19008,80803.23,18584.74,99387.97,flagged
+2026-03-15,Keane Hardware Distribution,ANM-82164,71092.61,16351.30,87443.91,flagged
+2026-03-15,Laois Metal Fabrication Supplies,ANM-15310,120581.58,27733.76,148315.34,flagged
+2026-03-06,Donegal Trade Insulation,ANM-64009,78070.61,17956.24,96026.85,flagged
+2026-03-05,Galway Workshop Essentials,ANM-84355,96703.75,22241.86,118945.61,flagged
+2026-03-04,Kilkenny Trade Plastics,ANM-14096,62148.27,14294.10,76442.37,flagged
+2026-03-13,Kavanagh Industrial Fasteners,ANM-45577,115468.18,0.00,115468.18,flagged
+2026-03-22,Meath Plant & Tool Hire,ANM-56155,115640.57,26597.33,142237.90,flagged
+2026-03-12,Kavanagh Industrial Fasteners,ANM-73626,50497.78,0.00,50497.78,flagged
+2026-03-17,Clancy Site Consumables,ANM-60270,126860.43,29177.90,156038.33,flagged
+2026-03-19,Sullivan Plywood & Panels,ANM-74204,74707.11,0.00,74707.11,flagged
+2026-03-01,Laois Metal Fabrication Supplies,ANM-90818,81371.69,18715.49,100087.18,flagged
+2026-03-20,Galway Workshop Essentials,ANM-94925,72036.63,0.00,72036.63,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,141437.20,32530.56,173967.76,flagged
+2026-03-10,O'Connell Electrical Wholesalers,ANM-12766,81142.76,18662.83,99805.59,flagged
+2026-03-23,Doyle Plumbing & Heating,ANM-61433,103944.36,0.00,103944.36,flagged
+2026-03-17,Meath Plant & Tool Hire,ANM-38614,104338.37,0.00,104338.37,flagged
+2026-03-01,Sullivan Plywood & Panels,ANM-47280,107244.84,0.00,107244.84,flagged
+2026-03-22,Keane Hardware Distribution,ANM-95604,105357.05,24232.12,129589.17,flagged
+2026-03-25,McCarthy Roofing Supplies,ANM-49864,124475.11,28629.28,153104.39,flagged
+2026-03-13,Sullivan Plywood & Panels,ANM-70495,148786.23,34220.83,183007.06,flagged
+2026-03-26,McCarthy Roofing Supplies,ANM-60281,94422.02,0.00,94422.02,flagged
+2026-03-05,Higgins Electrical Trade,ANM-56752,133252.86,0.00,133252.86,flagged
+2026-03-06,Byrne Paints Ireland,ANM-99720,78814.99,18127.45,96942.44,flagged
+2026-03-16,Laois Metal Fabrication Supplies,ANM-23604,97785.36,22490.63,120275.99,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-44147,79769.04,18346.88,98115.92,flagged
+2026-03-05,McCarthy Roofing Supplies,ANM-57265,121006.37,27831.47,148837.84,flagged
+2026-03-08,Ryan Aggregates & Cement,ANM-47995,121586.11,0.00,121586.11,flagged
+2026-03-13,Nolan Safety Equipment,ANM-66532,50896.45,0.00,50896.45,flagged
+2026-03-25,Wexford Fixing Solutions,ANM-78708,55059.48,12663.68,67723.16,flagged
+2026-03-26,Tipperary Site Services,ANM-87410,55239.53,12705.09,67944.62,flagged
+2026-03-10,Walsh Kitchen & Bathroom Trade,ANM-63655,89835.69,20662.21,110497.90,flagged
+2026-03-13,Laois Metal Fabrication Supplies,ANM-30364,128702.96,29601.68,158304.64,flagged
+2026-03-06,Galway Workshop Essentials,ANM-39773,101972.07,0.00,101972.07,flagged
+2026-03-03,Gallagher Tooling Ltd,ANM-69592,135438.49,31150.85,166589.34,flagged
+2026-03-22,Keane Hardware Distribution,ANM-72328,79473.88,0.00,79473.88,flagged
+2026-03-11,Murphy Building Supplies Ltd,ANM-64364,57716.18,13274.72,70990.90,flagged
+2026-03-07,Nolan Safety Equipment,ANM-35877,99991.58,22998.06,122989.64,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,133913.14,30800.02,164713.16,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,94686.45,21777.88,116464.33,flagged
+2026-03-27,Higgins Electrical Trade,ANM-27102,144859.12,0.00,144859.12,flagged
+2026-03-21,Meath Plant & Tool Hire,ANM-25782,94715.50,21784.57,116500.07,flagged
+2026-03-02,Galway Workshop Essentials,ANM-87827,81139.28,0.00,81139.28,flagged
+2026-03-11,Limerick Contractors Depot,ANM-24915,79438.60,0.00,79438.60,flagged
+2026-03-10,Doyle Plumbing & Heating,ANM-67540,64153.93,14755.40,78909.33,flagged
+2026-03-26,Waterford Building Products,ANM-11926,102736.77,23629.46,126366.23,flagged
+2026-03-08,Westmeath FastFix Industrial,ANM-28117,110879.07,25502.19,136381.26,flagged
+2026-03-11,Doyle Plumbing & Heating,ANM-21863,96939.01,22295.97,119234.98,flagged
+2026-03-18,Kavanagh Industrial Fasteners,ANM-52629,105241.20,24205.48,129446.68,flagged
+2026-03-24,O'Connell Electrical Wholesalers,ANM-28325,137708.42,0.00,137708.42,flagged
+2026-03-22,Higgins Electrical Trade,ANM-59576,119069.61,27386.01,146455.62,flagged
+2026-03-03,Liffey Trade Components,ANM-60440,77335.69,0.00,77335.69,flagged
+2026-03-19,Limerick Contractors Depot,ANM-50952,80394.80,18490.80,98885.60,flagged
+2026-03-17,Galway Workshop Essentials,ANM-35197,137655.78,31660.83,169316.61,flagged
+2026-03-19,Murphy Building Supplies Ltd,ANM-97648,139204.59,0.00,139204.59,flagged
+2026-03-04,McCarthy Roofing Supplies,ANM-59354,107194.72,24654.79,131849.51,flagged
+2026-03-07,Donegal Trade Insulation,ANM-50099,127059.27,29223.63,156282.90,flagged
+2026-03-22,Keane Hardware Distribution,ANM-80139,76810.34,17666.38,94476.72,flagged
+2026-03-18,Ryan Aggregates & Cement,ANM-37274,77763.97,17885.71,95649.68,flagged
+2026-03-19,Higgins Electrical Trade,ANM-95973,81541.67,18754.58,100296.25,flagged
+2026-03-23,Moran Builders Merchanting,ANM-23679,114460.22,0.00,114460.22,flagged
+2026-03-19,Walsh Kitchen & Bathroom Trade,ANM-64963,56066.21,0.00,56066.21,flagged
+2026-03-16,Higgins Electrical Trade,ANM-61197,93489.66,21502.62,114992.28,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,72358.81,16642.53,89001.34,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,126813.97,0.00,126813.97,flagged
+2026-03-12,Murphy Building Supplies Ltd,ANM-24779,130552.80,0.00,130552.80,flagged
+2026-03-27,Westmeath FastFix Industrial,ANM-80379,115440.83,0.00,115440.83,flagged
+2026-03-26,Wexford Fixing Solutions,ANM-37716,144992.93,33348.37,178341.30,flagged
+2026-03-25,Laois Metal Fabrication Supplies,ANM-91635,83630.00,0.00,83630.00,flagged
+2026-03-08,Meath Plant & Tool Hire,ANM-16603,90280.63,20764.54,111045.17,flagged
+2026-03-06,O'Connell Electrical Wholesalers,ANM-51947,101981.93,23455.84,125437.77,flagged
+2026-03-20,Sullivan Plywood & Panels,ANM-93009,75831.13,0.00,75831.13,flagged
+2026-03-20,Gallagher Tooling Ltd,ANM-61112,90041.16,20709.47,110750.63,flagged
+2026-03-04,Byrne Paints Ireland,ANM-51700,77567.26,17840.47,95407.73,flagged
+2026-03-10,Murphy Building Supplies Ltd,ANM-73305,145743.70,33521.05,179264.75,flagged
+2026-03-08,Clancy Site Consumables,ANM-41450,68275.28,15703.31,83978.59,flagged
+2026-03-27,Ryan Aggregates & Cement,ANM-83489,104975.44,24144.35,129119.79,flagged
+2026-03-20,Limerick Contractors Depot,ANM-65986,65475.46,15059.36,80534.82,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-54793,68870.06,15840.11,84710.17,flagged
+2026-03-21,Walsh Kitchen & Bathroom Trade,ANM-50547,146806.09,33765.40,180571.49,flagged
+2026-03-16,Kilkenny Trade Plastics,ANM-77834,145165.02,0.00,145165.02,flagged
+2026-03-19,O'Connell Electrical Wholesalers,ANM-93222,51224.74,11781.69,63006.43,flagged
+2026-03-15,Moran Builders Merchanting,ANM-36167,90760.08,0.00,90760.08,flagged
+2026-03-20,McCarthy Roofing Supplies,ANM-38340,83832.69,0.00,83832.69,flagged
+2026-03-13,Moran Builders Merchanting,ANM-88814,111680.75,25686.57,137367.32,flagged
+2026-03-12,Offaly Timber & Joinery,ANM-87785,112266.03,25821.19,138087.22,flagged
+2026-03-11,Doyle Plumbing & Heating,ANM-22281,121685.37,27987.64,149673.01,flagged
+2026-03-18,Waterford Building Products,ANM-12510,125419.71,28846.53,154266.24,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,128572.93,0.00,128572.93,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,68305.34,15710.23,84015.57,flagged
+2026-03-07,Donegal Trade Insulation,ANM-67780,72760.20,0.00,72760.20,flagged
+2026-03-19,McCarthy Roofing Supplies,ANM-61831,60849.11,0.00,60849.11,flagged
+2026-03-06,Gallagher Tooling Ltd,ANM-94049,80673.88,0.00,80673.88,flagged
+2026-03-28,Kavanagh Industrial Fasteners,ANM-33811,132508.07,0.00,132508.07,flagged
+2026-03-02,Offaly Timber & Joinery,ANM-93977,112419.22,25856.42,138275.64,flagged
+2026-03-18,Kilkenny Trade Plastics,ANM-34311,66322.02,15254.06,81576.08,flagged
+2026-03-23,Moran Builders Merchanting,ANM-49830,129009.26,29672.13,158681.39,flagged
+2026-03-14,Clancy Site Consumables,ANM-79606,102827.57,23650.34,126477.91,flagged
+2026-03-23,Moran Builders Merchanting,ANM-21944,80138.92,18431.95,98570.87,flagged
+2026-03-05,Wexford Fixing Solutions,ANM-67761,105074.50,24167.14,129241.64,flagged
+2026-03-10,Tipperary Site Services,ANM-18014,86080.13,0.00,86080.13,flagged
+2026-03-16,Clancy Site Consumables,ANM-79228,112928.07,25973.46,138901.53,flagged
+2026-03-07,Byrne Paints Ireland,ANM-41440,59507.23,13686.66,73193.89,flagged
+2026-03-09,Liffey Trade Components,ANM-64612,81051.88,18641.93,99693.81,flagged
+2026-03-05,Offaly Timber & Joinery,ANM-60736,118140.14,0.00,118140.14,flagged
+2026-03-09,Sullivan Plywood & Panels,ANM-69379,79721.01,18335.83,98056.84,flagged
+2026-03-20,Donegal Trade Insulation,ANM-92556,50738.60,11669.88,62408.48,flagged
+2026-03-09,Nolan Safety Equipment,ANM-53769,139025.79,0.00,139025.79,flagged
+2026-03-09,Laois Metal Fabrication Supplies,ANM-42399,136914.33,31490.30,168404.63,flagged
+2026-03-22,Kilkenny Trade Plastics,ANM-99703,142958.41,0.00,142958.41,flagged
+2026-03-11,Tipperary Site Services,ANM-20964,115981.73,26675.80,142657.53,flagged
+2026-03-06,Walsh Kitchen & Bathroom Trade,ANM-16290,126368.53,29064.76,155433.29,flagged
+2026-03-05,Moran Builders Merchanting,ANM-38822,73404.03,16882.93,90286.96,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,70333.24,16176.65,86509.89,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,99183.90,22812.30,121996.20,flagged
+2026-03-08,Brennan Steel & Fixings,ANM-60612,102438.32,0.00,102438.32,flagged
+2026-03-27,Byrne Paints Ireland,ANM-34216,116585.53,26814.67,143400.20,flagged
+2026-03-13,Byrne Paints Ireland,ANM-16214,54184.96,0.00,54184.96,flagged
+2026-03-22,Laois Metal Fabrication Supplies,ANM-34587,64531.43,0.00,64531.43,flagged
+2026-03-13,Wexford Fixing Solutions,ANM-48033,129328.18,29745.48,159073.66,flagged
+2026-03-20,Offaly Timber & Joinery,ANM-65349,53130.91,12220.11,65351.02,flagged
+2026-03-06,McCarthy Roofing Supplies,ANM-89970,90920.07,20911.62,111831.69,flagged
+2026-03-24,Waterford Building Products,ANM-80240,128716.27,29604.74,158321.01,flagged
+2026-03-25,O'Connell Electrical Wholesalers,ANM-46674,75634.42,17395.92,93030.34,flagged
+2026-03-14,Nolan Safety Equipment,ANM-55161,113704.41,0.00,113704.41,flagged
+2026-03-28,Ryan Aggregates & Cement,ANM-22373,139771.64,32147.48,171919.12,flagged
+2026-03-24,Byrne Paints Ireland,ANM-76214,77203.15,0.00,77203.15,flagged
+2026-03-01,Limerick Contractors Depot,ANM-46433,127011.07,29212.55,156223.62,flagged
+2026-03-26,Waterford Building Products,ANM-17563,112177.63,25800.85,137978.48,flagged
+2026-03-07,McCarthy Roofing Supplies,ANM-19846,50781.24,0.00,50781.24,flagged
+2026-03-11,Byrne Paints Ireland,ANM-67665,134617.37,30962.00,165579.37,flagged
+2026-03-22,Tipperary Site Services,ANM-96872,145984.21,33576.37,179560.58,flagged
+2026-03-26,Fitzpatrick Timber Merchants,ANM-80635,70182.47,16141.97,86324.44,flagged
+2026-03-24,Moran Builders Merchanting,ANM-82804,102097.81,23482.50,125580.31,flagged
+2026-03-27,Clancy Site Consumables,ANM-66018,146815.03,0.00,146815.03,flagged
+2026-03-23,Donegal Trade Insulation,ANM-80022,62571.14,14391.36,76962.50,flagged
+2026-03-17,Laois Metal Fabrication Supplies,ANM-89332,112987.66,25987.16,138974.82,flagged
+2026-03-24,Waterford Building Products,ANM-70475,72571.95,16691.55,89263.50,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,130773.19,0.00,130773.19,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,117029.21,0.00,117029.21,flagged
+2026-03-03,Meath Plant & Tool Hire,ANM-43920,52005.99,0.00,52005.99,flagged
+2026-03-05,Moran Builders Merchanting,ANM-76700,119942.73,27586.83,147529.56,flagged
+2026-03-06,McCarthy Roofing Supplies,ANM-30048,113748.98,26162.27,139911.25,flagged
+2026-03-21,Murphy Building Supplies Ltd,ANM-22012,60908.44,14008.94,74917.38,flagged
+2026-03-13,Nolan Safety Equipment,ANM-12393,89893.18,20675.43,110568.61,flagged
+2026-03-04,Nolan Safety Equipment,ANM-91582,125305.07,28820.17,154125.24,flagged
+2026-03-20,Moran Builders Merchanting,ANM-77244,80189.24,18443.53,98632.77,flagged
+2026-03-17,Laois Metal Fabrication Supplies,ANM-29651,129001.80,29670.41,158672.21,flagged
+2026-03-12,Kavanagh Industrial Fasteners,ANM-55441,89316.48,20542.79,109859.27,flagged
+2026-03-23,Donegal Trade Insulation,ANM-97360,70506.35,0.00,70506.35,flagged
+2026-03-29,Limerick Contractors Depot,ANM-82018,109473.61,25178.93,134652.54,flagged
+2026-03-12,Kilkenny Trade Plastics,ANM-89152,50481.57,11610.76,62092.33,flagged
+2026-03-07,Clancy Site Consumables,ANM-52143,80331.13,18476.16,98807.29,flagged
+2026-03-20,Kilkenny Trade Plastics,ANM-83242,145154.93,33385.63,178540.56,flagged
+2026-03-26,Meath Plant & Tool Hire,ANM-68055,128610.62,29580.44,158191.06,flagged
+2026-03-19,Nolan Safety Equipment,ANM-54064,133558.32,30718.41,164276.73,flagged
+2026-03-23,Galway Workshop Essentials,ANM-96298,127109.05,29235.08,156344.13,flagged
+2026-03-28,Higgins Electrical Trade,ANM-19642,137862.06,31708.27,169570.33,flagged
+2026-03-23,Gallagher Tooling Ltd,ANM-31859,112466.82,25867.37,138334.19,flagged
+2026-03-14,Ryan Aggregates & Cement,ANM-49634,95222.08,21901.08,117123.16,flagged
+2026-03-05,Offaly Timber & Joinery,ANM-85058,61365.96,14114.17,75480.13,flagged
+2026-03-16,O'Connell Electrical Wholesalers,ANM-13069,124730.70,28688.06,153418.76,flagged
+2026-03-10,Offaly Timber & Joinery,ANM-81200,137552.99,31637.19,169190.18,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,86851.68,19975.89,106827.57,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,71913.92,16540.20,88454.12,flagged
+2026-03-29,Wexford Fixing Solutions,ANM-48874,110306.78,0.00,110306.78,flagged
+2026-03-14,Waterford Building Products,ANM-81795,107481.30,0.00,107481.30,flagged
+2026-03-03,Cork Commercial Hardware,ANM-47932,128609.16,29580.11,158189.27,flagged
+2026-03-23,Wexford Fixing Solutions,ANM-49820,54834.07,12611.84,67445.91,flagged
+2026-03-09,Brennan Steel & Fixings,ANM-72435,99409.12,0.00,99409.12,flagged
+2026-03-20,Doyle Plumbing & Heating,ANM-31328,64042.77,0.00,64042.77,flagged
+2026-03-17,McCarthy Roofing Supplies,ANM-69969,83200.42,19136.10,102336.52,flagged
+2026-03-21,Byrne Paints Ireland,ANM-48424,139096.29,31992.15,171088.44,flagged
+2026-03-17,O'Connell Electrical Wholesalers,ANM-51967,70789.64,16281.62,87071.26,flagged
+2026-03-28,Sullivan Plywood & Panels,ANM-94613,136742.84,31450.85,168193.69,flagged
+2026-03-27,Kilkenny Trade Plastics,ANM-29523,55562.87,12779.46,68342.33,flagged
+2026-03-07,Westmeath FastFix Industrial,ANM-96665,89527.40,0.00,89527.40,flagged
+2026-03-05,Limerick Contractors Depot,ANM-13512,63925.53,14702.87,78628.40,flagged
+2026-03-07,Waterford Building Products,ANM-33635,147532.35,33932.44,181464.79,flagged
+2026-03-16,Higgins Electrical Trade,ANM-46085,70381.96,16187.85,86569.81,flagged
+2026-03-16,Donegal Trade Insulation,ANM-95870,52866.77,12159.36,65026.13,flagged
+2026-03-15,Cork Commercial Hardware,ANM-31545,65376.64,15036.63,80413.27,flagged
+2026-03-10,Gallagher Tooling Ltd,ANM-11471,128676.51,0.00,128676.51,flagged
+2026-03-11,Kavanagh Industrial Fasteners,ANM-86243,70512.83,16217.95,86730.78,flagged
+2026-03-02,Liffey Trade Components,ANM-99646,134127.86,30849.41,164977.27,flagged
+2026-03-23,Doyle Plumbing & Heating,ANM-24386,145769.35,0.00,145769.35,flagged
+2026-03-09,Gallagher Tooling Ltd,ANM-67783,62168.31,14298.71,76467.02,flagged
+2026-03-16,Wexford Fixing Solutions,ANM-27237,68112.89,0.00,68112.89,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,99713.18,0.00,99713.18,flagged
+2026-03-11,O'Connell Electrical Wholesalers,ANM-12766,90964.96,20921.94,111886.90,flagged
+2026-03-27,Fitzpatrick Timber Merchants,ANM-30405,63463.37,0.00,63463.37,flagged
+2026-03-11,Walsh Kitchen & Bathroom Trade,ANM-92401,56598.12,13017.57,69615.69,flagged
+2026-03-21,Clancy Site Consumables,ANM-61972,73307.71,16860.77,90168.48,flagged
+2026-03-12,Murphy Building Supplies Ltd,ANM-49115,117653.57,0.00,117653.57,flagged
+2026-03-17,Moran Builders Merchanting,ANM-45161,74081.17,0.00,74081.17,flagged
+2026-03-17,Galway Workshop Essentials,ANM-69030,124323.66,28594.44,152918.10,flagged
+2026-03-04,Waterford Building Products,ANM-85887,69599.66,16007.92,85607.58,flagged
+2026-03-12,Walsh Kitchen & Bathroom Trade,ANM-41270,113440.42,26091.30,139531.72,flagged
+2026-03-28,Tipperary Site Services,ANM-41054,60860.01,13997.80,74857.81,flagged
+2026-03-11,Waterford Building Products,ANM-33321,78378.29,18027.01,96405.30,flagged
+2026-03-17,Limerick Contractors Depot,ANM-47625,56276.72,0.00,56276.72,flagged
+2026-03-01,Offaly Timber & Joinery,ANM-29043,90630.51,20845.02,111475.53,flagged
+2026-03-01,Donegal Trade Insulation,ANM-79412,93706.50,0.00,93706.50,flagged
+2026-03-22,Higgins Electrical Trade,ANM-95628,115431.21,26549.18,141980.39,flagged
+2026-03-05,Liffey Trade Components,ANM-85680,141451.48,32533.84,173985.32,flagged
+2026-03-09,Murphy Building Supplies Ltd,ANM-94259,95025.86,21855.95,116881.81,flagged
+2026-03-15,Donegal Trade Insulation,ANM-66603,66508.95,0.00,66508.95,flagged
+2026-03-12,Waterford Building Products,ANM-10104,128640.21,29587.25,158227.46,flagged
+2026-03-15,McCarthy Roofing Supplies,ANM-38335,76747.77,17651.99,94399.76,flagged
+2026-03-17,Sullivan Plywood & Panels,ANM-47278,128738.00,29609.74,158347.74,flagged
+2026-03-23,Gallagher Tooling Ltd,ANM-36232,143497.44,0.00,143497.44,flagged
+2026-03-05,Nolan Safety Equipment,ANM-49427,64640.33,14867.28,79507.61,flagged
+2026-03-18,Offaly Timber & Joinery,ANM-80923,128439.81,0.00,128439.81,flagged
+2026-03-12,O'Connell Electrical Wholesalers,ANM-12766,117443.39,0.00,117443.39,flagged
+2026-03-09,O'Connell Electrical Wholesalers,ANM-12766,71290.71,0.00,71290.71,flagged
+2026-03-21,Doyle Plumbing & Heating,ANM-32476,129539.85,0.00,129539.85,flagged
+2026-03-26,Laois Metal Fabrication Supplies,ANM-54573,78057.84,17953.30,96011.14,flagged
+2026-03-25,Fitzpatrick Timber Merchants,ANM-37170,68896.23,15846.13,84742.36,flagged
+2026-03-09,Offaly Timber & Joinery,ANM-52095,72615.55,0.00,72615.55,flagged
+2026-03-28,Wexford Fixing Solutions,ANM-91184,115584.60,26584.46,142169.06,flagged
+2026-03-20,Galway Workshop Essentials,ANM-33485,84317.10,19392.93,103710.03,flagged
+2026-03-17,Walsh Kitchen & Bathroom Trade,ANM-56848,74845.17,17214.39,92059.56,flagged
+2026-03-15,Moran Builders Merchanting,ANM-91543,88640.19,20387.24,109027.43,flagged
+2026-03-24,Gallagher Tooling Ltd,ANM-88040,145628.65,33494.59,179123.24,flagged
+2026-03-05,Tipperary Site Services,ANM-67400,122037.73,28068.68,150106.41,flagged
+2026-03-26,Walsh Kitchen & Bathroom Trade,ANM-22045,139772.19,32147.60,171919.79,flagged
+2026-03-13,Liffey Trade Components,ANM-71931,87881.89,0.00,87881.89,flagged
+2026-03-18,Brennan Steel & Fixings,ANM-92484,52410.44,12054.40,64464.84,flagged
+2026-03-03,O'Connell Electrical Wholesalers,ANM-57309,147495.52,33923.97,181419.49,flagged
+2026-03-24,Murphy Building Supplies Ltd,ANM-13330,70899.08,16306.79,87205.87,flagged
+2026-03-26,Kavanagh Industrial Fasteners,ANM-95714,88981.75,20465.80,109447.55,flagged
+2026-03-05,Sullivan Plywood & Panels,ANM-54438,107886.40,24813.87,132700.27,flagged
+2026-03-10,Higgins Electrical Trade,ANM-78834,64792.70,0.00,64792.70,flagged
+2026-03-11,Meath Plant & Tool Hire,ANM-30886,108270.80,0.00,108270.80,flagged
+2026-03-03,Byrne Paints Ireland,ANM-53007,139830.39,32160.99,171991.38,flagged
+2026-03-11,Murphy Building Supplies Ltd,ANM-17481,99390.28,22859.76,122250.04,flagged
+2026-03-17,Meath Plant & Tool Hire,ANM-13955,64212.94,0.00,64212.94,flagged
+2026-03-14,Kilkenny Trade Plastics,ANM-44550,97189.66,0.00,97189.66,flagged

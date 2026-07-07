@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zinc Systems - Bank Reconciliation Agent</title>
+    <style>
+        :root {
+            --zinc-dark: #0f172a;
+            --zinc-card: #1e293b;
+            --zinc-border: #334155;
+            --zinc-text: #e2e8f0;
+            --zinc-muted: #94a3b8;
+            --zinc-accent: #3b82f6;
+            --zinc-accent-hover: #2563eb;
+            --zinc-green: #22c55e;
+            --zinc-green-bg: rgba(34, 197, 94, 0.15);
+            --zinc-red: #ef4444;
+            --zinc-red-bg: rgba(239, 68, 68, 0.15);
+            --zinc-amber: #f59e0b;
+            --zinc-purple: #a78bfa;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            background: var(--zinc-dark);
+            color: var(--zinc-text);
+            min-height: 100vh;
+        }
+
+        header {
+            background: var(--zinc-card);
+            border-bottom: 1px solid var(--zinc-border);
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background: var(--zinc-accent);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 18px;
+            color: white;
+        }
+
+        .logo h1 {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .logo span {
+            color: var(--zinc-muted);
+            font-size: 0.8rem;
+            font-weight: 400;
+        }
+
+        .status-badge {
+            font-size: 0.75rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            background: var(--zinc-green-bg);
+            color: var(--zinc-green);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+        }
+
+        .status-badge.online {
+            background: var(--zinc-green-bg);
+            color: var(--zinc-green);
+            border-color: rgba(34, 197, 94, 0.3);
+        }
+
+        .status-badge.offline {
+            background: var(--zinc-red-bg);
+            color: var(--zinc-red);
+            border-color: rgba(239, 68, 68, 0.3);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 0;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--zinc-border);
+        }
+
+        .tab {
+            padding: 0.75rem 1.5rem;
+            cursor: pointer;
+            color: var(--zinc-muted);
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s;
+            font-size: 0.9rem;
+            font-weight: 500;
+            background: none;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+        }
+
+        .tab:hover { color: var(--zinc-text); }
+        .tab.active {
+            color: var(--zinc-accent);
+            border-bottom-color: var(--zinc-accent);
+        }
+
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+
+        .card {
+            background: var(--zinc-card);
+            border: 1px solid var(--zinc-border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .card h2 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--zinc-text);
+        }
+
+        .upload-zone {
+            border: 2px dashed var(--zinc-border);
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .upload-zone:hover, .upload-zone.dragover {
+            border-color: var(--zinc-accent);
+            background: rgba(59, 130, 246, 0.05);
+        }
+
+        .upload-zone.has-file {
+            border-color: var(--zinc-green);
+            background: rgba(34, 197, 94, 0.05);
+        }
+
+        .upload-zone p {
+            color: var(--zinc-muted);
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+
+        .upload-zone .filename {
+            color: var(--zinc-green);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .upload-zone .clear-btn {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.5rem;
+            background: var(--zinc-border);
+            border: none;
+            color: var(--zinc-muted);
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 0.75rem;
+            line-height: 1;
+            display: none;
+        }
+
+        .upload-zone .clear-btn:hover {
+            background: var(--zinc-red);
+            color: white;
+        }
+
+        .upload-zone.has-file .clear-btn { display: block; }
+
+        .upload-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            .upload-row { grid-template-columns: 1fr; }
+        }
+
+        .btn {
+            padding: 0.7rem 1.5rem;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .btn-primary {
+            background: var(--zinc-accent);
+            color: white;
+            width: 100%;
+        }
+
+        .btn-primary:hover { background: var(--zinc-accent-hover); }
+        .btn-primary:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .progress-bar {
+            height: 4px;
+            background: var(--zinc-border);
+            border-radius: 2px;
+            overflow: hidden;
+            margin: 1rem 0;
+            display: none;
+        }
+
+        .progress-bar.active { display: block; }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--zinc-accent);
+            border-radius: 2px;
+            width: 100%;
+            animation: progress-indeterminate 1.5s ease-in-out infinite;
+        }
+
+        @keyframes progress-indeterminate {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .results { display: none; }
+        .results.active { display: block; }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 1rem;
+            background: var(--zinc-dark);
+            border-radius: 8px;
+        }
+
+        .stat .value {
+            font-size: 1.8rem;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .stat .label {
+            font-size: 0.75rem;
+            color: var(--zinc-muted);
+            margin-top: 0.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .stat.matched .value { color: var(--zinc-green); }
+        .stat.fuzzy .value { color: var(--zinc-purple); }
+        .stat.escalated .value { color: var(--zinc-amber); }
+        .stat.fixed .value { color: var(--zinc-accent); }
+        .stat.status .value { font-size: 1rem; }
+        .stat.status .value.COMPLETED { color: var(--zinc-green); }
+        .stat.status .value.HALTED { color: var(--zinc-red); }
+        .stat.status .value.FAILED { color: var(--zinc-red); }
+
+        .notification-box {
+            background: var(--zinc-dark);
+            border-left: 3px solid var(--zinc-amber);
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            font-size: 0.85rem;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .error-box {
+            background: var(--zinc-dark);
+            border-left: 3px solid var(--zinc-red);
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            color: var(--zinc-red);
+            font-size: 0.85rem;
+        }
+
+        /* History tab */
+        .history-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.8rem;
+        }
+
+        .history-table th {
+            text-align: left;
+            padding: 0.6rem 0.75rem;
+            color: var(--zinc-muted);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 0.7rem;
+            border-bottom: 1px solid var(--zinc-border);
+        }
+
+        .history-table td {
+            padding: 0.6rem 0.75rem;
+            border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+        }
+
+        .history-table tr:hover td {
+            background: rgba(59, 130, 246, 0.05);
+        }
+
+        .badge {
+            font-size: 0.7rem;
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .badge-completed { background: rgba(34, 197, 94, 0.15); color: var(--zinc-green); }
+        .badge-halted { background: rgba(239, 68, 68, 0.15); color: var(--zinc-red); }
+        .badge-failed { background: rgba(239, 68, 68, 0.15); color: var(--zinc-red); }
+
+        .duration {
+            color: var(--zinc-muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 3rem;
+            color: var(--zinc-muted);
+        }
+
+        .run-meta {
+            display: flex;
+            gap: 2rem;
+            font-size: 0.8rem;
+            color: var(--zinc-muted);
+            margin-bottom: 1rem;
+        }
+
+        .run-meta strong { color: var(--zinc-text); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo-icon">Z</div>
+            <div>
+                <h1>Zinc Systems</h1>
+                <span>Bank Reconciliation Agent</span>
+            </div>
+        </div>
+        <span class="status-badge" id="api-status" aria-live="polite">Checking...</span>
+    </header>
+
+    <div class="container">
+        <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="reconcile" role="tab" aria-selected="true" aria-controls="tab-reconcile">Reconcile</button>
+            <button class="tab" data-tab="history" role="tab" aria-selected="false" aria-controls="tab-history">Run History</button>
+        </div>
+
+        <!-- Reconcile Tab -->
+        <div id="tab-reconcile" class="tab-content active" role="tabpanel">
+            <div class="card">
+                <h2>Upload Files</h2>
+                <div class="upload-row">
+                    <div>
+                        <div class="upload-zone" id="bank-zone" data-input="bank-input" role="button" tabindex="0" aria-label="Upload bank statement CSV file">
+                            <button class="clear-btn" aria-label="Clear bank file" type="button">&times;</button>
+                            <div id="bank-label">Bank Statement</div>
+                            <p>CSV file from your bank</p>
+                            <input type="file" id="bank-input" accept=".csv" hidden>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="upload-zone" id="ledger-zone" data-input="ledger-input" role="button" tabindex="0" aria-label="Upload internal ledger CSV or XLSX file">
+                            <button class="clear-btn" aria-label="Clear ledger file" type="button">&times;</button>
+                            <div id="ledger-label">Internal Ledger</div>
+                            <p>CSV or XLSX from your accounting system</p>
+                            <input type="file" id="ledger-input" accept=".csv,.xlsx" hidden>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn-primary" id="run-btn" disabled>Run Reconciliation</button>
+                <div class="progress-bar" id="progress" role="progressbar" aria-label="Reconciliation in progress">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="results" id="results" aria-live="polite">
+                <div class="card">
+                    <h2>Results</h2>
+                    <div class="run-meta" id="run-meta"></div>
+                    <div class="stats-grid" id="stats-grid"></div>
+                    <div id="events-link" style="display:none; margin-top:1rem; font-size:0.85rem; color:var(--zinc-muted);">
+                        Audit events: <a id="events-anchor" href="#" target="_blank" rel="noopener" style="color:var(--zinc-accent);"></a>
+                    </div>
+                </div>
+
+                <div class="card" id="notification-card" style="display:none">
+                    <h2>Client Notification</h2>
+                    <div class="notification-box" id="notification-text"></div>
+                </div>
+
+                <div class="card" id="error-card" style="display:none">
+                    <h2>Error</h2>
+                    <div class="error-box" id="error-text"></div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top:1.5rem;">
+                <h2>Verify Audit Chain</h2>
+                <p style="font-size:0.85rem; color:var(--zinc-muted); margin-bottom:1rem;">Enter a run ID to confirm its audit event chain is cryptographically intact.</p>
+                <div style="display:flex; gap:0.75rem; align-items:flex-start;">
+                    <input id="verify-run-id" type="text" placeholder="Run ID (UUID)" autocomplete="off" spellcheck="false"
+                        style="flex:1; padding:0.65rem 0.9rem; background:var(--zinc-dark); border:1px solid var(--zinc-border); border-radius:8px; color:var(--zinc-text); font-size:0.9rem; outline:none;">
+                    <button class="btn btn-primary" id="verify-btn" style="width:auto; white-space:nowrap;">Verify</button>
+                </div>
+                <div id="verify-result" style="margin-top:1rem; display:none;"></div>
+            </div>
+        </div>
+
+        <!-- History Tab -->
+        <div id="tab-history" class="tab-content" role="tabpanel">
+            <div class="card">
+                <h2>Reconciliation Run History</h2>
+                <div id="history-content">
+                    <div class="empty-state">Loading...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    (function() {
+        'use strict';
+
+        // --- Utility: HTML escape to prevent XSS ---
+        function esc(str) {
+            if (str == null) return '';
+            var d = document.createElement('div');
+            d.textContent = String(str);
+            return d.innerHTML;
+        }
+
+        // --- Tab switching with ARIA ---
+        var tabs = document.querySelectorAll('.tab');
+        tabs.forEach(function(tab) {
+            tab.addEventListener('click', function() {
+                tabs.forEach(function(t) {
+                    t.classList.remove('active');
+                    t.setAttribute('aria-selected', 'false');
+                });
+                document.querySelectorAll('.tab-content').forEach(function(c) { c.classList.remove('active'); });
+                tab.classList.add('active');
+                tab.setAttribute('aria-selected', 'true');
+                document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+                if (tab.dataset.tab === 'history') loadHistory();
+            });
+        });
+
+        // --- File upload zones ---
+        var defaultLabels = {
+            'bank-input': { label: 'Bank Statement', desc: 'CSV file from your bank' },
+            'ledger-input': { label: 'Internal Ledger', desc: 'CSV or XLSX from your accounting system' }
+        };
+
+        document.querySelectorAll('.upload-zone').forEach(function(zone) {
+            var inputId = zone.dataset.input;
+            var input = document.getElementById(inputId);
+
+            zone.addEventListener('click', function(e) {
+                if (e.target.classList.contains('clear-btn')) return;
+                input.click();
+            });
+
+            // Keyboard support for upload zones
+            zone.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    input.click();
+                }
+            });
+
+            zone.addEventListener('dragover', function(e) { e.preventDefault(); zone.classList.add('dragover'); });
+            zone.addEventListener('dragleave', function() { zone.classList.remove('dragover'); });
+            zone.addEventListener('drop', function(e) {
+                e.preventDefault();
+                zone.classList.remove('dragover');
+                input.files = e.dataTransfer.files;
+                input.dispatchEvent(new Event('change'));
+            });
+
+            input.addEventListener('change', function() {
+                if (input.files.length) {
+                    zone.classList.add('has-file');
+                    var label = zone.querySelector('div:not(.clear-btn)');
+                    var nameSpan = document.createElement('span');
+                    nameSpan.className = 'filename';
+                    nameSpan.textContent = input.files[0].name;
+                    label.textContent = '';
+                    label.appendChild(nameSpan);
+                    zone.querySelector('p').textContent = formatBytes(input.files[0].size);
+                }
+                checkReady();
+            });
+
+            // Clear button
+            zone.querySelector('.clear-btn').addEventListener('click', function(e) {
+                e.stopPropagation();
+                input.value = '';
+                zone.classList.remove('has-file');
+                var info = defaultLabels[inputId];
+                zone.querySelector('div:not(.clear-btn)').textContent = info.label;
+                zone.querySelector('p').textContent = info.desc;
+                checkReady();
+            });
+        });
+
+        function formatBytes(b) {
+            if (b < 1024) return b + ' B';
+            if (b < 1048576) return (b / 1024).toFixed(1) + ' KB';
+            return (b / 1048576).toFixed(1) + ' MB';
+        }
+
+        function checkReady() {
+            var bank = document.getElementById('bank-input').files.length > 0;
+            var ledger = document.getElementById('ledger-input').files.length > 0;
+            document.getElementById('run-btn').disabled = !(bank && ledger);
+        }
+
+        // --- Run reconciliation ---
+        document.getElementById('run-btn').addEventListener('click', async function() {
+            var btn = document.getElementById('run-btn');
+            var progress = document.getElementById('progress');
+            var results = document.getElementById('results');
+
+            btn.disabled = true;
+            btn.textContent = 'Processing...';
+            progress.classList.add('active');
+            results.classList.remove('active');
+            document.getElementById('error-card').style.display = 'none';
+
+            var formData = new FormData();
+            formData.append('bank_statement', document.getElementById('bank-input').files[0]);
+            formData.append('ledger', document.getElementById('ledger-input').files[0]);
+
+            try {
+                var resp = await fetch('/api/agents/bank-reconciliation/run', { method: 'POST', body: formData });
+                if (!resp.ok) {
+                    var errBody;
+                    try { errBody = await resp.json(); } catch (_) { errBody = null; }
+                    var detail = (errBody && errBody.detail) ? errBody.detail : (errBody ? JSON.stringify(errBody) : 'No detail provided');
+                    throw { status: resp.status, message: detail };
+                }
+                var data = await resp.json();
+                progress.classList.remove('active');
+                renderResults(data);
+            } catch (err) {
+                progress.classList.remove('active');
+                document.getElementById('error-card').style.display = 'block';
+                var statusCode = err.status ? 'HTTP ' + err.status + ' — ' : '';
+                document.getElementById('error-text').textContent = statusCode + (err.message || String(err));
+                results.classList.add('active');
+            }
+
+            btn.disabled = false;
+            btn.textContent = 'Run Reconciliation';
+        });
+
+        function renderResults(data) {
+            var results = document.getElementById('results');
+            var s = data.summary || {};
+
+            // Meta — built with DOM APIs, no innerHTML with user data
+            var meta = document.getElementById('run-meta');
+            var duration = data.completed_at && data.started_at
+                ? ((new Date(data.completed_at) - new Date(data.started_at)) / 1000).toFixed(2) + 's'
+                : '-';
+            meta.innerHTML =
+                '<span>Run ID: <strong>' + esc(data.run_id ? data.run_id.slice(0, 8) : '-') + '</strong></span>' +
+                '<span>Duration: <strong>' + esc(duration) + '</strong></span>' +
+                '<span>Started: <strong>' + esc(data.started_at ? new Date(data.started_at).toLocaleTimeString() : '-') + '</strong></span>';
+
+            // Stats — numeric values escaped for safety
+            var grid = document.getElementById('stats-grid');
+            grid.innerHTML =
+                '<div class="stat status">' +
+                    '<div class="value ' + esc(data.status) + '">' + esc(data.status) + '</div>' +
+                    '<div class="label">Status</div>' +
+                '</div>' +
+                '<div class="stat">' +
+                    '<div class="value">' + esc(s.total_bank_transactions) + '</div>' +
+                    '<div class="label">Bank Txns</div>' +
+                '</div>' +
+                '<div class="stat">' +
+                    '<div class="value">' + esc(s.total_ledger_transactions) + '</div>' +
+                    '<div class="label">Ledger Txns</div>' +
+                '</div>' +
+                '<div class="stat matched">' +
+                    '<div class="value">' + esc(s.matched) + '</div>' +
+                    '<div class="label">Matched</div>' +
+                '</div>' +
+                '<div class="stat fuzzy">' +
+                    '<div class="value">' + esc(s.fuzzy_matched) + '</div>' +
+                    '<div class="label">Fuzzy</div>' +
+                '</div>' +
+                '<div class="stat escalated">' +
+                    '<div class="value">' + esc(s.escalated) + '</div>' +
+                    '<div class="label">Escalated</div>' +
+                '</div>' +
+                '<div class="stat fixed">' +
+                    '<div class="value">' + esc(s.auto_fixed) + '</div>' +
+                    '<div class="label">Auto-Fixed</div>' +
+                '</div>';
+
+            // Audit events link
+            var eventsLink = document.getElementById('events-link');
+            if (data.run_id) {
+                eventsLink.style.display = 'block';
+                var anchor = document.getElementById('events-anchor');
+                var href = '/api/agents/bank-reconciliation/runs/' + encodeURIComponent(data.run_id) + '/events';
+                anchor.href = href;
+                anchor.textContent = href;
+            } else {
+                eventsLink.style.display = 'none';
+            }
+
+            // Notification
+            var notifCard = document.getElementById('notification-card');
+            if (data.client_notification) {
+                notifCard.style.display = 'block';
+                document.getElementById('notification-text').textContent = data.client_notification;
+            } else {
+                notifCard.style.display = 'none';
+            }
+
+            // Error
+            var errCard = document.getElementById('error-card');
+            if (data.error) {
+                errCard.style.display = 'block';
+                document.getElementById('error-text').textContent = data.error;
+            } else {
+                errCard.style.display = 'none';
+            }
+
+            results.classList.add('active');
+        }
+
+        // --- Audit chain verify ---
+        document.getElementById('verify-btn').addEventListener('click', async function() {
+            var runId = document.getElementById('verify-run-id').value.trim();
+            var resultEl = document.getElementById('verify-result');
+            if (!runId) {
+                resultEl.style.display = 'block';
+                resultEl.innerHTML = '<div class="error-box">Please enter a run ID.</div>';
+                return;
+            }
+
+            var btn = document.getElementById('verify-btn');
+            btn.disabled = true;
+            btn.textContent = 'Checking...';
+            resultEl.style.display = 'none';
+
+            try {
+                var resp = await fetch(
+                    '/api/agents/bank-reconciliation/runs/' + encodeURIComponent(runId) + '/events/verify'
+                );
+                var body;
+                try { body = await resp.json(); } catch (_) { body = null; }
+
+                if (!resp.ok) {
+                    var detail = (body && body.detail) ? body.detail : 'No detail provided';
+                    resultEl.innerHTML =
+                        '<div class="error-box">HTTP ' + esc(String(resp.status)) + ' — ' + esc(detail) + '</div>';
+                } else {
+                    var valid = body && body.valid;
+                    var color = valid ? 'var(--zinc-green)' : 'var(--zinc-red)';
+                    var icon = valid ? '✓' : '✗';
+                    var label = valid ? 'Audit chain valid — all hashes intact.' : 'Audit chain INVALID — chain may be tampered.';
+                    resultEl.innerHTML =
+                        '<div style="padding:1rem; background:var(--zinc-dark); border-left:3px solid ' + color +
+                        '; border-radius:0 8px 8px 0; font-size:0.9rem; color:' + color + ';">' +
+                        esc(icon) + ' ' + esc(label) + '</div>';
+                }
+            } catch (err) {
+                resultEl.innerHTML = '<div class="error-box">Request failed: ' + esc(String(err.message || err)) + '</div>';
+            }
+
+            resultEl.style.display = 'block';
+            btn.disabled = false;
+            btn.textContent = 'Verify';
+        });
+
+        // --- History tab with cache ---
+        var historyLastLoaded = 0;
+        var HISTORY_CACHE_MS = 30000;
+
+        async function loadHistory() {
+            var now = Date.now();
+            if (now - historyLastLoaded < HISTORY_CACHE_MS) return;
+
+            var container = document.getElementById('history-content');
+            try {
+                var resp = await fetch('/logs');
+                if (!resp.ok) throw new Error('Server error (' + resp.status + ')');
+                var logs = await resp.json();
+
+                historyLastLoaded = Date.now();
+
+                if (!logs.length) {
+                    container.innerHTML = '<div class="empty-state">No reconciliation runs yet.</div>';
+                    return;
+                }
+
+                var html = '<table class="history-table">' +
+                    '<thead><tr>' +
+                        '<th>Bank File</th>' +
+                        '<th>Ledger</th>' +
+                        '<th>Status</th>' +
+                        '<th>Matched</th>' +
+                        '<th>Fuzzy</th>' +
+                        '<th>Escalated</th>' +
+                        '<th>Fixed</th>' +
+                        '<th>Duration</th>' +
+                        '<th>Date</th>' +
+                    '</tr></thead><tbody>';
+
+                for (var i = 0; i < logs.length; i++) {
+                    var log = logs[i];
+                    var badge = esc(log.status ? log.status.toLowerCase() : '');
+                    var dt = new Date(log.started_at);
+                    html += '<tr>' +
+                        '<td>' + esc(log.bank_statement_file) + '</td>' +
+                        '<td>' + esc(log.ledger_file) + '</td>' +
+                        '<td><span class="badge badge-' + badge + '">' + esc(log.status) + '</span></td>' +
+                        '<td>' + esc(log.matched) + '</td>' +
+                        '<td>' + esc(log.fuzzy_matched) + '</td>' +
+                        '<td>' + esc(log.escalated) + '</td>' +
+                        '<td>' + esc(log.auto_fixed) + '</td>' +
+                        '<td class="duration">' + esc(log.duration_seconds) + 's</td>' +
+                        '<td class="duration">' + esc(dt.toLocaleDateString() + ' ' + dt.toLocaleTimeString()) + '</td>' +
+                    '</tr>';
+                }
+
+                html += '</tbody></table>';
+                container.innerHTML = html;
+            } catch (err) {
+                container.textContent = 'Failed to load history: ' + err.message;
+            }
+        }
+
+        // --- Check API status on load ---
+        (async function() {
+            var badge = document.getElementById('api-status');
+            try {
+                var resp = await fetch('/health');
+                if (resp.ok) {
+                    badge.textContent = 'Operational';
+                    badge.className = 'status-badge online';
+                } else {
+                    badge.textContent = 'Offline';
+                    badge.className = 'status-badge offline';
+                }
+            } catch (e) {
+                badge.textContent = 'Offline';
+                badge.className = 'status-badge offline';
+            }
+        })();
+    })();
+    </script>
+</body>
+</html>

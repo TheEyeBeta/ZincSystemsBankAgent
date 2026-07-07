@@ -1,0 +1,9 @@
+record_type,control_key,control_value,transaction_id,date,description,net_amount,vat_code,vat_rate,vat_amount,gross_amount,sequence_no
+control,period_start,2026-03-01,,,,,,,,,
+control,period_end,2026-03-31,,,,,,,,,
+control,filing_due_date,2026-04-07,,,,,,,,,
+control,prepared_on,2026-03-20,,,,,,,,,
+control,expected_transaction_count,3,,,,,,,,,
+transaction,,,DP-001,2026-03-05,Standard sale,100.00,standard,0.23,23.00,123.00,1
+transaction,,,DP-001,2026-03-05,Standard sale,100.00,standard,0.23,23.00,123.00,2
+transaction,,,DP-002,2026-03-09,Zero rated export,50.00,zero,0.00,0.00,50.00,3

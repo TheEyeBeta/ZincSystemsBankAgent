@@ -1,0 +1,2001 @@
+transaction_date,description,debit,credit,balance
+2026-03-01,Payroll Brennan & Sons Staff,1250.00,,41250.00
+2026-03-01,Insurance Claim Credit,,92.50,41342.50
+2026-03-01,Online Order Settlement Brennan Hardware Web,,11950.00,53292.50
+2026-03-01,VAT Refund Revenue Commissioners,,590.00,53882.50
+2026-03-01,Trade Account Payment Dublin Fitouts,,349.99,54232.49
+2026-03-01,Vodafone Business Broadband,2187.50,,52044.99
+2026-03-01,Bank Interest Credit,,1320.00,53364.99
+2026-03-01,Trade Customer Payment O'Reilly Builders,,225.75,53590.74
+2026-03-01,Packaging Supplies PackRight,12.50,,53578.24
+2026-03-01,Merchant Service Fee,18.75,,53559.49
+2026-03-01,SEPA Credit Northside Maintenance Ltd,,1320.00,54879.49
+2026-03-01,Online Order Settlement Brennan Hardware Web,,875.40,55754.89
+2026-03-01,Waste Collection Panda Commercial,875.00,,54879.89
+2026-03-01,Rent Dublin Trade Estate,63.27,,54816.62
+2026-03-01,Packaging Supplies PackRight,42.18,,54774.44
+2026-03-01,Trade Invoice Payment Murphy Renovations,,140.00,54914.44
+2026-03-01,Online Order Settlement Brennan Hardware Web,,65.00,54979.44
+2026-03-01,Insurance Claim Credit,,28.40,55007.84
+2026-03-01,Merchant Service Fee,95.40,,54912.44
+2026-03-01,Trade Invoice Payment Murphy Renovations,,28.40,54940.84
+2026-03-01,Supplier Payment Irish Tool Wholesale,1890.50,,53050.34
+2026-03-01,Supplier Payment Irish Tool Wholesale,1890.50,,51159.84
+2026-03-01,Insurance Settlement,125000.00,,-73840.16
+2026-03-01,Refund From Supplier ToolHub Europe,,11950.00,-61890.16
+2026-03-01,Balance Forward Review,,,-61890.16
+2026-03-01,Authorisation Reversal,189.33,,-62079.49
+2026-03-01,Cash Lodgement Main Branch Dublin,,11950.00,-50129.49
+2026-03-01,Software Subscription Xero,315.45,,-50444.94
+2026-03-01,REVOLUT TRANSFER UNKNOWN REF 7719,50000.00,,-100444.94
+2026-03-01,Cash Lodgement Main Branch Dublin,,1860.50,-98584.44
+2026-03-01,Cash Lodgement Main Branch Dublin,,1860.50,-96723.94
+2026-03-01,Insurance Claim Credit,,225.75,-96498.19
+2026-03-01,Software Subscription Xero,-7.77,,-96490.42
+2026-03-01,SEPA Credit Northside Maintenance Ltd,,2450.00,-94040.42
+2026-03-01,WIRE TRANSFER BALTIC IMPORTS UAB,18850.00,,-112890.42
+2026-03-01,Cleaning Services Trade Units,120.00,,-113010.42
+2026-03-01,Waste Collection Panda Commercial,189.33,,-113199.75
+2026-03-01,Revenue VAT Payment,1250.00,,-114449.75
+2026-03-01,Authorisation Reversal,,240.00,-114209.75
+2026-03-01,Bulk Stock Import Payment,,25000.00,-89209.75
+2026-03-01,Packaging Supplies PackRight,650.00,,-89826.75
+2026-03-01,Supplier Payment Irish Tool Wholesale,650.00,,-90509.75
+2026-03-01,Packaging Supplies PackRight,42.18,,-90551.93
+2026-03-01,Software Subscription BrightPay,240.00,,-90791.93
+2026-03-01,Supplier Rebate Industrial Fasteners Co,,3925.00,-86866.93
+2026-03-01,Trade Invoice Payment Murphy Renovations,,140.00,-86726.93
+2026-03-01,VAT Refund Revenue Commissioners,,5800.00,-80926.93
+2026-03-01,Cash Lodgement Main Branch Dublin,,875.40,-80051.53
+2026-03-01,Cleaning Services Trade Units,24.99,,-80076.52
+2026-03-01,Online Order Settlement Brennan Hardware Web,,92.50,-79984.02
+2026-03-01,Supplier Payment TimberFix Distribution,875.00,,-80859.02
+2026-03-01,SEPA Credit Kelly Property Services,,1860.50,-78998.52
+2026-03-01,Payroll Brennan & Sons Staff,650.00,,-79648.52
+2026-03-01,Cash Lodgement Main Branch Dublin,,65.00,-79583.52
+2026-03-01,Vodafone Business Broadband,1250.00,,-80833.52
+2026-03-01,UNKNOWN,65.00,,-80898.52
+2026-03-01,Trade Customer Payment O'Reilly Builders,,140.00,-80758.52
+2026-03-01,SEPA Credit Northside Maintenance Ltd,,875.40,-79883.12
+2026-03-01,Electric Ireland Business,189.33,,-80072.45
+2026-03-01,Packaging Supplies PackRight,145.60,,-80218.05
+2026-03-01,Packaging Supplies PackRight,145.60,,-80363.65
+2026-03-01,Maintenance Callout Roller Shutter Repair,2.50,0.05,-80366.10
+2026-03-01,Cash Lodgement Main Branch Dublin,,2450.00,-77916.10
+2026-03-01,POS Settlement Clover Terminal,,92.50,-77823.60
+2026-03-01,Supplier Payment Irish Tool Wholesale,2350.00,,-80173.60
+2026-03-01,Courier Charges DPD Ireland,650.00,,-80823.60
+2026-03-01,Rent Dublin Trade Estate,875.00,,-81698.60
+2026-03-01,Trade Invoice Payment Murphy Renovations,,15.00,-81683.60
+2026-03-01,Card Settlement Saturday Batch,,225.75,-81457.85
+2026-03-01,SEPA Credit Northside Maintenance Ltd,,7500.00,-73957.85
+2026-03-01,Office Supplies Viking Direct,18.75,,-73976.60
+2026-03-01,Card Settlement Saturday Batch,,225.75,-73750.85
+2026-03-01,Card Settlement Saturday Batch,,225.75,-73525.10
+2026-03-01,Cash Lodgement Main Branch Dublin,,225.75,-73299.35
+2026-03-01,CARD NOT PRESENT MERCHANT CYPRUS,1250.00,,-74549.35
+2026-03-01,Insurance Premium AXA Business,1890.50,,-76439.85
+2026-03-01,Software Subscription BrightPay,79.99,,-76519.84
+2026-03-02,Trade Invoice Payment Murphy Renovations,,15.00,-76504.84
+2026-03-02,Cash Lodgement Main Branch Dublin,,130.00,-76374.84
+2026-03-02,Cash Lodgement Main Branch Dublin,,349.99,-76024.85
+2026-03-02,Supplier Payment Irish Tool Wholesale,120.00,,-76144.85
+2026-03-02,Waste Collection Panda Commercial,875.00,,-77019.85
+2026-03-02,Software Subscription BrightPay,650.00,,-77669.85
+2026-03-02,Insurance Claim Credit,,1860.50,-75809.35
+2026-03-02,Software Subscription BrightPay,4200.00,,-80009.35
+2026-03-02,Water Charges Irish Water,58.90,,-80068.25
+2026-03-02,Fuel Card Circle K Fleet,35.00,,-80103.25
+2026-03-02,Fuel Card Circle K Fleet,1890.50,,-81993.75
+2026-03-02,Software Subscription Xero,12.50,15.00,-81991.25
+2026-03-02,SEPA Credit Northside Maintenance Ltd,,140.00,-81851.25
+2026-03-02,Trade Invoice Payment Murphy Renovations,,7500.00,-74351.25
+2026-03-02,Trade Account Payment Dublin Fitouts,1.00,0.01,-74352.24
+2026-03-02,Supplier Payment TimberFix Distribution,1890.50,,-76242.74
+2026-03-02,Revenue VAT Payment,120.00,,-76362.74
+2026-03-02,Refund From Supplier ToolHub Europe,,3925.00,-72437.74
+2026-03-02,Merchant Service Fee,1250.00,,-73687.74
+2026-03-02,Trade Customer Payment O'Reilly Builders,,28.40,-73659.34
+2026-03-02,Courier Charges DPD Ireland,284.00,,-73943.34
+2026-03-02,SEPA Credit Kelly Property Services,,225.75,-73717.59
+2026-03-02,Historical Balance Carry Adjustment,3.141,,-73720.73
+2026-03-02,Software Subscription Xero,1890.50,,-75611.23
+2026-03-02,Waste Collection Panda Commercial,720.30,,-76331.53
+2026-03-02,Supplier Rebate Industrial Fasteners Co,,15.00,-76316.53
+2026-03-02,Revenue VAT Payment,12.50,,-76329.03
+2026-03-02,Office Supplies Viking Direct,180.00,,-76509.03
+2026-03-02,N/A,0.05,,-76509.08
+2026-03-02,Packaging Supplies PackRight,10500.00,,-87009.08
+2026-03-02,Cash Lodgement Main Branch Dublin,,5800.00,-81209.08
+2026-03-02,Card Terminal Rental,42.18,,-81251.26
+2026-03-02,Payroll Brennan & Sons Staff,18.75,,-81270.01
+2026-03-02,Electric Ireland Business,480.20,,-81750.21
+2026-03-02,Trade Account Payment Dublin Fitouts,,65.00,-81685.21
+2026-03-02,Trade Account Payment Dublin Fitouts,,1860.50,-79824.71
+2026-03-02,VAT Refund Revenue Commissioners,,11950.00,-67874.71
+2026-03-02,Bank Interest Credit,,1860.50,-66014.21
+2026-03-02,Card Settlement Saturday Batch,,349.99,-65664.22
+2026-03-02,Supplier Payment Irish Tool Wholesale,35.00,,-65699.22
+2026-03-02,Security Monitoring Chubb,650.00,,-66349.22
+2026-03-02,Trade Invoice Payment Murphy Renovations,,7500.00,-58849.22
+2026-03-02,Authorisation Reversal,42.18,,-58891.40
+2026-03-02,SEPA Credit Kelly Property Services,,28.40,-58863.00
+2026-03-02,VAT Refund Revenue Commissioners,,65.00,-58798.00
+2026-03-02,Office Supplies Viking Direct,4200.00,,-62998.00
+2026-03-02,Insurance Premium AXA Business,18.75,,-63016.75
+2026-03-02,Office Supplies Viking Direct,189.33,,-63206.08
+2026-03-02,Electric Ireland Business,1250.00,,-64456.08
+2026-03-02,Vodafone Business Broadband,2500.00,,-66956.08
+2026-03-02,Trade Invoice Payment Murphy Renovations,,7500.00,-59456.08
+2026-03-02,Fuel Card Circle K Fleet,12.50,,-59468.58
+2026-03-02,Trade Invoice Payment Murphy Renovations,,28.40,-59440.18
+2026-03-02,SEPA Credit Northside Maintenance Ltd,,0.00,-59440.18
+2026-03-02,Packaging Supplies PackRight,145.60,,-59585.78
+2026-03-02,Fuel Card Circle K Fleet,189.33,,-59775.11
+2026-03-02,Deposit Returned Equipment Hire,,885.00,-58890.11
+2026-03-02,Insurance Claim Credit,,140.00,-58750.11
+2026-03-02,Trade Account Payment Dublin Fitouts,,7500.00,-51250.11
+2026-03-02,Supplier Payment Irish Tool Wholesale,145.60,,-51395.71
+2026-03-02,Refund From Supplier ToolHub Europe,,590.00,-50805.71
+2026-03-02,Insurance Settlement,,125000.00,74194.29
+2026-03-02,Office Supplies Viking Direct,875.00,,73319.29
+2026-03-02,Deposit Returned Equipment Hire,,2450.00,75769.29
+2026-03-02,Insurance Premium AXA Business,95.40,,75673.89
+2026-03-02,Vodafone Business Broadband,145.60,,75528.29
+2026-03-03,Trade Customer Payment O'Reilly Builders,,875.40,76403.69
+2026-03-03,Vodafone Business Broadband,58.90,,76344.79
+2026-03-03,Water Charges Irish Water,79.99,,76264.80
+2026-03-03,INTL CARD PURCHASE DUBAI TECH ZONE,1250.00,,75014.80
+2026-03-03,Fuel Card Circle K Fleet,189.33,,74825.47
+2026-03-03,Revenue VAT Payment,79.99,,74745.48
+2026-03-03,Supplier Rebate Industrial Fasteners Co,,42.60,74788.08
+2026-03-03,Card Settlement Saturday Batch,,28.40,74816.48
+2026-03-03,Trade Customer Payment O'Reilly Builders,,0.00,74816.48
+2026-03-03,Fuel Card Circle K Fleet,480.20,,74336.28
+2026-03-03,Vodafone Business Broadband,240.00,,74096.28
+2026-03-03,Card Settlement Saturday Batch,,1860.50,75956.78
+2026-03-03,Supplier Payment TimberFix Distribution,480.20,,75376.59
+2026-03-03,Deposit Returned Equipment Hire,,590.00,76066.58
+2026-03-03,Loan Repayment AIB Business,120.00,,75946.58
+2026-03-03,Office Supplies Viking Direct,4200.00,,71746.58
+2026-03-03,Online Order Settlement Brennan Hardware Web,,1860.50,73607.08
+2026-03-03,Office Supplies Viking Direct,18.75,,73588.33
+2026-03-03,Payroll Brennan & Sons Staff,120.00,,73468.33
+2026-03-03,Maintenance Callout Roller Shutter Repair,145.60,,73322.73
+2026-03-03,Online Order Settlement Brennan Hardware Web,,92.50,73415.23
+2026-03-03,Trade Invoice Payment Murphy Renovations,,28.40,73443.63
+2026-03-03,Merchant Service Fee,3781.00,,69662.63
+2026-03-03,Security Monitoring Chubb,600.00,,69062.63
+2026-03-03,SEPA Credit Kelly Property Services,,7500.00,78812.63
+2026-03-03,Maintenance Callout Roller Shutter Repair,480.20,,76082.43
+2026-03-03,Online Order Settlement Brennan Hardware Web,,564.38,76646.81
+2026-03-03,Water Charges Irish Water,189.33,,76457.48
+2026-03-03,Trade Invoice Payment Murphy Renovations,,7500.00,83957.48
+2026-03-03,Fuel Card Circle K Fleet,35.00,,83922.48
+2026-03-03,Courier Charges DPD Ireland,145.60,,83776.88
+2026-03-03,Insurance Settlement,,15000.00,98776.88
+2026-03-03,Card Terminal Rental,63.27,,98713.61
+2026-03-03,Deposit Returned Equipment Hire,,140.00,98886.61
+2026-03-03, ,,7.77,98861.38
+2026-03-03,Supplier Rebate Industrial Fasteners Co,,11950.00,110811.38
+2026-03-03,Packaging Supplies PackRight,240.00,,110571.38
+2026-03-03,Supplier Payment TimberFix Distribution,12.50,,110558.88
+2026-03-03,Rent Dublin Trade Estate,95.40,,110463.48
+2026-03-03,Courier Charges DPD Ireland,315.45,,110148.03
+2026-03-03,Revenue VAT Payment,95.40,,110052.63
+2026-03-03,Maintenance Callout Roller Shutter Repair,315.45,,109737.18
+2026-03-03,Supplier Payment Irish Tool Wholesale,4200.00,,105537.18
+2026-03-03,Insurance Premium AXA Business,189.33,,105347.85
+2026-03-03,Packaging Supplies PackRight,238.50,,105109.35
+2026-03-03,Insurance Claim Credit,,225.75,105335.10
+2026-03-03,Deposit Returned Equipment Hire,,28.40,105363.50
+2026-03-03,Fuel Card Circle K Fleet,650.00,,104713.50
+2026-03-03,Trade Invoice Payment Murphy Renovations,,65.00,104778.50
+2026-03-03,Card Terminal Rental,650.00,,104128.50
+2026-03-03,Software Subscription Xero,24.99,,104103.51
+2026-03-03,Trade Invoice Payment Murphy Renovations,,140.00,104243.51
+2026-03-03,VAT Refund Revenue Commissioners,,0.00,104243.51
+2026-03-03,Payroll Brennan & Sons Staff,650.00,,103593.51
+2026-03-03,Legacy System Import,0.00,,103593.51
+2026-03-03,Trade Account Payment Dublin Fitouts,,65.00,103658.51
+2026-03-03,Office Supplies Viking Direct,875.00,,102783.51
+2026-03-03,Online Order Settlement Brennan Hardware Web,,1320.00,104103.51
+2026-03-03,Water Charges Irish Water,1250.00,,102853.51
+2026-03-03,Insurance Claim Credit,,11950.00,115383.76
+2026-03-03,Water Charges Irish Water,240.00,,114563.51
+2026-03-03,Fuel Card Circle K Fleet,35.00,,114528.51
+2026-03-03,Software Subscription Xero,240.00,,114288.51
+2026-03-03,SEPA Credit Northside Maintenance Ltd,,28.40,114316.91
+2026-03-03,SEPA Credit Northside Maintenance Ltd,,28.40,114345.31
+2026-03-03,Loan Repayment AIB Business,189.33,,114155.98
+2026-03-03,Security Monitoring Chubb,24.99,,114130.99
+2026-03-03,Loan Repayment AIB Business,875.00,,113255.99
+2026-03-03,SEPA Credit Northside Maintenance Ltd,,225.75,113481.74
+2026-03-03,Vodafone Business Broadband,24.99,,113456.75
+2026-03-03,SEPA Credit Kelly Property Services,,349.99,113806.74
+2026-03-03,Cleaning Services Trade Units,1750.00,,112056.74
+2026-03-03,Vodafone Business Broadband,24.99,,112031.75
+2026-03-03,Office Supplies Viking Direct,12.50,,112019.25
+2026-03-03,Fuel Card Circle K Fleet,58.90,,111960.35
+2026-03-03,Office Supplies Viking Direct,189.33,,111771.02
+2026-03-03,SEPA Credit Northside Maintenance Ltd,,1860.50,113631.52
+2026-03-03,Revenue VAT Payment,650.00,,112981.52
+2026-03-03,Merchant Service Fee,-42.18,,113023.70
+2026-03-03,Bank Interest Credit,,5800.00,118823.70
+2026-03-03,Electric Ireland Business,18.75,,118804.95
+2026-03-03,Cleaning Services Trade Units,35.00,,118769.95
+2026-03-03,Card Settlement Saturday Batch,,9812.50,128582.45
+2026-03-03,Cleaning Services Trade Units,79.99,,128502.46
+2026-03-03,Trade Customer Payment O'Reilly Builders,,92.50,128594.96
+2026-03-03,VAT Refund Revenue Commissioners,,65.00,128659.96
+2026-03-03,POS Settlement Clover Terminal,,6125.00,134784.96
+2026-03-03,SEPA Credit Kelly Property Services,,15.00,134799.96
+2026-03-03,Cash Lodgement Main Branch Dublin,,875.40,135675.36
+2026-03-03,SEPA Credit Kelly Property Services,,225.75,135901.11
+2026-03-03,POS PURCHASE SHENZHEN E-MARKET,899.99,,135001.12
+2026-03-03,Payroll Brennan & Sons Staff,95.40,,134905.72
+2026-03-03,Insurance Premium AXA Business,79.99,,134825.73
+2026-03-03,Supplier Rebate Industrial Fasteners Co,,15.00,134840.73
+2026-03-03,POS Settlement Clover Terminal,,225.75,135066.48
+2026-03-03,Online Order Settlement Brennan Hardware Web,,65.00,135131.48
+2026-03-04,Vodafone Business Broadband,18.75,,135112.73
+2026-03-04,Trade Customer Payment O'Reilly Builders,,1320.00,136432.73
+2026-03-04,Trade Account Payment Dublin Fitouts,,1860.50,138293.23
+2026-03-04,SEPA Credit Kelly Property Services,,590.00,138883.23
+2026-03-04,Office Supplies Viking Direct,12.50,,138870.73
+2026-03-04,Card Terminal Rental,315.45,,138555.28
+2026-03-04,Packaging Supplies PackRight,95.40,,138459.88
+2026-03-04,Insurance Premium AXA Business,24.99,,138434.89
+2026-03-04,Trade Customer Payment O'Reilly Builders,,590.00,139024.89
+2026-03-04,Test Authorisation Reversal,0.00,,139024.89
+2026-03-04,Electric Ireland Business,18.75,,139006.14
+2026-03-04,Card Terminal Rental,1890.50,,137115.64
+2026-03-04,Card Settlement Saturday Batch,,1320.00,138435.64
+2026-03-04,VAT Refund Revenue Commissioners,,1320.00,139755.64
+2026-03-04,Cleaning Services Trade Units,189.33,,139566.31
+2026-03-04,Refund From Supplier ToolHub Europe,,65.00,139631.31
+2026-03-04,SEPA Credit Northside Maintenance Ltd,,1320.00,140951.31
+2026-03-04,Statement Annotation,,,140951.31
+2026-03-04,Deposit Returned Equipment Hire,,3925.00,144876.31
+2026-03-04,Supplier Payment TimberFix Distribution,42.18,,144834.13
+2026-03-04,Maintenance Callout Roller Shutter Repair,58.90,,144775.23
+2026-03-04,Cash Lodgement Main Branch Dublin,,875.40,145650.63
+2026-03-04,Fuel Card Circle K Fleet,95.40,,145555.23
+2026-03-04,Supplier Payment Irish Tool Wholesale,1250.00,,144305.23
+2026-03-04,Water Charges Irish Water,240.00,,144065.23
+2026-03-04,Trade Account Payment Dublin Fitouts,,140.00,144205.23
+2026-03-04,Payroll Brennan & Sons Staff,4200.00,,140005.23
+2026-03-04,Cleaning Services Trade Units,875.00,,139130.23
+2026-03-04,Security Monitoring Chubb,79.99,,139050.24
+2026-03-04,Authorisation Reversal,120.00,,138930.24
+2026-03-04,VAT Refund Revenue Commissioners,,11950.00,150880.24
+2026-03-04,Trade Invoice Payment Murphy Renovations,,1860.50,152740.74
+2026-03-04,Refund From Supplier ToolHub Europe,,590.00,153330.74
+2026-03-04,Deposit Returned Equipment Hire,,875.40,154206.14
+2026-03-04,Revenue VAT Payment,35.00,,154171.14
+2026-03-04,N/A,58.90,,154112.24
+2026-03-04,Packaging Supplies PackRight,35.00,,154077.24
+2026-03-04,Supplier Payment Irish Tool Wholesale,240.00,,153837.24
+2026-03-04,Cleaning Services Trade Units,189.33,,153647.91
+2026-03-04,Bank Interest Credit,5.00,1.99,153644.90
+2026-03-04,Refund From Supplier ToolHub Europe,,92.50,153737.40
+2026-03-04,Security Monitoring Chubb,240.00,,153497.40
+2026-03-04,Trade Invoice Payment Murphy Renovations,,92.50,153589.90
+2026-03-04,Merchant Service Fee,145.60,,153444.30
+2026-03-04,Revenue VAT Payment,2350.00,,151094.30
+2026-03-04,Electric Ireland Business,58.90,,151035.40
+2026-03-04,Refund From Supplier ToolHub Europe,1.99,0.05,151033.46
+2026-03-04,Trade Account Payment Dublin Fitouts,0.25,0.99,151034.20
+2026-03-04,Software Subscription BrightPay,650.00,,150384.20
+2026-03-04,Maintenance Callout Roller Shutter Repair,480.20,,149904.00
+2026-03-04,UNKN_DESC_Δelta-βatch,,225.75,150129.75
+2026-03-04,Authorisation Reversal,,145.60,150275.35
+2026-03-04,Deposit Returned Equipment Hire,,140.00,150415.35
+2026-03-04,Rent Dublin Trade Estate,79.99,,150335.36
+2026-03-04,Courier Charges DPD Ireland,159.98,,150175.38
+2026-03-04,Payroll Brennan & Sons Staff,315.45,,149859.93
+2026-03-04,Rent Dublin Trade Estate,35.00,,149824.93
+2026-03-04,Insurance Premium AXA Business,875.00,,148949.93
+2026-03-04,Loan Repayment AIB Business,4200.00,,144749.93
+2026-03-04,Waste Collection Panda Commercial,2350.00,,142399.93
+2026-03-04,Waste Collection Panda Commercial,120.00,,142279.93
+2026-03-04,Waste Collection Panda Commercial,120.00,,142159.93
+2026-03-04,Trade Customer Payment O'Reilly Builders,,349.99,142509.92
+2026-03-04,CARD NOT PRESENT MERCHANT CYPRUS,,20000.00,162509.92
+2026-03-04,Trade Account Payment Dublin Fitouts,,15.00,162524.92
+2026-03-04,Card Settlement Saturday Batch,,7500.00,170024.92
+2026-03-04,Electric Ireland Business,1250.00,,168774.92
+2026-03-04,Insurance Premium AXA Business,0.00,,168774.92
+2026-03-04,Vodafone Business Broadband,1890.50,,166884.42
+2026-03-04,Insurance Claim Credit,,92.50,166976.92
+2026-03-04,Trade Customer Payment O'Reilly Builders,,564.38,167541.30
+2026-03-04,Software Subscription BrightPay,12.50,,167528.80
+2026-03-04,Water Charges Irish Water,650.00,,166878.80
+2026-03-04,Payroll Brennan & Sons Staff,0.00,,166878.80
+2026-03-04,SUPPLIER PMT ### /// ???,,79.99,166958.79
+2026-03-05,Trade Customer Payment O'Reilly Builders,,65.00,167023.79
+2026-03-05,Payroll Brennan & Sons Staff,1250.00,,165773.79
+2026-03-05,Refund From Supplier ToolHub Europe,,1860.50,167634.29
+2026-03-05,Cleaning Services Trade Units,12.50,,167621.79
+2026-03-05,Fuel Card Circle K Fleet,875.00,,166746.79
+2026-03-05,Courier Charges DPD Ireland,88.35,,166658.44
+2026-03-05,Revenue VAT Payment,4200.00,,162458.44
+2026-03-05,Card Terminal Rental,145.60,,162312.84
+2026-03-05,Rent Dublin Trade Estate,1300.00,,161012.84
+2026-03-05,Vodafone Business Broadband,31.25,,160981.59
+2026-03-05,Card Terminal Rental,145.60,,160835.99
+2026-03-05,Maintenance Callout Roller Shutter Repair,79.99,,160756.00
+2026-03-05,N/A,28.40,,160727.60
+2026-03-05,Vodafone Business Broadband,120.00,,160607.60
+2026-03-05,VAT Refund Revenue Commissioners,,140.00,160747.60
+2026-03-05,Card Terminal Rental,120.00,,160627.60
+2026-03-05,Office Supplies Viking Direct,0.00,,160627.60
+2026-03-05,SEPA Credit Northside Maintenance Ltd,,1320.00,161947.60
+2026-03-05,Inventory Count Variance,0.00,,161947.60
+2026-03-05,Supplier Rebate Industrial Fasteners Co,,92.50,162040.10
+2026-03-05,Trade Account Payment Dublin Fitouts,,2450.00,164490.10
+2026-03-05,Supplier Payment Irish Tool Wholesale,24.99,,164465.11
+2026-03-05,Supplier Payment Irish Tool Wholesale,650.00,,163815.11
+2026-03-05,POS Settlement Clover Terminal,35.00,2.50,163782.61
+2026-03-05,Refund From Supplier ToolHub Europe,,590.00,164372.61
+2026-03-05,Deposit Returned Equipment Hire,,5800.00,170172.61
+2026-03-05,Supplier Payment Irish Tool Wholesale,42.18,,170130.43
+2026-03-05,Rent Dublin Trade Estate,24.99,,170105.44
+2026-03-05,Supplier Rebate Industrial Fasteners Co,,138.75,170244.19
+2026-03-05,Payment Ref ~!@#$%^&*(),12.50,,170231.69
+2026-03-05,SEPA Credit Kelly Property Services,,3925.00,174156.69
+2026-03-05,Insurance Premium AXA Business,42.18,,174114.51
+2026-03-05,Waste Collection Panda Commercial,18.75,,174095.76
+2026-03-05,Courier Charges DPD Ireland,0.02,0.25,174095.99
+2026-03-05,Courier Charges DPD Ireland,42.18,,174053.81
+2026-03-05,Packaging Supplies PackRight,63.27,,173990.54
+2026-03-05,Trade Customer Payment O'Reilly Builders,,2450.00,176440.54
+2026-03-05,POS Settlement Clover Terminal,,875.40,177315.94
+2026-03-05,Trade Customer Payment O'Reilly Builders,,1860.50,179176.44
+2026-03-05,Property Deposit Reversal,25000.00,,154176.44
+2026-03-05,SEPA Credit Northside Maintenance Ltd,,590.00,154766.44
+2026-03-05,VAT Refund Revenue Commissioners,,7500.00,162266.44
+2026-03-05,Card Terminal Rental,975.00,,161291.44
+2026-03-05,Cash Lodgement Main Branch Dublin,,1320.00,162611.44
+2026-03-05,Supplier Rebate Industrial Fasteners Co,,1860.50,164471.94
+2026-03-05,Cleaning Services Trade Units,875.00,,163596.94
+2026-03-05,Trade Invoice Payment Murphy Renovations,,225.75,163822.69
+2026-03-05,Fuel Card Circle K Fleet,145.60,,163677.09
+2026-03-05,SEPA Credit Northside Maintenance Ltd,,28.40,163705.49
+2026-03-05,Revenue VAT Payment,240.00,,163465.49
+2026-03-05,Merchant Service Fee,120.00,,163345.49
+2026-03-05,Packaging Supplies PackRight,12.50,,163332.99
+2026-03-05,SEPA Credit Northside Maintenance Ltd,,140.00,163472.99
+2026-03-05,Refund From Supplier ToolHub Europe,,140.00,163612.99
+2026-03-05,Fuel Card Circle K Fleet,240.00,,163372.99
+2026-03-05,Insurance Claim Credit,,1320.00,164692.99
+2026-03-05,Insurance Claim Credit,,1320.00,166012.99
+2026-03-05,Payroll Brennan & Sons Staff,24.99,,165988.00
+2026-03-05,Payroll Brennan & Sons Staff,24.99,,165963.01
+2026-03-05,POS Settlement Clover Terminal,,349.99,166313.00
+2026-03-05,Trade Account Payment Dublin Fitouts,18.75,9.99,166304.24
+2026-03-05,Maintenance Callout Roller Shutter Repair,2187.50,,164116.74
+2026-03-05,SEPA Credit Northside Maintenance Ltd,0.99,1.00,164116.75
+2026-03-05,Supplier Payment TimberFix Distribution,18.75,,164098.00
+2026-03-05,SEPA Credit Kelly Property Services,,349.99,164447.99
+2026-03-05,Loan Repayment AIB Business,720.30,,163727.69
+2026-03-05,Office Supplies Viking Direct,79.99,,163647.70
+2026-03-05,Merchant Service Fee,480.20,,163167.50
+2026-03-05,Trade Customer Payment O'Reilly Builders,,1320.00,164487.50
+2026-03-05,Courier Charges DPD Ireland,291.20,,164196.30
+2026-03-05,Authorisation Reversal,,12.50,164208.80
+2026-03-05,Supplier Payment TimberFix Distribution,79.99,,164128.81
+2026-03-05,Refund From Supplier ToolHub Europe,,2188.50,166317.31
+2026-03-05,Rent Dublin Trade Estate,12.50,,166304.81
+2026-03-05,Payroll Brennan & Sons Staff,480.20,,165824.61
+2026-03-05,Cleaning Services Trade Units,240.00,,165584.61
+2026-03-05,Revenue VAT Payment,240.00,,165377.61
+2026-03-05,Bank Interest Credit,,15000.00,180344.61
+2026-03-05,Online Order Settlement Brennan Hardware Web,,590.00,180934.61
+2026-03-05,Card Terminal Rental,35.00,,180899.61
+2026-03-05,Software Subscription BrightPay,24.99,,178374.62
+2026-03-05,Trade Invoice Payment Murphy Renovations,,349.99,181224.61
+2026-03-05,Legacy System Import,,11.111,181235.72
+2026-03-05,Merchant Service Fee,18.75,,181216.97
+2026-03-05,Supplier Payment TimberFix Distribution,1250.00,,179966.97
+2026-03-05,Courier Charges DPD Ireland,315.45,,179651.52
+2026-03-05,Software Subscription Xero,315.45,,179336.07
+2026-03-05,Security Monitoring Chubb,1250.00,,178086.07
+2026-03-05,SEPA OUT CRYPTO GATEWAY OU,7500.00,,170586.07
+2026-03-06,VAT Refund Revenue Commissioners,,1860.50,172446.57
+2026-03-06,Fuel Card Circle K Fleet,4200.00,,168246.57
+2026-03-06,Card Settlement    Extra   Spaces,1.25,,168245.32
+2026-03-06,Insurance Claim Credit,,3925.00,172170.32
+2026-03-06,LÓDGEMENT / Gaeilge Counter,,145.60,172315.92
+2026-03-06,Online Order Settlement Brennan Hardware Web,,15.00,172330.92
+2026-03-06,Online Order Settlement Brennan Hardware Web,,7500.00,179830.92
+2026-03-06,Packaging Supplies PackRight,4200.00,,175630.92
+2026-03-06,Loan Repayment AIB Business,35.00,,175595.92
+2026-03-06,Bulk Stock Import Payment,15000.00,,160595.92
+2026-03-06,Trade Invoice Payment Murphy Renovations,,3925.00,164520.92
+2026-03-06,Card Settlement Saturday Batch,,875.40,165396.32
+2026-03-06,Insurance Claim Credit,,65.00,165461.32
+2026-03-06,Online Order Settlement Brennan Hardware Web,,140.00,165601.32
+2026-03-06,SEPA Credit Northside Maintenance Ltd,,590.00,166191.32
+2026-03-06,Cleaning Services Trade Units,95.40,,166095.92
+2026-03-06,SEPA Credit Northside Maintenance Ltd,,92.50,166768.67
+2026-03-06,Waste Collection Panda Commercial,18.75,349.99,166519.66
+2026-03-06,Card Settlement Saturday Batch,,11950.00,178469.66
+2026-03-06,Trade Invoice Payment Murphy Renovations,,5800.00,184269.66
+2026-03-06,Trade Account Payment Dublin Fitouts,,874.98,185144.64
+2026-03-06,Courier Charges DPD Ireland,24.99,,185119.65
+2026-03-06,Courier Charges DPD Ireland,24.99,,185094.66
+2026-03-06,Merchant Service Fee,2350.00,,182744.66
+2026-03-06,UNKNOWN,0.10,,182744.56
+2026-03-06,Trade Account Payment Dublin Fitouts,,11950.00,194694.56
+2026-03-06,Cleaning Services Trade Units,6300.00,,188394.56
+2026-03-06,Electric Ireland Business,4200.00,,184194.56
+2026-03-06,Office Supplies Viking Direct,35.00,0.02,184159.58
+2026-03-06,Courier Charges DPD Ireland,-9.99,,184169.57
+2026-03-06,Card Terminal Rental,120.00,,184049.57
+2026-03-06,Insurance Premium AXA Business,875.00,,183174.57
+2026-03-06,Merchant Service Fee,12.50,,183162.07
+2026-03-06,Card Settlement    Extra   Spaces,18.75,,183143.32
+2026-03-06,Software Subscription Xero,42.18,,183101.14
+2026-03-06,Water Charges Irish Water,95.40,,183005.74
+2026-03-06,Authorisation Reversal,95.40,,182910.34
+2026-03-06,Security Monitoring Chubb,189.33,,182721.01
+2026-03-06,Trade Invoice Payment Murphy Renovations,,140.00,182861.01
+2026-03-06,Trade Account Payment Dublin Fitouts,,875.40,183736.41
+2026-03-06,Supplier Payment Irish Tool Wholesale,189.33,,183547.08
+2026-03-06,Packaging Supplies PackRight,1890.50,,181656.58
+2026-03-06,Waste Collection Panda Commercial,143.10,,181513.48
+2026-03-06,Office Supplies Viking Direct,58.90,,181454.58
+2026-03-06,Insurance Premium AXA Business,3125.00,,178329.58
+2026-03-06,Loan Repayment AIB Business,0.00,,178329.58
+2026-03-06,Waste Collection Panda Commercial,120.00,,178209.58
+2026-03-06,Electric Ireland Business,2350.00,,175859.58
+2026-03-06,Bulk Refund Batch,0.00,,175859.58
+2026-03-06,Supplier Rebate Industrial Fasteners Co,,140.00,175999.58
+2026-03-06,Trade Customer Payment O'Reilly Builders,,28.40,176027.98
+2026-03-06,Property Deposit Reversal,25000.00,,151027.98
+2026-03-06,Supplier Payment TimberFix Distribution,4200.00,,146827.98
+2026-03-06,Waste Collection Panda Commercial,4200.00,,142660.98
+2026-03-06,Software Subscription Xero,24.99,,142602.99
+2026-03-06,POS Settlement Clover Terminal,,15.00,142617.99
+2026-03-06,Dormant Card Reader Reset,,11.111,142629.10
+2026-03-06,Software Subscription BrightPay,1250.00,,141379.10
+2026-03-06,SEPA Credit Kelly Property Services,,1860.50,143239.60
+2026-03-06,Card Terminal Rental,2350.00,,140889.60
+2026-03-06,Courier Charges DPD Ireland,189.33,,140700.27
+2026-03-06,Cleaning Services Trade Units,12.50,,140687.77
+2026-03-06,Cleaning Services Trade Units,12.50,,140675.27
+2026-03-06,Security Monitoring Chubb,145.60,,140529.67
+2026-03-06,Deposit Returned Equipment Hire,0.10,92.50,140622.07
+2026-03-06,Online Order Settlement Brennan Hardware Web,,2450.00,143072.07
+2026-03-06,N/A,590.00,,142482.07
+2026-03-06,Electric Ireland Business,315.45,,142166.62
+2026-03-06,Online Order Settlement Brennan Hardware Web,,2450.00,144616.62
+2026-03-06,Card Settlement Saturday Batch,,349.99,144966.61
+2026-03-06,Water Charges Irish Water,12.50,,144954.11
+2026-03-06,SEPA Credit Kelly Property Services,,564.38,145518.49
+2026-03-06,Water Charges Irish Water,4200.00,,141318.49
+2026-03-06,Supplier Payment Irish Tool Wholesale,315.45,,141003.04
+2026-03-06,Electric Ireland Business,875.00,,140128.04
+2026-03-06,SEPA Credit Kelly Property Services,,590.00,140718.04
+2026-03-06,Supplier Payment TimberFix Distribution,0.00,,140718.04
+2026-03-06,Card Terminal Rental,12.50,140.00,140845.54
+2026-03-06,Software Subscription Xero,42.18,,140803.36
+2026-03-06,Office Supplies Viking Direct,650.00,,140153.36
+2026-03-06,Vodafone Business Broadband,145.60,,140007.76
+2026-03-06,Loan Repayment AIB Business,12.50,,139995.26
+2026-03-06,Maintenance Callout Roller Shutter Repair,18.75,,139976.51
+2026-03-06,-,0.50,,139976.01
+2026-03-06,CARD PAYMENT DIGITAL ASSETS EXCHANGE,4999.99,,134976.02
+2026-03-06,Supplier Payment TimberFix Distribution,218.40,,134757.62
+2026-03-06,Electric Ireland Business,3525.00,,131232.62
+2026-03-06,Card Terminal Rental,650.00,,130582.62
+2026-03-06,Supplier Payment TimberFix Distribution,12.50,,130570.12
+2026-03-06,Security Monitoring Chubb,120.00,,130450.12
+2026-03-07,Micro Refund Batch,,12.50,130462.62
+2026-03-07,Backdated Service Charge,35.00,,130427.62
+2026-03-07,Courier Charges DPD Ireland,4200.00,,126227.62
+2026-03-07,Fuel Card Circle K Fleet,2350.00,,123877.62
+2026-03-07,Courier Charges DPD Ireland,18.75,,123858.87
+2026-03-07,Card Settlement Saturday Batch,,590.00,124448.87
+2026-03-07,Software Subscription BrightPay,18.75,,124430.12
+2026-03-07,Refund From Supplier ToolHub Europe,,92.50,124522.62
+2026-03-07,Deposit Returned Equipment Hire,,-42.18,124480.44
+2026-03-07,Waste Collection Panda Commercial,1890.50,,122589.94
+2026-03-07,SEPA Credit Kelly Property Services,,225.75,122815.69
+2026-03-07,Waste Collection Panda Commercial,95.40,,122720.29
+2026-03-07,Supplier Payment TimberFix Distribution,35.00,,122685.29
+2026-03-07,Courier Charges DPD Ireland,145.60,,122539.69
+2026-03-07,UNKNOWN,35.00,,122504.69
+2026-03-07,Refund From Supplier ToolHub Europe,,1320.00,123824.69
+2026-03-07,Card Terminal Rental,35.00,,123789.69
+2026-03-07,Card Terminal Rental,35.00,,123754.69
+2026-03-07,Supplier Payment Irish Tool Wholesale,42.18,,123712.51
+2026-03-07,Insurance Settlement,,15000.00,138712.51
+2026-03-07,Insurance Premium AXA Business,480.20,,138232.31
+2026-03-07,Trade Invoice Payment Murphy Renovations,,3925.00,142157.31
+2026-03-07,Loan Repayment AIB Business,12.50,,142144.81
+2026-03-07,Revenue VAT Payment,0.00,,142144.81
+2026-03-07,Supplier Payment Irish Tool Wholesale,79.99,,142064.82
+2026-03-07,Balance Forward Review,,,142064.82
+2026-03-07,Courier Charges DPD Ireland,315.45,,141749.37
+2026-03-07,Bank Interest Credit,35.00,0.02,141714.39
+2026-03-07,WIRE TRANSFER BALTIC IMPORTS UAB,18850.00,,122864.39
+2026-03-07,Software Subscription Xero,95.40,,122768.99
+2026-03-07,Water Charges Irish Water,240.00,,122528.99
+2026-03-07,Security Monitoring Chubb,18.75,,122510.24
+2026-03-07,Maintenance Callout Roller Shutter Repair,480.20,,122030.04
+2026-03-07,Security Monitoring Chubb,95.40,,121934.64
+2026-03-07,Trade Invoice Payment Murphy Renovations,,28.40,121963.04
+2026-03-07,Water Charges Irish Water,18.75,,121944.29
+2026-03-07,Insurance Claim Credit,,7500.00,129444.29
+2026-03-07,Payment Ref ~!@#$%^&*(),,1.99,129446.28
+2026-03-07,Supplier Payment TimberFix Distribution,18.75,,129427.53
+2026-03-07,Deposit Returned Equipment Hire,,11950.00,141377.53
+2026-03-07,Card Terminal Rental,240.00,,141137.53
+2026-03-07,Authorisation Reversal,,189.33,141326.86
+2026-03-07,Insurance Premium AXA Business,24.99,,143551.87
+2026-03-07,Emergency Supplier Advance,,125000.00,266301.87
+2026-03-07,Software Subscription Xero,120.00,,266181.87
+2026-03-07,Revenue VAT Payment,650.00,,265531.87
+2026-03-07,Office Supplies Viking Direct,3525.00,,262006.87
+2026-03-07,Maintenance Callout Roller Shutter Repair,1250.00,,260756.87
+2026-03-07,Card Terminal Rental,189.33,,260567.54
+2026-03-07,Bank Interest Credit,,5800.00,266367.54
+2026-03-07,Card Settlement Saturday Batch,,349.99,266717.53
+2026-03-07,Deposit Returned Equipment Hire,,5800.00,272517.53
+2026-03-07,Vodafone Business Broadband,240.00,,272277.53
+2026-03-07,Security Monitoring Chubb,95.40,,272182.13
+2026-03-07,Insurance Claim Credit,,11950.00,284132.13
+2026-03-07,Revenue VAT Payment,35.00,,284097.13
+2026-03-07,Supplier Payment Irish Tool Wholesale,18.75,,284078.38
+2026-03-07,Vodafone Business Broadband,875.00,,283203.38
+2026-03-07,N/A,0.05,,283203.33
+2026-03-07,Software Subscription Xero,2350.00,,280853.33
+2026-03-07,Waste Collection Panda Commercial,42.18,,280811.15
+2026-03-07,Trade Invoice Payment Murphy Renovations,,5800.00,286611.15
+2026-03-07,Online Order Settlement Brennan Hardware Web,,3925.00,290536.15
+2026-03-07,Security Monitoring Chubb,145.60,,290390.55
+2026-03-07,Bank Interest Credit,,65.00,291035.80
+2026-03-07,Fuel Card Circle K Fleet,12.50,,290443.05
+2026-03-08,Revenue VAT Payment,120.00,,290323.05
+2026-03-08,Software Subscription BrightPay,875.00,,289448.05
+2026-03-08,Payroll Brennan & Sons Staff,4200.00,,285248.05
+2026-03-08,Insurance Claim Credit,,92.50,285340.55
+2026-03-08,Supplier Payment TimberFix Distribution,58.90,,285281.65
+2026-03-08,Cash Lodgement Main Branch Dublin,,5800.00,291081.65
+2026-03-08,Authorisation Reversal,,95.40,291177.05
+2026-03-08,Bank Interest Credit,,7500.00,298677.05
+2026-03-08,Card Settlement Saturday Batch,,140.00,298817.05
+2026-03-08,Trade Invoice Payment Murphy Renovations,,11950.00,310767.05
+2026-03-08,Packaging Supplies PackRight,4200.00,,306567.05
+2026-03-08,Merchant Service Fee,4200.00,,302367.05
+2026-03-08,POS Settlement Clover Terminal,,590.00,302957.05
+2026-03-08,Vodafone Business Broadband,120.00,,302837.05
+2026-03-08,Payroll Brennan & Sons Staff,189.33,,302647.72
+2026-03-08,Supplier Payment Irish Tool Wholesale,117.80,,302529.92
+2026-03-08,Refund From Supplier ToolHub Europe,,7500.00,310029.92
+2026-03-08,Vodafone Business Broadband,4200.00,,305829.92
+2026-03-08,Online Order Settlement Brennan Hardware Web,,2450.00,308279.92
+2026-03-08,Cleaning Services Trade Units,1.00,5.00,308283.92
+2026-03-08,Card Settlement Saturday Batch,,5800.00,314083.92
+2026-03-08,Electric Ireland Business,1625.00,,312458.92
+2026-03-08,Trade Customer Payment O'Reilly Builders,,11950.00,324408.92
+2026-03-08,Software Subscription Xero,875.00,,323533.92
+2026-03-08,Office Supplies Viking Direct,240.00,,323293.92
+2026-03-08,SEPA OUT CRYPTO GATEWAY OU,,15000.00,338293.92
+2026-03-08,N/A,,0.25,338294.17
+2026-03-08,WIRE TRANSFER BALTIC IMPORTS UAB,45000.00,,293294.17
+2026-03-08,Card Settlement Saturday Batch,,11950.00,305244.17
+2026-03-08,Packaging Supplies PackRight,3781.00,,301463.17
+2026-03-08,Card Terminal Rental,12.50,,301450.67
+2026-03-08,SEPA Credit Kelly Property Services,,15.00,301465.67
+2026-03-08,Supplier Payment Irish Tool Wholesale,875.00,,300590.67
+2026-03-08,Security Monitoring Chubb,79.99,,300510.68
+2026-03-08,Electric Ireland Business,84.36,,300426.32
+2026-03-08,Card Settlement Saturday Batch,,92.50,300518.82
+2026-03-08,Revenue VAT Payment,24.99,,300493.83
+2026-03-08,ATM CASH WDL LONDON 004821,480.00,,300013.83
+2026-03-08,Payroll Brennan & Sons Staff,120.00,,299893.83
+2026-03-08,Fuel Card Circle K Fleet,2835.75,,297058.08
+2026-03-08,Inventory Count Variance,3.141,,297054.94
+2026-03-08,Fuel Card Circle K Fleet,145.60,,296909.34
+2026-03-08,Card Settlement Saturday Batch,,349.99,297259.33
+2026-03-08,Water Charges Irish Water,10500.00,,286759.33
+2026-03-08,VAT Refund Revenue Commissioners,,15.00,286774.33
+2026-03-08,Vodafone Business Broadband,84.36,,286689.97
+2026-03-08,Trade Invoice Payment Murphy Renovations,,11950.00,298639.97
+2026-03-08,SEPA Credit Kelly Property Services,,65.00,298704.97
+2026-03-08,SEPA Credit Northside Maintenance Ltd,,3300.00,302004.97
+2026-03-08,Rent Dublin Trade Estate,480.20,,301524.77
+2026-03-08,-,,0.05,301524.82
+2026-03-08,Insurance Claim Credit,,2450.00,303974.82
+2026-03-08,Office Supplies Viking Direct,79.99,,303894.83
+2026-03-08,SEPA Credit Kelly Property Services,,28.40,303923.23
+2026-03-08,Security Monitoring Chubb,650.00,,303273.23
+2026-03-08,INTL CARD PURCHASE DUBAI TECH ZONE,2150.00,,301123.23
+2026-03-08,Supplier Payment TimberFix Distribution,42.18,,301081.05
+2026-03-08,Supplier Payment Irish Tool Wholesale,79.99,,301001.06
+2026-03-08,Courier Charges DPD Ireland,199.97,,300801.09
+2026-03-09,Card Terminal Rental,147.25,,300653.84
+2026-03-09,SEPA Credit Northside Maintenance Ltd,,590.00,301243.84
+2026-03-09,Loan Repayment AIB Business,0.02,5.00,301248.82
+2026-03-09,Insurance Claim Credit,,5800.00,307048.82
+2026-03-09,Online Order Settlement Brennan Hardware Web,35.00,2.50,307016.32
+2026-03-09,Supplier Payment TimberFix Distribution,95.40,,306920.92
+2026-03-09,Supplier Payment TimberFix Distribution,95.40,,306825.52
+2026-03-09,SEPA OUT CRYPTO GATEWAY OU,2500.00,,304325.52
+2026-03-09,Merchant Service Fee,35.00,,304290.52
+2026-03-09,Revenue VAT Payment,2350.00,,301940.52
+2026-03-09,Trade Invoice Payment Murphy Renovations,,590.00,302530.52
+2026-03-09,SEPA Credit Kelly Property Services,,65.00,302595.52
+2026-03-09,Cleaning Services Trade Units,42.18,,302453.35
+2026-03-09,Rent Dublin Trade Estate,4200.00,,298353.34
+2026-03-09,Software Subscription Xero,95.40,,298257.94
+2026-03-09,Online Order Settlement Brennan Hardware Web,,7500.00,305757.94
+2026-03-09,Cleaning Services Trade Units,58.90,,305699.04
+2026-03-09,Software Subscription Xero,79.99,,305619.05
+2026-03-09,VAT Refund Revenue Commissioners,,15.00,305634.05
+2026-03-09,Vodafone Business Broadband,143.10,,305490.95
+2026-03-09,Water Charges Irish Water,360.00,,305130.95
+2026-03-09,INTL WIRE VANTAGE CONSULT FZ-LLC,8000.00,,297130.95
+2026-03-09,CARD PAYMENT DIGITAL ASSETS EXCHANGE,2500.00,,294630.95
+2026-03-09,Water Charges Irish Water,120.00,,294510.95
+2026-03-09,Deposit Returned Equipment Hire,,5800.00,300310.95
+2026-03-09,Electric Ireland Business,95.40,,300215.55
+2026-03-09,Office Supplies Viking Direct,240.00,,299975.55
+2026-03-09,Manual Posting Review,11.111,,299964.44
+2026-03-09,,15.00,,299949.44
+2026-03-09,Insurance Premium AXA Business,18.75,,299930.69
+2026-03-09,Office Supplies Viking Direct,24.99,,299905.70
+2026-03-09,SEPA Credit Northside Maintenance Ltd,,875.40,300781.10
+2026-03-09,Fuel Card Circle K Fleet,315.45,,300465.65
+2026-03-09,POS Settlement Clover Terminal,,0.99,300466.64
+2026-03-09,POS Settlement Clover Terminal,,92.50,300559.14
+2026-03-09,Trade Customer Payment O'Reilly Builders,,2450.00,303009.14
+2026-03-09,Cash Lodgement Main Branch Dublin,,1320.00,304329.14
+2026-03-09,Office Supplies Viking Direct,1750.00,,302579.14
+2026-03-09,SEPA Credit Kelly Property Services,,349.99,302929.13
+2026-03-09,Water Charges Irish Water,875.00,,302054.13
+2026-03-09,Office Supplies Viking Direct,189.33,,301864.80
+2026-03-09,Software Subscription Xero,24.99,,301839.81
+2026-03-09,Electric Ireland Business,1250.00,,300589.81
+2026-03-09,Maintenance Callout Roller Shutter Repair,240.00,,300349.81
+2026-03-09,Trade Account Payment Dublin Fitouts,,5800.00,306149.81
+2026-03-09,Card Settlement Saturday Batch,,140.00,306289.81
+2026-03-09,CARD PAYMENT DIGITAL ASSETS EXCHANGE,1250.00,,305039.81
+2026-03-09,Trade Customer Payment O'Reilly Builders,,1860.50,306900.31
+2026-03-09,Refund From Supplier ToolHub Europe,,7500.00,314400.31
+2026-03-09,Trade Invoice Payment Murphy Renovations,,5800.00,320200.31
+2026-03-09,Trade Account Payment Dublin Fitouts,,65.00,320265.31
+2026-03-09,Rent Dublin Trade Estate,18.75,9.99,320256.55
+2026-03-09,Trade Customer Payment O'Reilly Builders,,225.75,320482.30
+2026-03-09,Payroll Brennan & Sons Staff,145.60,,320336.70
+2026-03-09,Electric Ireland Business,0.00,,320336.70
+2026-03-09,Bank Interest Credit,,451.50,320788.20
+2026-03-09,Refund From Supplier ToolHub Europe,,875.40,321663.60
+2026-03-09,SEPA Credit Kelly Property Services,,1320.00,322983.60
+2026-03-09,Packaging Supplies PackRight,58.90,,322924.70
+2026-03-09,Insurance Claim Credit,,65.00,322989.70
+2026-03-09,Office Supplies Viking Direct,189.33,,322800.37
+2026-03-09,Backdated Service Charge,,250.555,323050.92
+2026-03-09,Packaging Supplies PackRight,79.99,,322970.93
+2026-03-09,SEPA Credit Northside Maintenance Ltd,,2450.00,325420.93
+2026-03-09,Card Settlement    Extra   Spaces,120.00,,325300.93
+2026-03-09,Insurance Claim Credit,,350.00,325650.93
+2026-03-09,VAT Refund Revenue Commissioners,,1320.00,326970.93
+2026-03-09,Bank Interest Credit,,5800.00,332770.93
+2026-03-09,Online Order Settlement Brennan Hardware Web,,1475.00,334245.93
+2026-03-09,Dormant Card Reader Reset,0.00,,334245.93
+2026-03-09,Trade Invoice Payment Murphy Renovations,,3925.00,338170.93
+2026-03-09,Courier Charges DPD Ireland,875.00,,337295.93
+2026-03-09,Merchant Service Fee,1890.50,,335405.43
+2026-03-09,Vodafone Business Broadband,875.00,,334530.43
+2026-03-09,Packaging Supplies PackRight,24.99,,334505.44
+2026-03-10,Courier Charges DPD Ireland,95.40,,334410.04
+2026-03-10,Courier Charges DPD Ireland,95.40,,334314.64
+2026-03-10,Trade Account Payment Dublin Fitouts,,1320.00,335634.64
+2026-03-10,Courier Charges DPD Ireland,42.18,,335592.46
+2026-03-10,Authorisation Reversal,18.75,,335573.71
+2026-03-10,Trade Account Payment Dublin Fitouts,,92.50,335666.21
+2026-03-10,SEPA TRANSFER NEW BENEFICIARY,1500.00,,334166.21
+2026-03-10,Security Monitoring Chubb,240.00,,333926.21
+2026-03-10,Packaging Supplies PackRight,875.00,,333051.21
+2026-03-10,Cash Lodgement Main Branch Dublin,,1320.00,334371.21
+2026-03-10,Water Charges Irish Water,145.60,,334225.61
+2026-03-10,Vodafone Business Broadband,120.00,,334105.61
+2026-03-10,POS Settlement Clover Terminal,,140.00,334245.61
+2026-03-10,Supplier Payment TimberFix Distribution,3525.00,,330720.61
+2026-03-10,Deposit Returned Equipment Hire,,1860.50,332581.11
+2026-03-10,VAT Refund Revenue Commissioners,,5887.50,338468.61
+2026-03-10,Water Charges Irish Water,1250.00,,337218.61
+2026-03-10,Payroll Brennan & Sons Staff,788.62,,336429.99
+2026-03-10,Vodafone Business Broadband,12.50,,336417.49
+2026-03-10,Courier Charges DPD Ireland,1890.50,,334526.99
+2026-03-10,Cleaning Services Trade Units,650.00,,333876.99
+2026-03-10,Card Terminal Rental,35.00,,333841.99
+2026-03-10,Supplier Rebate Industrial Fasteners Co,,590.00,334431.99
+2026-03-10,UNKNOWN,,349.99,334781.98
+2026-03-10,Trade Invoice Payment Murphy Renovations,,2450.00,337231.98
+2026-03-10,Office Supplies Viking Direct,24.99,,337206.99
+2026-03-10,Retry Credit Adjustment,,5.00,337211.99
+2026-03-10,Software Subscription BrightPay,95.40,,337116.59
+2026-03-10,Loan Repayment AIB Business,0.00,,337116.59
+2026-03-10,Office Supplies Viking Direct,12.50,,337104.09
+2026-03-10,Merchant Service Fee,189.33,,336914.76
+2026-03-10,Cleaning Services Trade Units,35.00,,336879.76
+2026-03-10,POS Settlement Clover Terminal,,0.00,336879.76
+2026-03-10,Trade Invoice Payment Murphy Renovations,,92.50,336972.26
+2026-03-10,Supplier Rebate Industrial Fasteners Co,,11950.00,348922.26
+2026-03-10,Courier Charges DPD Ireland,300.00,,348622.26
+2026-03-10,Software Subscription BrightPay,650.00,,347972.26
+2026-03-10,Bulk Refund Batch,,0.00,347972.26
+2026-03-10,Security Monitoring Chubb,1250.00,,346722.26
+2026-03-10,Loan Repayment AIB Business,300.00,,346422.26
+2026-03-10,Revenue VAT Payment,1250.00,,345172.26
+2026-03-10,Card Terminal Rental,1625.00,,343547.26
+2026-03-10,Waste Collection Panda Commercial,52.50,,343494.76
+2026-03-10,Fuel Card Circle K Fleet,1250.00,,342244.76
+2026-03-10,Trade Customer Payment O'Reilly Builders,,1320.00,343564.76
+2026-03-10,Merchant Service Fee,31.25,,343533.51
+2026-03-10,Supplier Payment TimberFix Distribution,4200.00,,339333.51
+2026-03-10,Courier Charges DPD Ireland,145.60,,339187.91
+2026-03-10,Legacy|Pipe|Delimited|Text,,12.50,339200.41
+2026-03-10,Software Subscription BrightPay,24.99,,339175.42
+2026-03-10,-,349.99,,338825.43
+2026-03-10,Insurance Premium AXA Business,70.00,,338755.43
+2026-03-10,Insurance Claim Credit,,225.75,338981.18
+2026-03-10,Insurance Premium AXA Business,79.99,,338901.19
+2026-03-10,Refund From Supplier ToolHub Europe,,140.00,339041.19
+2026-03-10,Supplier Payment TimberFix Distribution,2350.00,,336691.19
+2026-03-10,UNKNOWN,0.02,,336691.17
+2026-03-10,Supplier Rebate Industrial Fasteners Co,,225.75,336916.92
+2026-03-10,Supplier Payment TimberFix Distribution,24.99,,336891.93
+2026-03-10,SEPA Credit Kelly Property Services,,225.75,337117.68
+2026-03-10,VAT Refund Revenue Commissioners,,0.00,337117.68
+2026-03-10,VAT Refund Revenue Commissioners,,14500.00,351617.68
+2026-03-10,Maintenance Callout Roller Shutter Repair,42.18,,351575.50
+2026-03-10,Courier Charges DPD Ireland,12.50,,351563.00
+2026-03-10,Security Monitoring Chubb,975.00,,350588.00
+2026-03-10,Insurance Premium AXA Business,875.00,,349713.00
+2026-03-10,Trade Account Payment Dublin Fitouts,,590.00,350303.00
+2026-03-10,Fuel Card Circle K Fleet,189.33,,350113.67
+2026-03-10,Fuel Card Circle K Fleet,6300.00,,343813.67
+2026-03-10,Deposit Returned Equipment Hire,,1860.50,345674.17
+2026-03-10,SEPA Credit Northside Maintenance Ltd,,11950.00,357624.17
+2026-03-10,Loan Repayment AIB Business,120.00,,357504.17
+2026-03-11,Trade Invoice Payment Murphy Renovations,,2790.75,360294.92
+2026-03-11,Online Order Settlement Brennan Hardware Web,,7500.00,367794.92
+2026-03-11,Online Order Settlement Brennan Hardware Web,,7500.00,375294.92
+2026-03-11,Waste Collection Panda Commercial,315.45,,374979.47
+2026-03-11,Card Terminal Rental,95.40,,374884.07
+2026-03-11,Merchant Service Fee,7.77,0.99,374877.29
+2026-03-11,Bank Interest Credit,,524.99,375402.28
+2026-03-11,Revenue VAT Payment,24.99,,375377.29
+2026-03-11,Fuel Card Circle K Fleet,18.75,,375358.54
+2026-03-11,UNKN_DESC_Δelta-βatch,,0.02,375358.56
+2026-03-11,Payment Ref ~!@#$%^&*(),,0.50,375359.06
+2026-03-11,Packaging Supplies PackRight,1250.00,,374109.06
+2026-03-11,Waste Collection Panda Commercial,480.20,,373628.86
+2026-03-11,,0.25,,373628.61
+2026-03-11,Software Subscription BrightPay,-0.25,,373628.86
+2026-03-11,Software Subscription BrightPay,3125.00,,370503.86
+2026-03-11,Online Order Settlement Brennan Hardware Web,,225.75,370729.61
+2026-03-11,INTL CARD PURCHASE DUBAI TECH ZONE,899.99,,369829.62
+2026-03-11,Supplier Rebate Industrial Fasteners Co,,65.00,369894.62
+2026-03-11,Security Monitoring Chubb,480.20,,369414.42
+2026-03-11,Water Charges Irish Water,480.20,,368934.22
+2026-03-11,Payroll Brennan & Sons Staff,190.80,,368743.42
+2026-03-11,Office Supplies Viking Direct,875.00,,367868.42
+2026-03-11,Card Settlement Saturday Batch,,1320.00,369188.42
+2026-03-11,Security Monitoring Chubb,35.00,,369153.42
+2026-03-11,Insurance Claim Credit,,1860.50,371013.92
+2026-03-11,Rent Dublin Trade Estate,1.25,0.02,371012.69
+2026-03-11,Trade Account Payment Dublin Fitouts,,3675.00,374687.69
+2026-03-11,Supplier Payment TimberFix Distribution,480.20,,374207.49
+2026-03-11,Office Supplies Viking Direct,1890.50,,372316.99
+2026-03-11,Software Subscription BrightPay,2350.00,,369966.99
+2026-03-11,Trade Invoice Payment Murphy Renovations,,590.00,370556.99
+2026-03-11,Trade Invoice Payment Murphy Renovations,,65.00,370621.99
+2026-03-11,Merchant Service Fee,58.90,,370563.09
+2026-03-11,Waste Collection Panda Commercial,18.75,,370544.34
+2026-03-11,Payroll Brennan & Sons Staff,875.00,,369669.34
+2026-03-11,Vodafone Business Broadband,2500.00,,367169.34
+2026-03-11,UNKN_DESC_Δelta-βatch,,0.50,367169.84
+2026-03-11,Fuel Card Circle K Fleet,4200.00,,362969.84
+2026-03-11,Insurance Claim Credit,,5800.00,368769.84
+2026-03-11,Water Charges Irish Water,875.00,,367894.84
+2026-03-11,Insurance Claim Credit,,349.99,368244.83
+2026-03-11,Online Order Settlement Brennan Hardware Web,,65.00,368309.83
+2026-03-11,Merchant Service Fee,18.75,,368291.08
+2026-03-11,Office Supplies Viking Direct,35.00,,368256.08
+2026-03-11,POS Settlement Clover Terminal,,875.40,369131.48
+2026-03-11,Deposit Returned Equipment Hire,,590.00,369721.48
+2026-03-11,Payroll Brennan & Sons Staff,480.20,,369241.28
+2026-03-11,Water Charges Irish Water,79.99,,369161.29
+2026-03-11,Online Order Settlement Brennan Hardware Web,,2790.75,371952.04
+2026-03-11,SEPA Credit Northside Maintenance Ltd,,349.99,372302.03
+2026-03-11,Trade Account Payment Dublin Fitouts,,7500.00,379802.03
+2026-03-11,Office Supplies Viking Direct,24.99,,379777.04
+2026-03-11,Vodafone Business Broadband,4200.00,,375577.04
+2026-03-11,Packaging Supplies PackRight,2350.00,,373227.04
+2026-03-11,Supplier Payment TimberFix Distribution,291.20,,372935.84
+2026-03-11,Trade Account Payment Dublin Fitouts,,65.00,373000.84
+2026-03-11,Refund From Supplier ToolHub Europe,,590.00,373590.84
+2026-03-11,VAT Refund Revenue Commissioners,,140.00,373730.84
+2026-03-11,Trade Account Payment Dublin Fitouts,,-0.10,373730.74
+2026-03-11,Supplier Payment TimberFix Distribution,315.45,,373415.29
+2026-03-11,Supplier Payment Irish Tool Wholesale,480.20,,372935.09
+2026-03-11,Deposit Returned Equipment Hire,,15.00,372950.09
+2026-03-11,Security Monitoring Chubb,12.50,,372937.59
+2026-03-11,Insurance Claim Credit,,349.99,373287.58
+2026-03-11,Bank Interest Credit,,15.00,373302.58
+2026-03-11,Supplier Payment TimberFix Distribution,12.50,,373290.08
+2026-03-11,Cleaning Services Trade Units,315.45,,372974.63
+2026-03-11,Courier Charges DPD Ireland,58.90,,372915.73
+2026-03-11,Insurance Premium AXA Business,79.99,,372835.74
+2026-03-11,Deposit Returned Equipment Hire,,875.40,373711.14
+2026-03-11,Revenue VAT Payment,58.90,,373652.24
+2026-03-11,Office Supplies Viking Direct,95.40,,373556.84
+2026-03-11,Fuel Card Circle K Fleet,145.60,,373411.24
+2026-03-11,Water Charges Irish Water,95.40,,373315.84
+2026-03-11,Supplier Rebate Industrial Fasteners Co,,11950.00,385265.84
+2026-03-12,Deposit Returned Equipment Hire,,7500.00,392765.84
+2026-03-12,Vodafone Business Broadband,18.75,,392747.09
+2026-03-12,Software Subscription Xero,4200.00,,388547.09
+2026-03-12,Online Order Settlement Brennan Hardware Web,,5800.00,394347.09
+2026-03-12,Trade Account Payment Dublin Fitouts,5.00,5.00,394347.09
+2026-03-12,Water Charges Irish Water,35.00,,394312.09
+2026-03-12,Electric Ireland Business,650.00,,393662.09
+2026-03-12,Fuel Card Circle K Fleet,1250.00,,392412.09
+2026-03-12,Cleaning Services Trade Units,875.00,,391537.09
+2026-03-12,Maintenance Callout Roller Shutter Repair,875.00,,390662.09
+2026-03-12,Software Subscription BrightPay,24.99,,390637.10
+2026-03-12,Cash Lodgement Main Branch Dublin,,28.40,390665.50
+2026-03-12,Loan Repayment AIB Business,95.40,,390570.10
+2026-03-12,Security Monitoring Chubb,9.99,0.50,390560.61
+2026-03-12,Refund From Supplier ToolHub Europe,,349.99,390910.60
+2026-03-12,VAT Refund Revenue Commissioners,,3925.00,394835.60
+2026-03-12,Water Charges Irish Water,35.00,,394800.60
+2026-03-12,Software Subscription BrightPay,42.18,,394758.42
+2026-03-12,Maintenance Callout Roller Shutter Repair,480.20,,394278.22
+2026-03-12,Maintenance Callout Roller Shutter Repair,145.60,,394132.62
+2026-03-12,Software Subscription Xero,480.20,,393652.42
+2026-03-12,Water Charges Irish Water,24.99,,393627.43
+2026-03-12,Loan Repayment AIB Business,0.00,,393627.43
+2026-03-12,Cleaning Services Trade Units,1250.00,,392377.43
+2026-03-12,Bulk Refund Batch,,1000.123,393377.56
+2026-03-12,Trade Customer Payment O'Reilly Builders,,65.00,393442.56
+2026-03-12,Bank Interest Credit,,5800.00,399242.56
+2026-03-12,Courier Charges DPD Ireland,145.60,,399096.96
+2026-03-12,Supplier Payment TimberFix Distribution,875.00,,398221.96
+2026-03-12,Cash Lodgement Main Branch Dublin,,590.00,398811.96
+2026-03-12,Trade Invoice Payment Murphy Renovations,,349.99,399161.95
+2026-03-12,-,,65.00,399226.95
+2026-03-12,ATM CASH WDL LONDON 004821,480.00,,398746.95
+2026-03-12,Merchant Service Fee,4200.00,,394546.95
+2026-03-12,Waste Collection Panda Commercial,12.50,,394534.45
+2026-03-12,Maintenance Callout Roller Shutter Repair,42.18,,394492.27
+2026-03-12,Software Subscription Xero,35.00,,394457.27
+2026-03-12,Bank Interest Credit,,349.99,394807.26
+2026-03-12,Bulk Refund Batch,,15.00,394822.26
+2026-03-12,Waste Collection Panda Commercial,79.99,,394742.27
+2026-03-12,Supplier Rebate Industrial Fasteners Co,,3925.00,398667.27
+2026-03-12,Trade Account Payment Dublin Fitouts,,140.00,398807.27
+2026-03-12,Maintenance Callout Roller Shutter Repair,18.75,,398788.52
+2026-03-12,Software Subscription BrightPay,189.33,,398599.19
+2026-03-12,Cash Lodgement Main Branch Dublin,,2450.00,401049.19
+2026-03-12,Trade Account Payment Dublin Fitouts,,349.99,401399.18
+2026-03-12,Online Order Settlement Brennan Hardware Web,,5800.00,407199.18
+2026-03-12,VAT Refund Revenue Commissioners,,0.00,407199.18
+2026-03-12,Supplier Payment Irish Tool Wholesale,189.33,,407009.85
+2026-03-12,Insurance Premium AXA Business,58.90,,406950.95
+2026-03-12,Insurance Claim Credit,,15.00,406965.95
+2026-03-12,Cleaning Services Trade Units,35.00,,406930.95
+2026-03-12,Water Charges Irish Water,1890.50,,405040.45
+2026-03-12,SEPA Credit Northside Maintenance Ltd,,2450.00,407490.45
+2026-03-12,Security Monitoring Chubb,240.00,,407250.45
+2026-03-12,Supplier Payment Irish Tool Wholesale,650.00,,406600.45
+2026-03-12,SEPA TRANSFER NEW BENEFICIARY KESTREL EXPORT,,20000.00,426600.45
+2026-03-12,SEPA Credit Kelly Property Services,,140.00,426740.45
+2026-03-12,Water Charges Irish Water,120.00,,426620.45
+2026-03-12,Water Charges Irish Water,4200.00,,422420.45
+2026-03-12,Card Settlement Saturday Batch,,0.00,422420.45
+2026-03-12,Trade Customer Payment O'Reilly Builders,,185.00,422605.45
+2026-03-12,Trade Account Payment Dublin Fitouts,,349.99,422955.44
+2026-03-12,Software Subscription BrightPay,0.00,,422955.44
+2026-03-12,Rent Dublin Trade Estate,0.25,92.50,423047.69
+2026-03-12,Card Settlement Saturday Batch,,11950.00,434997.69
+2026-03-12,Courier Charges DPD Ireland,35.00,,434962.69
+2026-03-12,Cash Lodgement Main Branch Dublin,,28.40,434991.09
+2026-03-12,Trade Customer Payment O'Reilly Builders,,92.50,435083.59
+2026-03-12,Electric Ireland Business,95.40,,434988.19
+2026-03-12,SEPA Credit Northside Maintenance Ltd,,2450.00,437438.19
+2026-03-12,Vodafone Business Broadband,4200.00,,433238.19
+2026-03-12,Refund From Supplier ToolHub Europe,,5800.00,439038.19
+2026-03-12,Insurance Premium AXA Business,79.99,,438958.20
+2026-03-12,Loan Repayment AIB Business,240.00,,438718.20
+2026-03-12,Retry Credit Adjustment,,9.99,438728.19
+2026-03-12,Supplier Payment Irish Tool Wholesale,58.90,,438669.29
+2026-03-12,Insurance Claim Credit,,1860.50,440529.79
+2026-03-12,Cleaning Services Trade Units,120.00,,440409.79
+2026-03-12,SEPA Credit Kelly Property Services,5.00,0.01,440404.80
+2026-03-12,Supplier Payment Irish Tool Wholesale,87.50,,440317.30
+2026-03-12,Deposit Returned Equipment Hire,,225.75,440543.05
+2026-03-12,Security Monitoring Chubb,4200.00,,436343.05
+2026-03-12,Revenue VAT Payment,189.33,,436153.72
+2026-03-12,Office Supplies Viking Direct,12.50,,436141.22
+2026-03-12,Revenue VAT Payment,189.33,,435951.89
+2026-03-13,Software Subscription BrightPay,875.00,,435076.89
+2026-03-13,VAT Refund Revenue Commissioners,,92.50,435169.39
+2026-03-13,Cash Lodgement Main Branch Dublin,,28.40,435197.79
+2026-03-13,Loan Repayment AIB Business,25.00,,435172.79
+2026-03-13,SEPA Credit Northside Maintenance Ltd,,28.40,435201.19
+2026-03-13,Software Subscription Xero,12.50,,435188.69
+2026-03-13,Trade Customer Payment O'Reilly Builders,,11950.00,447138.69
+2026-03-13,Supplier Payment TimberFix Distribution,189.33,,446949.36
+2026-03-13,Card Terminal Rental,4200.00,,442749.36
+2026-03-13,SEPA Credit Kelly Property Services,,349.99,443099.35
+2026-03-13,Deposit Returned Equipment Hire,,885.00,443984.35
+2026-03-13,Trade Invoice Payment Murphy Renovations,,1860.50,445844.85
+2026-03-13,Fuel Card Circle K Fleet,42.18,,445802.67
+2026-03-13,Deposit Returned Equipment Hire,,2450.00,448252.67
+2026-03-13,Fuel Card Circle K Fleet,875.00,,447377.67
+2026-03-13,Supplier Payment Irish Tool Wholesale,3781.00,,443596.67
+2026-03-13,Maintenance Callout Roller Shutter Repair,145.60,,443451.07
+2026-03-13,Fuel Card Circle K Fleet,315.45,,443135.62
+2026-03-13,Supplier Rebate Industrial Fasteners Co,,1180.00,444315.62
+2026-03-13,Rent Dublin Trade Estate,1890.50,,442425.12
+2026-03-13,Manual Posting Review,0.00,,442425.12
+2026-03-13,POS PURCHASE SHENZHEN E-MARKET,1250.00,,441175.12
+2026-03-13,SEPA Credit Northside Maintenance Ltd,,3925.00,445100.12
+2026-03-13,Software Subscription BrightPay,95.40,,445004.72
+2026-03-13,Supplier Payment Irish Tool Wholesale,120.00,,444884.72
+2026-03-13,Payroll Brennan & Sons Staff,4200.00,,440684.72
+2026-03-13,Card Settlement Saturday Batch,,590.00,441274.72
+2026-03-13,Refund From Supplier ToolHub Europe,,65.00,441339.72
+2026-03-13,Insurance Claim Credit,,4651.25,445990.97
+2026-03-13,Trade Account Payment Dublin Fitouts,,210.00,446200.97
+2026-03-13,Electric Ireland Business,315.45,,445885.52
+2026-03-13,Trade Invoice Payment Murphy Renovations,,2450.00,448335.52
+2026-03-13,Loan Repayment AIB Business,189.33,,448146.19
+2026-03-13,Deposit Returned Equipment Hire,24.99,349.99,448471.19
+2026-03-13,Water Charges Irish Water,58.90,,448412.29
+2026-03-13,Card Settlement Saturday Batch,,1320.00,449732.29
+2026-03-13,Packaging Supplies PackRight,378.66,,449353.63
+2026-03-13,Insurance Claim Credit,,140.00,449493.63
+2026-03-13,Fuel Card Circle K Fleet,975.00,,448518.63
+2026-03-13,INTL WIRE VANTAGE CONSULT FZ-LLC,8000.00,,440518.63
+2026-03-13,Refund From Supplier ToolHub Europe,,2640.00,443158.63
+2026-03-13,Electric Ireland Business,42.18,,443116.45
+2026-03-13,Cleaning Services Trade Units,58.90,,443057.55
+2026-03-13,Revenue VAT Payment,650.00,,442407.55
+2026-03-13,Card Terminal Rental,189.33,,442218.22
+2026-03-13,CARD PAYMENT DIGITAL ASSETS EXCHANGE,12000.00,,430218.22
+2026-03-13,Revenue VAT Payment,120.00,,430098.22
+2026-03-13,Maintenance Callout Roller Shutter Repair,58.90,,430039.32
+2026-03-13,Courier Charges DPD Ireland,3125.00,,426914.32
+2026-03-13,SEPA Credit Kelly Property Services,58.90,140.00,426995.42
+2026-03-13,Maintenance Callout Roller Shutter Repair,117.80,,426877.62
+2026-03-13,Payroll Brennan & Sons Staff,240.00,,426637.62
+2026-03-13,Payroll Brennan & Sons Staff,58.90,,426578.72
+2026-03-13,Payroll Brennan & Sons Staff,12.50,,426566.22
+2026-03-13,N/A,18.75,,426547.47
+2026-03-13,Software Subscription Xero,0.00,,426547.47
+2026-03-13,Card Settlement Saturday Batch,,590.00,427137.47
+2026-03-13,Maintenance Callout Roller Shutter Repair,875.00,,423762.47
+2026-03-13,Cleaning Services Trade Units,79.99,,426182.48
+2026-03-13,Trade Invoice Payment Murphy Renovations,,140.00,426322.48
+2026-03-13,Cash Lodgement Main Branch Dublin,,7500.00,433822.48
+2026-03-13,POS Settlement Clover Terminal,,875.40,434697.88
+2026-03-13,Software Subscription BrightPay,49.98,,434647.90
+2026-03-13,Deposit Returned Equipment Hire,,1860.50,436508.40
+2026-03-13,POS Settlement Clover Terminal,,92.50,436600.90
+2026-03-13,Cash Lodgement Main Branch Dublin,,5800.00,442400.90
+2026-03-13,Insurance Claim Credit,,590.00,442990.90
+2026-03-13,Office Supplies Viking Direct,480.20,,442510.70
+2026-03-13,Trade Account Payment Dublin Fitouts,,875.40,443386.10
+2026-03-13,Packaging Supplies PackRight,240.00,,443146.10
+2026-03-13,Trade Invoice Payment Murphy Renovations,,28.40,443174.50
+2026-03-13,Insurance Claim Credit,,15.00,443189.50
+2026-03-13,Cleaning Services Trade Units,189.33,,443000.17
+2026-03-13,Payroll Brennan & Sons Staff,1890.50,,441109.67
+2026-03-13,Card Auth Retry,12.50,,441097.17
+2026-03-13,Electric Ireland Business,189.33,,440907.84
+2026-03-13,Rent Dublin Trade Estate,58.90,,440848.94
+2026-03-14,Revenue VAT Payment,218.40,,440630.54
+2026-03-14,Waste Collection Panda Commercial,95.40,,440535.14
+2026-03-14,Maintenance Callout Roller Shutter Repair,145.60,,440389.54
+2026-03-14,Cleaning Services Trade Units,18.75,,440370.79
+2026-03-14,Fuel Card Circle K Fleet,12.50,,440358.29
+2026-03-14,Card Terminal Rental,18.75,,440339.54
+2026-03-14,Manual Adj ← Warehouse B,,0.05,440339.59
+2026-03-14,Online Order Settlement Brennan Hardware Web,,5800.00,446139.59
+2026-03-14,VAT Refund Revenue Commissioners,,875.40,447014.99
+2026-03-14,Cash Lodgement Main Branch Dublin,,65.00,447079.99
+2026-03-14,Merchant Service Fee,240.00,,446839.99
+2026-03-14,SEPA Credit Kelly Property Services,,3925.00,450764.99
+2026-03-14,Manual Transfer Same Day,10000.00,,440764.99
+2026-03-14,Card Settlement Saturday Batch,,7500.00,448264.99
+2026-03-14,Refund From Supplier ToolHub Europe,,225.75,448490.74
+2026-03-14,Card Terminal Rental,1890.50,,446600.24
+2026-03-14,Software Subscription Xero,240.00,,446360.24
+2026-03-14,Card Auth Retry,1.25,,446358.99
+2026-03-14,Courier Charges DPD Ireland,875.00,,445483.99
+2026-03-14,Revenue VAT Payment,88.35,,445395.64
+2026-03-14,Security Monitoring Chubb,58.90,,445336.74
+2026-03-14,Supplier Payment Irish Tool Wholesale,24.99,,445311.75
+2026-03-14,Cash Lodgement Main Branch Dublin,,875.40,446187.15
+2026-03-14,Supplier Payment Irish Tool Wholesale,18.75,,446168.40
+2026-03-14,Bank Interest Credit,,2450.00,448618.40
+2026-03-14,Software Subscription Xero,4200.00,,444418.40
+2026-03-14,Refund From Supplier ToolHub Europe,,225.75,444644.15
+2026-03-14,Property Deposit Reversal,,99999.99,544644.14
+2026-03-14,Trade Account Payment Dublin Fitouts,,15.00,544659.14
+2026-03-14,Maintenance Callout Roller Shutter Repair,189.33,,544469.81
+2026-03-14,POS PURCHASE SHENZHEN E-MARKET,1250.00,,543219.81
+2026-03-14,Electric Ireland Business,8400.00,,534819.81
+2026-03-14,Trade Account Payment Dublin Fitouts,,875.40,535695.21
+2026-03-14,Card Settlement Saturday Batch,,7500.00,543195.21
+2026-03-14,Security Monitoring Chubb,35.00,,543160.21
+2026-03-14,Online Order Settlement Brennan Hardware Web,,29875.00,573035.21
+2026-03-14,Refund From Supplier ToolHub Europe,,590.00,573625.21
+2026-03-14,Merchant Service Fee,4200.00,,569425.21
+2026-03-14,Packaging Supplies PackRight,12.50,,569412.71
+2026-03-14,Trade Customer Payment O'Reilly Builders,,349.99,569762.70
+2026-03-14,Gateway Retry Charge,1.25,,569761.45
+2026-03-14,Authorisation Reversal,,95.40,569856.85
+2026-03-14,Water Charges Irish Water,4200.00,,565656.85
+2026-03-14,Supplier Payment Irish Tool Wholesale,79.99,,565576.86
+2026-03-14,Card Terminal Rental,145.60,,565431.26
+2026-03-14,Cleaning Services Trade Units,95.40,,565335.86
+2026-03-14,Dormant Card Reader Reset,,0.00,565335.86
+2026-03-14,Maintenance Callout Roller Shutter Repair,960.40,,564375.46
+2026-03-14,Security Monitoring Chubb,2350.00,,562025.46
+2026-03-14,Trade Invoice Payment Murphy Renovations,,5800.00,567825.46
+2026-03-14,Online Order Settlement Brennan Hardware Web,,875.40,568700.86
+2026-03-14,Trade Invoice Payment Murphy Renovations,,3925.00,572625.86
+2026-03-14,Card Terminal Rental,12.50,,572613.36
+2026-03-14,Security Monitoring Chubb,24.99,,572588.37
+2026-03-14,SEPA Credit Kelly Property Services,,92.50,572680.87
+2026-03-15,Waste Collection Panda Commercial,2350.00,,570330.87
+2026-03-15,Online Order Settlement Brennan Hardware Web,,590.00,570920.87
+2026-03-15,Insurance Claim Credit,,28.40,570949.27
+2026-03-15,Insurance Claim Credit,,15.00,570964.27
+2026-03-15,Refund From Supplier ToolHub Europe,,875.40,571839.67
+2026-03-15,REVOLUT TRANSFER UNKNOWN REF 7719,10000.00,,561839.67
+2026-03-15,Maintenance Callout Roller Shutter Repair,875.00,,560964.67
+2026-03-15,Payment Ref ~!@#$%^&*(),79.99,,560884.68
+2026-03-15,Trade Invoice Payment Murphy Renovations,,28.40,560913.08
+2026-03-15,Cash Lodgement Main Branch Dublin,,231.25,561144.33
+2026-03-15,Supplier Rebate Industrial Fasteners Co,,349.99,561494.32
+2026-03-15,Security Monitoring Chubb,35.00,,561459.32
+2026-03-15,Emergency Supplier Advance,,25000.00,586459.32
+2026-03-15,VAT Refund Revenue Commissioners,,225.75,586685.07
+2026-03-15,Card Settlement Saturday Batch,,1860.50,588545.57
+2026-03-15,Loan Repayment AIB Business,0.00,,588545.57
+2026-03-15,Waste Collection Panda Commercial,120.00,,588425.57
+2026-03-15,Deposit Returned Equipment Hire,,1860.50,590286.07
+2026-03-15,Insurance Premium AXA Business,4200.00,,586086.07
+2026-03-15,Online Order Settlement Brennan Hardware Web,,349.99,586436.06
+2026-03-15,Courier Charges DPD Ireland,145.60,,586290.46
+2026-03-15,Supplier Rebate Industrial Fasteners Co,,2450.00,588740.46
+2026-03-15,Maintenance Callout Roller Shutter Repair,58.90,,588681.56
+2026-03-15,Loan Repayment AIB Business,79.99,,588601.57
+2026-03-15,Water Charges Irish Water,4200.00,,584401.57
+2026-03-15,Merchant Service Fee,875.00,,583526.57
+2026-03-15,Courier Charges DPD Ireland,120.00,,583406.57
+2026-03-15,Payroll Brennan & Sons Staff,189.33,,583217.24
+2026-03-15,Packaging Supplies PackRight,8400.00,,574817.24
+2026-03-15,Vodafone Business Broadband,315.45,,574501.79
+2026-03-15,Vodafone Business Broadband,480.20,,573921.60
+2026-03-15,Refund From Supplier ToolHub Europe,,3925.00,577946.59
+2026-03-15,Software Subscription BrightPay,79.99,,577866.60
+2026-03-15,Deposit Returned Equipment Hire,,590.00,578456.60
+2026-03-15,Online Order Settlement Brennan Hardware Web,,11950.00,590406.60
+2026-03-15,Vodafone Business Broadband,120.00,,590286.60
+2026-03-15,Rent Dublin Trade Estate,1875.00,,588411.60
+2026-03-15,Rent Dublin Trade Estate,240.00,,588171.60
+2026-03-15,Payment Ref ~!@#$%^&*(),12.50,,588159.10
+2026-03-15,Trade Account Payment Dublin Fitouts,,2450.00,590609.10
+2026-03-15,Security Monitoring Chubb,24.99,28.40,590612.51
+2026-03-15,Card Terminal Rental,145.60,,590466.91
+2026-03-15,Merchant Service Fee,12.50,,590454.41
+2026-03-15,Maintenance Callout Roller Shutter Repair,42.18,,590412.23
+2026-03-15,Rent Dublin Trade Estate,1890.50,,588521.73
+2026-03-15,Merchant Service Fee,147.25,,588374.48
+2026-03-15,Trade Account Payment Dublin Fitouts,,0.01,588374.49
+2026-03-15,Card Terminal Rental,58.90,,588315.59
+2026-03-15,Refund From Supplier ToolHub Europe,,15.00,588330.59
+2026-03-15,Rent Dublin Trade Estate,-18.75,,588349.34
+2026-03-15,Card Settlement Saturday Batch,,1320.00,589669.34
+2026-03-15,Supplier Payment TimberFix Distribution,315.45,,589353.89
+2026-03-15,Office Supplies Viking Direct,875.00,,588478.89
+2026-03-15,Vodafone Business Broadband,145.60,,588333.29
+2026-03-15,Online Order Settlement Brennan Hardware Web,,15.00,588348.29
+2026-03-15,Office Supplies Viking Direct,42.18,,588306.11
+2026-03-15,Courier Charges DPD Ireland,875.00,,587431.11
+2026-03-15,POS Settlement Clover Terminal,,5800.00,593231.11
+2026-03-15,Packaging Supplies PackRight,2350.00,,590881.11
+2026-03-15,SEPA Credit Kelly Property Services,,875.40,591756.51
+2026-03-15,Deposit Returned Equipment Hire,,1860.50,593617.01
+2026-03-15,Payroll Brennan & Sons Staff,35.00,,593582.01
+2026-03-15,Card Terminal Rental,120.00,,593462.01
+2026-03-15,Security Monitoring Chubb,240.00,,593222.01
+2026-03-15,Security Monitoring Chubb,95.40,,593126.61
+2026-03-15,Water Charges Irish Water,1890.50,,591236.11
+2026-03-15,Cash Lodgement Main Branch Dublin,,140.00,591376.11
+2026-03-15,Card Terminal Rental,480.20,,590895.91
+2026-03-15,VAT Refund Revenue Commissioners,,28.40,590924.31
+2026-03-15,Packaging Supplies PackRight,2187.50,,588736.81
+2026-03-16,Supplier Payment TimberFix Distribution,650.00,,588086.81
+2026-03-16,Supplier Payment Irish Tool Wholesale,480.20,,587606.61
+2026-03-16,SEPA Credit Northside Maintenance Ltd,,3925.00,591531.61
+2026-03-16,Card Settlement Saturday Batch,,875.40,592407.01
+2026-03-16,Cash Lodgement Main Branch Dublin,,28.40,592435.41
+2026-03-16,Loan Repayment AIB Business,79.99,0.99,592356.41
+2026-03-16,Fuel Card Circle K Fleet,4200.00,,588156.41
+2026-03-16,Trade Customer Payment O'Reilly Builders,,28.40,588184.81
+2026-03-16,POS Settlement Clover Terminal,,65.00,588249.81
+2026-03-16,Packaging Supplies PackRight,315.45,,587934.36
+2026-03-16,Software Subscription Xero,18.75,,587915.61
+2026-03-16,CARD NOT PRESENT MERCHANT CYPRUS,3999.99,,583915.62
+2026-03-16,Trade Invoice Payment Murphy Renovations,,65.00,583963.19
+2026-03-16,Fuel Card Circle K Fleet,788.62,,583192.00
+2026-03-16,Supplier Rebate Industrial Fasteners Co,,140.00,583332.00
+2026-03-16,Refund From Supplier ToolHub Europe,,28.40,583360.40
+2026-03-16,Card Terminal Rental,315.45,,583044.95
+2026-03-16,Electric Ireland Business,875.00,,582169.95
+2026-03-16,Refund From Supplier ToolHub Europe,,15.00,582184.95
+2026-03-16,Supplier Payment Irish Tool Wholesale,145.60,,582039.35
+2026-03-16,Trade Invoice Payment Murphy Renovations,,11950.00,593989.35
+2026-03-16,Card Terminal Rental,42.18,,593947.17
+2026-03-16,Courier Charges DPD Ireland,364.00,,593583.17
+2026-03-16,Deposit Returned Equipment Hire,,162.50,593745.67
+2026-03-16,Vodafone Business Broadband,42.18,,593703.49
+2026-03-16,Rent Dublin Trade Estate,378.66,,593324.83
+2026-03-16,Refund From Supplier ToolHub Europe,,42.60,593367.43
+2026-03-16,VAT Refund Revenue Commissioners,,590.00,593957.43
+2026-03-16,WIRE TRANSFER BALTIC IMPORTS UAB,,15000.00,608957.43
+2026-03-16,Waste Collection Panda Commercial,1890.50,,607066.93
+2026-03-16,Refund From Supplier ToolHub Europe,,1320.00,608386.93
+2026-03-16,Cash Lodgement Main Branch Dublin,,92.50,608479.43
+2026-03-16,POS Settlement Clover Terminal,,5800.00,614312.43
+2026-03-16,Courier Charges DPD Ireland,79.99,,614199.44
+2026-03-16,Supplier Payment Irish Tool Wholesale,315.45,,613883.99
+2026-03-16,Office Supplies Viking Direct,315.45,,613568.54
+2026-03-16,Manual Adj ← Warehouse B,,140.00,613708.54
+2026-03-16,Software Subscription BrightPay,49.98,,613658.56
+2026-03-16,Authorisation Reversal,,95.40,613753.96
+2026-03-16,Rent Dublin Trade Estate,291.20,,613462.76
+2026-03-16,Packaging Supplies PackRight,189.33,,613273.43
+2026-03-16,Inventory Count Variance,0.05,,613273.38
+2026-03-16,Software Subscription Xero,300.00,,612973.38
+2026-03-16,Supplier Rebate Industrial Fasteners Co,,11950.00,624923.38
+2026-03-16,Card Terminal Rental,240.00,,624683.38
+2026-03-16,Card Settlement Saturday Batch,,140.00,624823.38
+2026-03-16,Authorisation Reversal,189.33,,624634.05
+2026-03-16,Supplier Rebate Industrial Fasteners Co,,225.75,624859.80
+2026-03-16,Software Subscription Xero,120.00,,624739.80
+2026-03-16,Software Subscription Xero,42.18,,624697.62
+2026-03-16,Insurance Claim Credit,,140.00,624837.62
+2026-03-16,Supplier Rebate Industrial Fasteners Co,,11950.00,636787.62
+2026-03-16,VAT Refund Revenue Commissioners,,3925.00,640712.62
+2026-03-16,Supplier Payment Irish Tool Wholesale,2350.00,,638362.62
+2026-03-16,POS Settlement Clover Terminal,58.90,1.25,638304.97
+2026-03-16,Waste Collection Panda Commercial,24.99,,638279.98
+2026-03-16,Rent Dublin Trade Estate,18.75,,638261.23
+2026-03-16,Insurance Claim Credit,,3925.00,642186.23
+2026-03-16,Legacy System Import,,0.00,642186.23
+2026-03-16,Trade Invoice Payment Murphy Renovations,,349.99,642536.22
+2026-03-16,Trade Customer Payment O'Reilly Builders,,5800.00,648336.22
+2026-03-16,CARD PAYMENT DIGITAL ASSETS EXCHANGE,3999.99,,644336.23
+2026-03-16,Trade Invoice Payment Murphy Renovations,,7500.00,651836.23
+2026-03-16,Supplier Payment Irish Tool Wholesale,650.00,,651186.23
+2026-03-16,Maintenance Callout Roller Shutter Repair,240.00,,650946.23
+2026-03-16,Deposit Returned Equipment Hire,,3925.00,654871.23
+2026-03-17,Courier Charges DPD Ireland,12.50,,654858.73
+2026-03-17,Revenue VAT Payment,315.45,,654543.28
+2026-03-17,Software Subscription Xero,95.40,,654447.88
+2026-03-17,Rent Dublin Trade Estate,79.99,,654367.89
+2026-03-17,Card Terminal Rental,2350.00,,652017.89
+2026-03-17,Insurance Claim Credit,,225.75,652226.21
+2026-03-17,Trade Customer Payment O'Reilly Builders,,5800.00,658043.64
+2026-03-17,Authorisation Reversal,,35.00,658078.64
+2026-03-17,Courier Charges DPD Ireland,2350.00,,655728.64
+2026-03-17,Water Charges Irish Water,79.99,,655648.65
+2026-03-17,Software Subscription Xero,95.40,,655553.25
+2026-03-17,Insurance Claim Credit,,92.50,655645.75
+2026-03-17,Insurance Premium AXA Business,600.00,,655045.75
+2026-03-17,Online Order Settlement Brennan Hardware Web,,3300.00,658345.75
+2026-03-17,Office Supplies Viking Direct,2350.00,,655995.75
+2026-03-17,Insurance Premium AXA Business,18.75,,655977.00
+2026-03-17,Trade Customer Payment O'Reilly Builders,,1320.00,657297.00
+2026-03-17,Vodafone Business Broadband,315.45,,656981.55
+2026-03-17,Trade Customer Payment O'Reilly Builders,,65.00,657046.55
+2026-03-17,Waste Collection Panda Commercial,58.90,,656987.65
+2026-03-17,Cash Lodgement Main Branch Dublin,,1320.00,658307.65
+2026-03-17,Refund From Supplier ToolHub Europe,,225.75,658533.40
+2026-03-17,VAT Refund Revenue Commissioners,,92.50,658625.90
+2026-03-17,Vodafone Business Broadband,240.00,,658385.90
+2026-03-17,Trade Invoice Payment Murphy Renovations,,1320.00,659705.90
+2026-03-17,Insurance Claim Credit,,0.05,659705.95
+2026-03-17,Property Deposit Reversal,,125000.00,784705.95
+2026-03-17,Refund From Supplier ToolHub Europe,,2450.00,787155.95
+2026-03-17,Balance Forward Review,,,787155.95
+2026-03-17,Supplier Rebate Industrial Fasteners Co,,451.50,787607.45
+2026-03-17,SEPA Credit Northside Maintenance Ltd,,3925.00,791532.45
+2026-03-17,Electric Ireland Business,2350.00,,789182.45
+2026-03-17,Electric Ireland Business,189.33,,788993.12
+2026-03-17,Trade Customer Payment O'Reilly Builders,,5800.00,794793.12
+2026-03-17,N/A,0.01,,794793.11
+2026-03-17,Card Settlement Saturday Batch,,5800.00,800593.11
+2026-03-17,Water Charges Irish Water,240.00,,800353.11
+2026-03-17,Electric Ireland Business,473.17,,799879.94
+2026-03-17,Card Terminal Rental,1250.00,,798629.94
+2026-03-17,Trade Customer Payment O'Reilly Builders,,7500.00,806129.94
+2026-03-17,Supplier Payment Irish Tool Wholesale,480.20,,805649.74
+2026-03-17,Packaging Supplies PackRight,240.00,,805409.74
+2026-03-17,Revenue VAT Payment,480.20,,804929.54
+2026-03-17,Payroll Brennan & Sons Staff,79.99,,804849.55
+2026-03-17,Trade Customer Payment O'Reilly Builders,,140.00,804989.55
+2026-03-17,Maintenance Callout Roller Shutter Repair,650.00,,804339.55
+2026-03-17,Deposit Returned Equipment Hire,,875.40,805214.95
+2026-03-17,Bank Interest Credit,,875.40,806090.35
+2026-03-17,Manual Adj ← Warehouse B,1.00,,806089.35
+2026-03-17,"Supplier Payment ""Quoted"" Ref",7.77,,806081.58
+2026-03-17,Waste Collection Panda Commercial,4200.00,,801881.58
+2026-03-17,Software Subscription BrightPay,875.00,,801006.58
+2026-03-17,Bank Interest Credit,,65.00,801071.58
+2026-03-17,Cash Lodgement Main Branch Dublin,,5800.00,806871.58
+2026-03-17,Waste Collection Panda Commercial,145.60,,806725.98
+2026-03-17,Cash Lodgement Main Branch Dublin,,225.75,806951.73
+2026-03-17,Maintenance Callout Roller Shutter Repair,79.99,,806871.74
+2026-03-17,Maintenance Callout Roller Shutter Repair,480.20,,806391.54
+2026-03-17,Supplier Rebate Industrial Fasteners Co,,1860.50,808252.04
+2026-03-17,Rent Dublin Trade Estate,1890.50,,806361.54
+2026-03-17,Maintenance Callout Roller Shutter Repair,1250.00,,805111.54
+2026-03-17,Office Supplies Viking Direct,24.99,,805086.55
+2026-03-17,Deposit Returned Equipment Hire,,2450.00,807536.55
+2026-03-17,Trade Account Payment Dublin Fitouts,,280.00,807816.55
+2026-03-17,Trade Account Payment Dublin Fitouts,,590.00,808406.55
+2026-03-17,Deposit Returned Equipment Hire,,349.99,808756.54
+2026-03-17,SEPA Credit Northside Maintenance Ltd,,28.40,808784.94
+2026-03-17,Supplier Rebate Industrial Fasteners Co,,28.40,808813.34
+2026-03-17,Loan Repayment AIB Business,480.20,,808333.14
+2026-03-17,Packaging Supplies PackRight,79.99,,808253.15
+2026-03-17,Office Supplies Viking Direct,42.18,,808210.97
+2026-03-17,Insurance Claim Credit,,28.40,808239.37
+2026-03-17,SEPA Credit Kelly Property Services,,5.00,808244.37
+2026-03-17,Cash Lodgement Main Branch Dublin,,225.75,808470.12
+2026-03-17,Payroll Brennan & Sons Staff,42.18,,808427.94
+2026-03-17,Vodafone Business Broadband,0.99,349.99,808776.94
+2026-03-17,Trade Customer Payment O'Reilly Builders,,92.50,806369.44
+2026-03-17,Courier Charges DPD Ireland,2.50,92.50,808959.44
+2026-03-17,Electric Ireland Business,70.00,,808889.44
+2026-03-17,Insurance Claim Credit,,18750.00,827639.44
+2026-03-17,Software Subscription BrightPay,18.75,,827620.69
+2026-03-17,Software Subscription BrightPay,315.45,,827305.24
+2026-03-17,Legacy|Pipe|Delimited|Text,,0.02,827305.26
+2026-03-17,POS Settlement Clover Terminal,,140.00,827445.26
+2026-03-17,Deposit Returned Equipment Hire,,1320.00,828765.26
+2026-03-17,Vodafone Business Broadband,480.20,,828285.06
+2026-03-17,Security Monitoring Chubb,35.00,,828250.06
+2026-03-17,Deposit Returned Equipment Hire,,92.50,828342.56
+2026-03-17,Cleaning Services Trade Units,12.50,,828330.06
+2026-03-17,Card Settlement Saturday Batch,35.00,0.10,828295.16
+2026-03-17,Supplier Rebate Industrial Fasteners Co,,65.00,828360.16
+2026-03-17,Trade Account Payment Dublin Fitouts,,2450.00,830810.16
+2026-03-17,Card Terminal Rental,18.75,,830791.41
+2026-03-17,Card Terminal Rental,1890.50,,828900.91
+2026-03-17,Maintenance Callout Roller Shutter Repair,2350.00,,826550.91
+2026-03-17,Maintenance Callout Roller Shutter Repair,18.75,,826532.16
+2026-03-17,Inventory Count Variance,,0.05,826532.21
+2026-03-17,Card Terminal Rental,95.40,,826436.81
+2026-03-17,Merchant Service Fee,189.33,,826247.48
+2026-03-17,SEPA Credit Northside Maintenance Ltd,,0.00,826247.48
+2026-03-17,Insurance Claim Credit,,140.00,826387.48
+2026-03-17,Electric Ireland Business,145.60,,826241.88
+2026-03-18,Trade Invoice Payment Murphy Renovations,,875.40,827117.28
+2026-03-18,Loan Repayment AIB Business,4200.00,,822917.28
+2026-03-18,Cash Lodgement Main Branch Dublin,,92.50,823009.78
+2026-03-18,Yearly Stocktake Adjustment,0.00,,823009.78
+2026-03-18,Payroll Brennan & Sons Staff,960.40,,822049.38
+2026-03-18,Loan Repayment AIB Business,0.99,0.25,822048.64
+2026-03-18,Waste Collection Panda Commercial,189.33,,821859.31
+2026-03-18,Trade Account Payment Dublin Fitouts,,1320.00,823179.31
+2026-03-18,Trade Account Payment Dublin Fitouts,,28.40,823190.28
+2026-03-18,Insurance Premium AXA Business,35.00,,823172.71
+2026-03-18,CARD PAYMENT DIGITAL ASSETS EXCHANGE,4999.99,,818172.72
+2026-03-18,Security Monitoring Chubb,95.40,,818077.32
+2026-03-18,Loan Repayment AIB Business,0.05,,818077.27
+2026-03-18,Bulk Stock Import Payment,,50000.00,868077.27
+2026-03-18,Insurance Premium AXA Business,2350.00,,865727.27
+2026-03-18,Cleaning Services Trade Units,79.99,,865647.28
+2026-03-18,Courier Charges DPD Ireland,2350.00,,863297.28
+2026-03-18,Supplier Rebate Industrial Fasteners Co,,65.00,863362.28
+2026-03-18,Software Subscription BrightPay,480.20,,862882.08
+2026-03-18,Backdated Service Charge,1.99,,862880.09
+2026-03-18,Fuel Card Circle K Fleet,24.99,,862855.10
+2026-03-18,Supplier Rebate Industrial Fasteners Co,,5800.00,868655.10
+2026-03-18,CARD PAYMENT DIGITAL ASSETS EXCHANGE,4999.99,,863655.11
+2026-03-18,Office Supplies Viking Direct,189.33,,863465.78
+2026-03-18,POS Settlement Clover Terminal,,65.00,863530.78
+2026-03-18,Refund From Supplier ToolHub Europe,,349.99,863880.77
+2026-03-18,Merchant Service Fee,35.00,,863845.77
+2026-03-18,Trade Invoice Payment Murphy Renovations,,23900.00,887745.77
+2026-03-18,Supplier Payment Irish Tool Wholesale,240.00,,887505.77
+2026-03-18,Trade Customer Payment O'Reilly Builders,,30.00,887535.77
+2026-03-18,Vodafone Business Broadband,189.33,,887346.44
+2026-03-18,Bank Interest Credit,,7500.00,894846.44
+2026-03-18,Bank Interest Credit,,349.99,895196.43
+2026-03-18,Supplier Rebate Industrial Fasteners Co,,2450.00,897646.43
+2026-03-18,Loan Repayment AIB Business,24.99,,897621.44
+2026-03-18,INTL CARD PURCHASE DUBAI TECH ZONE,899.99,,896721.45
+2026-03-18,VAT Refund Revenue Commissioners,,92.50,896813.95
+2026-03-18,VAT Refund Revenue Commissioners,,1320.00,898133.95
+2026-03-18,Supplier Payment Irish Tool Wholesale,105.45,,898028.50
+2026-03-18,POS Settlement Clover Terminal,,92.50,898121.00
+2026-03-18,Software Subscription Xero,1250.00,,896871.00
+2026-03-18,Card Settlement Saturday Batch,,1320.00,898191.00
+2026-03-18,Trade Invoice Payment Murphy Renovations,,3925.00,902116.00
+2026-03-18,Supplier Payment TimberFix Distribution,480.20,,901635.80
+2026-03-18,Packaging Supplies PackRight,120.00,,901515.80
+2026-03-18,Courier Charges DPD Ireland,79.99,,901435.81
+2026-03-18,Security Monitoring Chubb,0.00,,901435.81
+2026-03-18,Fuel Card Circle K Fleet,35.00,,901400.81
+2026-03-18,Waste Collection Panda Commercial,145.60,,901255.21
+2026-03-18,Bulk Refund Batch,0.99,,901254.22
+2026-03-18,Software Subscription Xero,42.18,,901212.04
+2026-03-18,Maintenance Callout Roller Shutter Repair,875.00,,900337.04
+2026-03-18,Refund From Supplier ToolHub Europe,,225.75,900562.79
+2026-03-18,Authorisation Reversal,58.90,,900503.89
+2026-03-18,Courier Charges DPD Ireland,95.40,,900408.49
+2026-03-18,Security Monitoring Chubb,1250.00,,899158.49
+2026-03-18,Card Settlement Saturday Batch,,1860.50,901018.99
+2026-03-18,Insurance Premium AXA Business,46.88,,900972.11
+2026-03-18,Office Supplies Viking Direct,145.60,,900826.51
+2026-03-18,Insurance Premium AXA Business,35.00,,900791.51
+2026-03-18,Revenue VAT Payment,473.33,,900318.18
+2026-03-18,Online Order Settlement Brennan Hardware Web,,92.50,900410.68
+2026-03-18,Supplier Payment TimberFix Distribution,4200.00,,896210.68
+2026-03-18,Waste Collection Panda Commercial,4200.00,,892010.68
+2026-03-18,Courier Charges DPD Ireland,2500.00,,889510.68
+2026-03-18,SEPA Credit Kelly Property Services,,9812.50,899323.18
+2026-03-18,Maintenance Callout Roller Shutter Repair,1890.50,,897432.68
+2026-03-18,LÓDGEMENT / Gaeilge Counter,,1.00,897433.68
+2026-03-18,Card Terminal Rental,42.18,,897391.50
+2026-03-18,Maintenance Callout Roller Shutter Repair,58.90,,897332.60
+2026-03-18,Trade Customer Payment O'Reilly Builders,,3925.00,901257.60
+2026-03-18,Maintenance Callout Roller Shutter Repair,315.45,,900942.15
+2026-03-18,Rent Dublin Trade Estate,2350.00,,898592.15
+2026-03-18,Payroll Brennan & Sons Staff,189.33,,898402.82
+2026-03-18,Merchant Service Fee,240.00,,898162.82
+2026-03-18,Trade Account Payment Dublin Fitouts,,225.75,898388.57
+2026-03-18,Supplier Rebate Industrial Fasteners Co,,349.99,898738.56
+2026-03-18,Insurance Claim Credit,,3925.00,902663.56
+2026-03-19,Card Terminal Rental,480.20,,902183.36
+2026-03-19,Authorisation Reversal,,79.99,902263.35
+2026-03-19,Cleaning Services Trade Units,1250.00,,901013.35
+2026-03-19,Deposit Returned Equipment Hire,,2450.00,903463.35
+2026-03-19,Refund From Supplier ToolHub Europe,,590.00,904053.35
+2026-03-19,Loan Repayment AIB Business,95.40,,903957.95
+2026-03-19,Online Order Settlement Brennan Hardware Web,,140.00,904097.95
+2026-03-19,Software Subscription Xero,0.99,0.25,904097.21
+2026-03-19,Security Monitoring Chubb,58.90,,904038.31
+2026-03-19,-,,65.00,904103.31
+2026-03-19,Supplier Rebate Industrial Fasteners Co,,3925.00,908028.31
+2026-03-19,Office Supplies Viking Direct,12.50,,908015.81
+2026-03-19,Courier Charges DPD Ireland,189.33,,907826.48
+2026-03-19,Manual Adj ← Warehouse B,,0.10,907826.58
+2026-03-19,Merchant Service Fee,79.99,,907746.59
+2026-03-19,Supplier Rebate Industrial Fasteners Co,,0.00,907746.59
+2026-03-19,Merchant Service Fee,145.60,,907600.99
+2026-03-19,Card Terminal Rental,145.60,,907455.39
+2026-03-19,Deposit Returned Equipment Hire,,28.40,907483.79
+2026-03-19,Deposit Returned Equipment Hire,,349.99,907833.78
+2026-03-19,Loan Repayment AIB Business,0.25,0.25,907833.78
+2026-03-19,Refund From Supplier ToolHub Europe,,875.40,908709.18
+2026-03-19,POS Settlement Clover Terminal,,5800.00,914509.18
+2026-03-19,SEPA Credit Kelly Property Services,,1320.00,915829.18
+2026-03-19,Software Subscription Xero,364.00,,915465.18
+2026-03-19,Trade Account Payment Dublin Fitouts,,65.00,915530.18
+2026-03-19,Security Monitoring Chubb,1250.00,,914280.18
+2026-03-19,Supplier Payment TimberFix Distribution,650.00,,913630.18
+2026-03-19,Trade Invoice Payment Murphy Renovations,,349.99,913980.17
+2026-03-19,ATM CASH WDL LONDON 004821,3500.00,,910480.17
+2026-03-19,Rent Dublin Trade Estate,1250.00,,909230.17
+2026-03-19,Software Subscription Xero,145.60,,909084.57
+2026-03-19,Supplier Payment TimberFix Distribution,473.33,,908611.24
+2026-03-19,Water Charges Irish Water,650.00,,907961.24
+2026-03-19,Trade Customer Payment O'Reilly Builders,,65.00,908008.81
+2026-03-19,Office Supplies Viking Direct,42.18,,907984.06
+2026-03-19,LÓDGEMENT / Gaeilge Counter,,58.90,908042.96
+2026-03-19,Office Supplies Viking Direct,240.00,,907802.96
+2026-03-19,Bulk Stock Import Payment,,15000.00,922802.96
+2026-03-19,Trade Account Payment Dublin Fitouts,,1320.00,924122.96
+2026-03-19,Supplier Payment Irish Tool Wholesale,18.75,,924104.21
+2026-03-19,Card Settlement Saturday Batch,,1860.50,925964.71
+2026-03-19,SEPA Credit Northside Maintenance Ltd,,1320.00,927284.71
+2026-03-19,Revenue VAT Payment,0.25,0.05,927284.51
+2026-03-19,Rent Dublin Trade Estate,18.75,,927265.76
+2026-03-19,Maintenance Callout Roller Shutter Repair,189.33,,927076.43
+2026-03-19,Card Terminal Rental,4200.00,,922876.43
+2026-03-19,Office Supplies Viking Direct,120.00,,922756.43
+2026-03-19,Office Supplies Viking Direct,480.20,,922276.23
+2026-03-19,Loan Repayment AIB Business,1312.50,,920963.73
+2026-03-19,Cleaning Services Trade Units,24.99,,920938.74
+2026-03-19,Electric Ireland Business,240.00,,920698.74
+2026-03-19,Payroll Brennan & Sons Staff,120.00,,920578.74
+2026-03-19,Loan Repayment AIB Business,1250.00,,919328.74
+2026-03-19,Card Terminal Rental,145.60,,919183.14
+2026-03-19,Trade Customer Payment O'Reilly Builders,,11950.00,931133.14
+2026-03-19,Security Monitoring Chubb,4200.00,,926933.14
+2026-03-19,Payroll Brennan & Sons Staff,79.99,,926853.15
+2026-03-19,Property Deposit Reversal,,125000.00,1051853.15
+2026-03-19,Trade Account Payment Dublin Fitouts,,65.00,1051918.15
+2026-03-19,Insurance Premium AXA Business,145.60,,1051772.55
+2026-03-19,Trade Invoice Payment Murphy Renovations,,140.00,1051912.55
+2026-03-19,Bank Interest Credit,,210.00,1052122.55
+2026-03-19,Waste Collection Panda Commercial,95.40,,1052027.15
+2026-03-19,Deposit Returned Equipment Hire,,0.00,1052027.15
+2026-03-19,Office Supplies Viking Direct,18.75,,1052008.40
+2026-03-19,Cleaning Services Trade Units,58.90,,1051949.50
+2026-03-19,POS Settlement Clover Terminal,,225.75,1052175.25
+2026-03-19,SEPA Credit Kelly Property Services,,875.40,1053050.65
+2026-03-19,Vodafone Business Broadband,18.75,,1053031.90
+2026-03-19,Supplier Rebate Industrial Fasteners Co,,590.00,1053621.90
+2026-03-19,Insurance Claim Credit,,7500.00,1061121.90
+2026-03-19,POS Settlement Clover Terminal,,699.98,1061821.88
+2026-03-19,Electric Ireland Business,875.00,,1060946.88
+2026-03-19,Cleaning Services Trade Units,58.90,,1060887.98
+2026-03-19,Insurance Claim Credit,,7500.00,1068387.98
+2026-03-19,Security Monitoring Chubb,240.00,,1068147.98
+2026-03-19,Online Order Settlement Brennan Hardware Web,,15.00,1068162.98
+2026-03-19,Supplier Rebate Industrial Fasteners Co,,7500.00,1075662.98
+2026-03-19,Packaging Supplies PackRight,12.50,,1075650.48
+2026-03-19,Cash Lodgement Main Branch Dublin,,2450.00,1078100.48
+2026-03-19,Merchant Service Fee,480.20,,1077620.28
+2026-03-19,Insurance Claim Credit,,1320.00,1078940.28
+2026-03-19,Vodafone Business Broadband,4200.00,,1074740.28
+2026-03-19,SEPA TRANSFER NEW BENEFICIARY,2500.00,,1072240.28
+2026-03-19,Trade Customer Payment O'Reilly Builders,1.25,15.00,1072254.03
+2026-03-19,Refund From Supplier ToolHub Europe,,5800.00,1078054.03
+2026-03-19,Cash Lodgement Main Branch Dublin,,3925.00,1079479.03
+2026-03-19,Legacy|Pipe|Delimited|Text,,0.01,1081979.04
+2026-03-20,Loan Repayment AIB Business,315.45,,1081663.59
+2026-03-20,Merchant Service Fee,2350.00,,1079313.59
+2026-03-20,Bank Interest Credit,,2450.00,1081763.59
+2026-03-20,Revenue VAT Payment,120.00,,1081643.59
+2026-03-20,Supplier Rebate Industrial Fasteners Co,,65.00,1081708.59
+2026-03-20,Online Order Settlement Brennan Hardware Web,,65.00,1081773.59
+2026-03-20,Deposit Returned Equipment Hire,,3925.00,1085698.59
+2026-03-20,Water Charges Irish Water,35.00,,1085663.59
+2026-03-20,Card Terminal Rental,875.00,,1084788.59
+2026-03-20,Cash Lodgement Main Branch Dublin,,3925.00,1088713.59
+2026-03-20,Payment Ref ~!@#$%^&*(),,65.00,1088778.59
+2026-03-20,Trade Customer Payment O'Reilly Builders,,28.40,1088806.99
+2026-03-20,Supplier Payment TimberFix Distribution,875.00,,1087931.99
+2026-03-20,Revenue VAT Payment,650.00,,1087281.99
+2026-03-20,Supplier Rebate Industrial Fasteners Co,,11950.00,1099231.99
+2026-03-20,Insurance Claim Credit,,7500.00,1106731.99
+2026-03-20,SEPA Credit Northside Maintenance Ltd,,875.40,1107607.39
+2026-03-20,Card Settlement Saturday Batch,,7500.00,1115107.39
+2026-03-20,Trade Customer Payment O'Reilly Builders,,875.40,1115982.79
+2026-03-20,POS Settlement Clover Terminal,,1860.50,1117843.29
+2026-03-20,Payroll Brennan & Sons Staff,8400.00,,1109443.29
+2026-03-20,Supplier Payment TimberFix Distribution,18.75,,1109424.54
+2026-03-20,Water Charges Irish Water,650.00,,1108774.54
+2026-03-20,Supplier Payment TimberFix Distribution,58.90,,1110965.64
+2026-03-20,Merchant Service Fee,120.00,,1108595.64
+2026-03-20,Maintenance Callout Roller Shutter Repair,79.99,,1108515.65
+2026-03-20,Dormant Card Reader Reset,,0.00,1108515.65
+2026-03-20,Rent Dublin Trade Estate,58.90,,1108456.75
+2026-03-20,Rent Dublin Trade Estate,875.00,,1107581.75
+2026-03-20,POS Settlement Clover Terminal,,7500.00,1115081.75
+2026-03-20,Card Terminal Rental,240.00,,1114841.75
+2026-03-20,Software Subscription BrightPay,120.00,,1114721.75
+2026-03-20,Security Monitoring Chubb,63.27,,1114658.48
+2026-03-20,Insurance Claim Credit,,3925.00,1118583.48
+2026-03-20,Supplier Payment TimberFix Distribution,4200.00,,1114383.48
+2026-03-20,Refund From Supplier ToolHub Europe,,92.50,1114375.99
+2026-03-20,Cleaning Services Trade Units,5875.00,,1108600.98
+2026-03-20,Insurance Premium AXA Business,79.99,0.01,1108521.00
+2026-03-20,Electric Ireland Business,95.40,,1108425.60
+2026-03-20,Supplier Rebate Industrial Fasteners Co,,15.00,1108440.60
+2026-03-20,Electric Ireland Business,3781.00,,1104659.60
+2026-03-20,Software Subscription Xero,0.10,92.50,1104752.00
+2026-03-20,Insurance Premium AXA Business,58.90,,1104693.10
+2026-03-20,Trade Customer Payment O'Reilly Builders,,140.00,1104833.10
+2026-03-20,Supplier Payment TimberFix Distribution,12.50,,1104820.60
+2026-03-20,ATM CASH WDL LONDON 004821,480.00,,1104340.60
+2026-03-20,Cash Lodgement Main Branch Dublin,,590.00,1104930.60
+2026-03-20,POS Settlement Clover Terminal,,2450.00,1107380.60
+2026-03-20,Merchant Service Fee,0.00,,1107380.60
+2026-03-20,Dormant Card Reader Reset,,0.00,1107380.60
+2026-03-20,Rent Dublin Trade Estate,-7.77,,1107388.37
+2026-03-20,Maintenance Callout Roller Shutter Repair,58.90,,1107329.47
+2026-03-20,Supplier Payment Irish Tool Wholesale,18.75,,1107310.72
+2026-03-20,Rent Dublin Trade Estate,1.25,65.00,1107374.47
+2026-03-20,Supplier Payment TimberFix Distribution,42.18,,1107332.29
+2026-03-20,Supplier Rebate Industrial Fasteners Co,,5800.00,1113132.29
+2026-03-20,Online Order Settlement Brennan Hardware Web,,5800.00,1118932.29
+2026-03-20,WIRE TRANSFER BALTIC IMPORTS UAB,18850.00,,1100082.29
+2026-03-20,Authorisation Reversal,,95.40,1100177.69
+2026-03-20,Rent Dublin Trade Estate,95.40,,1100082.29
+2026-03-20,Vodafone Business Broadband,79.99,,1100002.30
+2026-03-20,Security Monitoring Chubb,315.45,,1099686.85
+2026-03-20,Office Supplies Viking Direct,189.33,,1099497.52
+2026-03-20,Fuel Card Circle K Fleet,2500.00,,1096997.52
+2026-03-20,Supplier Payment TimberFix Distribution,315.45,,1096682.07
+2026-03-21,Software Subscription Xero,42.18,,1096639.89
+2026-03-21,Card Terminal Rental,2350.00,,1094289.89
+2026-03-21,Supplier Payment TimberFix Distribution,480.20,,1093809.69
+2026-03-21,Authorisation Reversal,145.60,,1093664.09
+2026-03-21,Trade Account Payment Dublin Fitouts,9.99,0.01,1093654.11
+2026-03-21,Revenue VAT Payment,4200.00,,1089454.11
+2026-03-21,Supplier Rebate Industrial Fasteners Co,,28.40,1089482.51
+2026-03-21,Software Subscription BrightPay,1250.00,,1088232.51
+2026-03-21,SEPA OUT CRYPTO GATEWAY OU,4999.99,,1083232.52
+2026-03-21,-,,12.50,1083245.02
+2026-03-21,Water Charges Irish Water,120.00,,1083125.02
+2026-03-21,Insurance Premium AXA Business,480.20,,1082644.82
+2026-03-21,Electric Ireland Business,189.33,,1082455.49
+2026-03-21,Office Supplies Viking Direct,189.33,,1082266.16
+2026-03-21,Trade Customer Payment O'Reilly Builders,,17925.00,1100191.16
+2026-03-21,Insurance Claim Credit,,1320.00,1101511.16
+2026-03-21,Insurance Claim Credit,,15.00,1101526.16
+2026-03-21,Insurance Premium AXA Business,58.90,,1101467.26
+2026-03-21,Rent Dublin Trade Estate,1312.50,,1100154.76
+2026-03-21,Revenue VAT Payment,10500.00,,1089654.76
+2026-03-21,Online Order Settlement Brennan Hardware Web,,590.00,1090244.76
+2026-03-21,Payroll Brennan & Sons Staff,18.75,,1090226.01
+2026-03-21,Deposit Returned Equipment Hire,,590.00,1090816.01
+2026-03-21,Fuel Card Circle K Fleet,480.20,,1090335.81
+2026-03-21,Waste Collection Panda Commercial,24.99,,1090310.82
+2026-03-21,Insurance Claim Credit,1.99,225.75,1090534.58
+2026-03-21,Waste Collection Panda Commercial,18.75,,1090515.83
+2026-03-21,Waste Collection Panda Commercial,315.45,,1090200.38
+2026-03-21,SEPA Credit Kelly Property Services,0.01,15.00,1090215.37
+2026-03-21,Software Subscription BrightPay,58.90,,1090156.47
+2026-03-21,Water Charges Irish Water,79.99,,1090076.48
+2026-03-21,VAT Refund Revenue Commissioners,,92.50,1090168.98
+2026-03-21,POS Settlement Clover Terminal,,1860.50,1092029.48
+2026-03-21,Packaging Supplies PackRight,42.18,0.05,1091987.35
+2026-03-21,Merchant Service Fee,240.00,,1091747.35
+2026-03-21,-,,28.40,1091775.75
+2026-03-21,CARD NOT PRESENT MERCHANT CYPRUS,650.00,,1091125.75
+2026-03-21,Online Order Settlement Brennan Hardware Web,,1860.50,1092986.25
+2026-03-21,Trade Account Payment Dublin Fitouts,,-42.18,1092944.07
+2026-03-21,Card Settlement Saturday Batch,,7500.00,1100444.07
+2026-03-21,Packaging Supplies PackRight,650.00,,1099794.07
+2026-03-21,Authorisation Reversal,95.40,,1099698.67
+2026-03-21,Trade Customer Payment O'Reilly Builders,,225.75,1099924.42
+2026-03-21,Software Subscription BrightPay,159.98,,1099764.44
+2026-03-21,Software Subscription Xero,52.50,,1099711.94
+2026-03-21,SEPA Credit Northside Maintenance Ltd,,92.50,1099804.44
+2026-03-21,Security Monitoring Chubb,145.60,,1099658.84
+2026-03-21,Trade Customer Payment O'Reilly Builders,,2450.00,1102108.84
+2026-03-21,Vodafone Business Broadband,12.50,,1102096.34
+2026-03-21,Merchant Service Fee,95.40,,1102000.94
+2026-03-21,Waste Collection Panda Commercial,240.00,,1101760.94
+2026-03-21,Merchant Service Fee,35.00,,1101725.94
+2026-03-21,Property Deposit Reversal,,25000.00,1126725.94
+2026-03-21,VAT Refund Revenue Commissioners,,225.75,1126951.69
+2026-03-21,Insurance Premium AXA Business,0.10,65.00,1127016.59
+2026-03-21,,225.75,,1126790.84
+2026-03-22,Software Subscription Xero,58.90,,1126731.94
+2026-03-22,Trade Customer Payment O'Reilly Builders,,875.40,1127607.34
+2026-03-22,Insurance Premium AXA Business,145.60,,1127461.74
+2026-03-22,Card Terminal Rental,24.99,,1127436.75
+2026-03-22,Maintenance Callout Roller Shutter Repair,650.00,,1126786.75
+2026-03-22,Maintenance Callout Roller Shutter Repair,35.00,,1126751.75
+2026-03-22,SEPA Credit Northside Maintenance Ltd,,1860.50,1128612.25
+2026-03-22,Refund From Supplier ToolHub Europe,,15.00,1128627.25
+2026-03-22,Legacy System Import,,140.00,1128767.25
+2026-03-22,-,,42.18,1128809.43
+2026-03-22,Legacy System Import,,0.00,1128809.43
+2026-03-22,Courier Charges DPD Ireland,24.99,,1128784.44
+2026-03-22,Office Supplies Viking Direct,189.33,,1130845.11
+2026-03-22,Merchant Service Fee,480.20,,1128114.91
+2026-03-22,Trade Customer Payment O'Reilly Builders,,875.40,1128990.31
+2026-03-22,Loan Repayment AIB Business,79.99,,1128910.32
+2026-03-22,Insurance Premium AXA Business,12.50,,1128897.82
+2026-03-22,Trade Invoice Payment Murphy Renovations,,1860.50,1130758.32
+2026-03-22,Software Subscription BrightPay,95.40,,1130662.92
+2026-03-22,Bank Interest Credit,,1320.00,1131982.92
+2026-03-22,Bank Interest Credit,,15.00,1131997.92
+2026-03-22,VAT Refund Revenue Commissioners,,140.00,1132137.92
+2026-03-22,Cleaning Services Trade Units,58.90,0.10,1132079.12
+2026-03-22,Merchant Service Fee,18.75,,1132060.37
+2026-03-22,Supplier Payment TimberFix Distribution,58.90,,1132001.47
+2026-03-22,Insurance Premium AXA Business,120.00,,1131881.47
+2026-03-22,Trade Customer Payment O'Reilly Builders,,1860.50,1133741.97
+2026-03-22,,58.90,,1133683.07
+2026-03-22,Software Subscription Xero,145.60,,1133537.47
+2026-03-22,Trade Customer Payment O'Reilly Builders,,3925.00,1137462.47
+2026-03-22,Merchant Service Fee,18.75,,1137443.72
+2026-03-22,UNKN_DESC_Δelta-βatch,15.00,,1137428.72
+2026-03-22,Waste Collection Panda Commercial,1250.00,,1136178.72
+2026-03-22,Merchant Service Fee,315.45,,1135863.27
+2026-03-22,VAT Refund Revenue Commissioners,,875.40,1136738.67
+2026-03-22,Maintenance Callout Roller Shutter Repair,95.40,,1136643.27
+2026-03-22,SEPA Credit Kelly Property Services,,140.00,1136783.27
+2026-03-22,Refund From Supplier ToolHub Europe,,65.00,1136848.27
+2026-03-22,Card Settlement Saturday Batch,0.10,0.01,1136848.18
+2026-03-22,Payroll Brennan & Sons Staff,24.99,,1136823.19
+2026-03-22,Dormant Card Reader Reset,24.99,,1136798.20
+2026-03-22,Cash Lodgement Main Branch Dublin,,7500.00,1144298.20
+2026-03-22,Deposit Returned Equipment Hire,,28.40,1144326.60
+2026-03-22,Insurance Claim Credit,,1860.50,1146187.10
+2026-03-22,Insurance Premium AXA Business,1890.50,,1144296.60
+2026-03-22,Software Subscription BrightPay,12.50,,1144284.10
+2026-03-22,POS Settlement Clover Terminal,,15000.00,1159284.10
+2026-03-22,Rent Dublin Trade Estate,240.00,,1159044.10
+2026-03-22,Insurance Premium AXA Business,1890.50,,1157153.60
+2026-03-22,Rent Dublin Trade Estate,12.50,,1157141.10
+2026-03-22,Bulk Refund Batch,0.00,,1157141.10
+2026-03-22,Card Terminal Rental,145.60,,1156995.50
+2026-03-22,Insurance Premium AXA Business,145.60,,1156849.90
+2026-03-22,Security Monitoring Chubb,875.00,,1155974.90
+2026-03-22,Revenue VAT Payment,18.75,,1155956.15
+2026-03-22,Supplier Payment TimberFix Distribution,2350.00,,1153606.15
+2026-03-22,Software Subscription Xero,720.30,,1152885.85
+2026-03-22,Card Settlement Saturday Batch,,5800.00,1158685.85
+2026-03-22,Packaging Supplies PackRight,0.00,,1158685.85
+2026-03-22,Online Order Settlement Brennan Hardware Web,,875.40,1159561.25
+2026-03-22,Merchant Service Fee,79.99,,1159481.26
+2026-03-22,Trade Account Payment Dublin Fitouts,,92.50,1159573.76
+2026-03-22,Office Supplies Viking Direct,42.18,0.02,1159531.60
+2026-03-22,Office Supplies Viking Direct,650.00,,1158881.60
+2026-03-22,Supplier Payment TimberFix Distribution,35.00,,1158846.60
+2026-03-22,Insurance Premium AXA Business,875.00,,1157971.60
+2026-03-22,Supplier Rebate Industrial Fasteners Co,,3925.00,1161896.60
+2026-03-23,Water Charges Irish Water,240.00,,1161656.60
+2026-03-23,Water Charges Irish Water,291.20,,1161365.40
+2026-03-23,Cleaning Services Trade Units,95.40,,1161270.00
+2026-03-23,POS Settlement Clover Terminal,,65.00,1161335.00
+2026-03-23,VAT Refund Revenue Commissioners,2.50,0.05,1161332.55
+2026-03-23,Payroll Brennan & Sons Staff,2350.00,,1158982.55
+2026-03-23,-,,12.50,1158995.05
+2026-03-23,Insurance Premium AXA Business,4200.00,,1154795.05
+2026-03-23,Refund From Supplier ToolHub Europe,,1860.50,1156655.55
+2026-03-23,Card Settlement Saturday Batch,,875.40,1157530.95
+2026-03-23,Trade Customer Payment O'Reilly Builders,,225.75,1157756.70
+2026-03-23,Revenue VAT Payment,42.18,,1157714.52
+2026-03-23,Trade Account Payment Dublin Fitouts,,2450.00,1160164.52
+2026-03-23,WIRE TRANSFER BALTIC IMPORTS UAB,8000.00,,1152164.52
+2026-03-23,Waste Collection Panda Commercial,0.00,,1152164.52
+2026-03-23,Electric Ireland Business,2350.00,,1149814.52
+2026-03-23,Water Charges Irish Water,79.99,,1149734.53
+2026-03-23,Merchant Service Fee,480.20,,1149254.33
+2026-03-23,Security Monitoring Chubb,1890.50,,1147363.83
+2026-03-23,Loan Repayment AIB Business,-12.50,,1147376.33
+2026-03-23,Software Subscription Xero,42.18,,1147334.15
+2026-03-23,Card Terminal Rental,4200.00,,1143134.15
+2026-03-23,Card Terminal Rental,24.99,,1143109.16
+2026-03-23,Loan Repayment AIB Business,875.00,,1142234.16
+2026-03-23,Online Order Settlement Brennan Hardware Web,,3925.00,1146159.16
+2026-03-23,Rent Dublin Trade Estate,0.99,,1146158.17
+2026-03-23,Card Terminal Rental,12.50,,1146145.67
+2026-03-23,Fuel Card Circle K Fleet,1890.50,,1144255.17
+2026-03-23,Card Settlement Saturday Batch,,92.50,1144347.67
+2026-03-23,Vodafone Business Broadband,95.40,,1144252.27
+2026-03-23,Supplier Payment TimberFix Distribution,95.40,,1144156.87
+2026-03-23,Software Subscription Xero,18.75,0.01,1144138.13
+2026-03-23,Cleaning Services Trade Units,0.02,,1144138.11
+2026-03-23,Software Subscription BrightPay,4726.25,,1139411.86
+2026-03-23,Payroll Brennan & Sons Staff,240.00,,1139171.86
+2026-03-23,Packaging Supplies PackRight,4200.00,,1134871.87
+2026-03-23,Electric Ireland Business,95.40,,1134876.46
+2026-03-23,Trade Invoice Payment Murphy Renovations,,225.75,1135102.21
+2026-03-23,SEPA Credit Kelly Property Services,,140.00,1135242.21
+2026-03-23,Software Subscription BrightPay,1250.00,,1133992.21
+2026-03-23,Software Subscription Xero,650.00,,1133342.21
+2026-03-23,Card Terminal Rental,480.20,,1132862.01
+2026-03-23,Water Charges Irish Water,875.00,,1131987.01
+2026-03-23,Software Subscription BrightPay,189.33,,1131797.68
+2026-03-23,Software Subscription Xero,315.45,,1131482.23
+2026-03-23,Security Monitoring Chubb,24.99,,1131457.24
+2026-03-23,Insurance Claim Credit,,140.00,1131597.24
+2026-03-23,Software Subscription Xero,12.50,,1131584.74
+2026-03-23,Refund From Supplier ToolHub Europe,,5800.00,1137384.74
+2026-03-23,Bulk Stock Import Payment,,25000.00,1162384.74
+2026-03-23,Rent Dublin Trade Estate,24.99,,1162359.75
+2026-03-23,Deposit Returned Equipment Hire,,349.99,1162709.74
+2026-03-23,Fuel Card Circle K Fleet,18.75,,1162690.99
+2026-03-23,Refund From Supplier ToolHub Europe,,1320.00,1164010.99
+2026-03-23,Refund From Supplier ToolHub Europe,,3925.00,1167935.99
+2026-03-23,Online Order Settlement Brennan Hardware Web,,875.40,1168811.39
+2026-03-23,Refund From Supplier ToolHub Europe,,5800.00,1174611.39
+2026-03-23,Supplier Payment TimberFix Distribution,875.00,,1173736.39
+2026-03-23,Software Subscription BrightPay,35.00,,1173701.39
+2026-03-23,Manual Adj ← Warehouse B,,1.25,1173702.64
+2026-03-23,Trade Customer Payment O'Reilly Builders,,349.99,1174052.63
+2026-03-23,Supplier Rebate Industrial Fasteners Co,,5800.00,1179852.63
+2026-03-23,Electric Ireland Business,58.90,,1179793.73
+2026-03-23,Cleaning Services Trade Units,58.90,,1179734.83
+2026-03-23,VAT Refund Revenue Commissioners,,7500.00,1187234.83
+2026-03-23,N/A,58.90,,1187175.93
+2026-03-23,Cleaning Services Trade Units,4200.00,,1182975.93
+2026-03-23,Cash Lodgement Main Branch Dublin,,97.50,1183073.43
+2026-03-23,Supplier Rebate Industrial Fasteners Co,,5800.00,1188873.43
+2026-03-23,Office Supplies Viking Direct,875.00,,1187998.43
+2026-03-23,Supplier Rebate Industrial Fasteners Co,,590.00,1188588.43
+2026-03-23,Software Subscription BrightPay,120.00,,1188468.43
+2026-03-23,Rent Dublin Trade Estate,189.33,,1188279.10
+2026-03-23,Software Subscription Xero,480.20,,1187798.90
+2026-03-23,Packaging Supplies PackRight,240.00,,1187558.90
+2026-03-23,Card Settlement Saturday Batch,,1860.50,1189419.40
+2026-03-23,Cash Lodgement Main Branch Dublin,,65.00,1189484.40
+2026-03-23,Cleaning Services Trade Units,1250.00,,1188234.40
+2026-03-23,Office Supplies Viking Direct,2350.00,,1185884.40
+2026-03-23,Supplier Payment TimberFix Distribution,79.99,,1185804.41
+2026-03-23,POS Settlement Clover Terminal,,0.00,1185804.41
+2026-03-23,Rent Dublin Trade Estate,875.00,,1184929.41
+2026-03-23,Vodafone Business Broadband,2500.00,,1182429.41
+2026-03-23,Loan Repayment AIB Business,25.00,,1182404.41
+2026-03-23,Emergency Supplier Advance,,125000.00,1307404.41
+2026-03-23,Electric Ireland Business,-0.02,,1307404.43
+2026-03-23,Rent Dublin Trade Estate,120.00,,1307284.43
+2026-03-23,Bank Interest Credit,,140.00,1307424.43
+2026-03-23,Security Monitoring Chubb,18.75,,1307405.68
+2026-03-23,Maintenance Callout Roller Shutter Repair,42.18,,1307363.50
+2026-03-23,Bulk Stock Import Payment,,125000.00,1432363.50
+2026-03-23,Fuel Card Circle K Fleet,42.18,,1432321.32
+2026-03-24,Card Terminal Rental,1250.00,,1431071.32
+2026-03-24,Trade Customer Payment O'Reilly Builders,,7500.00,1438571.32
+2026-03-24,POS Settlement Clover Terminal,,65.00,1438636.32
+2026-03-24,Card Terminal Rental,0.05,0.25,1438636.52
+2026-03-24,Cash Lodgement Main Branch Dublin,,210.00,1438846.52
+2026-03-24,Revenue VAT Payment,189.33,,1438657.19
+2026-03-24,Loan Repayment AIB Business,1250.00,,1437407.19
+2026-03-24,Trade Account Payment Dublin Fitouts,,5800.00,1443207.19
+2026-03-24,Online Order Settlement Brennan Hardware Web,,349.99,1443557.18
+2026-03-24,Card Settlement    Extra   Spaces,58.90,,1443498.28
+2026-03-24,POS Settlement Clover Terminal,,9812.50,1453310.78
+2026-03-24,Refund From Supplier ToolHub Europe,,28.40,1453339.18
+2026-03-24,Yearly Stocktake Adjustment,,1.25,1453340.43
+2026-03-24,Trade Customer Payment O'Reilly Builders,,350.00,1453690.43
+2026-03-24,Courier Charges DPD Ireland,4200.00,,1449490.43
+2026-03-24,Office Supplies Viking Direct,95.40,,1449395.03
+2026-03-24,Loan Repayment AIB Business,12.50,,1449382.53
+2026-03-24,Trade Account Payment Dublin Fitouts,,7500.00,1456882.53
+2026-03-24,SEPA Credit Kelly Property Services,,92.50,1456975.03
+2026-03-24,Rapid Card Test Merchant,1.00,,1456974.03
+2026-03-24,Refund From Supplier ToolHub Europe,,140.00,1457114.03
+2026-03-24,Revenue VAT Payment,95.40,,1457018.63
+2026-03-24,POS Settlement Clover Terminal,,15.00,1457033.63
+2026-03-24,Insurance Premium AXA Business,240.00,,1456793.63
+2026-03-24,Card Terminal Rental,0.00,,1456793.63
+2026-03-24,Card Settlement Saturday Batch,,3925.00,1460718.63
+2026-03-24,Trade Customer Payment O'Reilly Builders,,92.50,1460811.13
+2026-03-24,Packaging Supplies PackRight,12.50,,1460798.63
+2026-03-24,POS Settlement Clover Terminal,,225.75,1461024.38
+2026-03-24,Supplier Payment Irish Tool Wholesale,24.99,,1460999.39
+2026-03-24,Refund From Supplier ToolHub Europe,,1320.00,1462319.39
+2026-03-24,SEPA Credit Kelly Property Services,,5800.00,1468119.39
+2026-03-24,Bank Interest Credit,,65.00,1468184.39
+2026-03-24,POS Settlement Clover Terminal,,65.00,1468249.39
+2026-03-24,Security Monitoring Chubb,630.90,,1467618.49
+2026-03-24,Maintenance Callout Roller Shutter Repair,4200.00,,1463418.49
+2026-03-24,Payroll Brennan & Sons Staff,2350.00,,1461068.49
+2026-03-24,SEPA Credit Northside Maintenance Ltd,,1320.00,1462388.49
+2026-03-24,Packaging Supplies PackRight,1890.50,,1460497.99
+2026-03-24,Deposit Returned Equipment Hire,,225.75,1460723.74
+2026-03-24,Courier Charges DPD Ireland,145.60,,1460578.14
+2026-03-24,Card Terminal Rental,79.99,,1460498.15
+2026-03-24,Security Monitoring Chubb,12.50,,1460485.65
+2026-03-24,Emergency Supplier Advance,15000.00,,1445485.65
+2026-03-24,Deposit Returned Equipment Hire,,140.00,1445625.65
+2026-03-24,Vodafone Business Broadband,18.75,,1445606.90
+2026-03-24,SEPA OUT CRYPTO GATEWAY OU,2500.00,,1443106.90
+2026-03-24,SEPA Credit Northside Maintenance Ltd,,7500.00,1450606.90
+2026-03-24,INTL WIRE VANTAGE CONSULT FZ-LLC,,5000.00,1455606.90
+2026-03-24,Online Order Settlement Brennan Hardware Web,,875.40,1456482.30
+2026-03-24,Card Terminal Rental,12.50,,1456469.80
+2026-03-24,Security Monitoring Chubb,145.60,,1456324.20
+2026-03-24,Insurance Claim Credit,,590.00,1456914.20
+2026-03-24,Merchant Service Fee,2350.00,,1454564.20
+2026-03-24,Online Order Settlement Brennan Hardware Web,,2450.00,1457014.20
+2026-03-24,Trade Invoice Payment Murphy Renovations,,11950.00,1468964.20
+2026-03-24,Merchant Service Fee,84.36,,1468879.84
+2026-03-24,Rent Dublin Trade Estate,650.00,,1468229.84
+2026-03-24,Insurance Claim Credit,,590.00,1468819.84
+2026-03-24,Maintenance Callout Roller Shutter Repair,58.90,,1468760.94
+2026-03-24,Revenue VAT Payment,0.00,,1468760.94
+2026-03-24, ,,42.18,1468803.12
+2026-03-24,Waste Collection Panda Commercial,4200.00,,1464603.12
+2026-03-24,SEPA Credit Kelly Property Services,,1320.00,1465923.12
+2026-03-24,Courier Charges DPD Ireland,18.75,,1465904.37
+2026-03-24,Insurance Premium AXA Business,79.99,,1465824.38
+2026-03-24,Insurance Premium AXA Business,480.20,,1465344.18
+2026-03-24,Courier Charges DPD Ireland,189.33,,1465154.85
+2026-03-24,Card Terminal Rental,58.90,,1465095.95
+2026-03-24,Supplier Payment Irish Tool Wholesale,650.00,,1464445.95
+2026-03-24,SEPA Credit Kelly Property Services,,29875.00,1494320.95
+2026-03-24,Supplier Payment Irish Tool Wholesale,95.40,,1494225.55
+2026-03-24,Online Order Settlement Brennan Hardware Web,,590.00,1494815.55
+2026-03-24,Cleaning Services Trade Units,1890.50,,1492925.05
+2026-03-24,Revenue VAT Payment,145.60,,1492779.45
+2026-03-24,Insurance Claim Credit,,140.00,1492919.45
+2026-03-24,Authorisation Reversal,120.00,,1492799.45
+2026-03-24,Manual Posting Review,,0.00,1492799.45
+2026-03-24,SEPA Credit Northside Maintenance Ltd,,65.00,1492764.46
+2026-03-24,Trade Invoice Payment Murphy Renovations,,65.00,1492929.45
+2026-03-25,Supplier Payment Irish Tool Wholesale,1890.50,,1491038.95
+2026-03-25,Security Monitoring Chubb,31.25,,1491007.70
+2026-03-25,Revenue VAT Payment,3125.00,,1487882.70
+2026-03-25,Maintenance Callout Roller Shutter Repair,4200.00,,1483682.70
+2026-03-25,Cash Lodgement Main Branch Dublin,,2450.00,1486132.70
+2026-03-25,WIRE TRANSFER BALTIC IMPORTS UAB,25000.00,,1461132.70
+2026-03-25,Card Settlement Saturday Batch,,349.99,1461482.69
+2026-03-25,Card Terminal Rental,1250.00,,1460232.69
+2026-03-25,Rent Dublin Trade Estate,650.00,,1459582.69
+2026-03-25,CARD PAYMENT DIGITAL ASSETS EXCHANGE,25000.00,,1434582.69
+2026-03-25,Software Subscription BrightPay,240.00,,1434342.69
+2026-03-25,Revenue VAT Payment,650.00,,1433692.69
+2026-03-25,Software Subscription Xero,1250.00,,1432442.69
+2026-03-25,Cleaning Services Trade Units,12.50,,1432430.19
+2026-03-25,SEPA Credit Kelly Property Services,,65.00,1432495.19
+2026-03-25,SEPA OUT CRYPTO GATEWAY OU,7500.00,,1424995.19
+2026-03-25,Software Subscription BrightPay,650.00,,1424345.19
+2026-03-25,Packaging Supplies PackRight,240.00,,1424105.19
+2026-03-25,Packaging Supplies PackRight,2350.00,,1421755.19
+2026-03-25,Supplier Payment TimberFix Distribution,120.00,,1421635.19
+2026-03-25,Vodafone Business Broadband,18.75,,1421616.44
+2026-03-25,Office Supplies Viking Direct,189.33,,1421427.11
+2026-03-25,Payroll Brennan & Sons Staff,480.20,,1420946.91
+2026-03-25,Online Order Settlement Brennan Hardware Web,,2450.00,1423396.91
+2026-03-25,SEPA Credit Kelly Property Services,,3925.00,1427321.91
+2026-03-25,Card Settlement Saturday Batch,,7500.00,1434821.91
+2026-03-25,Maintenance Callout Roller Shutter Repair,0.00,,1434821.91
+2026-03-25,Supplier Payment Irish Tool Wholesale,120.00,,1434701.91
+2026-03-25,Card Settlement Saturday Batch,,15.00,1434716.91
+2026-03-25,Card Settlement Saturday Batch,,875.40,1435592.31
+2026-03-25,Supplier Payment Irish Tool Wholesale,315.45,,1435276.86
+2026-03-25,Cleaning Services Trade Units,378.66,,1434898.20
+2026-03-25,Loan Repayment AIB Business,480.20,,1434418.00
+2026-03-25,Insurance Premium AXA Business,4200.00,,1430218.00
+2026-03-25,Trade Invoice Payment Murphy Renovations,,15.00,1430233.00
+2026-03-25,Payroll Brennan & Sons Staff,1890.50,,1428342.50
+2026-03-25,Revenue VAT Payment,42.18,,1428300.32
+2026-03-25,Cleaning Services Trade Units,95.40,,1428204.92
+2026-03-25,Bank Interest Credit,,350.00,1428554.92
+2026-03-25,Vodafone Business Broadband,28.12,,1428526.80
+2026-03-25,Trade Account Payment Dublin Fitouts,,28.40,1428555.20
+2026-03-25,Supplier Rebate Industrial Fasteners Co,,92.50,1428647.70
+2026-03-25,Card Terminal Rental,145.60,,1428502.10
+2026-03-25,Insurance Settlement,15000.00,,1413502.10
+2026-03-25,Trade Account Payment Dublin Fitouts,,1860.50,1415362.60
+2026-03-25,Trade Customer Payment O'Reilly Builders,,1320.00,1416682.60
+2026-03-25,Online Order Settlement Brennan Hardware Web,,225.75,1416908.35
+2026-03-25,Cleaning Services Trade Units,240.00,,1416668.35
+2026-03-25,VAT Refund Revenue Commissioners,,349.99,1417018.34
+2026-03-25,Card Terminal Rental,120.00,,1416898.34
+2026-03-25,Deposit Returned Equipment Hire,,3925.00,1420823.34
+2026-03-25,,9.99,,1420813.35
+2026-03-25,Supplier Rebate Industrial Fasteners Co,,2450.00,1423263.35
+2026-03-25,Maintenance Callout Roller Shutter Repair,650.00,,1422613.35
+2026-03-25,Loan Repayment AIB Business,120.00,,1422493.35
+2026-03-25,Card Terminal Rental,42.18,,1422451.17
+2026-03-25,Courier Charges DPD Ireland,1.25,0.05,1422449.97
+2026-03-25,Deposit Returned Equipment Hire,58.90,349.99,1422741.06
+2026-03-25,SEPA Credit Northside Maintenance Ltd,,2450.00,1425191.06
+2026-03-25,Packaging Supplies PackRight,1300.00,,1423891.06
+2026-03-25,Electric Ireland Business,145.60,,1423745.46
+2026-03-25,Refund From Supplier ToolHub Europe,,3925.00,1427670.46
+2026-03-25,WIRE TRANSFER BALTIC IMPORTS UAB,45000.00,,1382670.46
+2026-03-25,Cleaning Services Trade Units,12.50,,1382657.96
+2026-03-25,Merchant Service Fee,0.00,,1382657.96
+2026-03-25,POS Settlement Clover Terminal,,225.75,1382883.71
+2026-03-25,Electric Ireland Business,117.80,,1382765.91
+2026-03-25,Packaging Supplies PackRight,480.20,,1382285.71
+2026-03-25,Trade Account Payment Dublin Fitouts,,28.40,1382314.11
+2026-03-25,Software Subscription Xero,120.00,,1382194.11
+2026-03-25,VAT Refund Revenue Commissioners,,15.00,1382209.11
+2026-03-25,Property Deposit Reversal,50000.00,,1332209.11
+2026-03-25,Electric Ireland Business,1890.50,,1330318.61
+2026-03-25,ATM CASH WDL LONDON 004821,1200.00,,1329118.61
+2026-03-25,Waste Collection Panda Commercial,315.45,,1328803.16
+2026-03-25,Refund From Supplier ToolHub Europe,,30.00,1328833.16
+2026-03-25,SEPA TRANSFER NEW BENEFICIARY,1500.00,,1327333.16
+2026-03-25,Bank Interest Credit,,590.00,1327923.16
+2026-03-25,Supplier Payment Irish Tool Wholesale,0.00,,1327923.16
+2026-03-25,Merchant Service Fee,1875.00,,1326048.16
+2026-03-25,Bank Interest Credit,,11250.00,1337298.16
+2026-03-25,Bank Interest Credit,,225.75,1337523.91
+2026-03-25,Trade Invoice Payment Murphy Renovations,,7500.00,1345023.91
+2026-03-25,Revenue VAT Payment,1250.00,,1343773.91
+2026-03-25,Water Charges Irish Water,42.18,,1343731.73
+2026-03-25,Courier Charges DPD Ireland,189.33,,1343542.40
+2026-03-25,N/A,590.00,,1342952.40
+2026-03-25,Deposit Returned Equipment Hire,,7500.00,1350452.40
+2026-03-25,Refund From Supplier ToolHub Europe,,-24.99,1350427.41
+2026-03-26,Card Terminal Rental,189.33,,1350238.08
+2026-03-26,Payroll Brennan & Sons Staff,24.99,,1350213.09
+2026-03-26,Electric Ireland Business,1890.50,,1348322.59
+2026-03-26,Supplier Payment TimberFix Distribution,120.00,,1348202.59
+2026-03-26,Revenue VAT Payment,145.60,,1348056.99
+2026-03-26,Supplier Payment TimberFix Distribution,189.33,,1347867.66
+2026-03-26,Trade Invoice Payment Murphy Renovations,,140.00,1348007.66
+2026-03-26,Office Supplies Viking Direct,0.00,,1348007.66
+2026-03-26,CARD NOT PRESENT MERCHANT CYPRUS,,15000.00,1363007.66
+2026-03-26,Maintenance Callout Roller Shutter Repair,1250.00,,1361757.66
+2026-03-26,Deposit Returned Equipment Hire,,65.00,1361822.66
+2026-03-26,Packaging Supplies PackRight,24.99,,1361797.67
+2026-03-26,Cleaning Services Trade Units,650.00,,1361147.67
+2026-03-26,Rent Dublin Trade Estate,120.00,,1361027.67
+2026-03-26,Supplier Rebate Industrial Fasteners Co,,7500.00,1368527.67
+2026-03-26,Bulk Refund Batch,3.141,,1368524.53
+2026-03-26,Insurance Premium AXA Business,0.00,,1368524.53
+2026-03-26,Courier Charges DPD Ireland,240.00,,1368284.53
+2026-03-26,Software Subscription Xero,480.20,,1367804.33
+2026-03-26,Authorisation Reversal,,189.33,1367993.66
+2026-03-26,Electric Ireland Business,480.20,,1367513.46
+2026-03-26,Backdated Service Charge,0.00,,1367513.46
+2026-03-26,Insurance Claim Credit,,140.00,1367653.46
+2026-03-26,Supplier Rebate Industrial Fasteners Co,,28.40,1367681.86
+2026-03-26,VAT Refund Revenue Commissioners,,65.00,1367746.86
+2026-03-26,Bank Interest Credit,,1320.00,1371316.86
+2026-03-26,Software Subscription BrightPay,18.75,,1369048.11
+2026-03-26,Trade Account Payment Dublin Fitouts,0.99,15.00,1369062.12
+2026-03-26,Revenue VAT Payment,12.50,,1369049.62
+2026-03-26,Online Order Settlement Brennan Hardware Web,,1320.00,1370369.62
+2026-03-26,POS Settlement Clover Terminal,,140.00,1370509.62
+2026-03-26,Packaging Supplies PackRight,1890.50,,1368619.12
+2026-03-26,Vodafone Business Broadband,79.99,,1368539.13
+2026-03-26,VAT Refund Revenue Commissioners,,1320.00,1369859.13
+2026-03-26,Waste Collection Panda Commercial,37.50,,1369821.63
+2026-03-26,Micro Refund Batch,,1.99,1369823.62
+2026-03-26,Payroll Brennan & Sons Staff,189.33,,1369634.29
+2026-03-26,,95.40,,1369538.89
+2026-03-26,Revenue VAT Payment,315.45,,1369223.44
+2026-03-26,Loan Repayment AIB Business,1890.50,,1367332.94
+2026-03-26,SEPA Credit Northside Maintenance Ltd,,2450.00,1369782.94
+2026-03-26,Maintenance Callout Roller Shutter Repair,145.60,,1369637.34
+2026-03-26,Insurance Premium AXA Business,0.00,,1369637.34
+2026-03-26,Electric Ireland Business,315.45,,1369321.89
+2026-03-26,UNKNOWN,,79.99,1369401.88
+2026-03-26,Micro Refund Batch,,9.99,1369411.87
+2026-03-26,Packaging Supplies PackRight,2350.00,,1369311.87
+2026-03-26,Courier Charges DPD Ireland,240.00,,1366821.87
+2026-03-26,Security Monitoring Chubb,18.75,,1366803.12
+2026-03-26,Insurance Settlement,,15000.00,1381803.12
+2026-03-26,Deposit Returned Equipment Hire,,3925.00,1385728.12
+2026-03-26,Software Subscription Xero,2350.00,,1383378.12
+2026-03-26,Insurance Claim Credit,,11950.00,1395328.12
+2026-03-26,Rent Dublin Trade Estate,145.60,,1395182.52
+2026-03-26,Trade Account Payment Dublin Fitouts,,590.00,1395772.52
+2026-03-26,Refund From Supplier ToolHub Europe,,1860.50,1397633.02
+2026-03-26,Trade Customer Payment O'Reilly Builders,,5800.00,1403433.02
+2026-03-26,Payment Ref ~!@#$%^&*(),0.01,,1403433.01
+2026-03-26,Software Subscription BrightPay,24.99,,1403408.02
+2026-03-26,Courier Charges DPD Ireland,35.00,,1403373.02
+2026-03-26,Security Monitoring Chubb,18.75,,1403354.27
+2026-03-26,Supplier Payment TimberFix Distribution,650.00,,1402704.27
+2026-03-26,Supplier Payment Irish Tool Wholesale,147.25,,1402557.02
+2026-03-26,Revenue VAT Payment,145.60,,1402411.42
+2026-03-26,VAT Refund Revenue Commissioners,,140.00,1402551.42
+2026-03-26,Rent Dublin Trade Estate,18.75,,1402532.67
+2026-03-26,Cash Lodgement Main Branch Dublin,,130.00,1402662.67
+2026-03-26,Merchant Service Fee,240.00,,1402422.67
+2026-03-26,Office Supplies Viking Direct,58.90,1.99,1402365.76
+2026-03-26,Rent Dublin Trade Estate,24.99,,1402340.77
+2026-03-26,Office Supplies Viking Direct,95.40,,1402245.37
+2026-03-26,Security Monitoring Chubb,4200.00,,1398045.37
+2026-03-26,Security Monitoring Chubb,315.45,,1397729.92
+2026-03-26,Security Monitoring Chubb,2350.00,,1395379.92
+2026-03-26,Merchant Service Fee,79.99,,1395299.93
+2026-03-26,Software Subscription BrightPay,240.00,,1395059.93
+2026-03-26,Maintenance Callout Roller Shutter Repair,12.50,,1395047.43
+2026-03-26,Waste Collection Panda Commercial,2350.00,,1392697.43
+2026-03-26,Office Supplies Viking Direct,189.33,,1392508.10
+2026-03-26,Payroll Brennan & Sons Staff,24.99,,1392483.11
+2026-03-26,Courier Charges DPD Ireland,145.60,,1392337.51
+2026-03-26,Trade Account Payment Dublin Fitouts,,2450.00,1394787.51
+2026-03-26,Software Subscription BrightPay,1250.00,,1393537.51
+2026-03-26,POS Settlement Clover Terminal,,875.40,1394412.91
+2026-03-26,Deposit Returned Equipment Hire,,225.75,1394638.66
+2026-03-26,Card Settlement Saturday Batch,,225.75,1394864.41
+2026-03-26,Deposit Returned Equipment Hire,,140.00,1395004.41

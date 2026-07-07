@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes progress-slide {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(350%); }
+}
+
+.animate-progress {
+  animation: progress-slide 1.4s ease-in-out infinite;
+  width: 30%;
+}

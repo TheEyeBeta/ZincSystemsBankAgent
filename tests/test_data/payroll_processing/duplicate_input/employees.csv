@@ -1,0 +1,3 @@
+employee_id,full_name,jurisdiction,tax_code,bank_account,hourly_rate,standard_hours,start_date,end_date,department
+E601,Mia Byrne,IE,IE_STD,IE-BANK-601,22.50,40,2026-01-01,,Admin
+E602,Noah Byrne,UK,UK_STD,UK-BANK-602,19.00,40,2026-01-01,,Field

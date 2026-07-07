@@ -1,0 +1,11 @@
+record_type,control_key,control_value,transaction_id,date,description,net_amount,vat_code,vat_rate,vat_amount,gross_amount,sequence_no
+control,period_start,2026-03-01,,,,,,,,,
+control,period_end,2026-03-31,,,,,,,,,
+control,filing_due_date,2026-04-07,,,,,,,,,
+control,prepared_on,2026-03-20,,,,,,,,,
+control,expected_transaction_count,4,,,,,,,,,
+control,expected_transaction_ids,INV-001|INV-002|INV-003|INV-004,,,,,,,,,
+transaction,,,INV-001,2026-03-03,Standard sale,100.00,standard,0.23,23.00,123.00,1
+transaction,,,INV-002,2026-03-08,Zero rated export,50.00,zero,0.00,0.00,50.00,2
+transaction,,,INV-003,2026-03-10,Exempt service,75.00,exempt,0.00,0.00,75.00,3
+transaction,,,INV-004,2026-03-11,Standard sale 2,200.00,standard,0.23,46.00,246.00,4

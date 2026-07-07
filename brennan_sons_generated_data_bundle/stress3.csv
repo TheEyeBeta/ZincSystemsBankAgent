@@ -1,0 +1,2002 @@
+STRESS TEST DATA — CSV 3.
+transaction_date,description,debit,credit,balance
+2026-02-27,Customer receipt - Sweeney Joinery Ltd,,1355.29,539085.71
+2026-02-27,Supplier payment - McMahons Builders Providers,1199.74,,203193.63
+2026-02-27,Customer receipt - Northside Maintenance Ltd,,2252.25,-96024.88
+2026-02-27,Customer receipt - East Coast Developments,,570.82,-181625.76
+2026-02-27,Supplier payment - Grant Engineering Ireland,1826.83,,-657036.21
+2026-02-27,Supplier payment - Electric Ireland,1950.17,,-1015397.90
+2026-02-27,Supplier payment - Calor Ireland,1923.05,,-1415789.77
+2026-02-28,Supplier payment - Grant Engineering Ireland,990.72,,569531.73
+2026-02-28,Supplier payment - Irish Water,770.00,,463764.20
+2026-02-28,Supplier payment - Certa Ireland,1085.99,,462451.67
+2026-02-28,Customer receipt - Northside Maintenance Ltd,,2364.50,-181296.76
+2026-02-28,Customer receipt - Murphy Builders Ltd,,1791.55,-1018842.16
+2026-02-28,Customer receipt - Northside Maintenance Ltd,,765.25,-915989.48
+2026-03-01,Cash handling fee,49.61,,71641.93
+2026-03-01,AIB account fee,10.32,,80211.58
+2026-03-01,Direct debit - AIB Merchant Services,2540.33,,82336.08
+2026-03-01,Direct debit - Heiton Steel,1386.86,,88217.93
+2026-03-01,Customer receipt - Kelly Plumbing & Heating,,1785.68,122868.47
+2026-03-01,Customer receipt - Drumcondra Parish Centre,,2782.01,178427.05
+2026-03-01,Customer receipt - Greenline Civil Works,,244.19,177730.41
+2026-03-01,Customer receipt - Clontarf Community School,,3165.75,190691.11
+2026-03-01,Customer receipt - Sweeney Joinery Ltd,,2447.26,210310.76
+2026-03-01,Customer receipt - Donnelly Roofing,,3613.19,221293.75
+2026-03-01,Supplier payment - Eir Business,3094.81,,218198.94
+2026-03-01,Customer receipt - Templeogue Tidy Towns,,4416.21,224385.45
+2026-03-01,Supplier payment - Brooks Timber & Building Supplies,2409.72,,254199.93
+2026-03-01,Bank payment - KCC Building Products,1589.97,,279855.83
+2026-03-01,Customer receipt - Greenline Civil Works,,1871.52,283415.49
+2026-03-01,Customer receipt - Raheny Handyman Services,,2579.93,315566.11
+2026-03-01,AIB interest & charges,68.67,,311556.42
+2026-03-01,Customer receipt - Foxrock Landscapes,,1010.92,312920.57
+2026-03-01,Customer receipt - Kelly Plumbing & Heating,,2987.99,327058.98
+2026-03-01,Customer receipt - Greenline Civil Works,,2893.07,330000.04
+2026-03-01,Customer receipt - East Coast Developments,,2794.32,328283.57
+2026-03-01,Supplier payment - Glennon Brothers,1521.32,,330876.72
+2026-03-01,Supplier payment - Gyproc Saint-Gobain,2158.25,,333143.75
+2026-03-01,Direct debit - Brooks Timber & Building Supplies,1126.25,,350274.58
+2026-03-01,Customer receipt - Fairview Residents Association,,4225.04,374820.15
+2026-03-01,Bank payment - Gyproc Saint-Gobain,2492.66,,372327.49
+2026-03-01,Customer receipt - Nolan Facilities Management,,615.18,431809.22
+2026-03-01,Customer receipt - Drumcondra Parish Centre,,4321.12,438042.66
+2026-03-01,Cash handling fee,21.43,,437753.36
+2026-03-01,Customer receipt - Nolan Facilities Management,,259.06,459675.21
+2026-03-01,Supplier payment - Wurth Ireland Ltd,1320.83,,457511.33
+2026-03-01,Supplier payment - Brooks Timber & Building Supplies,720.46,,440602.05
+2026-03-01,Direct debit - Screwfix Direct (Ireland) Ltd,2933.06,,432045.04
+2026-03-01,Customer receipt - Murphy Builders Ltd,,1734.87,438391.74
+2026-03-01,Customer receipt - Howth Marine Services,,1113.54,450496.91
+2026-03-01,Customer receipt - St. Brigid's GAA Club,,1194.06,446425.99
+2026-03-01,Direct debit - AIB Merchant Services,1703.13,,451034.56
+2026-03-01,Supplier payment - Irish Wire Products Ltd,3030.04,,455991.05
+2026-03-01,Customer receipt - St. Brigid's GAA Club,,1343.33,457334.38
+2026-03-01,Customer receipt - Fairview Residents Association,,3328.26,468061.66
+2026-03-01,Direct debit - Irish Wire Products Ltd,1377.79,,466944.39
+2026-03-01,Direct debit - Calor Ireland,59.19,,460114.77
+2026-03-01,Customer receipt - Murphy Builders Ltd,,1169.13,452681.96
+2026-03-01,Supplier payment - Sanbra Fyffe,2883.78,,484722.04
+2026-03-01,Supplier payment - Wurth Ireland Ltd,1378.95,,483356.75
+2026-03-01,Direct debit - Eir Business,1932.87,,475321.01
+2026-03-01,Customer receipt - Kelly Plumbing & Heating,,4228.92,473327.12
+2026-03-01,Card terminal charges,23.24,,488227.31
+2026-03-01,Bank payment - Heat Merchants,1472.33,,483125.59
+2026-03-01,Customer receipt - Drumcondra Parish Centre,,3421.54,519428.24
+2026-03-01,AIB account fee,94.45,,527914.93
+2026-03-01,Customer receipt - O'Connor Property Services,,1739.84,555487.69
+2026-03-01,Supplier payment - Panda Recycling,911.57,,586782.93
+2026-03-01,Customer receipt - Phoenix Carpentry,,554.88,593820.92
+2026-03-01,Customer receipt - Phoenix Carpentry,,1210.66,603233.94
+2026-03-01,Customer receipt - Harbour View Apartments OMC,,437.27,602243.09
+2026-03-01,Supplier payment - Heiton Steel,1154.97,,596383.19
+2026-03-01,Customer receipt - Raheny Handyman Services,,635.96,623578.17
+2026-03-01,Supplier payment - AIB Merchant Services,1472.10,,
+2026-03-01,,916.71,,565038.85
+2026-03-01,Supplier payment - Flogas Ireland,GBP 658.29,,384067.26
+2026-03-01,Supplier payment - Irish Wire Products Ltd,,USD 599.99,196257.28
+2026-03-01,System carry forward,,0.00,194094.10
+2026-03-01,Supplier payment - Virgin Media Business,,USD 1855.24,
+2026-03-01,Customer receipt reversal - Murphy Builders Ltd,,-561.33,-198131.10
+2026-03-01,,1359.08,,-157490.18
+2026-03-01,Customer receipt reversal - Templeogue Tidy Towns,,-1074.66,-208699.05
+2026-03-01,P,,348.43,-161978.04
+2026-03-01,,1545.58,,-915532.02
+2026-03-01,Supplier payment - Screwfix Direct (Ireland) Ltd,GBP 1291.41,,-1089674.79
+2026-03-01,,,842.06,-1087886.94
+2026-03-01,Manual entry - Stock yard settlement,75000.00,,-1412934.44
+2026-03-01,Manual entry - Stock yard settlement,75000.00,,-1790032.49
+2026-03-01,Manual adj. - Éire Fixings Ltd,,3074.18,-1777524.31
+2026-03-02,Direct debit - Kilsaran Concrete,3272.50,,75744.90
+2026-03-02,Supplier payment - Dulux Decorator Centre,3539.01,,75890.23
+2026-03-02,Supplier payment - Chadwicks Group,2299.74,,74559.52
+2026-03-02,Direct debit - Dublin Port Company,2505.65,,102860.92
+2026-03-02,AIB interest & charges,36.05,,149625.78
+2026-03-02,Bank payment - Murdock Builders Merchants,3472.88,,156905.38
+2026-03-02,Customer receipt - Sweeney Joinery Ltd,,3063.80,184089.36
+2026-03-02,Supplier payment - CJ Sheeran Ltd,3132.68,,187558.43
+2026-03-02,Customer receipt - Howth Marine Services,,3862.50,216155.95
+2026-03-02,Customer receipt - Portmarnock Maintenance,,4404.93,256673.10
+2026-03-02,Customer receipt - Greenline Civil Works,,4309.47,256280.53
+2026-03-02,Customer receipt - Liffey Fit-Outs Ltd,,2369.63,258214.02
+2026-03-02,Customer receipt - Sweeney Joinery Ltd,,4444.04,255502.97
+2026-03-02,Bank payment - Dublin Port Company,2553.04,,257844.77
+2026-03-02,Customer receipt - Raheny Handyman Services,,3496.53,266744.92
+2026-03-02,Customer receipt - Malahide Estates Ltd,,3369.37,268248.65
+2026-03-02,Bank payment - Heat Merchants,2661.18,,281445.80
+2026-03-02,Supplier payment - Wurth Ireland Ltd,974.74,,294858.71
+2026-03-02,Direct debit - Brooks Timber & Building Supplies,2104.68,,311280.51
+2026-03-02,Customer receipt - Sweeney Joinery Ltd,,4632.90,316122.66
+2026-03-02,Direct debit - Heat Merchants,911.56,,307101.24
+2026-03-02,Customer receipt - Quinn Garden Services,,4650.89,308651.42
+2026-03-02,Supplier payment - McMahons Builders Providers,2624.23,,333161.50
+2026-03-02,Direct debit - Brooks Timber & Building Supplies,2747.04,,343910.49
+2026-03-02,Supplier payment - KCC Building Products,443.70,,351026.51
+2026-03-02,Direct debit - Irish Water,1066.14,,344368.50
+2026-03-02,Customer receipt - O'Connor Property Services,,1884.34,351400.83
+2026-03-02,Supplier payment - CJ Sheeran Ltd,702.14,,351832.67
+2026-03-02,Customer receipt - Donnelly Roofing,,1705.61,376115.53
+2026-03-02,Customer receipt - Greenline Civil Works,,4622.86,398194.69
+2026-03-02,Direct debit - Murdock Builders Merchants,195.52,,411966.19
+2026-03-02,Bank payment - Dublin Port Company,550.49,,415771.03
+2026-03-02,Customer receipt - St. Brigid's GAA Club,,2199.78,420820.03
+2026-03-02,Direct debit - Panda Recycling,3636.04,,427403.11
+2026-03-02,Supplier payment - Flogas Ireland,745.72,,419184.44
+2026-03-02,Bank payment - Brooks Timber & Building Supplies,2726.06,,418915.35
+2026-03-02,Supplier payment - AIB Merchant Services,2538.15,,433721.54
+2026-03-02,Direct debit - KCC Building Products,2215.74,,438575.08
+2026-03-02,Direct debit - Murdock Builders Merchants,518.26,,449456.20
+2026-03-02,AIB account fee,12.41,,459910.17
+2026-03-02,Direct debit - Sanbra Fyffe,3285.84,,454908.55
+2026-03-02,AIB interest & charges,31.61,,451104.55
+2026-03-02,Customer receipt - McGrath Electrical Services,,2212.22,434257.26
+2026-03-02,Customer receipt - Sweeney Joinery Ltd,,4079.20,448085.90
+2026-03-02,Customer receipt - Malahide Estates Ltd,,545.27,448631.17
+2026-03-02,Direct debit - Glennon Brothers,2440.35,,455103.33
+2026-03-02,Supplier payment - Wavin Ireland,2899.22,,456653.03
+2026-03-02,Customer receipt - Castleknock Tennis Club,,1726.24,458870.78
+2026-03-02,Supplier payment - Screwfix Direct (Ireland) Ltd,1724.45,,459864.88
+2026-03-02,Customer receipt - Murphy Builders Ltd,,4383.93,479111.92
+2026-03-02,Customer receipt - O'Connor Property Services,,227.98,484747.76
+2026-03-02,Customer receipt - Donnelly Roofing,,2341.16,494211.72
+2026-03-02,Customer receipt - Liffey Fit-Outs Ltd,,4834.26,511479.48
+2026-03-02,Customer receipt - Rathmines Office Park,,4814.89,536275.04
+2026-03-02,Customer receipt - Foxrock Landscapes,,1253.52,537528.56
+2026-03-02,Supplier payment - Kilsaran Concrete,295.56,,537233.00
+2026-03-02,Customer receipt - Dublin Bay Construction Ltd,,844.80,568190.30
+2026-03-02,Direct debit - Irish Water,1009.60,,597411.74
+2026-03-02,Customer receipt - Glasnevin Auto Repairs,,2070.52,624850.20
+2026-03-02,Customer receipt - Glasnevin Auto Repairs,,1312.22,
+2026-03-02,Supplier payment - Capital Equipment,25000.00,,435951.03
+2026-03-02,Supplier payment - Chadwicks Group,1250.00,,197113.66
+2026-03-02,Supplier payment - Irish Wire Products Ltd,1250.00,,197113.66
+2026-03-02,Refund - Builder's World #2,1927.77,,192284.71
+2026-03-02,System carry forward,0.00,,-121588.10
+2026-03-02,Customer receipt reversal - Kelly Plumbing & Heating,,-365.27,-205372.10
+2026-03-02,Supplier payment - Capital Equipment,25000.00,,-894832.20
+2026-03-02,Refund - Builder's World #2,1782.81,,-1088729.00
+2026-03-02,G,117.63,,-1415907.40
+2026-03-02,Manual entry - Stock yard settlement,50000.00,,-1465559.15
+2026-03-02,Supplier payment - Waterford Stanley,1212.83,,-1859811.72
+2026-03-02,Supplier payment - Waterford Stanley,1212.83,,-1859811.72
+2026-03-03,Direct debit - Flogas Ireland,3324.48,,39110.54
+2026-03-03,Direct debit - Brooks Timber & Building Supplies,2497.84,,46357.55
+2026-03-03,Supplier payment - Irish Wire Products Ltd,144.31,,61050.70
+2026-03-03,Customer receipt - McGrath Electrical Services,,3829.10,71199.94
+2026-03-03,Supplier payment - Glennon Brothers,998.35,,74668.61
+2026-03-03,Bank payment - Waterford Stanley,3263.55,,84847.31
+2026-03-03,Direct debit - Virgin Media Business,3095.31,,87590.32
+2026-03-03,Direct debit - Heat Merchants,1026.69,,127896.77
+2026-03-03,Customer receipt - St. Brigid's GAA Club,,1992.78,140748.83
+2026-03-03,Bank payment - Irish Tar & Bitumen Suppliers,1863.59,,143423.74
+2026-03-03,Customer receipt - Templeogue Tidy Towns,,3685.55,149696.77
+2026-03-03,Customer receipt - Byrne Renovations,,3094.97,239804.00
+2026-03-03,Supplier payment - Gyproc Saint-Gobain,2591.49,,285248.37
+2026-03-03,Customer receipt - Portmarnock Maintenance,,1226.91,286475.28
+2026-03-03,AIB interest & charges,24.71,,286450.57
+2026-03-03,Customer receipt - Fairview Residents Association,,1857.46,333796.86
+2026-03-03,Direct debit - Irish Water,2409.61,,331387.25
+2026-03-03,Direct debit - Glennon Brothers,723.87,,345396.48
+2026-03-03,Customer receipt - Quinn Garden Services,,3984.53,348578.03
+2026-03-03,Customer receipt - Raheny Handyman Services,,1984.93,345895.42
+2026-03-03,Customer receipt - Northside Maintenance Ltd,,4812.80,356075.57
+2026-03-03,Direct debit - Sky Business,3557.60,,344337.84
+2026-03-03,Bank payment - CJ Sheeran Ltd,223.48,,395151.75
+2026-03-03,Direct debit - AIB Merchant Services,507.52,,410280.81
+2026-03-03,Customer receipt - Northside Maintenance Ltd,,1917.68,414408.67
+2026-03-03,Customer receipt - Templeogue Tidy Towns,,764.20,415460.38
+2026-03-03,Supplier payment - Chadwicks Group,1836.48,,413530.43
+2026-03-03,Customer receipt - Portmarnock Maintenance,,4015.50,418620.25
+2026-03-03,Customer receipt - Drumcondra Parish Centre,,3171.51,417155.59
+2026-03-03,Direct debit - Waterford Stanley,3643.36,,415271.99
+2026-03-03,Direct debit - Flogas Ireland,2273.79,,409746.83
+2026-03-03,Customer receipt - Rathmines Office Park,,4076.32,413463.61
+2026-03-03,Customer receipt - Fairview Residents Association,,1156.90,460959.17
+2026-03-03,Direct debit - Wurth Ireland Ltd,2847.64,,462481.44
+2026-03-03,Supplier payment - Flogas Ireland,1032.76,,441675.32
+2026-03-03,Supplier payment - KCC Building Products,275.51,,449926.18
+2026-03-03,Direct debit - Electric Ireland,557.75,,449368.43
+2026-03-03,Customer receipt - Northside Maintenance Ltd,,2341.82,451111.58
+2026-03-03,Customer receipt - Templeogue Tidy Towns,,2400.47,460065.01
+2026-03-03,Supplier payment - Vodafone Ireland,3247.59,,455994.29
+2026-03-03,Card terminal charges,49.41,,464064.99
+2026-03-03,Direct debit - McMahons Builders Providers,1549.68,,462515.31
+2026-03-03,Customer receipt - Fairview Residents Association,,2552.43,463244.52
+2026-03-03,Direct debit - Eir Business,955.63,,465248.61
+2026-03-03,Card terminal charges,37.14,,476204.91
+2026-03-03,Customer receipt - O'Connor Property Services,,3606.01,478970.10
+2026-03-03,Customer receipt - Foxrock Landscapes,,3255.70,524228.26
+2026-03-03,Direct debit - Calor Ireland,1572.05,,535660.95
+2026-03-03,Customer receipt - Fairview Residents Association,,1259.12,556402.77
+2026-03-03,Bank payment - McMahons Builders Providers,2878.74,,555609.49
+2026-03-03,Supplier payment - Brooks Timber & Building Supplies,3589.89,,555113.90
+2026-03-03,Customer receipt - Howth Marine Services,,1129.10,593266.04
+2026-03-03,Customer receipt - Drumcondra Parish Centre,,4611.54,602023.28
+2026-03-03,Direct debit - Sky Business,3154.06,,600079.88
+2026-03-03,Customer receipt - Raheny Handyman Services,,695.83,602938.92
+2026-03-03,Supplier payment - Vodafone Ireland,2038.78,,597538.16
+2026-03-03,Customer receipt reversal - Quinn Garden Services,,-105.81,573135.49
+2026-03-03,,1095.78,,563943.07
+2026-03-03,Supplier payment - AIB Merchant Services,500.00,,464534.20
+2026-03-03,Supplier payment - Heat Merchants,500.00,,464534.20
+2026-03-03,Supplier payment - Chadwicks Group,GBP 1018.27,,205883.28
+2026-03-03,Customer receipt reversal - Quinn Garden Services,,-686.32,-147274.04
+2026-03-03,Transfer - Caffè Nero Fit-Out,609.86,,-179468.08
+2026-03-03,O,582.76,,-163643.05
+2026-03-03,Receipt - St. Mary’s NS,1457.27,,-654463.87
+2026-03-03,,,1372.68,-964877.41
+2026-03-03,Customer receipt reversal - Kelly Plumbing & Heating,,-402.11,-966414.80
+2026-03-03,Manual adj. - Éire Fixings Ltd,,2634.97,-1410299.47
+2026-03-03,"Chargeback - ""Urgent"" Courier",,840.11,-1389356.04
+2026-03-04,Customer receipt - O'Connor Property Services,,608.74,55542.16
+2026-03-04,Customer receipt - Dublin Bay Construction Ltd,,1720.81,70386.93
+2026-03-04,Customer receipt - Fairview Residents Association,,4823.10,79491.71
+2026-03-04,Direct debit - Brooks Timber & Building Supplies,1330.65,,121537.82
+2026-03-04,Cash handling fee,62.72,,129875.07
+2026-03-04,Supplier payment - CJ Sheeran Ltd,61.19,,135914.38
+2026-03-04,Customer receipt - Greenline Civil Works,,3228.38,185391.77
+2026-03-04,Customer receipt - Malahide Estates Ltd,,308.41,184187.02
+2026-03-04,Customer receipt - Clontarf Community School,,352.35,199131.26
+2026-03-04,AIB account fee,51.17,,208177.62
+2026-03-04,Customer receipt - Phoenix Carpentry,,1959.91,212293.45
+2026-03-04,Customer receipt - Fairview Residents Association,,1352.59,218852.20
+2026-03-04,Customer receipt - Greenline Civil Works,,1154.49,225539.94
+2026-03-04,AIB account fee,27.77,,258180.53
+2026-03-04,Customer receipt - Murphy Builders Ltd,,1426.48,259607.01
+2026-03-04,Customer receipt - Northside Maintenance Ltd,,3845.22,281205.35
+2026-03-04,Customer receipt - Phoenix Carpentry,,2404.51,301630.60
+2026-03-04,Direct debit - Eir Business,1081.52,,318418.15
+2026-03-04,Customer receipt - Foxrock Landscapes,,3713.62,337807.74
+2026-03-04,Customer receipt - Kelly Plumbing & Heating,,930.78,338738.52
+2026-03-04,Direct debit - Electric Ireland,1666.67,,332879.56
+2026-03-04,Customer receipt - Liffey Fit-Outs Ltd,,1784.64,338794.30
+2026-03-04,Customer receipt - Liffey Fit-Outs Ltd,,1833.00,347229.48
+2026-03-04,Direct debit - Eir Business,2870.87,,351127.73
+2026-03-04,Supplier payment - Gyproc Saint-Gobain,3451.49,,350162.71
+2026-03-04,Customer receipt - Drumcondra Parish Centre,,1322.74,349210.48
+2026-03-04,Customer receipt - Rathmines Office Park,,1313.54,350524.02
+2026-03-04,Customer receipt - East Coast Developments,,1000.40,352762.62
+2026-03-04,Customer receipt - Templeogue Tidy Towns,,4711.03,392860.54
+2026-03-04,Supplier payment - AIB Merchant Services,3543.62,,393202.50
+2026-03-04,Customer receipt - Howth Marine Services,,4282.70,428502.45
+2026-03-04,Customer receipt - Kelly Plumbing & Heating,,4617.86,430885.95
+2026-03-04,Supplier payment - KCC Building Products,2653.86,,413927.23
+2026-03-04,Direct debit - Vodafone Ireland,2672.55,,435370.11
+2026-03-04,Customer receipt - McGrath Electrical Services,,3713.90,465329.08
+2026-03-04,Bank payment - Brooks Timber & Building Supplies,1434.28,,437694.51
+2026-03-04,Supplier payment - Irish Water,3364.16,,446004.27
+2026-03-04,Direct debit - Irish Wire Products Ltd,2787.67,,452455.27
+2026-03-04,Customer receipt - Rathmines Office Park,,3853.37,457664.54
+2026-03-04,Customer receipt - Glasnevin Auto Repairs,,3005.91,468702.90
+2026-03-04,AIB account fee,75.47,,484769.62
+2026-03-04,Customer receipt - Donnelly Roofing,,1816.16,484848.49
+2026-03-04,Customer receipt - Drumcondra Parish Centre,,809.63,485433.85
+2026-03-04,Customer receipt - Phoenix Carpentry,,3619.92,519630.22
+2026-03-04,Direct debit - Eir Business,1839.43,,536769.90
+2026-03-04,Customer receipt - Kelly Plumbing & Heating,,2658.40,537494.95
+2026-03-04,Customer receipt - Rathmines Office Park,,2432.89,542580.53
+2026-03-04,Supplier payment - Vodafone Ireland,942.51,,559478.25
+2026-03-04,AIB interest & charges,89.74,,592136.94
+2026-03-04,Customer receipt - Howth Marine Services,,2681.53,600272.79
+2026-03-04,Customer receipt - Byrne Renovations,,232.09,595396.18
+2026-03-04,Customer receipt - Liffey Fit-Outs Ltd,,4242.15,609146.29
+2026-03-04,Direct debit - Brooks Timber & Building Supplies,2317.66,,610006.15
+2026-03-04,Supplier payment - Glennon Brothers,905.16,,
+2026-03-04,Supplier payment - Wurth Ireland Ltd,GBP 99.10,,568779.70
+2026-03-04,Customer receipt reversal - Foxrock Landscapes,,-228.00,385723.03
+2026-03-04,Supplier payment - Gyproc Saint-Gobain,1531.84,,
+2026-03-04,Receipt - St. Mary’s NS,1928.72,,189137.74
+2026-03-04,*,,415.69,194212.48
+2026-03-04,Customer receipt reversal - Malahide Estates Ltd,,-472.31,-182098.07
+2026-03-04,Customer receipt - O'Connor Property Services,,1020.92,
+2026-03-04,S,96.00,,-654690.77
+2026-03-04,Supplier payment - Kilsaran Concrete,500.00,,-655209.38
+2026-03-04,Supplier payment - Eir Business,500.00,,-655209.38
+2026-03-04,Supplier payment - Vodafone Ireland,,USD 337.48,-915684.93
+2026-03-04,Supplier payment - Vodafone Ireland,500.00,,-966250.09
+2026-03-04,Supplier payment - Irish Water,500.00,,-966250.09
+2026-03-04,Supplier payment - Heat Merchants,750.00,,-966012.69
+2026-03-04,Supplier payment - Murdock Builders Merchants,750.00,,-966012.69
+2026-03-04,Supplier payment - McMahons Builders Providers,,USD 1545.59,-1390820.26
+2026-03-04,Supplier payment - McMahons Builders Providers,250.00,,-1750767.92
+2026-03-04,Supplier payment - Kilsaran Concrete,250.00,,-1750767.92
+2026-03-04,,,556.67,-1776967.64
+2026-03-04,Supplier payment - Flogas Ireland,836.85,,-1859811.72
+2026-03-04,Supplier payment - Flogas Ireland,836.85,,-1859811.72
+2026-03-05,Customer receipt - Harbour View Apartments OMC,,3006.36,50800.87
+2026-03-05,Customer receipt - St. Brigid's GAA Club,,4712.46,60715.67
+2026-03-05,Customer receipt - Raheny Handyman Services,,1796.63,66470.51
+2026-03-05,Direct debit - Wurth Ireland Ltd,2844.30,,63109.81
+2026-03-05,Direct debit - Panda Recycling,1220.17,,62722.46
+2026-03-05,Customer receipt - Drumcondra Parish Centre,,3503.43,88756.09
+2026-03-05,Supplier payment - Flogas Ireland,2058.49,,83516.07
+2026-03-05,Customer receipt - Liffey Fit-Outs Ltd,,302.62,98342.55
+2026-03-05,Customer receipt - Clontarf Community School,,409.14,110392.58
+2026-03-05,Customer receipt - East Coast Developments,,305.67,140208.90
+2026-03-05,Customer receipt - Nolan Facilities Management,,2587.48,146011.22
+2026-03-05,Customer receipt - Kelly Plumbing & Heating,,4831.69,161737.07
+2026-03-05,Customer receipt - Malahide Estates Ltd,,2167.30,165586.02
+2026-03-05,Customer receipt - Donnelly Roofing,,4039.53,174277.82
+2026-03-05,Direct debit - Grant Engineering Ireland,2970.71,,175645.04
+2026-03-05,Customer receipt - Castleknock Tennis Club,,3178.86,193464.15
+2026-03-05,Cash handling fee,72.06,,207194.08
+2026-03-05,Customer receipt - Malahide Estates Ltd,,4050.05,240253.13
+2026-03-05,Customer receipt - Clontarf Community School,,2088.67,245024.31
+2026-03-05,Customer receipt - Howth Marine Services,,3238.89,248263.20
+2026-03-05,Direct debit - Eir Business,2509.96,,258208.30
+2026-03-05,Supplier payment - Calor Ireland,1705.39,,265039.53
+2026-03-05,Customer receipt - Murphy Builders Ltd,,1754.75,282960.10
+2026-03-05,Customer receipt - Quinn Garden Services,,1383.72,296463.43
+2026-03-05,AIB account fee,63.27,,301567.33
+2026-03-05,AIB account fee,47.02,,312510.14
+2026-03-05,Bank payment - Glennon Brothers,678.14,,310602.37
+2026-03-05,Bank payment - Dublin Port Company,1084.35,,317519.61
+2026-03-05,Direct debit - Dublin Port Company,1492.92,,333895.55
+2026-03-05,Direct debit - Panda Recycling,2001.05,,346568.27
+2026-03-05,Direct debit - Sky Business,457.69,,350369.82
+2026-03-05,Direct debit - Wurth Ireland Ltd,3071.68,,347679.08
+2026-03-05,Customer receipt - East Coast Developments,,424.96,349909.74
+2026-03-05,AIB account fee,87.69,,352442.55
+2026-03-05,Supplier payment - Calor Ireland,1570.75,,376778.39
+2026-03-05,Customer receipt - Greenline Civil Works,,3206.90,414373.67
+2026-03-05,Bank payment - Brooks Timber & Building Supplies,408.61,,426268.09
+2026-03-05,Customer receipt - Drumcondra Parish Centre,,2233.83,431086.39
+2026-03-05,Supplier payment - Topline Burkes,1245.95,,417938.49
+2026-03-05,Supplier payment - Irish Wire Products Ltd,2920.56,,404490.10
+2026-03-05,Customer receipt - Dublin Bay Construction Ltd,,517.64,418667.50
+2026-03-05,Bank payment - Dublin Port Company,3387.75,,436921.00
+2026-03-05,Bank payment - Wavin Ireland,1447.01,,450999.77
+2026-03-05,AIB interest & charges,48.25,,453151.81
+2026-03-05,Direct debit - Virgin Media Business,718.91,,450385.64
+2026-03-05,Customer receipt - Northside Maintenance Ltd,,3106.46,453811.17
+2026-03-05,Direct debit - Waterford Stanley,2942.10,,452161.23
+2026-03-05,Card terminal charges,59.00,,457118.94
+2026-03-05,Customer receipt - Malahide Estates Ltd,,4270.15,467514.67
+2026-03-05,Customer receipt - Sweeney Joinery Ltd,,3507.50,461902.33
+2026-03-05,Supplier payment - Waterford Stanley,2320.01,,475079.95
+2026-03-05,Customer receipt - Ace Property Care,,1161.07,480131.17
+2026-03-05,Customer receipt - Dublin Bay Construction Ltd,,313.37,485082.99
+2026-03-05,Direct debit - Topline Burkes,1956.42,,486270.89
+2026-03-05,Direct debit - Waterford Stanley,676.04,,482449.55
+2026-03-05,Customer receipt - East Coast Developments,,4266.52,484225.18
+2026-03-05,Direct debit - Heiton Steel,1433.06,,516566.74
+2026-03-05,Customer receipt - Quinn Garden Services,,830.75,526395.83
+2026-03-05,Bank payment - Wurth Ireland Ltd,711.34,,551283.95
+2026-03-05,Card terminal charges,70.30,,563089.96
+2026-03-05,Customer receipt - Nolan Facilities Management,,2354.43,593423.29
+2026-03-05,Supplier payment - Gyproc Saint-Gobain,,USD 1481.38,623241.30
+2026-03-05,,1744.59,,562198.48
+2026-03-05,Customer receipt - Northside Maintenance Ltd,,924.13,
+2026-03-05,Supplier payment - Topline Burkes,,USD 599.38,337980.57
+2026-03-05,T,,257.08,197113.66
+2026-03-05,Customer receipt reversal - St. Brigid's GAA Club,,-565.55,194094.10
+2026-03-05,Supplier payment - McMahons Builders Providers,1250.00,,202875.90
+2026-03-05,Supplier payment - Sky Business,1250.00,,202875.90
+2026-03-05,Customer receipt - Drumcondra Parish Centre,,2416.50,
+2026-03-05,D,612.88,,-181556.50
+2026-03-05,*,256.66,,-206589.04
+2026-03-05,Transfer - Caffè Nero Fit-Out,1082.25,,-163060.29
+2026-03-05,Supplier payment - Capital Equipment,50000.00,,-272416.71
+2026-03-05,Supplier payment - Capital Equipment,50000.00,,-578922.25
+2026-03-05,System carry forward,0.00,,-654066.14
+2026-03-05,Transfer - Project settlement,250000.00,,-768963.58
+2026-03-05,Payment - Connolly's Plumbing/Heating,1050.30,,-916582.32
+2026-03-05,Supplier payment - Wavin Ireland,750.00,,-917134.45
+2026-03-05,Supplier payment - Sky Business,750.00,,-917134.45
+2026-03-05,Customer receipt reversal - Kelly Plumbing & Heating,,-753.64,-965631.05
+2026-03-05,Customer receipt reversal - Murphy Builders Ltd,,-631.02,-1790663.51
+2026-03-05,Supplier payment - Capital Equipment,,42000.00,-1750767.92
+2026-03-05,System carry forward,0.00,,-1877924.49
+2026-03-05,O,456.34,,-1858833.27
+2026-03-05,Supplier payment - AIB Merchant Services,347.94,,-1859811.72
+2026-03-05,Supplier payment - AIB Merchant Services,347.94,,-1859811.72
+2026-03-06,Direct debit - Waterford Stanley,1565.22,,39611.95
+2026-03-06,Customer receipt - Rathmines Office Park,,1227.51,48855.87
+2026-03-06,Customer receipt - Ace Property Care,,2641.50,75569.25
+2026-03-06,Supplier payment - Irish Water,1563.70,,79640.17
+2026-03-06,Direct debit - Heat Merchants,1118.47,,91315.94
+2026-03-06,Customer receipt - Foxrock Landscapes,,4405.66,92663.51
+2026-03-06,Customer receipt - Kelly Plumbing & Heating,,3194.10,133516.61
+2026-03-06,Customer receipt - East Coast Developments,,3786.87,141341.24
+2026-03-06,Customer receipt - East Coast Developments,,2061.25,143365.78
+2026-03-06,Customer receipt - Drumcondra Parish Centre,,552.56,140962.03
+2026-03-06,Supplier payment - Glennon Brothers,3048.10,,159558.13
+2026-03-06,Direct debit - Topline Burkes,3000.47,,160692.30
+2026-03-06,Customer receipt - Liffey Fit-Outs Ltd,,3912.10,178189.92
+2026-03-06,Customer receipt - O'Connor Property Services,,4432.98,182163.39
+2026-03-06,Customer receipt - Quinn Garden Services,,3436.00,187525.36
+2026-03-06,AIB account fee,25.81,,207266.14
+2026-03-06,Customer receipt - Castleknock Tennis Club,,450.53,239184.85
+2026-03-06,Direct debit - Heiton Steel,2128.21,,271293.70
+2026-03-06,Customer receipt - Ace Property Care,,4810.86,291261.43
+2026-03-06,Card terminal charges,15.69,,298770.00
+2026-03-06,Customer receipt - Raheny Handyman Services,,4748.57,312557.16
+2026-03-06,Customer receipt - Portmarnock Maintenance,,2974.78,333441.61
+2026-03-06,Customer receipt - Castleknock Tennis Club,,1557.03,352598.61
+2026-03-06,Bank payment - Glennon Brothers,1839.90,,348412.58
+2026-03-06,Customer receipt - Byrne Renovations,,562.25,341591.36
+2026-03-06,Direct debit - Irish Wire Products Ltd,1111.14,,348644.91
+2026-03-06,Card terminal charges,56.14,,347887.74
+2026-03-06,Direct debit - Waterford Stanley,2640.07,,361993.32
+2026-03-06,Customer receipt - Rathmines Office Park,,2021.49,431039.15
+2026-03-06,Direct debit - Sky Business,187.80,,414398.13
+2026-03-06,Supplier payment - AIB Merchant Services,3266.87,,426920.19
+2026-03-06,Direct debit - McMahons Builders Providers,1147.22,,458194.39
+2026-03-06,Bank payment - Irish Wire Products Ltd,3462.82,,450355.32
+2026-03-06,Direct debit - Eir Business,471.51,,448769.76
+2026-03-06,Supplier payment - Irish Water,2521.33,,457543.68
+2026-03-06,Bank payment - Wurth Ireland Ltd,1697.84,,447164.09
+2026-03-06,Direct debit - Heiton Steel,1462.49,,475692.82
+2026-03-06,Bank payment - Dulux Decorator Centre,966.52,,472957.01
+2026-03-06,Direct debit - Heat Merchants,2808.54,,469320.22
+2026-03-06,Direct debit - Vodafone Ireland,741.21,,470113.70
+2026-03-06,Bank payment - Chadwicks Group,568.87,,470517.46
+2026-03-06,Supplier payment - Virgin Media Business,3409.27,,506449.15
+2026-03-06,Customer receipt - Donnelly Roofing,,1024.74,519927.03
+2026-03-06,Supplier payment - Glennon Brothers,804.11,,516010.30
+2026-03-06,Supplier payment - Irish Tar & Bitumen Suppliers,1017.84,,559409.76
+2026-03-06,Bank payment - Wavin Ireland,1853.85,,602015.22
+2026-03-06,Direct debit - Grant Engineering Ireland,3361.98,,599576.94
+2026-03-06,Direct debit - Waterford Stanley,842.39,,603560.31
+2026-03-06,,1176.03,,461275.64
+2026-03-06,Supplier payment - Grant Engineering Ireland,1500.00,,435951.03
+2026-03-06,Supplier payment - Virgin Media Business,1500.00,,435951.03
+2026-03-06,Supplier payment - Heat Merchants,1398.17,,
+2026-03-06,Payment - Connolly's Plumbing/Heating,1158.74,,337567.74
+2026-03-06,System carry forward,,0.00,234284.71
+2026-03-06,System carry forward,,0.00,-47124.10
+2026-03-06,,,1409.30,-146587.72
+2026-03-06,X,,790.55,-180943.62
+2026-03-06,Supplier payment - AIB Merchant Services,2000.00,,-180430.07
+2026-03-06,Supplier payment - Heat Merchants,2000.00,,-180430.07
+2026-03-06,Supplier payment - Dulux Decorator Centre,250.00,,-654463.87
+2026-03-06,Supplier payment - Murdock Builders Merchants,250.00,,-654463.87
+2026-03-06,Manual zero post,,0.00,-521225.40
+2026-03-06,Manual entry - Stock yard settlement,50000.00,,-965684.93
+2026-03-06,Transfer - Project settlement,125000.00,,-1091414.80
+2026-03-06,Supplier payment - Gyproc Saint-Gobain,GBP 385.29,,
+2026-03-06,Transfer - Project settlement,,42000.00,-1733231.32
+2026-03-07,Customer receipt - Byrne Renovations,,2100.86,41211.40
+2026-03-07,Customer receipt - Dublin Bay Construction Ltd,,2206.96,54933.42
+2026-03-07,Direct debit - Sanbra Fyffe,2959.88,,68682.05
+2026-03-07,Customer receipt - Dublin Bay Construction Ltd,,1509.27,66681.27
+2026-03-07,Supplier payment - Vodafone Ireland,1875.45,,69855.65
+2026-03-07,Direct debit - Screwfix Direct (Ireland) Ltd,483.45,,66108.82
+2026-03-07,Cash handling fee,26.08,,80471.18
+2026-03-07,Customer receipt - Castleknock Tennis Club,,148.39,87171.09
+2026-03-07,Customer receipt - Kelly Plumbing & Heating,,794.72,88787.38
+2026-03-07,Customer receipt - McGrath Electrical Services,,3617.39,106478.31
+2026-03-07,Customer receipt - Liffey Fit-Outs Ltd,,2233.99,121184.36
+2026-03-07,Customer receipt - Templeogue Tidy Towns,,4795.34,134670.41
+2026-03-07,Customer receipt - Templeogue Tidy Towns,,2714.51,138756.05
+2026-03-07,Customer receipt - Foxrock Landscapes,,864.36,146891.23
+2026-03-07,Customer receipt - Greenline Civil Works,,4105.74,155708.49
+2026-03-07,Customer receipt - Dublin Bay Construction Ltd,,2573.77,187965.54
+2026-03-07,Customer receipt - Foxrock Landscapes,,196.95,183038.89
+2026-03-07,Customer receipt - O'Connor Property Services,,287.67,192050.29
+2026-03-07,Customer receipt - Castleknock Tennis Club,,4745.42,207863.50
+2026-03-07,Card terminal charges,51.86,,208228.79
+2026-03-07,Customer receipt - Raheny Handyman Services,,4826.02,207291.95
+2026-03-07,Card terminal charges,42.75,,236357.25
+2026-03-07,Direct debit - Vodafone Ireland,2046.00,,247398.41
+2026-03-07,Customer receipt - Drumcondra Parish Centre,,3845.76,346855.55
+2026-03-07,Customer receipt - Foxrock Landscapes,,4125.02,345543.27
+2026-03-07,Supplier payment - Calor Ireland,2843.07,,349516.49
+2026-03-07,Customer receipt - Howth Marine Services,,3297.35,360859.05
+2026-03-07,Bank payment - Heiton Steel,2381.38,,363029.70
+2026-03-07,Customer receipt - O'Connor Property Services,,4675.84,367705.54
+2026-03-07,Direct debit - Kilsaran Concrete,3432.79,,373904.44
+2026-03-07,Supplier payment - Irish Tar & Bitumen Suppliers,2856.23,,377209.08
+2026-03-07,Supplier payment - Sky Business,779.92,,420040.11
+2026-03-07,Customer receipt - Byrne Renovations,,4179.64,424219.75
+2026-03-07,Supplier payment - Topline Burkes,1155.35,,425764.84
+2026-03-07,AIB interest & charges,52.11,,441620.71
+2026-03-07,Supplier payment - Eir Business,625.24,,454929.29
+2026-03-07,Direct debit - CJ Sheeran Ltd,220.49,,451211.84
+2026-03-07,Customer receipt - Liffey Fit-Outs Ltd,,4309.76,453134.03
+2026-03-07,Direct debit - Heat Merchants,2297.72,,444128.27
+2026-03-07,Customer receipt - Kelly Plumbing & Heating,,871.72,444999.99
+2026-03-07,Supplier payment - Murdock Builders Merchants,260.94,,449060.94
+2026-03-07,Direct debit - Certa Ireland,3648.49,,454091.20
+2026-03-07,Customer receipt - Portmarnock Maintenance,,4365.89,463223.02
+2026-03-07,Supplier payment - Gyproc Saint-Gobain,3289.83,,464357.13
+2026-03-07,Supplier payment - Topline Burkes,3069.36,,456032.38
+2026-03-07,Direct debit - Vodafone Ireland,2288.93,,451788.70
+2026-03-07,Bank payment - Screwfix Direct (Ireland) Ltd,743.14,,474949.68
+2026-03-07,AIB account fee,73.43,,472208.12
+2026-03-07,Direct debit - Irish Water,884.66,,468477.04
+2026-03-07,Customer receipt - Howth Marine Services,,2177.81,487026.30
+2026-03-07,Customer receipt - McGrath Electrical Services,,2276.05,519103.23
+2026-03-07,Direct debit - Chadwicks Group,222.51,,520620.10
+2026-03-07,Customer receipt - Liffey Fit-Outs Ltd,,2466.76,545047.29
+2026-03-07,Customer receipt - Portmarnock Maintenance,,3311.26,577224.42
+2026-03-07,Customer receipt - Byrne Renovations,,4449.08,587694.50
+2026-03-07,Customer receipt - Malahide Estates Ltd,,1725.94,601805.82
+2026-03-07,Card terminal charges,33.18,,596063.26
+2026-03-07,Customer receipt - East Coast Developments,,4063.37,619037.68
+2026-03-07,Supplier payment - Heiton Steel,955.28,,
+2026-03-07,Zero adjustment,0.00,,389922.70
+2026-03-07,Customer receipt reversal - Fairview Residents Association,,-1196.22,388726.48
+2026-03-07,Supplier payment - Sky Business,1474.74,,
+2026-03-07,,1408.92,,-122997.02
+2026-03-07,Charge - Smith & Co. (North) *,1362.23,,-180006.83
+2026-03-07,Supplier payment - Irish Water,,USD 346.49,
+2026-03-07,Payment - Connolly's Plumbing/Heating,550.41,,-209926.35
+2026-03-07,,548.35,,-583132.14
+2026-03-07,Zero adjustment,0.00,,-966012.69
+2026-03-07,Transfer - Project settlement,25000.00,,-1413866.72
+2026-03-07,Supplier payment - Irish Tar & Bitumen Suppliers,556.74,,-1859811.72
+2026-03-07,Supplier payment - Irish Tar & Bitumen Suppliers,556.74,,-1859811.72
+2026-03-08,Customer receipt - Byrne Renovations,,404.30,41615.70
+2026-03-08,Customer receipt - Howth Marine Services,,754.25,45461.40
+2026-03-08,Supplier payment - Dulux Decorator Centre,2115.80,,42893.25
+2026-03-08,Customer receipt - Templeogue Tidy Towns,,1805.03,71691.54
+2026-03-08,Direct debit - McMahons Builders Providers,2007.39,,64673.88
+2026-03-08,Bank payment - Wavin Ireland,3263.38,,66592.27
+2026-03-08,Supplier payment - Brooks Timber & Building Supplies,2712.08,,84878.24
+2026-03-08,Customer receipt - Malahide Estates Ltd,,2231.68,95447.35
+2026-03-08,Supplier payment - Glennon Brothers,593.21,,94554.65
+2026-03-08,Bank payment - Dulux Decorator Centre,935.65,,105265.96
+2026-03-08,Supplier payment - Irish Tar & Bitumen Suppliers,3206.16,,132708.22
+2026-03-08,Customer receipt - Dublin Bay Construction Ltd,,2962.33,135670.55
+2026-03-08,Direct debit - Certa Ireland,704.59,,146026.87
+2026-03-08,Customer receipt - O'Connor Property Services,,1065.00,158525.58
+2026-03-08,Supplier payment - CJ Sheeran Ltd,241.09,,166093.74
+2026-03-08,Customer receipt - Howth Marine Services,,3105.04,185086.47
+2026-03-08,Supplier payment - KCC Building Products,1456.58,,180090.00
+2026-03-08,Supplier payment - Sanbra Fyffe,896.55,,202465.93
+2026-03-08,Supplier payment - Chadwicks Group,3075.97,,242535.79
+2026-03-08,Customer receipt - Rathmines Office Park,,1902.54,281758.37
+2026-03-08,Customer receipt - O'Connor Property Services,,3326.95,276350.54
+2026-03-08,Customer receipt - Templeogue Tidy Towns,,1892.34,277360.13
+2026-03-08,Customer receipt - East Coast Developments,,4572.02,295833.45
+2026-03-08,Supplier payment - Irish Tar & Bitumen Suppliers,1241.78,,292821.95
+2026-03-08,Customer receipt - McGrath Electrical Services,,2088.88,307808.59
+2026-03-08,Supplier payment - Irish Wire Products Ltd,1169.45,,322280.96
+2026-03-08,Customer receipt - Glasnevin Auto Repairs,,3794.34,320001.60
+2026-03-08,Direct debit - Heiton Steel,2243.88,,315275.73
+2026-03-08,Customer receipt - Greenline Civil Works,,1935.49,320082.96
+2026-03-08,Customer receipt - Fairview Residents Association,,2446.90,324321.14
+2026-03-08,Card terminal charges,44.84,,330223.12
+2026-03-08,Customer receipt - O'Connor Property Services,,878.17,337848.75
+2026-03-08,Customer receipt - Northside Maintenance Ltd,,1464.95,340259.25
+2026-03-08,Customer receipt - East Coast Developments,,3263.70,343522.95
+2026-03-08,Customer receipt - Harbour View Apartments OMC,,1147.85,351884.49
+2026-03-08,Bank payment - Waterford Stanley,304.67,,353017.52
+2026-03-08,Customer receipt - Kelly Plumbing & Heating,,4552.09,374645.27
+2026-03-08,Customer receipt - Rathmines Office Park,,3008.46,375768.81
+2026-03-08,Bank payment - Grant Engineering Ireland,683.88,,392518.62
+2026-03-08,AIB account fee,88.75,,393966.42
+2026-03-08,Direct debit - Heat Merchants,956.58,,402671.56
+2026-03-08,Supplier payment - Eir Business,1144.41,,411166.77
+2026-03-08,Customer receipt - Templeogue Tidy Towns,,1402.97,419127.77
+2026-03-08,Direct debit - Irish Water,99.48,,421641.41
+2026-03-08,Customer receipt - Drumcondra Parish Centre,,3008.39,428007.28
+2026-03-08,Customer receipt - St. Brigid's GAA Club,,3230.03,435039.25
+2026-03-08,Customer receipt - Portmarnock Maintenance,,3848.55,451815.47
+2026-03-08,Supplier payment - CJ Sheeran Ltd,383.14,,451432.33
+2026-03-08,Card terminal charges,75.68,,451136.16
+2026-03-08,Supplier payment - Irish Tar & Bitumen Suppliers,2357.34,,451139.25
+2026-03-08,Customer receipt - Harbour View Apartments OMC,,2542.56,461050.85
+2026-03-08,Customer receipt - Clontarf Community School,,1824.48,466181.61
+2026-03-08,Customer receipt - Phoenix Carpentry,,3484.95,463599.72
+2026-03-08,Customer receipt - Sweeney Joinery Ltd,,514.68,464114.40
+2026-03-08,Supplier payment - Irish Water,2656.56,,451512.83
+2026-03-08,Customer receipt - Greenline Civil Works,,677.74,477204.97
+2026-03-08,Customer receipt - Rathmines Office Park,,2064.95,486254.89
+2026-03-08,Card terminal charges,22.87,,469297.35
+2026-03-08,Direct debit - Glennon Brothers,980.73,,506645.22
+2026-03-08,AIB account fee,29.80,,525014.73
+2026-03-08,Direct debit - Kilsaran Concrete,1602.19,,538609.33
+2026-03-08,Supplier payment - Eir Business,374.71,,531584.25
+2026-03-08,Direct debit - Grant Engineering Ireland,659.82,,555742.95
+2026-03-08,Customer receipt - O'Connor Property Services,,4255.14,558488.23
+2026-03-08,Customer receipt - Howth Marine Services,,942.73,567345.50
+2026-03-08,Customer receipt - Portmarnock Maintenance,,3773.93,582069.25
+2026-03-08,Direct debit - Sanbra Fyffe,2215.09,,598057.70
+2026-03-08,Customer receipt - St. Brigid's GAA Club,,4381.37,601018.33
+2026-03-08,N,,220.61,463984.81
+2026-03-08,Supplier payment - Heiton Steel,1500.00,,385723.03
+2026-03-08,Supplier payment - McMahons Builders Providers,1500.00,,385723.03
+2026-03-08,Supplier payment - Chadwicks Group,1041.29,,
+2026-03-08,,399.02,,383668.24
+2026-03-08,,,1387.29,389922.70
+2026-03-08,Supplier payment - Heat Merchants,,USD 156.34,
+2026-03-08,,1597.63,,194659.65
+2026-03-08,Supplier payment - Calor Ireland,1145.96,,
+2026-03-08,Manual entry - Stock yard settlement,50000.00,,-196272.55
+2026-03-08,System carry forward,,0.00,-180430.07
+2026-03-08,,,1785.47,-178644.60
+2026-03-08,Supplier payment - Waterford Stanley,GBP 972.02,,-172202.75
+2026-03-08,,1670.81,,-177784.68
+2026-03-08,Customer receipt - Harbour View Apartments OMC,,1703.69,
+2026-03-08,Zero adjustment,,0.00,-618403.32
+2026-03-08,Supplier payment - O’Brien Décor & Sons,1822.08,,-521225.40
+2026-03-08,Supplier payment - Heat Merchants,GBP 446.82,,-893670.39
+2026-03-08,Charge - Smith & Co. (North) *,,2140.13,-1013683.59
+2026-03-08,Transfer - Caffè Nero Fit-Out,,2728.60,-1086946.19
+2026-03-08,,1674.00,,-1780598.49
+2026-03-08,Supplier payment - Virgin Media Business,246.32,,-1859811.72
+2026-03-08,Supplier payment - Virgin Media Business,246.32,,-1859811.72
+2026-03-09,Supplier payment - Eir Business,2591.56,,48217.43
+2026-03-09,Customer receipt - Sweeney Joinery Ltd,,2523.95,64305.59
+2026-03-09,Customer receipt - Phoenix Carpentry,,3805.76,80893.35
+2026-03-09,Supplier payment - Eir Business,1508.44,,79384.91
+2026-03-09,AIB account fee,77.94,,75666.96
+2026-03-09,Customer receipt - Dublin Bay Construction Ltd,,4529.87,80420.10
+2026-03-09,Customer receipt - O'Connor Property Services,,524.19,75083.71
+2026-03-09,Direct debit - Waterford Stanley,2160.42,,85010.67
+2026-03-09,Bank payment - KCC Building Products,2091.78,,84876.41
+2026-03-09,Customer receipt - Drumcondra Parish Centre,,3252.85,94297.17
+2026-03-09,Customer receipt - O'Connor Property Services,,2478.74,94305.76
+2026-03-09,Supplier payment - Heiton Steel,3476.70,,105987.45
+2026-03-09,Customer receipt - Raheny Handyman Services,,1355.08,135081.30
+2026-03-09,Card terminal charges,64.87,,135975.57
+2026-03-09,Supplier payment - Sky Business,1855.50,,154425.61
+2026-03-09,Customer receipt - Howth Marine Services,,2893.24,163585.54
+2026-03-09,Supplier payment - Certa Ireland,2734.88,,180304.01
+2026-03-09,Customer receipt - Glasnevin Auto Repairs,,415.61,236709.03
+2026-03-09,Supplier payment - Waterford Stanley,714.32,,253485.61
+2026-03-09,Customer receipt - Drumcondra Parish Centre,,783.37,248181.78
+2026-03-09,Bank payment - Topline Burkes,160.25,,264879.28
+2026-03-09,Customer receipt - Portmarnock Maintenance,,4474.82,285029.09
+2026-03-09,Customer receipt - Northside Maintenance Ltd,,3750.25,279713.53
+2026-03-09,Supplier payment - Murdock Builders Merchants,2415.36,,344152.91
+2026-03-09,Customer receipt - Portmarnock Maintenance,,2620.50,352530.24
+2026-03-09,Supplier payment - Heat Merchants,3366.01,,358627.31
+2026-03-09,Bank payment - Irish Wire Products Ltd,1011.32,,363398.09
+2026-03-09,Bank payment - Chadwicks Group,1209.04,,370595.11
+2026-03-09,Supplier payment - Dulux Decorator Centre,1322.27,,372706.06
+2026-03-09,Customer receipt - O'Connor Property Services,,1053.21,393571.83
+2026-03-09,Customer receipt - Clontarf Community School,,320.65,398515.34
+2026-03-09,Supplier payment - Calor Ireland,964.36,,413462.36
+2026-03-09,Customer receipt - Phoenix Carpentry,,2213.60,419625.46
+2026-03-09,Bank payment - Waterford Stanley,295.22,,450201.69
+2026-03-09,Direct debit - Screwfix Direct (Ireland) Ltd,1355.90,,448798.33
+2026-03-09,Customer receipt - Nolan Facilities Management,,2596.41,455242.94
+2026-03-09,AIB interest & charges,17.16,,460623.64
+2026-03-09,Direct debit - Dublin Port Company,3492.47,,463125.72
+2026-03-09,Direct debit - Electric Ireland,2295.42,,460830.30
+2026-03-09,Customer receipt - Kelly Plumbing & Heating,,424.58,459552.25
+2026-03-09,AIB interest & charges,49.66,,477155.31
+2026-03-09,Direct debit - CJ Sheeran Ltd,866.66,,483855.38
+2026-03-09,Direct debit - McMahons Builders Providers,1620.36,,485656.98
+2026-03-09,Direct debit - Glennon Brothers,825.24,,477224.69
+2026-03-09,Customer receipt - Nolan Facilities Management,,4407.72,507625.95
+2026-03-09,Customer receipt - Glasnevin Auto Repairs,,4827.41,573668.92
+2026-03-09,AIB interest & charges,42.54,,573626.38
+2026-03-09,Customer receipt - Malahide Estates Ltd,,697.63,601715.96
+2026-03-09,Supplier payment - Wavin Ireland,1126.94,,617910.74
+2026-03-09,Supplier payment - CJ Sheeran Ltd,500.00,,570522.45
+2026-03-09,Supplier payment - Sky Business,500.00,,570522.45
+2026-03-09,Transfer - Project settlement,25000.00,,537198.48
+2026-03-09,,1655.77,,384067.26
+2026-03-09,Supplier payment - Topline Burkes,2000.00,,194094.10
+2026-03-09,Supplier payment - Screwfix Direct (Ireland) Ltd,2000.00,,194094.10
+2026-03-09,Supplier payment - Gyproc Saint-Gobain,282.02,,
+2026-03-09,Customer receipt - Northside Maintenance Ltd,,3008.95,
+2026-03-09,Customer receipt - Quinn Garden Services,,2844.55,
+2026-03-09,Supplier payment - Sanbra Fyffe,GBP 1304.01,,-1415559.15
+2026-03-09,Supplier payment - Murdock Builders Merchants,1500.00,,-1715032.49
+2026-03-09,Supplier payment - Brooks Timber & Building Supplies,1500.00,,-1715032.49
+2026-03-09,Supplier payment - Murdock Builders Merchants,GBP 665.85,,-1877924.49
+2026-03-09,Supplier payment - Kilsaran Concrete,1112.31,,-1859811.72
+2026-03-09,Supplier payment - Kilsaran Concrete,1112.31,,-1859811.72
+2026-03-10,Customer receipt - Ace Property Care,,2005.07,48786.22
+2026-03-10,Customer receipt - Sweeney Joinery Ltd,,3667.21,70185.06
+2026-03-10,Customer receipt - Nolan Facilities Management,,869.34,75034.87
+2026-03-10,Customer receipt - Nolan Facilities Management,,130.05,84522.14
+2026-03-10,AIB interest & charges,10.51,,83320.40
+2026-03-10,Supplier payment - Gyproc Saint-Gobain,648.23,,88257.85
+2026-03-10,Supplier payment - Wurth Ireland Ltd,161.24,,95286.11
+2026-03-10,Supplier payment - Certa Ireland,1721.74,,109464.15
+2026-03-10,Direct debit - Eir Business,2587.45,,118950.37
+2026-03-10,Direct debit - Certa Ireland,278.62,,136040.44
+2026-03-10,Supplier payment - Dublin Port Company,1171.06,,142194.72
+2026-03-10,Customer receipt - Malahide Estates Ltd,,354.12,187645.08
+2026-03-10,Customer receipt - Byrne Renovations,,1358.98,194823.13
+2026-03-10,Bank payment - Waterford Stanley,607.33,,203362.48
+2026-03-10,Direct debit - Glennon Brothers,1710.93,,238734.32
+2026-03-10,Customer receipt - Templeogue Tidy Towns,,2032.62,252713.23
+2026-03-10,Customer receipt - Malahide Estates Ltd,,538.80,251971.06
+2026-03-10,Customer receipt - O'Connor Property Services,,1629.80,262488.67
+2026-03-10,Direct debit - Vodafone Ireland,1741.96,,295873.05
+2026-03-10,Customer receipt - Nolan Facilities Management,,1356.68,299226.09
+2026-03-10,Customer receipt - Castleknock Tennis Club,,1077.66,300878.76
+2026-03-10,Customer receipt - Nolan Facilities Management,,693.80,319111.95
+2026-03-10,Direct debit - Brooks Timber & Building Supplies,250.15,,324070.99
+2026-03-10,Direct debit - Irish Water,1934.23,,329453.02
+2026-03-10,Customer receipt - Harbour View Apartments OMC,,667.84,339402.53
+2026-03-10,Customer receipt - Clontarf Community School,,795.42,343525.84
+2026-03-10,Customer receipt - Templeogue Tidy Towns,,1100.39,351470.21
+2026-03-10,Customer receipt - Sweeney Joinery Ltd,,887.24,351913.75
+2026-03-10,Bank payment - Wavin Ireland,931.79,,350750.76
+2026-03-10,Customer receipt - Malahide Estates Ltd,,2607.69,350286.77
+2026-03-10,Direct debit - McMahons Builders Providers,710.28,,353098.07
+2026-03-10,Direct debit - Calor Ireland,634.92,,350396.89
+2026-03-10,Supplier payment - CJ Sheeran Ltd,656.87,,342501.24
+2026-03-10,Customer receipt - Murphy Builders Ltd,,2419.23,372760.35
+2026-03-10,Direct debit - Panda Recycling,525.85,,377468.78
+2026-03-10,Customer receipt - Raheny Handyman Services,,1786.67,379255.45
+2026-03-10,AIB account fee,47.64,,401628.18
+2026-03-10,Direct debit - Irish Water,1151.18,,412311.18
+2026-03-10,Direct debit - Calor Ireland,1740.99,,423308.37
+2026-03-10,Customer receipt - Dublin Bay Construction Ltd,,4793.48,421740.89
+2026-03-10,Direct debit - Wurth Ireland Ltd,2021.29,,432267.66
+2026-03-10,Customer receipt - Fairview Residents Association,,3347.00,440268.00
+2026-03-10,Customer receipt - Rathmines Office Park,,2813.48,456372.43
+2026-03-10,Direct debit - Waterford Stanley,2231.17,,439444.15
+2026-03-10,Direct debit - Dulux Decorator Centre,971.95,,449383.37
+2026-03-10,Customer receipt - Quinn Garden Services,,4090.53,455396.30
+2026-03-10,Supplier payment - Certa Ireland,1494.18,,453902.12
+2026-03-10,Supplier payment - Irish Wire Products Ltd,2212.06,,463750.48
+2026-03-10,Direct debit - Virgin Media Business,2158.31,,454077.63
+2026-03-10,Customer receipt - Clontarf Community School,,3390.96,456072.92
+2026-03-10,Cash handling fee,20.29,,457144.54
+2026-03-10,Customer receipt - Greenline Civil Works,,3495.12,489152.10
+2026-03-10,Supplier payment - Virgin Media Business,2690.12,,477555.48
+2026-03-10,Bank payment - Sanbra Fyffe,3341.91,,474213.57
+2026-03-10,Customer receipt - Malahide Estates Ltd,,1344.73,482178.88
+2026-03-10,AIB account fee,63.25,,511416.23
+2026-03-10,Card terminal charges,70.00,,519857.03
+2026-03-10,Customer receipt - Castleknock Tennis Club,,4550.57,540211.52
+2026-03-10,Supplier payment - Heat Merchants,414.36,,533461.93
+2026-03-10,Cash handling fee,30.34,,537464.61
+2026-03-10,Customer receipt - Castleknock Tennis Club,,3498.74,594267.68
+2026-03-10,Bank payment - Sanbra Fyffe,1373.22,,594972.00
+2026-03-10,Customer receipt - Ace Property Care,,573.75,596616.55
+2026-03-10,Customer receipt - Portmarnock Maintenance,,4102.19,605818.15
+2026-03-10,Customer receipt - Drumcondra Parish Centre,,776.31,610841.19
+2026-03-10,Supplier payment - Flogas Ireland,2983.72,,605010.56
+2026-03-10,,545.65,,572589.84
+2026-03-10,,1308.80,,571281.04
+2026-03-10,,,1246.35,190996.01
+2026-03-10,Manual zero post,,0.00,193796.79
+2026-03-10,Transfer - Caffè Nero Fit-Out,740.48,,231223.43
+2026-03-10,Transfer - Project settlement,250000.00,,-47124.10
+2026-03-10,Customer receipt reversal - Drumcondra Parish Centre,,-676.89,-209375.94
+2026-03-10,Customer receipt - Malahide Estates Ltd,,738.79,
+2026-03-10,Supplier payment - Certa Ireland,500.00,,-655865.51
+2026-03-10,Supplier payment - Heat Merchants,500.00,,-655865.51
+2026-03-10,Manual entry - Stock yard settlement,125000.00,,-1018282.93
+2026-03-10,Refund - Builder's World #2,170.88,,-1015823.72
+2026-03-10,N,552.13,,-917134.45
+2026-03-10,Supplier payment - CJ Sheeran Ltd,,USD 1648.12,-1413866.72
+2026-03-10,Transfer - Project settlement,250000.00,,-1715559.15
+2026-03-10,C,,110.11,-1751147.63
+2026-03-10,Customer receipt reversal - Quinn Garden Services,,-454.52,-1859287.79
+2026-03-10,Supplier payment - Irish Tar & Bitumen Suppliers,962.97,,-1859811.72
+2026-03-10,Supplier payment - Irish Tar & Bitumen Suppliers,962.97,,-1859811.72
+2026-03-11,AIB interest & charges,64.98,,42435.02
+2026-03-11,Customer receipt - Harbour View Apartments OMC,,2933.40,45377.90
+2026-03-11,AIB account fee,48.27,,50752.60
+2026-03-11,Direct debit - Vodafone Ireland,1430.56,,80063.74
+2026-03-11,Customer receipt - Castleknock Tennis Club,,1723.34,88554.91
+2026-03-11,Customer receipt - Malahide Estates Ltd,,4547.04,123766.34
+2026-03-11,Customer receipt - Phoenix Carpentry,,2367.17,123551.53
+2026-03-11,Cash handling fee,9.32,,131398.55
+2026-03-11,Direct debit - Calor Ireland,1457.03,,130322.51
+2026-03-11,Direct debit - Irish Wire Products Ltd,459.86,,159505.21
+2026-03-11,Bank payment - Wavin Ireland,234.38,,183952.64
+2026-03-11,Customer receipt - Glasnevin Auto Repairs,,1677.42,181981.43
+2026-03-11,Direct debit - Eir Business,2421.65,,248105.92
+2026-03-11,Supplier payment - Flogas Ireland,1792.26,,242935.64
+2026-03-11,Direct debit - Brooks Timber & Building Supplies,1613.86,,246649.34
+2026-03-11,Customer receipt - Nolan Facilities Management,,1912.00,281543.97
+2026-03-11,Bank payment - Murdock Builders Merchants,2753.49,,311489.76
+2026-03-11,Direct debit - McMahons Builders Providers,3100.71,,304000.53
+2026-03-11,Customer receipt - Foxrock Landscapes,,3286.69,316207.26
+2026-03-11,Bank payment - Dulux Decorator Centre,513.16,,343009.79
+2026-03-11,Direct debit - Vodafone Ireland,2484.10,,341418.25
+2026-03-11,Customer receipt - Liffey Fit-Outs Ltd,,554.82,351682.55
+2026-03-11,Customer receipt - Murphy Builders Ltd,,3272.34,349756.05
+2026-03-11,Direct debit - Chadwicks Group,487.41,,351321.23
+2026-03-11,AIB interest & charges,52.15,,352534.81
+2026-03-11,Customer receipt - Ace Property Care,,2295.70,345924.88
+2026-03-11,Supplier payment - Virgin Media Business,3268.59,,356724.12
+2026-03-11,Customer receipt - Howth Marine Services,,2082.43,374409.92
+2026-03-11,Customer receipt - Donnelly Roofing,,3480.43,377486.14
+2026-03-11,Customer receipt - Murphy Builders Ltd,,863.00,378349.14
+2026-03-11,Direct debit - Grant Engineering Ireland,3215.31,,369490.75
+2026-03-11,Customer receipt - East Coast Developments,,4066.32,410788.33
+2026-03-11,Direct debit - Sky Business,840.65,,415366.91
+2026-03-11,Customer receipt - Liffey Fit-Outs Ltd,,3465.18,414439.54
+2026-03-11,Supplier payment - Brooks Timber & Building Supplies,3453.73,,428192.04
+2026-03-11,Customer receipt - Malahide Estates Ltd,,1500.26,429599.52
+2026-03-11,Direct debit - Electric Ireland,3093.84,,408789.00
+2026-03-11,Direct debit - Eir Business,1128.20,,412335.41
+2026-03-11,Customer receipt - McGrath Electrical Services,,1834.61,439219.97
+2026-03-11,Customer receipt - Templeogue Tidy Towns,,1385.86,441672.82
+2026-03-11,Card terminal charges,27.74,,461397.29
+2026-03-11,Supplier payment - Wavin Ireland,2358.60,,459175.33
+2026-03-11,Supplier payment - Chadwicks Group,315.36,,439128.79
+2026-03-11,Customer receipt - Fairview Residents Association,,1859.67,445333.75
+2026-03-11,Direct debit - Electric Ireland,1789.70,,449321.88
+2026-03-11,Customer receipt - Kelly Plumbing & Heating,,2380.48,450781.23
+2026-03-11,Bank payment - Irish Tar & Bitumen Suppliers,3299.30,,448861.93
+2026-03-11,Direct debit - Glennon Brothers,365.67,,467646.96
+2026-03-11,Direct debit - Sanbra Fyffe,2584.49,,465921.13
+2026-03-11,Customer receipt - Greenline Civil Works,,2977.32,472736.77
+2026-03-11,Customer receipt - Raheny Handyman Services,,4134.94,487214.42
+2026-03-11,Direct debit - Grant Engineering Ireland,1132.15,,482723.23
+2026-03-11,Direct debit - Sky Business,2674.64,,484051.51
+2026-03-11,Direct debit - Kilsaran Concrete,2016.46,,474188.45
+2026-03-11,Customer receipt - McGrath Electrical Services,,992.50,471106.20
+2026-03-11,Bank payment - Wavin Ireland,1259.23,,477328.41
+2026-03-11,Customer receipt - Clontarf Community School,,2358.85,484624.22
+2026-03-11,Direct debit - Murdock Builders Merchants,3623.52,,516006.70
+2026-03-11,Customer receipt - O'Connor Property Services,,3076.08,573913.16
+2026-03-11,Customer receipt - Portmarnock Maintenance,,1662.21,583731.46
+2026-03-11,Direct debit - CJ Sheeran Ltd,2012.52,,603425.27
+2026-03-11,Customer receipt - Greenline Civil Works,,758.21,600891.56
+2026-03-11,Customer receipt - Murphy Builders Ltd,,4246.73,610064.88
+2026-03-11,Supplier payment - Virgin Media Business,,USD 1848.40,570522.45
+2026-03-11,Manual entry - Stock yard settlement,50000.00,,385951.03
+2026-03-11,D,,156.70,388535.41
+2026-03-11,Supplier payment - O’Brien Décor & Sons,,3189.44,91170.01
+2026-03-11,Refund - Builder's World #2,,2981.44,193977.45
+2026-03-11,,297.31,,193796.79
+2026-03-11,Supplier payment - Heiton Steel,834.08,,
+2026-03-11,Supplier payment - Certa Ireland,,USD 652.22,-182196.58
+2026-03-11,Fee - Dún Laoghaire Marina,,2563.37,-180430.07
+2026-03-11,C,654.43,,-524661.51
+2026-03-11,,,135.96,-524525.55
+2026-03-11,Transfer - Project settlement,75000.00,,-658132.14
+2026-03-11,Customer receipt - Ace Property Care,,2038.62,
+2026-03-11,Supplier payment - Gyproc Saint-Gobain,1000.00,,-654066.14
+2026-03-11,Supplier payment - Irish Tar & Bitumen Suppliers,1000.00,,-654066.14
+2026-03-11,Customer receipt reversal - Howth Marine Services,,-518.61,-655209.38
+2026-03-11,F,,415.39,-1017867.54
+2026-03-11,,648.86,,-1018844.21
+2026-03-11,Customer receipt reversal - Liffey Fit-Outs Ltd,,-875.21,-1020633.71
+2026-03-11,Transfer - Project settlement,250000.00,,-1337934.44
+2026-03-11,Customer receipt reversal - Glasnevin Auto Repairs,,-1186.80,-1390542.84
+2026-03-11,Supplier payment - Dublin Port Company,GBP 703.15,,
+2026-03-11,Customer receipt reversal - Raheny Handyman Services,,-523.93,-1859811.72
+2026-03-11,Supplier payment - Murdock Builders Merchants,357.09,,-1859811.72
+2026-03-11,Supplier payment - Murdock Builders Merchants,357.09,,-1859811.72
+2026-03-12,Customer receipt - Northside Maintenance Ltd,,1804.57,45625.12
+2026-03-12,Supplier payment - Murdock Builders Merchants,589.07,,47628.36
+2026-03-12,Direct debit - Calor Ireland,3324.75,,63739.52
+2026-03-12,Customer receipt - Phoenix Carpentry,,773.53,75138.81
+2026-03-12,Customer receipt - Raheny Handyman Services,,1854.13,81494.30
+2026-03-12,Cash handling fee,82.47,,91044.32
+2026-03-12,AIB interest & charges,23.56,,121082.79
+2026-03-12,Customer receipt - Ace Property Care,,4711.52,151602.75
+2026-03-12,Customer receipt - Northside Maintenance Ltd,,2508.02,157095.98
+2026-03-12,Customer receipt - Harbour View Apartments OMC,,2853.03,161477.99
+2026-03-12,Customer receipt - Kelly Plumbing & Heating,,2214.78,163692.77
+2026-03-12,Supplier payment - Vodafone Ireland,940.83,,177486.22
+2026-03-12,Customer receipt - McGrath Electrical Services,,353.73,195176.86
+2026-03-12,Customer receipt - McGrath Electrical Services,,4162.25,252268.17
+2026-03-12,Customer receipt - Rathmines Office Park,,481.25,239941.80
+2026-03-12,Customer receipt - Foxrock Landscapes,,4174.09,275467.79
+2026-03-12,Customer receipt - Sweeney Joinery Ltd,,1896.80,297769.85
+2026-03-12,Customer receipt - East Coast Developments,,4840.95,305719.71
+2026-03-12,Customer receipt - Clontarf Community School,,1878.76,314147.10
+2026-03-12,Supplier payment - Kilsaran Concrete,1029.21,,316149.00
+2026-03-12,Customer receipt - Byrne Renovations,,3258.23,311909.65
+2026-03-12,Customer receipt - O'Connor Property Services,,2567.80,329626.78
+2026-03-12,Customer receipt - Rathmines Office Park,,1783.98,332398.04
+2026-03-12,Bank payment - CJ Sheeran Ltd,1528.16,,331913.45
+2026-03-12,Customer receipt - O'Connor Property Services,,1384.73,334546.23
+2026-03-12,Customer receipt - Murphy Builders Ltd,,4715.56,338734.69
+2026-03-12,Bank payment - Gyproc Saint-Gobain,1884.25,,348569.32
+2026-03-12,Direct debit - Sanbra Fyffe,136.08,,351875.67
+2026-03-12,AIB interest & charges,47.06,,343902.35
+2026-03-12,Customer receipt - Harbour View Apartments OMC,,769.22,353867.29
+2026-03-12,Supplier payment - Wavin Ireland,253.09,,353614.20
+2026-03-12,Supplier payment - Vodafone Ireland,456.88,,347943.88
+2026-03-12,Bank payment - Sanbra Fyffe,1807.80,,349513.43
+2026-03-12,Customer receipt - Northside Maintenance Ltd,,225.56,351538.20
+2026-03-12,Bank payment - Heat Merchants,1733.60,,340767.64
+2026-03-12,Customer receipt - Fairview Residents Association,,2861.54,343629.18
+2026-03-12,Cash handling fee,92.47,,358499.68
+2026-03-12,Bank payment - Kilsaran Concrete,3129.74,,370774.70
+2026-03-12,Customer receipt - Nolan Facilities Management,,845.36,397429.10
+2026-03-12,Supplier payment - AIB Merchant Services,531.46,,411772.46
+2026-03-12,Card terminal charges,32.42,,433942.48
+2026-03-12,Bank payment - Gyproc Saint-Gobain,2968.59,,437021.13
+2026-03-12,Customer receipt - Ace Property Care,,4310.83,442885.91
+2026-03-12,Direct debit - Virgin Media Business,3331.76,,448438.25
+2026-03-12,Customer receipt - Murphy Builders Ltd,,4554.76,455554.53
+2026-03-12,Customer receipt - Sweeney Joinery Ltd,,588.33,453200.06
+2026-03-12,Customer receipt - Glasnevin Auto Repairs,,572.54,436374.83
+2026-03-12,Customer receipt - Sweeney Joinery Ltd,,684.19,484735.70
+2026-03-12,AIB account fee,65.31,,474439.25
+2026-03-12,Direct debit - Electric Ireland,1321.50,,467155.54
+2026-03-12,Direct debit - Gyproc Saint-Gobain,2172.04,,468345.42
+2026-03-12,Bank payment - McMahons Builders Providers,3426.33,,465696.99
+2026-03-12,Customer receipt - Rathmines Office Park,,1018.27,483532.94
+2026-03-12,Customer receipt - Sweeney Joinery Ltd,,4763.32,517999.80
+2026-03-12,Direct debit - Irish Tar & Bitumen Suppliers,3467.59,,515635.64
+2026-03-12,Direct debit - Sanbra Fyffe,964.52,,525565.08
+2026-03-12,Customer receipt - Kelly Plumbing & Heating,,4069.58,529084.31
+2026-03-12,Customer receipt - Drumcondra Parish Centre,,1433.48,557176.43
+2026-03-12,Customer receipt - Liffey Fit-Outs Ltd,,3312.81,566402.77
+2026-03-12,Customer receipt - Byrne Renovations,,2524.30,596345.22
+2026-03-12,Customer receipt - Murphy Builders Ltd,,890.37,596286.55
+2026-03-12,Bank payment - Wurth Ireland Ltd,2761.55,,593806.31
+2026-03-12,Supplier payment - Gyproc Saint-Gobain,1936.36,,591068.86
+2026-03-12,Customer receipt - Templeogue Tidy Towns,,3937.66,614881.30
+2026-03-12,Supplier payment - Panda Recycling,GBP 1257.15,,464534.20
+2026-03-12,Receipt - St. Mary’s NS,,2854.40,386522.64
+2026-03-12,,340.15,,205883.28
+2026-03-12,Supplier payment - Capital Equipment,25000.00,,-73487.91
+2026-03-12,Manual entry - Stock yard settlement,25000.00,,-205006.83
+2026-03-12,Charge - Smith & Co. (North) *,,2603.89,-161170.21
+2026-03-12,,1773.66,,-222416.71
+2026-03-12,Customer receipt reversal - Fairview Residents Association,,-799.16,-657835.37
+2026-03-12,Fee - Dún Laoghaire Marina,,2238.18,-518963.58
+2026-03-12,Supplier payment - Certa Ireland,,USD 652.31,
+2026-03-12,Fee - Dún Laoghaire Marina,,1676.12,-1388866.72
+2026-03-12,Supplier payment - Capital Equipment,125000.00,,-1876147.63
+2026-03-12,Transfer - Project settlement,,99000.00,-1778924.49
+2026-03-13,Customer receipt - Malahide Estates Ltd,,2017.09,52726.46
+2026-03-13,Customer receipt - East Coast Developments,,4639.59,65898.11
+2026-03-13,Bank payment - Heiton Steel,918.18,,74165.53
+2026-03-13,Customer receipt - East Coast Developments,,2500.56,87022.70
+2026-03-13,Customer receipt - McGrath Electrical Services,,3100.19,88110.86
+2026-03-13,Customer receipt - Liffey Fit-Outs Ltd,,1049.88,89604.79
+2026-03-13,Customer receipt - Howth Marine Services,,2908.86,91126.79
+2026-03-13,Customer receipt - Foxrock Landscapes,,1117.27,91827.02
+2026-03-13,AIB interest & charges,92.61,,95147.86
+2026-03-13,Customer receipt - Murphy Builders Ltd,,4727.72,109983.44
+2026-03-13,Customer receipt - Clontarf Community School,,4299.93,114692.51
+2026-03-13,Customer receipt - O'Connor Property Services,,2317.64,128949.22
+2026-03-13,Supplier payment - Brooks Timber & Building Supplies,1610.16,,140409.47
+2026-03-13,Bank payment - KCC Building Products,1559.36,,155805.99
+2026-03-13,Customer receipt - Liffey Fit-Outs Ltd,,1439.49,159965.07
+2026-03-13,AIB account fee,45.30,,206805.32
+2026-03-13,Direct debit - Irish Wire Products Ltd,3107.24,,217015.28
+2026-03-13,Bank payment - Irish Wire Products Ltd,3257.54,,251338.43
+2026-03-13,Customer receipt - Murphy Builders Ltd,,3337.82,261182.59
+2026-03-13,Customer receipt - Ace Property Care,,3940.69,301710.54
+2026-03-13,Supplier payment - Electric Ireland,1207.85,,294063.73
+2026-03-13,Supplier payment - Glennon Brothers,575.73,,315088.33
+2026-03-13,Supplier payment - Sky Business,1100.97,,332725.74
+2026-03-13,Bank payment - Murdock Builders Merchants,1205.79,,331519.95
+2026-03-13,Supplier payment - Calor Ireland,3538.06,,329038.74
+2026-03-13,Customer receipt - Ace Property Care,,4332.80,337212.36
+2026-03-13,Direct debit - Glennon Brothers,1159.51,,334689.48
+2026-03-13,Customer receipt - Portmarnock Maintenance,,1108.08,352992.57
+2026-03-13,Customer receipt - Glasnevin Auto Repairs,,4114.62,352692.65
+2026-03-13,Bank payment - KCC Building Products,2346.13,,350252.48
+2026-03-13,Customer receipt - Clontarf Community School,,1718.35,359992.71
+2026-03-13,Customer receipt - Portmarnock Maintenance,,3774.34,364633.39
+2026-03-13,Customer receipt - Liffey Fit-Outs Ltd,,1899.55,374981.53
+2026-03-13,Bank payment - CJ Sheeran Ltd,890.77,,383635.11
+2026-03-13,Bank payment - Waterford Stanley,63.93,,397688.60
+2026-03-13,Card terminal charges,66.05,,395375.23
+2026-03-13,Cash handling fee,61.70,,390955.15
+2026-03-13,Customer receipt - Harbour View Apartments OMC,,3257.70,402712.24
+2026-03-13,Direct debit - Heat Merchants,1509.50,,409387.29
+2026-03-13,Direct debit - CJ Sheeran Ltd,1255.64,,417411.86
+2026-03-13,Customer receipt - Quinn Garden Services,,1837.22,424998.89
+2026-03-13,Customer receipt - Fairview Residents Association,,4641.08,432648.36
+2026-03-13,Customer receipt - East Coast Developments,,1834.46,440286.96
+2026-03-13,Customer receipt - Portmarnock Maintenance,,2057.66,465044.56
+2026-03-13,Supplier payment - Chadwicks Group,3114.35,,445388.43
+2026-03-13,Customer receipt - Clontarf Community School,,943.46,448277.32
+2026-03-13,Card terminal charges,24.77,,474965.56
+2026-03-13,Direct debit - Sky Business,195.12,,470348.98
+2026-03-13,Customer receipt - St. Brigid's GAA Club,,4438.80,471761.10
+2026-03-13,Customer receipt - Northside Maintenance Ltd,,1224.25,488250.55
+2026-03-13,Customer receipt - Malahide Estates Ltd,,146.74,482596.29
+2026-03-13,Direct debit - Dublin Port Company,3505.60,,480027.34
+2026-03-13,Customer receipt - Phoenix Carpentry,,1121.78,481112.91
+2026-03-13,Bank payment - Wavin Ireland,164.90,,487722.72
+2026-03-13,Supplier payment - Irish Tar & Bitumen Suppliers,2789.30,,570837.08
+2026-03-13,Customer receipt - Nolan Facilities Management,,3857.58,602378.05
+2026-03-13,,1294.23,,567961.78
+2026-03-13,Q,324.61,,460951.03
+2026-03-13,S,767.76,,90402.25
+2026-03-13,?,,793.92,194771.37
+2026-03-13,Transfer - Caffè Nero Fit-Out,1489.91,,204393.37
+2026-03-13,Zero adjustment,0.00,,204393.37
+2026-03-13,Customer receipt reversal - Malahide Estates Ltd,,-192.04,202191.25
+2026-03-13,,,684.65,202875.90
+2026-03-13,Customer receipt reversal - Sweeney Joinery Ltd,,-309.66,-98277.13
+2026-03-13,"Chargeback - ""Urgent"" Courier",1253.56,,-176113.87
+2026-03-13,Supplier payment - Capital Equipment,75000.00,,-220643.05
+2026-03-13,,,777.19,-655865.51
+2026-03-13,Manual zero post,,0.00,-521225.40
+2026-03-13,P,,23.64,-521201.76
+2026-03-13,K,530.82,,-895363.02
+2026-03-13,Customer receipt reversal - Donnelly Roofing,,-914.29,-1019758.50
+2026-03-13,Customer receipt reversal - St. Brigid's GAA Club,,-565.16,-966250.09
+2026-03-13,Manual adj. - Éire Fixings Ltd,,1740.01,-1089674.79
+2026-03-14,Customer receipt - Sweeney Joinery Ltd,,2822.57,48283.97
+2026-03-14,Supplier payment - Sky Business,1348.50,,45009.05
+2026-03-14,Supplier payment - Heat Merchants,2931.97,,57557.67
+2026-03-14,Card terminal charges,80.05,,65172.00
+2026-03-14,Cash handling fee,62.47,,79429.24
+2026-03-14,Customer receipt - Fairview Residents Association,,696.30,86831.57
+2026-03-14,Direct debit - Certa Ireland,2875.44,,91329.22
+2026-03-14,Bank payment - Gyproc Saint-Gobain,2024.97,,89304.25
+2026-03-14,Supplier payment - KCC Building Products,123.54,,105142.42
+2026-03-14,Direct debit - Screwfix Direct (Ireland) Ltd,704.50,,130185.45
+2026-03-14,Bank payment - Kilsaran Concrete,1170.47,,136041.54
+2026-03-14,Supplier payment - Irish Water,3586.59,,204776.07
+2026-03-14,Customer receipt - Sweeney Joinery Ltd,,3139.46,210333.54
+2026-03-14,Customer receipt - O'Connor Property Services,,4031.27,250680.61
+2026-03-14,Direct debit - Topline Burkes,2090.86,,260397.81
+2026-03-14,Customer receipt - Murphy Builders Ltd,,1405.98,297869.41
+2026-03-14,Customer receipt - Liffey Fit-Outs Ltd,,3268.78,384525.88
+2026-03-14,Customer receipt - Quinn Garden Services,,1953.94,397752.53
+2026-03-14,Customer receipt - Quinn Garden Services,,3444.89,399454.54
+2026-03-14,Direct debit - Waterford Stanley,1250.28,,414520.75
+2026-03-14,Customer receipt - Drumcondra Parish Centre,,1342.11,432228.06
+2026-03-14,Supplier payment - Sanbra Fyffe,1395.84,,416418.28
+2026-03-14,Customer receipt - Foxrock Landscapes,,642.92,415914.91
+2026-03-14,Supplier payment - CJ Sheeran Ltd,2887.95,,407410.66
+2026-03-14,Direct debit - Murdock Builders Merchants,3516.70,,428750.96
+2026-03-14,Supplier payment - McMahons Builders Providers,593.21,,441027.50
+2026-03-14,Direct debit - Panda Recycling,2369.40,,443845.38
+2026-03-14,Customer receipt - Murphy Builders Ltd,,4150.39,444418.39
+2026-03-14,Customer receipt - Howth Marine Services,,3156.43,460667.76
+2026-03-14,Customer receipt - Murphy Builders Ltd,,650.08,455579.37
+2026-03-14,Card terminal charges,87.81,,437606.70
+2026-03-14,AIB account fee,64.71,,448824.27
+2026-03-14,Bank payment - Dulux Decorator Centre,660.19,,448400.75
+2026-03-14,Customer receipt - Byrne Renovations,,3284.46,459021.09
+2026-03-14,Supplier payment - Flogas Ireland,299.28,,460324.36
+2026-03-14,Customer receipt - St. Brigid's GAA Club,,2401.05,468322.18
+2026-03-14,Customer receipt - Clontarf Community School,,203.56,456235.94
+2026-03-14,Bank payment - Irish Tar & Bitumen Suppliers,1655.88,,460166.02
+2026-03-14,Customer receipt - Nolan Facilities Management,,1952.98,474689.75
+2026-03-14,AIB account fee,51.00,,469098.20
+2026-03-14,Customer receipt - Byrne Renovations,,1557.56,470854.91
+2026-03-14,Customer receipt - Clontarf Community School,,3388.56,470544.10
+2026-03-14,Customer receipt - Raheny Handyman Services,,4713.92,484845.09
+2026-03-14,Supplier payment - Chadwicks Group,2168.23,,479958.66
+2026-03-14,Customer receipt - East Coast Developments,,1603.92,522224.02
+2026-03-14,Customer receipt - Raheny Handyman Services,,4341.53,523769.77
+2026-03-14,Bank payment - Wavin Ireland,1366.05,,553747.85
+2026-03-14,Customer receipt - Donnelly Roofing,,2604.56,558092.25
+2026-03-14,Supplier payment - Vodafone Ireland,605.16,,563160.26
+2026-03-14,Customer receipt - Portmarnock Maintenance,,1261.66,588044.59
+2026-03-14,Direct debit - Eir Business,607.86,,604402.70
+2026-03-14,Customer receipt - Quinn Garden Services,,596.36,604156.67
+2026-03-14,Customer receipt - O'Connor Property Services,,2769.62,626622.49
+2026-03-14,Manual entry - Stock yard settlement,250000.00,,87980.57
+2026-03-14,Payment - Connolly's Plumbing/Heating,,2085.21,196856.58
+2026-03-14,Supplier payment - O’Brien Décor & Sons,1363.81,,-48487.91
+2026-03-14,Transfer - Project settlement,25000.00,,-98487.91
+2026-03-14,Receipt - St. Mary’s NS,150.76,,-172202.75
+2026-03-14,"Chargeback - ""Urgent"" Courier",2306.02,,-181774.10
+2026-03-14,System carry forward,0.00,,-163060.29
+2026-03-14,Fee - Dún Laoghaire Marina,2325.25,,-523377.22
+2026-03-14,Supplier payment - Electric Ireland,GBP 789.07,,
+2026-03-14,Supplier payment - Dulux Decorator Centre,1000.00,,-893670.39
+2026-03-14,Supplier payment - Glennon Brothers,1000.00,,-893670.39
+2026-03-14,Supplier payment - Murdock Builders Merchants,1250.00,,-893670.39
+2026-03-14,Supplier payment - KCC Building Products,1250.00,,-893670.39
+2026-03-14,P,381.64,,-966012.69
+2026-03-14,Supplier payment - Sanbra Fyffe,2000.00,,-1087886.94
+2026-03-14,Supplier payment - Wurth Ireland Ltd,2000.00,,-1087886.94
+2026-03-14,System carry forward,0.00,,-1790032.49
+2026-03-14,Q,,311.85,-1776655.79
+2026-03-15,Bank payment - Dublin Port Company,516.40,,65954.11
+2026-03-15,Customer receipt - Foxrock Landscapes,,2989.00,71731.10
+2026-03-15,Customer receipt - Rathmines Office Park,,1262.02,67370.84
+2026-03-15,Customer receipt - Sweeney Joinery Ltd,,2006.76,77145.57
+2026-03-15,Direct debit - Kilsaran Concrete,1295.94,,80221.90
+2026-03-15,Customer receipt - Drumcondra Parish Centre,,3196.75,81651.82
+2026-03-15,Customer receipt - Harbour View Apartments OMC,,4669.44,79704.31
+2026-03-15,Supplier payment - Murdock Builders Merchants,1771.83,,83106.41
+2026-03-15,Customer receipt - Foxrock Landscapes,,4699.31,88019.71
+2026-03-15,AIB interest & charges,27.05,,87992.66
+2026-03-15,Bank payment - Screwfix Direct (Ireland) Ltd,3179.47,,89710.15
+2026-03-15,Customer receipt - Fairview Residents Association,,3170.62,106201.61
+2026-03-15,Customer receipt - Quinn Garden Services,,2094.57,136764.98
+2026-03-15,Customer receipt - Ace Property Care,,1237.76,136319.06
+2026-03-15,Supplier payment - Kilsaran Concrete,57.65,,158986.37
+2026-03-15,Supplier payment - Flogas Ireland,2705.21,,158624.96
+2026-03-15,Bank payment - Dulux Decorator Centre,735.62,,203969.81
+2026-03-15,Customer receipt - Quinn Garden Services,,1110.36,254595.97
+2026-03-15,Supplier payment - AIB Merchant Services,3075.24,,239460.55
+2026-03-15,Supplier payment - Kilsaran Concrete,2437.35,,251058.93
+2026-03-15,Cash handling fee,34.15,,284106.98
+2026-03-15,Bank payment - Wavin Ireland,2752.84,,273597.70
+2026-03-15,Direct debit - Irish Water,484.94,,315664.06
+2026-03-15,Supplier payment - CJ Sheeran Ltd,3165.51,,316836.09
+2026-03-15,Customer receipt - Castleknock Tennis Club,,641.18,330267.96
+2026-03-15,Customer receipt - Donnelly Roofing,,1315.55,335878.88
+2026-03-15,Direct debit - Screwfix Direct (Ireland) Ltd,680.90,,352011.75
+2026-03-15,Direct debit - Irish Tar & Bitumen Suppliers,650.98,,351262.77
+2026-03-15,Supplier payment - Gyproc Saint-Gobain,3574.43,,346822.46
+2026-03-15,Bank payment - Brooks Timber & Building Supplies,1387.82,,345434.64
+2026-03-15,Bank payment - Sanbra Fyffe,749.47,,347895.44
+2026-03-15,Direct debit - Wurth Ireland Ltd,2078.72,,374005.71
+2026-03-15,Customer receipt - O'Connor Property Services,,4296.50,380065.31
+2026-03-15,Customer receipt - Howth Marine Services,,785.55,377994.63
+2026-03-15,Bank payment - Heat Merchants,1524.40,,396990.94
+2026-03-15,Direct debit - Waterford Stanley,3399.31,,410974.36
+2026-03-15,Supplier payment - Waterford Stanley,3375.50,,428852.56
+2026-03-15,Bank payment - Heat Merchants,1357.40,,416581.09
+2026-03-15,Customer receipt - Greenline Civil Works,,658.70,414585.93
+2026-03-15,Direct debit - Screwfix Direct (Ireland) Ltd,1036.59,,459922.58
+2026-03-15,Customer receipt - Ace Property Care,,1514.86,461425.03
+2026-03-15,Supplier payment - Brooks Timber & Building Supplies,922.50,,452611.73
+2026-03-15,Customer receipt - Malahide Estates Ltd,,3224.10,439598.93
+2026-03-15,Customer receipt - Sweeney Joinery Ltd,,1329.59,447333.86
+2026-03-15,AIB interest & charges,76.52,,450704.71
+2026-03-15,Customer receipt - Castleknock Tennis Club,,1645.43,455736.63
+2026-03-15,Supplier payment - Murdock Builders Merchants,986.17,,456348.21
+2026-03-15,Customer receipt - Fairview Residents Association,,690.04,468204.71
+2026-03-15,Customer receipt - Liffey Fit-Outs Ltd,,1441.34,461589.33
+2026-03-15,Direct debit - KCC Building Products,3484.40,,480245.60
+2026-03-15,Bank payment - Irish Tar & Bitumen Suppliers,3272.01,,469123.32
+2026-03-15,Supplier payment - Flogas Ireland,3052.74,,480834.15
+2026-03-15,Customer receipt - Ace Property Care,,3252.30,534836.55
+2026-03-15,Customer receipt - Murphy Builders Ltd,,748.81,557925.24
+2026-03-15,AIB account fee,66.05,,594201.63
+2026-03-15,Customer receipt - Donnelly Roofing,,952.77,595154.40
+2026-03-15,Customer receipt - Liffey Fit-Outs Ltd,,1896.61,604274.66
+2026-03-15,Customer receipt - St. Brigid's GAA Club,,2279.29,596096.44
+2026-03-15,Cash handling fee,48.69,,596567.86
+2026-03-15,Customer receipt - Castleknock Tennis Club,,3177.52,612323.81
+2026-03-15,Customer receipt - Ace Property Care,,3850.61,621761.35
+2026-03-15,Card terminal charges,94.59,,626527.90
+2026-03-15,Supplier payment - AIB Merchant Services,1250.00,,570522.45
+2026-03-15,Supplier payment - Vodafone Ireland,1250.00,,570522.45
+2026-03-15,Supplier payment - Sky Business,2000.00,,388378.71
+2026-03-15,Supplier payment - Virgin Media Business,2000.00,,388378.71
+2026-03-15,Supplier payment - Topline Burkes,,USD 959.31,205883.28
+2026-03-15,,810.34,,202383.29
+2026-03-15,P,430.23,,-182993.44
+2026-03-15,Zero adjustment,,0.00,-172202.75
+2026-03-15,Supplier payment - Wavin Ireland,,USD 1937.22,
+2026-03-15,Manual adj. - Éire Fixings Ltd,552.93,,-526021.78
+2026-03-15,F,668.07,,-655131.94
+2026-03-15,Zero adjustment,0.00,,-654066.14
+2026-03-15,Transfer - Project settlement,,42000.00,-615835.37
+2026-03-15,Customer receipt reversal - East Coast Developments,,-208.67,-619697.30
+2026-03-15,,,1692.63,-893670.39
+2026-03-15,Supplier payment - Sanbra Fyffe,1250.00,,-893670.39
+2026-03-15,Supplier payment - Irish Water,1250.00,,-893670.39
+2026-03-15,,1324.82,,-1020166.98
+2026-03-15,Supplier payment - Capital Equipment,,99000.00,-916397.90
+2026-03-15,System carry forward,,0.00,-1415559.15
+2026-03-15,Payment - Connolly's Plumbing/Heating,113.42,,-1775231.32
+2026-03-15,System carry forward,,0.00,-1733376.93
+2026-03-16,Customer receipt - Northside Maintenance Ltd,,2022.77,50808.99
+2026-03-16,Direct debit - Kilsaran Concrete,1061.36,,47794.51
+2026-03-16,AIB interest & charges,50.31,,66517.85
+2026-03-16,Direct debit - Chadwicks Group,3322.66,,67064.27
+2026-03-16,Supplier payment - Sanbra Fyffe,2022.92,,56003.21
+2026-03-16,Customer receipt - Rathmines Office Park,,4058.30,81203.87
+2026-03-16,Customer receipt - Raheny Handyman Services,,3048.39,85252.66
+2026-03-16,Customer receipt - Northside Maintenance Ltd,,3894.12,90751.33
+2026-03-16,Customer receipt - Nolan Facilities Management,,141.96,88801.76
+2026-03-16,Direct debit - Gyproc Saint-Gobain,2666.49,,86135.27
+2026-03-16,Customer receipt - Liffey Fit-Outs Ltd,,2724.26,92434.41
+2026-03-16,Supplier payment - Vodafone Ireland,1585.86,,91077.65
+2026-03-16,Supplier payment - Dublin Port Company,972.41,,104170.01
+2026-03-16,Direct debit - Glennon Brothers,1548.39,,104439.06
+2026-03-16,Supplier payment - McMahons Builders Providers,3578.82,,129937.79
+2026-03-16,Supplier payment - Vodafone Ireland,3060.75,,155925.62
+2026-03-16,Customer receipt - St. Brigid's GAA Club,,4453.29,162606.23
+2026-03-16,Customer receipt - East Coast Developments,,3034.97,157460.58
+2026-03-16,Customer receipt - Donnelly Roofing,,4181.59,221196.87
+2026-03-16,Customer receipt - Howth Marine Services,,1213.89,238610.67
+2026-03-16,Direct debit - Virgin Media Business,2570.02,,245611.76
+2026-03-16,Bank payment - Certa Ireland,3403.86,,273023.59
+2026-03-16,Customer receipt - Murphy Builders Ltd,,2631.66,318754.32
+2026-03-16,Customer receipt - Portmarnock Maintenance,,832.02,330832.06
+2026-03-16,Customer receipt - Greenline Civil Works,,3779.70,332063.27
+2026-03-16,AIB account fee,29.89,,335848.99
+2026-03-16,Direct debit - Glennon Brothers,2479.47,,350513.10
+2026-03-16,Bank payment - Dulux Decorator Centre,916.37,,344042.44
+2026-03-16,Customer receipt - Raheny Handyman Services,,869.10,351031.81
+2026-03-16,Customer receipt - Northside Maintenance Ltd,,1195.47,351719.49
+2026-03-16,Customer receipt - Nolan Facilities Management,,1428.50,364409.41
+2026-03-16,AIB interest & charges,31.10,,376084.43
+2026-03-16,Customer receipt - Portmarnock Maintenance,,3861.67,373352.42
+2026-03-16,Supplier payment - Grant Engineering Ireland,3011.30,,370341.12
+2026-03-16,Supplier payment - Murdock Builders Merchants,3019.09,,393629.23
+2026-03-16,Bank payment - Kilsaran Concrete,585.32,,401042.86
+2026-03-16,Customer receipt - East Coast Developments,,569.21,417724.80
+2026-03-16,Customer receipt - Donnelly Roofing,,1539.94,418149.86
+2026-03-16,Customer receipt - Fairview Residents Association,,4510.02,438452.50
+2026-03-16,Direct debit - McMahons Builders Providers,2942.06,,436656.87
+2026-03-16,Customer receipt - Murphy Builders Ltd,,363.95,451503.20
+2026-03-16,Customer receipt - Fairview Residents Association,,3903.10,464733.40
+2026-03-16,Supplier payment - Heat Merchants,3387.64,,459127.67
+2026-03-16,Customer receipt - Drumcondra Parish Centre,,2549.14,477498.82
+2026-03-16,Supplier payment - AIB Merchant Services,1744.50,,469361.70
+2026-03-16,Customer receipt - Clontarf Community School,,1907.55,475364.09
+2026-03-16,Direct debit - Murdock Builders Merchants,380.87,,484702.12
+2026-03-16,Customer receipt - Kelly Plumbing & Heating,,4147.84,491870.56
+2026-03-16,Bank payment - Topline Burkes,1427.66,,508442.71
+2026-03-16,Customer receipt - Kelly Plumbing & Heating,,2410.37,551995.29
+2026-03-16,Customer receipt - St. Brigid's GAA Club,,3607.49,560427.60
+2026-03-16,Customer receipt - Quinn Garden Services,,4355.66,563765.42
+2026-03-16,Supplier payment - Panda Recycling,1157.77,,599733.79
+2026-03-16,Supplier payment - Screwfix Direct (Ireland) Ltd,,USD 1011.47,623241.30
+2026-03-16,Supplier payment - Capital Equipment,50000.00,,338726.48
+2026-03-16,Fee - Dún Laoghaire Marina,,412.83,337980.57
+2026-03-16,Customer receipt - Harbour View Apartments OMC,,2694.55,
+2026-03-16,Payment - ACME Tools [Ireland],1197.90,,189749.66
+2026-03-16,Zero adjustment,0.00,,194212.48
+2026-03-16,Customer receipt reversal - Raheny Handyman Services,,-563.22,-96588.10
+2026-03-16,Customer receipt reversal - Dublin Bay Construction Ltd,,-550.58,-158661.26
+2026-03-16,,960.28,,-206332.38
+2026-03-16,Supplier payment - Panda Recycling,875.75,,
+2026-03-16,Supplier payment - Heat Merchants,GBP 1280.44,,-656642.70
+2026-03-16,Customer receipt - Glasnevin Auto Repairs,,2225.69,
+2026-03-16,,385.48,,-1792767.92
+2026-03-16,Supplier payment - Irish Wire Products Ltd,GBP 318.05,,-1877924.49
+2026-03-16,,145.61,,-1733376.93
+2026-03-16,Supplier payment - Heiton Steel,876.92,,-1859811.72
+2026-03-16,Supplier payment - Heiton Steel,876.92,,-1859811.72
+2026-03-16,Supplier payment - Electric Ireland,2180.00,,-1859811.72
+2026-03-16,Supplier payment - Electric Ireland,2180.00,,-1859811.72
+2026-03-16,Supplier payment - Irish Tar & Bitumen Suppliers,626.55,,-1859811.72
+2026-03-16,Supplier payment - Irish Tar & Bitumen Suppliers,626.55,,-1859811.72
+2026-03-17,Bank payment - Heat Merchants,1663.05,,41230.20
+2026-03-17,Customer receipt - Foxrock Landscapes,,1834.28,75414.31
+2026-03-17,Direct debit - Virgin Media Business,940.82,,61781.64
+2026-03-17,Direct debit - Irish Water,3596.23,,76467.51
+2026-03-17,Direct debit - Irish Water,3024.20,,85731.89
+2026-03-17,Customer receipt - Harbour View Apartments OMC,,751.56,89538.94
+2026-03-17,Supplier payment - Brooks Timber & Building Supplies,1022.03,,93215.67
+2026-03-17,Direct debit - Panda Recycling,1127.76,,100299.87
+2026-03-17,Customer receipt - Templeogue Tidy Towns,,4707.58,111185.89
+2026-03-17,Customer receipt - Howth Marine Services,,1824.96,161330.17
+2026-03-17,Customer receipt - O'Connor Property Services,,748.81,166334.83
+2026-03-17,Direct debit - Wurth Ireland Ltd,3490.29,,181546.58
+2026-03-17,Customer receipt - Nolan Facilities Management,,1465.62,208280.65
+2026-03-17,Customer receipt - Drumcondra Parish Centre,,2252.70,205611.68
+2026-03-17,Bank payment - Kilsaran Concrete,1227.63,,219969.24
+2026-03-17,Customer receipt - St. Brigid's GAA Club,,4041.96,231795.83
+2026-03-17,Customer receipt - Raheny Handyman Services,,4604.17,236400.00
+2026-03-17,Cash handling fee,92.85,,252620.38
+2026-03-17,Supplier payment - Certa Ireland,738.29,,273421.91
+2026-03-17,Direct debit - Flogas Ireland,3615.41,,279344.69
+2026-03-17,Direct debit - Virgin Media Business,567.00,,294291.71
+2026-03-17,Customer receipt - Quinn Garden Services,,2218.21,314728.35
+2026-03-17,Customer receipt - Harbour View Apartments OMC,,3501.44,314243.25
+2026-03-17,Customer receipt - Greenline Civil Works,,4511.75,335388.47
+2026-03-17,Customer receipt - Phoenix Carpentry,,1013.81,330466.83
+2026-03-17,Supplier payment - Sky Business,2952.79,,335785.73
+2026-03-17,Supplier payment - Certa Ireland,2635.98,,344593.50
+2026-03-17,Customer receipt - Byrne Renovations,,3291.38,351703.96
+2026-03-17,Bank payment - Screwfix Direct (Ireland) Ltd,1312.02,,342730.42
+2026-03-17,Direct debit - Panda Recycling,1703.25,,347660.95
+2026-03-17,Card terminal charges,30.75,,373705.42
+2026-03-17,Customer receipt - Nolan Facilities Management,,1182.99,394043.53
+2026-03-17,Customer receipt - Dublin Bay Construction Ltd,,2617.32,396583.74
+2026-03-17,Direct debit - Vodafone Ireland,1036.42,,401675.82
+2026-03-17,Customer receipt - Liffey Fit-Outs Ltd,,4383.71,418792.38
+2026-03-17,Card terminal charges,94.03,,414426.72
+2026-03-17,Direct debit - Heiton Steel,1299.35,,426103.76
+2026-03-17,Supplier payment - Certa Ireland,1454.32,,431194.04
+2026-03-17,Customer receipt - McGrath Electrical Services,,4413.36,430178.20
+2026-03-17,Customer receipt - Dublin Bay Construction Ltd,,4395.87,453558.95
+2026-03-17,Customer receipt - Harbour View Apartments OMC,,422.94,460098.15
+2026-03-17,Direct debit - Sky Business,2597.81,,438004.24
+2026-03-17,Customer receipt - Rathmines Office Park,,2668.97,448888.98
+2026-03-17,Customer receipt - McGrath Electrical Services,,3938.30,464217.53
+2026-03-17,Bank payment - Irish Tar & Bitumen Suppliers,3514.36,,458857.13
+2026-03-17,Customer receipt - Glasnevin Auto Repairs,,3035.52,466234.90
+2026-03-17,Bank payment - Irish Tar & Bitumen Suppliers,2627.34,,465577.37
+2026-03-17,Customer receipt - Kelly Plumbing & Heating,,626.87,466204.24
+2026-03-17,Supplier payment - Sanbra Fyffe,846.49,,474474.52
+2026-03-17,Customer receipt - Howth Marine Services,,801.88,474990.33
+2026-03-17,Bank payment - Glennon Brothers,675.46,,472281.55
+2026-03-17,AIB interest & charges,75.12,,484628.64
+2026-03-17,Customer receipt - Harbour View Apartments OMC,,4239.61,528009.38
+2026-03-17,Customer receipt - Murphy Builders Ltd,,2103.74,561522.59
+2026-03-17,Direct debit - Heiton Steel,1494.31,,557983.94
+2026-03-17,Customer receipt - Dublin Bay Construction Ltd,,3213.67,596636.96
+2026-03-17,Supplier payment - Calor Ireland,3286.60,,623241.30
+2026-03-17,F,752.03,,568779.70
+2026-03-17,System carry forward,,0.00,460951.03
+2026-03-17,Customer receipt reversal - Sweeney Joinery Ltd,,-93.87,387017.56
+2026-03-17,,465.14,,-182563.21
+2026-03-17,Manual adj. - Éire Fixings Ltd,1482.00,,-174860.31
+2026-03-17,System carry forward,0.00,,-176113.87
+2026-03-17,Supplier payment - Kilsaran Concrete,1250.00,,-654463.87
+2026-03-17,Supplier payment - Panda Recycling,1250.00,,-654463.87
+2026-03-17,Supplier payment - Screwfix Direct (Ireland) Ltd,2000.00,,-654463.87
+2026-03-17,Supplier payment - Eir Business,2000.00,,-654463.87
+2026-03-17,,,1608.68,-654066.14
+2026-03-17,,1681.35,,-655747.49
+2026-03-17,Supplier payment - Flogas Ireland,GBP 362.74,,-1020166.98
+2026-03-17,Customer receipt - Byrne Renovations,,1770.55,
+2026-03-17,Fee - Dún Laoghaire Marina,,2556.45,-1407743.02
+2026-03-17,H,,348.25,-1415559.15
+2026-03-17,Supplier payment - Wurth Ireland Ltd,490.32,,
+2026-03-17,Manual zero post,,0.00,-1877924.49
+2026-03-17,Manual entry - Stock yard settlement,125000.00,,-1858376.93
+2026-03-17,Supplier payment - CJ Sheeran Ltd,1440.84,,-1859811.72
+2026-03-17,Supplier payment - CJ Sheeran Ltd,1440.84,,-1859811.72
+2026-03-17,Supplier payment - Irish Tar & Bitumen Suppliers,508.10,,-1859811.72
+2026-03-17,Supplier payment - Irish Tar & Bitumen Suppliers,508.10,,-1859811.72
+2026-03-17,Supplier payment - Glennon Brothers,552.02,,-1859811.72
+2026-03-17,Supplier payment - Glennon Brothers,552.02,,-1859811.72
+2026-03-17,Supplier payment - Wavin Ireland,1761.45,,-1859811.72
+2026-03-17,Supplier payment - Wavin Ireland,1761.45,,-1859811.72
+2026-03-18,Supplier payment - Kilsaran Concrete,2141.67,,46142.30
+2026-03-18,Customer receipt - Phoenix Carpentry,,4436.51,68742.10
+2026-03-18,Supplier payment - AIB Merchant Services,367.51,,79017.40
+2026-03-18,Customer receipt - O'Connor Property Services,,4687.78,84392.09
+2026-03-18,Customer receipt - Kelly Plumbing & Heating,,950.43,92028.08
+2026-03-18,Customer receipt - Ace Property Care,,1865.24,93893.32
+2026-03-18,Customer receipt - Greenline Civil Works,,555.70,141304.53
+2026-03-18,Customer receipt - St. Brigid's GAA Club,,4423.78,145287.33
+2026-03-18,Customer receipt - Portmarnock Maintenance,,1547.96,170238.29
+2026-03-18,Supplier payment - Electric Ireland,431.15,,191762.62
+2026-03-18,Direct debit - Irish Wire Products Ltd,1626.87,,203984.81
+2026-03-18,Supplier payment - KCC Building Products,1827.53,,249444.41
+2026-03-18,Direct debit - Gyproc Saint-Gobain,436.14,,255844.39
+2026-03-18,Customer receipt - Malahide Estates Ltd,,2356.11,260718.26
+2026-03-18,Customer receipt - Ace Property Care,,4696.09,323450.41
+2026-03-18,Supplier payment - Wurth Ireland Ltd,392.78,,321888.18
+2026-03-18,Customer receipt - Quinn Garden Services,,2183.43,332576.80
+2026-03-18,Supplier payment - Eir Business,1449.21,,330614.06
+2026-03-18,Direct debit - Irish Water,1527.02,,334094.12
+2026-03-18,Direct debit - Heat Merchants,2392.87,,337009.66
+2026-03-18,Customer receipt - Drumcondra Parish Centre,,3881.09,350736.64
+2026-03-18,Customer receipt - Nolan Facilities Management,,3323.94,350827.51
+2026-03-18,AIB interest & charges,80.91,,352681.71
+2026-03-18,Bank payment - Waterford Stanley,3582.92,,373195.47
+2026-03-18,Supplier payment - Irish Tar & Bitumen Suppliers,3612.24,,370093.18
+2026-03-18,Customer receipt - Raheny Handyman Services,,2702.59,396746.12
+2026-03-18,Customer receipt - Portmarnock Maintenance,,1351.93,404023.49
+2026-03-18,Customer receipt - Rathmines Office Park,,1514.06,416207.56
+2026-03-18,Customer receipt - Northside Maintenance Ltd,,1287.21,420414.98
+2026-03-18,Customer receipt - Donnelly Roofing,,3328.87,446214.78
+2026-03-18,Direct debit - Calor Ireland,2589.88,,442798.55
+2026-03-18,Supplier payment - Heat Merchants,2822.35,,435569.39
+2026-03-18,Customer receipt - O'Connor Property Services,,4025.21,443474.08
+2026-03-18,Customer receipt - Northside Maintenance Ltd,,886.26,446220.01
+2026-03-18,Customer receipt - Byrne Renovations,,829.73,457177.94
+2026-03-18,Bank payment - Topline Burkes,3574.95,,486726.15
+2026-03-18,Direct debit - Kilsaran Concrete,461.08,,472473.69
+2026-03-18,Customer receipt - Phoenix Carpentry,,1695.44,473456.54
+2026-03-18,Direct debit - Screwfix Direct (Ireland) Ltd,2340.88,,487887.62
+2026-03-18,Direct debit - Vodafone Ireland,1545.86,,509870.37
+2026-03-18,Customer receipt - Castleknock Tennis Club,,260.44,516827.18
+2026-03-18,Supplier payment - Topline Burkes,1568.70,,525044.53
+2026-03-18,Customer receipt - East Coast Developments,,4471.76,540147.64
+2026-03-18,Bank payment - Dulux Decorator Centre,3315.64,,554609.60
+2026-03-18,Bank payment - Glennon Brothers,1045.09,,559418.85
+2026-03-18,Supplier payment - Heiton Steel,2273.39,,595784.31
+2026-03-18,Direct debit - Screwfix Direct (Ireland) Ltd,2474.75,,595164.09
+2026-03-18,Bank payment - Screwfix Direct (Ireland) Ltd,2846.91,,607994.28
+2026-03-18,Customer receipt - Malahide Estates Ltd,,2505.01,604904.14
+2026-03-18,Direct debit - Flogas Ireland,756.74,,614974.31
+2026-03-18,Customer receipt - McGrath Electrical Services,,2099.66,626949.86
+2026-03-18,Manual entry - Stock yard settlement,25000.00,,-147997.02
+2026-03-18,,430.57,,-197569.77
+2026-03-18,W,620.50,,-158110.68
+2026-03-18,Supplier payment - Brooks Timber & Building Supplies,750.00,,-178858.22
+2026-03-18,Supplier payment - Screwfix Direct (Ireland) Ltd,750.00,,-178858.22
+2026-03-18,Supplier payment - Dublin Port Company,750.00,,-618403.32
+2026-03-18,Supplier payment - Calor Ireland,750.00,,-618403.32
+2026-03-18,Transfer - Project settlement,75000.00,,-844832.20
+2026-03-18,V,489.82,,-1751257.74
+2026-03-18,Supplier payment - Panda Recycling,2088.22,,-1859811.72
+2026-03-18,Supplier payment - Panda Recycling,2088.22,,-1859811.72
+2026-03-19,Customer receipt - Ace Property Care,,3104.71,44720.41
+2026-03-19,AIB interest & charges,13.26,,44707.15
+2026-03-19,Supplier payment - Electric Ireland,1754.12,,43623.78
+2026-03-19,Customer receipt - Sweeney Joinery Ltd,,4608.78,60150.94
+2026-03-19,Bank payment - Waterford Stanley,3024.57,,58026.13
+2026-03-19,Supplier payment - Glennon Brothers,157.33,,85574.56
+2026-03-19,Card terminal charges,68.06,,94237.70
+2026-03-19,Customer receipt - East Coast Developments,,1181.43,101481.30
+2026-03-19,Customer receipt - Kelly Plumbing & Heating,,1883.82,137554.37
+2026-03-19,Direct debit - Dublin Port Company,110.66,,142084.06
+2026-03-19,Direct debit - Sky Business,98.48,,140863.55
+2026-03-19,Customer receipt - Glasnevin Auto Repairs,,3238.03,159044.02
+2026-03-19,Customer receipt - Sweeney Joinery Ltd,,2596.59,168690.33
+2026-03-19,Customer receipt - Liffey Fit-Outs Ltd,,935.56,181025.56
+2026-03-19,Customer receipt - Howth Marine Services,,4036.50,203167.76
+2026-03-19,Direct debit - Irish Wire Products Ltd,49.68,,203118.08
+2026-03-19,Customer receipt - Dublin Bay Construction Ltd,,3514.22,227753.87
+2026-03-19,Customer receipt - Raheny Handyman Services,,3641.38,263248.39
+2026-03-19,Bank payment - Wavin Ireland,1202.18,,274160.20
+2026-03-19,Direct debit - Brooks Timber & Building Supplies,3381.41,,275963.28
+2026-03-19,Supplier payment - Gyproc Saint-Gobain,3463.24,,311625.09
+2026-03-19,Direct debit - Waterford Stanley,491.73,,318603.96
+2026-03-19,Customer receipt - Glasnevin Auto Repairs,,1075.63,316351.36
+2026-03-19,Customer receipt - Liffey Fit-Outs Ltd,,1791.28,321874.24
+2026-03-19,Direct debit - CJ Sheeran Ltd,241.78,,336970.58
+2026-03-19,Supplier payment - McMahons Builders Providers,3285.42,,334563.33
+2026-03-19,Customer receipt - Murphy Builders Ltd,,1967.44,346120.35
+2026-03-19,Customer receipt - Murphy Builders Ltd,,653.60,352357.56
+2026-03-19,Supplier payment - Topline Burkes,2500.25,,346657.53
+2026-03-19,Customer receipt - Malahide Estates Ltd,,3977.73,347503.57
+2026-03-19,Customer receipt - Portmarnock Maintenance,,4581.52,348400.76
+2026-03-19,Direct debit - Irish Water,3114.79,,348604.70
+2026-03-19,Customer receipt - St. Brigid's GAA Club,,224.02,351762.22
+2026-03-19,Direct debit - Grant Engineering Ireland,94.75,,352586.96
+2026-03-19,Card terminal charges,35.16,,358592.15
+2026-03-19,Customer receipt - Quinn Garden Services,,148.86,371804.15
+2026-03-19,Customer receipt - Raheny Handyman Services,,3048.24,376243.71
+2026-03-19,Customer receipt - Raheny Handyman Services,,3183.63,396648.32
+2026-03-19,Customer receipt - Clontarf Community School,,2698.52,406722.01
+2026-03-19,Customer receipt - Donnelly Roofing,,1030.36,413723.66
+2026-03-19,Customer receipt - Malahide Estates Ltd,,3415.99,417814.12
+2026-03-19,Supplier payment - Irish Water,3467.57,,416947.41
+2026-03-19,Direct debit - Calor Ireland,888.27,,415026.64
+2026-03-19,Customer receipt - Ace Property Care,,4271.47,413334.12
+2026-03-19,Direct debit - Topline Burkes,2437.33,,410896.79
+2026-03-19,Supplier payment - Irish Water,670.77,,437082.59
+2026-03-19,Bank payment - Grant Engineering Ireland,2793.64,,434288.95
+2026-03-19,Customer receipt - Glasnevin Auto Repairs,,3796.70,433974.90
+2026-03-19,Supplier payment - Screwfix Direct (Ireland) Ltd,845.96,,445604.82
+2026-03-19,Customer receipt - Northside Maintenance Ltd,,4704.39,463879.72
+2026-03-19,Supplier payment - Electric Ireland,2296.61,,453534.23
+2026-03-19,AIB interest & charges,74.51,,453077.30
+2026-03-19,Direct debit - Topline Burkes,654.15,,452423.15
+2026-03-19,Customer receipt - Kelly Plumbing & Heating,,1523.06,450154.23
+2026-03-19,Customer receipt - Howth Marine Services,,3395.17,466618.19
+2026-03-19,Card terminal charges,40.75,,465962.54
+2026-03-19,Customer receipt - Drumcondra Parish Centre,,3120.46,454169.39
+2026-03-19,Customer receipt - Portmarnock Maintenance,,2814.63,477253.88
+2026-03-19,Supplier payment - Wavin Ireland,1380.60,,467322.30
+2026-03-19,Card terminal charges,36.21,,479991.13
+2026-03-19,Direct debit - AIB Merchant Services,1818.81,,475509.60
+2026-03-19,Customer receipt - McGrath Electrical Services,,2896.32,482126.89
+2026-03-19,Customer receipt - Greenline Civil Works,,2475.61,508924.76
+2026-03-19,Customer receipt - Fairview Residents Association,,4311.72,513236.48
+2026-03-19,Customer receipt - Murphy Builders Ltd,,1115.53,520972.56
+2026-03-19,Supplier payment - Irish Water,3298.62,,518925.40
+2026-03-19,Supplier payment - Kilsaran Concrete,2110.99,,516814.41
+2026-03-19,Supplier payment - Panda Recycling,1857.60,,524538.23
+2026-03-19,Customer receipt - Templeogue Tidy Towns,,2075.00,526613.23
+2026-03-19,Customer receipt - Fairview Residents Association,,2375.84,531460.15
+2026-03-19,Customer receipt - Malahide Estates Ltd,,3834.36,559443.85
+2026-03-19,Bank payment - KCC Building Products,781.03,,558662.82
+2026-03-19,Supplier payment - Vodafone Ireland,2087.90,,601491.83
+2026-03-19,Direct debit - Virgin Media Business,3029.79,,623852.87
+2026-03-19,Manual entry - Stock yard settlement,75000.00,,464534.20
+2026-03-19,Manual zero post,0.00,,385951.03
+2026-03-19,Transfer - Project settlement,25000.00,,-121588.10
+2026-03-19,Supplier payment - Glennon Brothers,GBP 1098.48,,-198131.10
+2026-03-19,Manual entry - Stock yard settlement,,42000.00,-156131.10
+2026-03-19,Supplier payment - Waterford Stanley,GBP 1110.90,,-180943.62
+2026-03-19,Customer receipt reversal - Sweeney Joinery Ltd,,-1073.54,-178858.22
+2026-03-19,Supplier payment - Topline Burkes,750.00,,-162326.47
+2026-03-19,Supplier payment - Heiton Steel,750.00,,-162326.47
+2026-03-19,Supplier payment - Chadwicks Group,GBP 124.48,,
+2026-03-19,,629.86,,-524007.08
+2026-03-19,System carry forward,,0.00,-655857.84
+2026-03-19,Supplier payment - Wurth Ireland Ltd,829.17,,
+2026-03-19,F,,624.11,-1390196.15
+2026-03-19,Supplier payment - Calor Ireland,268.49,,
+2026-03-19,Supplier payment - Irish Wire Products Ltd,1781.51,,
+2026-03-19,Supplier payment - Vodafone Ireland,1318.16,,-1859811.72
+2026-03-19,Supplier payment - Vodafone Ireland,1318.16,,-1859811.72
+2026-03-19,Supplier payment - Electric Ireland,1988.12,,-1859811.72
+2026-03-19,Supplier payment - Electric Ireland,1988.12,,-1859811.72
+2026-03-20,AIB account fee,53.03,,41177.17
+2026-03-20,Customer receipt - O'Connor Property Services,,1156.03,46781.15
+2026-03-20,Customer receipt - Howth Marine Services,,1107.58,61258.52
+2026-03-20,Customer receipt - Sweeney Joinery Ltd,,670.05,66568.16
+2026-03-20,Customer receipt - St. Brigid's GAA Club,,832.82,63942.63
+2026-03-20,Customer receipt - Greenline Civil Works,,1549.69,103030.99
+2026-03-20,Customer receipt - Raheny Handyman Services,,3511.10,131407.87
+2026-03-20,Bank payment - Dulux Decorator Centre,1986.53,,134778.45
+2026-03-20,AIB interest & charges,16.42,,149609.36
+2026-03-20,Direct debit - Irish Wire Products Ltd,3277.02,,156281.11
+2026-03-20,Bank payment - Heiton Steel,2733.09,,196203.42
+2026-03-20,Direct debit - CJ Sheeran Ltd,2141.60,,203358.98
+2026-03-20,AIB account fee,66.49,,251271.94
+2026-03-20,Customer receipt - Raheny Handyman Services,,4526.30,244727.90
+2026-03-20,Direct debit - Waterford Stanley,2820.44,,258362.15
+2026-03-20,Customer receipt - McGrath Electrical Services,,1601.54,269850.19
+2026-03-20,Customer receipt - Howth Marine Services,,4069.97,273920.16
+2026-03-20,Customer receipt - Harbour View Apartments OMC,,4607.89,278528.05
+2026-03-20,Cash handling fee,81.56,,279631.97
+2026-03-20,Direct debit - Screwfix Direct (Ireland) Ltd,3498.42,,295271.58
+2026-03-20,Customer receipt - Kelly Plumbing & Heating,,4327.06,314929.43
+2026-03-20,Bank payment - Certa Ireland,1155.50,,312986.18
+2026-03-20,Bank payment - Sanbra Fyffe,3405.29,,310741.81
+2026-03-20,Direct debit - CJ Sheeran Ltd,3543.62,,308012.80
+2026-03-20,Customer receipt - Rathmines Office Park,,3070.90,319906.99
+2026-03-20,Cash handling fee,16.26,,319095.69
+2026-03-20,Supplier payment - KCC Building Products,918.33,,318147.47
+2026-03-20,Supplier payment - Flogas Ireland,1013.60,,330291.30
+2026-03-20,Supplier payment - McMahons Builders Providers,3549.49,,325489.25
+2026-03-20,Direct debit - CJ Sheeran Ltd,189.19,,351041.58
+2026-03-20,Bank payment - Topline Burkes,2483.59,,341854.25
+2026-03-20,Direct debit - Dublin Port Company,1778.04,,340076.21
+2026-03-20,Card terminal charges,57.41,,354540.93
+2026-03-20,Customer receipt - Harbour View Apartments OMC,,2718.24,352231.67
+2026-03-20,Direct debit - Irish Tar & Bitumen Suppliers,1949.38,,343158.11
+2026-03-20,Customer receipt - Quinn Garden Services,,3559.90,349484.78
+2026-03-20,Customer receipt - Kelly Plumbing & Heating,,3949.75,371655.29
+2026-03-20,Customer receipt - O'Connor Property Services,,2691.96,377337.23
+2026-03-20,Customer receipt - Byrne Renovations,,3425.05,386529.09
+2026-03-20,Bank payment - Wavin Ireland,2247.32,,395441.28
+2026-03-20,Supplier payment - Sanbra Fyffe,1434.21,,412693.30
+2026-03-20,Bank payment - Chadwicks Group,2067.62,,426434.83
+2026-03-20,Direct debit - Irish Water,3006.02,,412020.62
+2026-03-20,Customer receipt - Sweeney Joinery Ltd,,4274.51,416609.92
+2026-03-20,Customer receipt - Clontarf Community School,,1252.39,447966.92
+2026-03-20,Cash handling fee,67.28,,442708.08
+2026-03-20,Supplier payment - Grant Engineering Ireland,297.53,,460173.96
+2026-03-20,Customer receipt - Nolan Facilities Management,,1091.91,457164.83
+2026-03-20,Customer receipt - Rathmines Office Park,,448.85,460313.73
+2026-03-20,Customer receipt - Glasnevin Auto Repairs,,1466.71,484189.94
+2026-03-20,Customer receipt - Raheny Handyman Services,,373.25,483730.00
+2026-03-20,Supplier payment - Electric Ireland,1546.17,,472667.40
+2026-03-20,Supplier payment - Vodafone Ireland,338.29,,483886.89
+2026-03-20,Customer receipt - Quinn Garden Services,,3173.62,499132.08
+2026-03-20,Supplier payment - Murdock Builders Merchants,1385.33,,526529.60
+2026-03-20,Customer receipt - Sweeney Joinery Ltd,,1070.90,578295.32
+2026-03-20,Supplier payment - Murdock Builders Merchants,2927.72,,592226.68
+2026-03-20,Customer receipt - Portmarnock Maintenance,,937.49,610943.64
+2026-03-20,AIB interest & charges,67.20,,626882.66
+2026-03-20,Supplier payment - AIB Merchant Services,1000.00,,-158661.26
+2026-03-20,Supplier payment - CJ Sheeran Ltd,1000.00,,-158661.26
+2026-03-20,Supplier payment - Flogas Ireland,GBP 266.96,,-208699.05
+2026-03-20,"Chargeback - ""Urgent"" Courier",2313.49,,-214051.99
+2026-03-20,Transfer - Project settlement,,42000.00,-172051.99
+2026-03-20,Supplier payment - Screwfix Direct (Ireland) Ltd,1000.00,,-579502.10
+2026-03-20,Supplier payment - Certa Ireland,1000.00,,-579502.10
+2026-03-20,,,235.86,-1013447.73
+2026-03-20,Transfer - Caffè Nero Fit-Out,197.64,,-916754.73
+2026-03-20,Supplier payment - Dulux Decorator Centre,GBP 1051.02,,
+2026-03-20,Supplier payment - Chadwicks Group,396.18,,-1859811.72
+2026-03-20,Supplier payment - Chadwicks Group,396.18,,-1859811.72
+2026-03-20,Supplier payment - Dulux Decorator Centre,788.94,,-1859811.72
+2026-03-20,Supplier payment - Dulux Decorator Centre,788.94,,-1859811.72
+2026-03-21,Customer receipt - Sweeney Joinery Ltd,,2713.09,48855.39
+2026-03-21,Supplier payment - Vodafone Ireland,3242.78,,43820.55
+2026-03-21,Bank payment - Wavin Ireland,1366.95,,72927.75
+2026-03-21,Customer receipt - Raheny Handyman Services,,4536.38,65252.05
+2026-03-21,Customer receipt - Castleknock Tennis Club,,1097.74,81517.84
+2026-03-21,Customer receipt - Greenline Civil Works,,3341.14,86857.21
+2026-03-21,Customer receipt - Donnelly Roofing,,821.58,86968.19
+2026-03-21,Supplier payment - Panda Recycling,879.14,,88659.80
+2026-03-21,Card terminal charges,92.51,,94204.66
+2026-03-21,Direct debit - Sky Business,49.92,,98039.93
+2026-03-21,Customer receipt - St. Brigid's GAA Club,,3080.05,126631.58
+2026-03-21,Bank payment - Dublin Port Company,674.58,,187290.96
+2026-03-21,Supplier payment - Eir Business,1110.70,,182841.94
+2026-03-21,Customer receipt - Dublin Bay Construction Ltd,,1557.34,208362.66
+2026-03-21,Customer receipt - Northside Maintenance Ltd,,724.51,205500.58
+2026-03-21,Customer receipt - Malahide Estates Ltd,,259.80,240201.60
+2026-03-21,Direct debit - Panda Recycling,1188.12,,251432.26
+2026-03-21,Direct debit - Calor Ireland,2449.54,,253496.28
+2026-03-21,Customer receipt - Howth Marine Services,,4011.84,259514.81
+2026-03-21,Direct debit - AIB Merchant Services,1521.31,,312984.06
+2026-03-21,Bank payment - Dulux Decorator Centre,1646.39,,317178.21
+2026-03-21,Bank payment - CJ Sheeran Ltd,407.32,,319499.67
+2026-03-21,Direct debit - Screwfix Direct (Ireland) Ltd,3184.33,,327106.97
+2026-03-21,Customer receipt - McGrath Electrical Services,,669.47,351230.77
+2026-03-21,Customer receipt - Quinn Garden Services,,3367.45,344958.81
+2026-03-21,Customer receipt - Howth Marine Services,,1747.61,341823.82
+2026-03-21,Customer receipt - Dublin Bay Construction Ltd,,1176.23,343000.05
+2026-03-21,Direct debit - Gyproc Saint-Gobain,3532.94,,348299.73
+2026-03-21,Supplier payment - Flogas Ireland,2903.92,,353322.19
+2026-03-21,Customer receipt - Howth Marine Services,,2727.25,358274.36
+2026-03-21,Direct debit - Murdock Builders Merchants,809.59,,374230.25
+2026-03-21,Supplier payment - Sanbra Fyffe,867.36,,373081.98
+2026-03-21,Supplier payment - Calor Ireland,581.86,,429017.66
+2026-03-21,Direct debit - Irish Water,290.26,,409973.23
+2026-03-21,Customer receipt - Drumcondra Parish Centre,,4361.05,423161.67
+2026-03-21,Customer receipt - Northside Maintenance Ltd,,3769.69,440790.82
+2026-03-21,Customer receipt - Kelly Plumbing & Heating,,2888.75,462986.90
+2026-03-21,Bank payment - Dulux Decorator Centre,2386.58,,450036.57
+2026-03-21,Direct debit - Panda Recycling,1846.04,,462371.49
+2026-03-21,Customer receipt - East Coast Developments,,659.38,463199.38
+2026-03-21,Customer receipt - Portmarnock Maintenance,,2270.72,468505.62
+2026-03-21,Bank payment - Brooks Timber & Building Supplies,941.10,,466003.29
+2026-03-21,Bank payment - Dulux Decorator Centre,2944.05,,483310.84
+2026-03-21,Supplier payment - Panda Recycling,237.57,,474727.99
+2026-03-21,Supplier payment - Calor Ireland,3301.16,,473923.53
+2026-03-21,Direct debit - Certa Ireland,623.59,,507819.12
+2026-03-21,Customer receipt - Howth Marine Services,,3266.65,518902.29
+2026-03-21,Supplier payment - Calor Ireland,486.04,,583245.42
+2026-03-21,Customer receipt - St. Brigid's GAA Club,,2724.35,590768.94
+2026-03-21,AIB account fee,61.62,,598421.34
+2026-03-21,Customer receipt - McGrath Electrical Services,,849.75,615731.05
+2026-03-21,Transfer - Project settlement,,42000.00,234284.71
+2026-03-21,Supplier payment - Virgin Media Business,GBP 952.63,,203193.63
+2026-03-21,,,520.44,-97967.47
+2026-03-21,Supplier payment - Irish Water,,USD 994.24,-96024.88
+2026-03-21,Customer receipt reversal - Foxrock Landscapes,,-946.46,-162326.47
+2026-03-21,Supplier payment - Heat Merchants,1584.39,,
+2026-03-21,V,54.72,,-655857.84
+2026-03-21,,784.86,,-656642.70
+2026-03-21,Transfer - Caffè Nero Fit-Out,,228.29,-654903.65
+2026-03-21,Supplier payment - Heiton Steel,768.21,,
+2026-03-21,Transfer - Project settlement,,99000.00,-519403.32
+2026-03-21,Customer receipt reversal - Murphy Builders Ltd,,-868.62,-769832.20
+2026-03-21,,,304.55,-915684.93
+2026-03-22,Customer receipt - Greenline Civil Works,,2832.55,42444.50
+2026-03-22,Customer receipt - Raheny Handyman Services,,3439.55,47063.33
+2026-03-22,Bank payment - Gyproc Saint-Gobain,1154.56,,80497.26
+2026-03-22,Customer receipt - O'Connor Property Services,,3040.20,86146.61
+2026-03-22,Direct debit - Heiton Steel,1724.56,,80611.52
+2026-03-22,Customer receipt - Drumcondra Parish Centre,,3535.20,98089.85
+2026-03-22,Customer receipt - Harbour View Apartments OMC,,1196.56,105366.57
+2026-03-22,Customer receipt - Donnelly Roofing,,816.66,105255.72
+2026-03-22,AIB account fee,63.82,,141277.42
+2026-03-22,Customer receipt - Drumcondra Parish Centre,,1656.86,157365.35
+2026-03-22,Customer receipt - Malahide Estates Ltd,,740.53,157836.51
+2026-03-22,Bank payment - Chadwicks Group,166.82,,163418.72
+2026-03-22,Bank payment - Glennon Brothers,699.33,,217499.61
+2026-03-22,Customer receipt - East Coast Developments,,641.25,240445.25
+2026-03-22,Customer receipt - Murphy Builders Ltd,,3930.69,247310.52
+2026-03-22,Direct debit - Sky Business,2924.85,,298785.69
+2026-03-22,Customer receipt - Rathmines Office Park,,1081.78,331304.90
+2026-03-22,Customer receipt - Nolan Facilities Management,,2477.39,335621.14
+2026-03-22,Customer receipt - St. Brigid's GAA Club,,3521.58,353808.35
+2026-03-22,Customer receipt - Clontarf Community School,,2115.21,346483.71
+2026-03-22,Customer receipt - Northside Maintenance Ltd,,759.50,349364.20
+2026-03-22,Customer receipt - Nolan Facilities Management,,4698.61,352359.56
+2026-03-22,Supplier payment - Glennon Brothers,953.20,,374028.33
+2026-03-22,Direct debit - Electric Ireland,3375.83,,387579.32
+2026-03-22,Direct debit - CJ Sheeran Ltd,1419.45,,396009.65
+2026-03-22,Customer receipt - Templeogue Tidy Towns,,2585.28,403628.14
+2026-03-22,Customer receipt - Fairview Residents Association,,2406.19,416321.52
+2026-03-22,Customer receipt - Fairview Residents Association,,165.21,414604.75
+2026-03-22,Bank payment - Brooks Timber & Building Supplies,3067.08,,426676.70
+2026-03-22,AIB interest & charges,92.78,,428099.26
+2026-03-22,Supplier payment - Irish Tar & Bitumen Suppliers,2434.20,,413984.08
+2026-03-22,Customer receipt - Kelly Plumbing & Heating,,4837.21,413822.46
+2026-03-22,Supplier payment - Dulux Decorator Centre,824.84,,418800.62
+2026-03-22,Bank payment - Murdock Builders Merchants,2960.28,,436259.69
+2026-03-22,Customer receipt - Byrne Renovations,,2032.39,446450.78
+2026-03-22,Direct debit - Topline Burkes,3510.63,,461533.93
+2026-03-22,Direct debit - Heiton Steel,1476.04,,441322.51
+2026-03-22,Bank payment - KCC Building Products,993.29,,444006.70
+2026-03-22,Customer receipt - Harbour View Apartments OMC,,1234.49,452737.69
+2026-03-22,Customer receipt - Harbour View Apartments OMC,,4606.17,458508.29
+2026-03-22,Customer receipt - Quinn Garden Services,,4646.51,460640.80
+2026-03-22,Supplier payment - Irish Tar & Bitumen Suppliers,3641.61,,462540.00
+2026-03-22,Supplier payment - CJ Sheeran Ltd,3278.99,,460471.49
+2026-03-22,Direct debit - Eir Business,739.77,,451048.93
+2026-03-22,Supplier payment - Vodafone Ireland,3426.71,,461821.90
+2026-03-22,Customer receipt - Sweeney Joinery Ltd,,3433.24,469759.45
+2026-03-22,Customer receipt - Byrne Renovations,,391.40,487605.82
+2026-03-22,Supplier payment - Sanbra Fyffe,3101.59,,486050.51
+2026-03-22,Customer receipt - Dublin Bay Construction Ltd,,1837.16,474504.56
+2026-03-22,Customer receipt - Byrne Renovations,,3053.33,471086.33
+2026-03-22,Customer receipt - St. Brigid's GAA Club,,4589.35,472934.77
+2026-03-22,Direct debit - Vodafone Ireland,1672.97,,484597.92
+2026-03-22,Bank payment - Chadwicks Group,2525.27,,478587.64
+2026-03-22,Customer receipt - Donnelly Roofing,,4794.65,490228.50
+2026-03-22,Customer receipt - Fairview Residents Association,,2039.30,509858.42
+2026-03-22,Supplier payment - Glennon Brothers,1489.73,,535974.88
+2026-03-22,Supplier payment - Panda Recycling,376.51,,554233.09
+2026-03-22,Bank payment - CJ Sheeran Ltd,1101.83,,560420.76
+2026-03-22,Supplier payment - KCC Building Products,1272.14,,556820.11
+2026-03-22,Customer receipt - Greenline Civil Works,,2233.92,598520.47
+2026-03-22,Customer receipt - Donnelly Roofing,,3845.94,603579.73
+2026-03-22,Direct debit - Waterford Stanley,2566.04,,593817.15
+2026-03-22,Supplier payment - Irish Wire Products Ltd,750.00,,385951.03
+2026-03-22,Supplier payment - Calor Ireland,750.00,,385951.03
+2026-03-22,Supplier payment - Vodafone Ireland,670.18,,
+2026-03-22,Supplier payment - Dublin Port Company,1473.68,,
+2026-03-22,Customer receipt reversal - East Coast Developments,,-662.34,-197139.20
+2026-03-22,*,437.41,,-181734.17
+2026-03-22,Supplier payment - Glennon Brothers,GBP 1474.65,,-205006.83
+2026-03-22,Customer receipt reversal - Portmarnock Maintenance,,-538.84,-210465.19
+2026-03-22,,1273.31,,-211738.50
+2026-03-22,Transfer - Project settlement,,18000.00,-163774.10
+2026-03-22,Supplier payment - Virgin Media Business,2000.00,,-163774.10
+2026-03-22,Supplier payment - Irish Wire Products Ltd,2000.00,,-163774.10
+2026-03-22,Manual entry - Stock yard settlement,,18000.00,-145643.05
+2026-03-22,I,586.10,,-527361.88
+2026-03-22,Customer receipt reversal - Castleknock Tennis Club,,-674.87,-580176.97
+2026-03-22,Fee - Dún Laoghaire Marina,2406.82,,-582583.79
+2026-03-22,Supplier payment - Eir Business,GBP 1224.49,,-618403.32
+2026-03-22,Supplier payment - McMahons Builders Providers,GBP 1111.15,,-521201.76
+2026-03-22,?,,577.36,-916557.09
+2026-03-23,Bank payment - Wurth Ireland Ltd,1119.61,,74294.70
+2026-03-23,Direct debit - Screwfix Direct (Ireland) Ltd,3611.92,,76859.26
+2026-03-23,Supplier payment - Virgin Media Business,45.64,,95240.47
+2026-03-23,Customer receipt - Quinn Garden Services,,3085.08,101427.63
+2026-03-23,AIB interest & charges,76.92,,130889.95
+2026-03-23,Supplier payment - Brooks Timber & Building Supplies,1374.19,,139903.23
+2026-03-23,Bank payment - Irish Wire Products Ltd,2877.90,,146731.46
+2026-03-23,Customer receipt - Sweeney Joinery Ltd,,425.83,178615.75
+2026-03-23,AIB interest & charges,49.60,,185036.87
+2026-03-23,Supplier payment - Flogas Ireland,1327.00,,206850.62
+2026-03-23,Customer receipt - Malahide Estates Ltd,,1524.61,217680.56
+2026-03-23,Customer receipt - Byrne Renovations,,1270.32,220122.52
+2026-03-23,Bank payment - Certa Ireland,1300.29,,224239.65
+2026-03-23,Customer receipt - East Coast Developments,,4769.16,243379.83
+2026-03-23,Customer receipt - Howth Marine Services,,4424.37,287839.86
+2026-03-23,Supplier payment - Wavin Ireland,3063.58,,318824.60
+2026-03-23,Customer receipt - Phoenix Carpentry,,2714.44,319065.80
+2026-03-23,Supplier payment - Dulux Decorator Centre,670.35,,334019.13
+2026-03-23,AIB interest & charges,59.53,,350453.57
+2026-03-23,Direct debit - Dulux Decorator Centre,1314.37,,350561.30
+2026-03-23,Supplier payment - Wavin Ireland,2014.78,,344547.91
+2026-03-23,Customer receipt - Liffey Fit-Outs Ltd,,4323.76,354598.34
+2026-03-23,Supplier payment - Gyproc Saint-Gobain,3192.24,,345107.49
+2026-03-23,Customer receipt - Howth Marine Services,,4481.23,362980.91
+2026-03-23,Customer receipt - O'Connor Property Services,,2012.99,365411.08
+2026-03-23,Bank payment - CJ Sheeran Ltd,1159.86,,375083.85
+2026-03-23,Customer receipt - Howth Marine Services,,2482.48,375039.84
+2026-03-23,Supplier payment - Vodafone Ireland,1687.06,,393464.69
+2026-03-23,Direct debit - Electric Ireland,1232.67,,412490.99
+2026-03-23,Direct debit - Dublin Port Company,680.31,,414696.18
+2026-03-23,Direct debit - Waterford Stanley,3332.41,,431645.77
+2026-03-23,Customer receipt - McGrath Electrical Services,,1741.29,411488.12
+2026-03-23,AIB account fee,73.07,,411699.39
+2026-03-23,Customer receipt - Phoenix Carpentry,,1436.10,430187.06
+2026-03-23,Bank payment - Murdock Builders Merchants,3276.03,,446180.17
+2026-03-23,Customer receipt - Donnelly Roofing,,2982.91,449163.08
+2026-03-23,Direct debit - Certa Ireland,2264.54,,461615.18
+2026-03-23,Supplier payment - Waterford Stanley,3322.04,,446714.53
+2026-03-23,Customer receipt - St. Brigid's GAA Club,,1545.03,435802.29
+2026-03-23,Customer receipt - Clontarf Community School,,684.11,453818.14
+2026-03-23,Supplier payment - Gyproc Saint-Gobain,1793.29,,449241.27
+2026-03-23,Card terminal charges,49.03,,468012.63
+2026-03-23,Direct debit - KCC Building Products,1182.22,,457688.56
+2026-03-23,Customer receipt - Howth Marine Services,,3032.58,483079.48
+2026-03-23,Bank payment - Brooks Timber & Building Supplies,1711.96,,477399.96
+2026-03-23,Direct debit - Brooks Timber & Building Supplies,3058.92,,469149.20
+2026-03-23,Direct debit - Screwfix Direct (Ireland) Ltd,182.34,,484519.78
+2026-03-23,Supplier payment - Irish Wire Products Ltd,1715.43,,483032.33
+2026-03-23,Direct debit - Grant Engineering Ireland,2363.27,,482265.37
+2026-03-23,Customer receipt - McGrath Electrical Services,,1746.74,495958.46
+2026-03-23,Direct debit - Electric Ireland,299.00,,535675.88
+2026-03-23,Customer receipt - East Coast Developments,,2405.17,560389.11
+2026-03-23,Customer receipt - Foxrock Landscapes,,2619.26,597591.26
+2026-03-23,Customer receipt - Sweeney Joinery Ltd,,1854.53,597638.84
+2026-03-23,Bank payment - Irish Wire Products Ltd,1881.87,,600133.35
+2026-03-23,Supplier payment - Wurth Ireland Ltd,798.49,,622779.68
+2026-03-23,Supplier payment - Panda Recycling,750.00,,572589.84
+2026-03-23,Supplier payment - Calor Ireland,750.00,,572589.84
+2026-03-23,Customer receipt reversal - Nolan Facilities Management,,-758.59,570522.45
+2026-03-23,G,,582.39,539668.10
+2026-03-23,Manual zero post,0.00,,462451.67
+2026-03-23,Customer receipt reversal - Phoenix Carpentry,,-856.38,196257.28
+2026-03-23,Supplier payment - Wurth Ireland Ltd,,USD 355.90,
+2026-03-23,Supplier payment - Sky Business,1246.38,,
+2026-03-23,Supplier payment - Irish Water,750.00,,202383.29
+2026-03-23,Supplier payment - Eir Business,750.00,,202383.29
+2026-03-23,Customer receipt reversal - Drumcondra Parish Centre,,-579.85,-579502.10
+2026-03-23,Customer receipt reversal - Clontarf Community School,,-660.23,-618800.06
+2026-03-23,Manual entry - Stock yard settlement,25000.00,,-869832.20
+2026-03-23,U,,387.46,-893282.93
+2026-03-23,O,47.50,,-1087934.44
+2026-03-23,Supplier payment - KCC Building Products,250.00,,-1776655.79
+2026-03-23,Supplier payment - Brooks Timber & Building Supplies,250.00,,-1776655.79
+2026-03-24,Customer receipt - Drumcondra Parish Centre,,3394.97,73580.03
+2026-03-24,Cash handling fee,15.93,,68666.12
+2026-03-24,Customer receipt - Glasnevin Auto Repairs,,3637.34,61195.01
+2026-03-24,Bank payment - Certa Ireland,1756.51,,78455.07
+2026-03-24,AIB account fee,65.70,,90685.63
+2026-03-24,Customer receipt - Liffey Fit-Outs Ltd,,3585.37,92889.62
+2026-03-24,Direct debit - Wavin Ireland,2409.86,,88906.08
+2026-03-24,Customer receipt - Kelly Plumbing & Heating,,4526.79,119219.30
+2026-03-24,Bank payment - KCC Building Products,2659.99,,121106.35
+2026-03-24,Supplier payment - Brooks Timber & Building Supplies,2996.89,,137212.01
+2026-03-24,Customer receipt - Raheny Handyman Services,,2541.75,160378.26
+2026-03-24,Direct debit - Panda Recycling,3584.13,,158152.94
+2026-03-24,Direct debit - Chadwicks Group,3089.18,,184555.90
+2026-03-24,Supplier payment - Calor Ireland,677.29,,183878.61
+2026-03-24,Customer receipt - Rathmines Office Park,,911.57,279439.62
+2026-03-24,Customer receipt - Clontarf Community School,,2257.76,295079.71
+2026-03-24,Supplier payment - Grant Engineering Ireland,787.75,,314141.68
+2026-03-24,Direct debit - Sanbra Fyffe,1060.74,,314505.37
+2026-03-24,Direct debit - Glennon Brothers,1946.01,,343949.41
+2026-03-24,Customer receipt - Kelly Plumbing & Heating,,819.19,343819.24
+2026-03-24,Direct debit - Irish Wire Products Ltd,2732.29,,351808.64
+2026-03-24,Customer receipt - Phoenix Carpentry,,1620.42,388149.51
+2026-03-24,Direct debit - Gyproc Saint-Gobain,1192.35,,395798.59
+2026-03-24,Customer receipt - Portmarnock Maintenance,,2377.02,394055.17
+2026-03-24,Customer receipt - Sweeney Joinery Ltd,,4776.86,439816.11
+2026-03-24,Supplier payment - Irish Water,531.79,,439284.32
+2026-03-24,Customer receipt - Fairview Residents Association,,2404.68,437774.79
+2026-03-24,Supplier payment - Panda Recycling,3079.02,,440766.36
+2026-03-24,Bank payment - Wavin Ireland,1326.15,,459341.61
+2026-03-24,Supplier payment - Murdock Builders Merchants,77.89,,455501.48
+2026-03-24,Customer receipt - Byrne Renovations,,4771.12,442775.36
+2026-03-24,Direct debit - Calor Ireland,2628.60,,434978.10
+2026-03-24,Supplier payment - Sky Business,3045.39,,445231.93
+2026-03-24,Customer receipt - Harbour View Apartments OMC,,3848.20,452646.53
+2026-03-24,Customer receipt - Dublin Bay Construction Ltd,,4141.68,451305.77
+2026-03-24,Bank payment - Brooks Timber & Building Supplies,3311.16,,457739.69
+2026-03-24,Customer receipt - Foxrock Landscapes,,2448.71,459101.74
+2026-03-24,Customer receipt - Castleknock Tennis Club,,3003.53,460692.09
+2026-03-24,AIB account fee,18.03,,460147.99
+2026-03-24,Customer receipt - McGrath Electrical Services,,4423.88,466326.21
+2026-03-24,Customer receipt - Quinn Garden Services,,3966.50,487277.34
+2026-03-24,Supplier payment - Topline Burkes,1367.04,,473107.48
+2026-03-24,Customer receipt - Glasnevin Auto Repairs,,3134.57,476242.05
+2026-03-24,Bank payment - Irish Wire Products Ltd,2893.61,,533876.29
+2026-03-24,Bank payment - Certa Ireland,1502.97,,531958.96
+2026-03-24,Customer receipt - Clontarf Community School,,3859.70,555143.65
+2026-03-24,Customer receipt - Harbour View Apartments OMC,,1801.12,560463.94
+2026-03-24,Supplier payment - Vodafone Ireland,1685.32,,558703.79
+2026-03-24,Customer receipt - Glasnevin Auto Repairs,,1163.13,605437.79
+2026-03-24,Card terminal charges,20.46,,596042.80
+2026-03-24,Direct debit - Sanbra Fyffe,801.09,,593005.22
+2026-03-24,Supplier payment - Certa Ireland,1757.54,,602399.13
+2026-03-24,Customer receipt - Castleknock Tennis Club,,1180.86,622942.21
+2026-03-24,Manual entry - Stock yard settlement,50000.00,,573241.30
+2026-03-24,Supplier payment - Panda Recycling,1750.00,,570522.45
+2026-03-24,Supplier payment - Screwfix Direct (Ireland) Ltd,1750.00,,570522.45
+2026-03-24,D,,531.94,537730.42
+2026-03-24,Manual entry - Stock yard settlement,,99000.00,191066.46
+2026-03-24,Supplier payment - McMahons Builders Providers,,USD 397.82,
+2026-03-24,Fee - Dún Laoghaire Marina,,1001.49,-146272.55
+2026-03-24,Supplier payment - Irish Tar & Bitumen Suppliers,1500.00,,-208699.05
+2026-03-24,Supplier payment - Calor Ireland,1500.00,,-208699.05
+2026-03-24,,209.80,,-161380.01
+2026-03-24,,,1364.74,-271051.97
+2026-03-24,Manual zero post,,0.00,-524661.51
+2026-03-24,Payment - Connolly's Plumbing/Heating,,854.50,-1017013.04
+2026-03-24,Customer receipt reversal - Donnelly Roofing,,-1182.31,-1018195.35
+2026-03-24,Supplier payment - Screwfix Direct (Ireland) Ltd,,USD 438.08,-1715032.49
+2026-03-24,Supplier payment - Electric Ireland,GBP 669.00,,
+2026-03-25,AIB interest & charges,43.23,,50709.37
+2026-03-25,Bank payment - Glennon Brothers,2970.50,,72598.75
+2026-03-25,Direct debit - Dulux Decorator Centre,2712.24,,69886.51
+2026-03-25,Customer receipt - Clontarf Community School,,3165.34,74365.28
+2026-03-25,Customer receipt - Phoenix Carpentry,,2719.39,83330.91
+2026-03-25,Direct debit - Electric Ireland,431.68,,130966.87
+2026-03-25,Customer receipt - Ace Property Care,,1673.85,131779.54
+2026-03-25,Supplier payment - Panda Recycling,1052.23,,133726.22
+2026-03-25,Cash handling fee,64.43,,142019.63
+2026-03-25,Customer receipt - Drumcondra Parish Centre,,4635.34,192193.77
+2026-03-25,Customer receipt - Fairview Residents Association,,3759.65,198936.51
+2026-03-25,Customer receipt - Ace Property Care,,720.62,204705.43
+2026-03-25,Cash handling fee,63.83,,236293.42
+2026-03-25,Supplier payment - Irish Water,2268.20,,255945.82
+2026-03-25,Direct debit - Vodafone Ireland,1204.10,,280554.27
+2026-03-25,Direct debit - CJ Sheeran Ltd,3048.80,,281980.29
+2026-03-25,Customer receipt - Dublin Bay Construction Ltd,,3323.30,297615.01
+2026-03-25,Supplier payment - Grant Engineering Ireland,715.72,,312268.34
+2026-03-25,Bank payment - Heat Merchants,1956.15,,331939.40
+2026-03-25,Supplier payment - Heiton Steel,3199.78,,349157.78
+2026-03-25,Customer receipt - Castleknock Tennis Club,,1019.42,346562.69
+2026-03-25,Supplier payment - Wavin Ireland,3518.80,,341029.11
+2026-03-25,Bank payment - Heat Merchants,2076.97,,353998.60
+2026-03-25,Customer receipt - Dublin Bay Construction Ltd,,3783.56,356226.11
+2026-03-25,Customer receipt - Harbour View Apartments OMC,,2529.59,355547.11
+2026-03-25,Supplier payment - Sky Business,1347.68,,373736.17
+2026-03-25,Customer receipt - Murphy Builders Ltd,,1782.66,372557.36
+2026-03-25,Customer receipt - Rathmines Office Park,,2001.65,381257.10
+2026-03-25,Customer receipt - Liffey Fit-Outs Ltd,,4098.83,391678.15
+2026-03-25,Customer receipt - Byrne Renovations,,2161.32,414127.51
+2026-03-25,Supplier payment - Flogas Ireland,3415.89,,415376.49
+2026-03-25,Bank payment - Glennon Brothers,766.88,,414693.50
+2026-03-25,Customer receipt - Northside Maintenance Ltd,,384.90,413915.33
+2026-03-25,Customer receipt - Portmarnock Maintenance,,3891.79,434978.18
+2026-03-25,Supplier payment - Calor Ireland,1054.40,,425049.36
+2026-03-25,Bank payment - Glennon Brothers,3378.21,,419930.16
+2026-03-25,Customer receipt - Dublin Bay Construction Ltd,,4495.15,408985.25
+2026-03-25,Supplier payment - Dublin Port Company,1898.96,,437385.36
+2026-03-25,Supplier payment - Dublin Port Company,1037.78,,439989.72
+2026-03-25,Customer receipt - Sweeney Joinery Ltd,,4369.64,449974.46
+2026-03-25,Bank payment - Heiton Steel,2879.05,,458832.16
+2026-03-25,Customer receipt - Fairview Residents Association,,3879.48,439448.87
+2026-03-25,Customer receipt - Malahide Estates Ltd,,1041.32,453496.59
+2026-03-25,Customer receipt - Ace Property Care,,2122.94,459241.88
+2026-03-25,Card terminal charges,45.13,,460279.23
+2026-03-25,Direct debit - Heat Merchants,1918.90,,458394.83
+2026-03-25,Customer receipt - Raheny Handyman Services,,4250.59,490301.10
+2026-03-25,Customer receipt - Byrne Renovations,,3720.97,479230.57
+2026-03-25,Customer receipt - Nolan Facilities Management,,4086.15,503218.23
+2026-03-25,Supplier payment - Panda Recycling,3385.65,,520842.61
+2026-03-25,Direct debit - AIB Merchant Services,3008.87,,598482.96
+2026-03-25,,,139.96,386662.60
+2026-03-25,Supplier payment - Irish Tar & Bitumen Suppliers,1250.00,,194094.10
+2026-03-25,Supplier payment - Wurth Ireland Ltd,1250.00,,194094.10
+2026-03-25,System carry forward,,0.00,-196272.55
+2026-03-25,Customer receipt reversal - St. Brigid's GAA Club,,-204.31,-196476.86
+2026-03-25,Customer receipt - Dublin Bay Construction Ltd,,1041.39,
+2026-03-25,Supplier payment - Capital Equipment,25000.00,,-183661.26
+2026-03-25,K,747.08,,-207336.12
+2026-03-25,Manual zero post,0.00,,-176113.87
+2026-03-25,Supplier payment - Virgin Media Business,2256.71,,
+2026-03-25,System carry forward,,0.00,-578922.25
+2026-03-25,,,1152.72,-654594.77
+2026-03-25,Customer receipt reversal - Greenline Civil Works,,-688.57,-619488.63
+2026-03-26,Direct debit - Certa Ireland,3249.88,,60489.64
+2026-03-26,Customer receipt - Phoenix Carpentry,,620.08,77087.59
+2026-03-26,Direct debit - Murdock Builders Merchants,2643.04,,82204.27
+2026-03-26,Bank payment - Wurth Ireland Ltd,3183.57,,90709.75
+2026-03-26,Cash handling fee,25.76,,128923.46
+2026-03-26,Cash handling fee,79.76,,130105.69
+2026-03-26,Card terminal charges,34.94,,149661.83
+2026-03-26,Direct debit - Flogas Ireland,1337.66,,154587.96
+2026-03-26,Supplier payment - Calor Ireland,1765.00,,190285.29
+2026-03-26,Customer receipt - Byrne Renovations,,2575.49,198778.91
+2026-03-26,Supplier payment - AIB Merchant Services,3495.73,,206815.03
+2026-03-26,Direct debit - Virgin Media Business,2981.77,,236203.08
+2026-03-26,Direct debit - Sky Business,2856.35,,237396.78
+2026-03-26,Customer receipt - Ace Property Care,,3217.05,250527.57
+2026-03-26,Cash handling fee,63.45,,256609.65
+2026-03-26,Customer receipt - Clontarf Community School,,1344.06,260858.87
+2026-03-26,Customer receipt - Malahide Estates Ltd,,900.02,280339.64
+2026-03-26,Customer receipt - Glasnevin Auto Repairs,,3801.49,284141.13
+2026-03-26,Direct debit - Waterford Stanley,3561.21,,278419.08
+2026-03-26,Direct debit - AIB Merchant Services,1991.63,,276427.45
+2026-03-26,Customer receipt - Greenline Civil Works,,539.39,274137.09
+2026-03-26,Customer receipt - Kelly Plumbing & Heating,,1225.29,275362.38
+2026-03-26,Bank payment - Brooks Timber & Building Supplies,1766.23,,299801.10
+2026-03-26,Supplier payment - Heiton Steel,1343.16,,313385.19
+2026-03-26,Customer receipt - Donnelly Roofing,,2994.65,333826.71
+2026-03-26,Supplier payment - AIB Merchant Services,1126.58,,330393.37
+2026-03-26,Customer receipt - Clontarf Community School,,3388.55,335302.00
+2026-03-26,Bank payment - CJ Sheeran Ltd,919.03,,351312.64
+2026-03-26,Customer receipt - Harbour View Apartments OMC,,837.58,357561.70
+2026-03-26,Direct debit - Flogas Ireland,280.91,,373949.34
+2026-03-26,Supplier payment - Chadwicks Group,531.07,,383104.04
+2026-03-26,Direct debit - Murdock Builders Merchants,2612.38,,391016.85
+2026-03-26,Customer receipt - Castleknock Tennis Club,,1880.90,412161.71
+2026-03-26,Customer receipt - Ace Property Care,,3308.95,429743.78
+2026-03-26,Supplier payment - Kilsaran Concrete,1189.51,,410298.61
+2026-03-26,Direct debit - CJ Sheeran Ltd,1939.62,,411882.84
+2026-03-26,Customer receipt - Malahide Estates Ltd,,3514.92,412303.92
+2026-03-26,Direct debit - Irish Wire Products Ltd,1435.90,,410263.49
+2026-03-26,Supplier payment - Wavin Ireland,910.58,,409062.65
+2026-03-26,Direct debit - Heat Merchants,1460.21,,439306.15
+2026-03-26,Customer receipt - Howth Marine Services,,1002.60,440308.75
+2026-03-26,Customer receipt - Murphy Builders Ltd,,3429.84,459802.27
+2026-03-26,Bank payment - Heiton Steel,1981.14,,459416.15
+2026-03-26,Direct debit - Certa Ireland,770.23,,461711.21
+2026-03-26,Direct debit - Flogas Ireland,3138.54,,451770.01
+2026-03-26,Customer receipt - Phoenix Carpentry,,4008.53,452446.78
+2026-03-26,Customer receipt - Castleknock Tennis Club,,329.36,455830.84
+2026-03-26,Direct debit - Irish Water,1882.86,,448502.78
+2026-03-26,Customer receipt - Fairview Residents Association,,1837.48,476527.23
+2026-03-26,Customer receipt - East Coast Developments,,2548.08,480046.90
+2026-03-26,Customer receipt - Quinn Garden Services,,2969.98,478049.93
+2026-03-26,Supplier payment - Dublin Port Company,1198.36,,472128.76
+2026-03-26,Bank payment - Sanbra Fyffe,2315.98,,468033.00
+2026-03-26,Cash handling fee,78.36,,472395.33
+2026-03-26,AIB account fee,81.62,,482514.67
+2026-03-26,Customer receipt - Liffey Fit-Outs Ltd,,2524.88,484703.76
+2026-03-26,Customer receipt - Kelly Plumbing & Heating,,4537.63,549584.92
+2026-03-26,Customer receipt - Sweeney Joinery Ltd,,651.21,568841.51
+2026-03-26,Customer receipt - Nolan Facilities Management,,443.80,603869.07
+2026-03-26,Fee - Dún Laoghaire Marina,2006.22,,565955.56
+2026-03-26,G,447.15,,463537.66
+2026-03-26,Manual zero post,0.00,,463537.66
+2026-03-26,Supplier payment - Glennon Brothers,957.11,,
+2026-03-26,?,,448.83,387111.43
+2026-03-26,Supplier payment - Heiton Steel,,USD 784.86,
+2026-03-26,System carry forward,0.00,,194212.48
+2026-03-26,Transfer - Project settlement,25000.00,,206223.43
+2026-03-26,Customer receipt - Harbour View Apartments OMC,,1034.70,
+2026-03-26,Manual zero post,0.00,,-206332.38
+2026-03-26,Customer receipt reversal - Glasnevin Auto Repairs,,-288.27,-207624.39
+2026-03-26,Customer receipt - Templeogue Tidy Towns,,937.53,
+2026-03-26,Transfer - Project settlement,250000.00,,-521051.97
+2026-03-26,"Chargeback - ""Urgent"" Courier",771.17,,-655674.82
+2026-03-26,,,1293.98,-618403.32
+2026-03-26,Supplier payment - Heat Merchants,1250.00,,-916397.90
+2026-03-26,Supplier payment - AIB Merchant Services,1250.00,,-916397.90
+2026-03-26,Supplier payment - Capital Equipment,,18000.00,-1389743.02
+2026-03-26,Z,,526.66,-1715032.49
+2026-03-26,Supplier payment - Electric Ireland,750.00,,-1715032.49
+2026-03-26,Supplier payment - Screwfix Direct (Ireland) Ltd,750.00,,-1715032.49
+2026-03-27,Customer receipt - Liffey Fit-Outs Ltd,,1361.15,388378.71
+2026-03-27,Customer receipt - Clontarf Community School,,2329.02,-655803.12
+2026-03-27,Customer receipt - Ace Property Care,,2858.91,-653006.60
+2026-03-27,Customer receipt - Kelly Plumbing & Heating,,2754.73,-1017412.25
+2026-03-27,Supplier payment - Panda Recycling,1776.86,,-1877924.49
+2026-03-27,Customer receipt - Howth Marine Services,,1537.89,-1775117.90
+2026-03-28,Customer receipt - Kelly Plumbing & Heating,,476.31,569256.01
+2026-03-28,Supplier payment - Eir Business,133.90,,539534.20
+2026-03-28,Supplier payment - Chadwicks Group,1175.56,,-173378.31
+2026-03-28,Supplier payment - Irish Wire Products Ltd,1560.37,,-528922.25
+2026-03-28,Supplier payment - Dulux Decorator Centre,1077.24,,-1390820.26
+2026-04-01,Customer receipt - Templeogue Tidy Towns,,1664.21,92066.46
+2026-04-01,Customer receipt - Rathmines Office Park,,1809.82,190947.56
+2026-04-01,Supplier payment - Irish Tar & Bitumen Suppliers,2320.80,,231963.91
+2026-04-01,Supplier payment - Chadwicks Group,640.08,,-182196.58
+2026-04-01,Supplier payment - Irish Water,943.30,,-525468.85
+2026-04-01,Supplier payment - Irish Water,754.00,,-526775.78
+2026-04-01,Supplier payment - McMahons Builders Providers,2304.46,,-618139.83
+2026-04-01,Customer receipt - Kelly Plumbing & Heating,,1759.41,-1015652.84
+2026-04-01,Customer receipt - Howth Marine Services,,2411.46,-913986.44
+2026-04-01,Supplier payment - Chadwicks Group,1718.93,,-1792382.44

@@ -1,0 +1,46 @@
+Account Name,Brennan & Sons Hardware Ltd
+Bank,AIB Business Current Account
+Statement Period,2026-03-01 to 2026-03-31
+Opening Balance EUR,18250.00
+
+Date,Description,Reference,Debit_EUR,Credit_EUR,Balance_EUR
+2026-03-02,Customer receipt - Murphy Builders Ltd,CR001,,2480.00,20730.00
+2026-03-02,Supplier payment - Chadwicks Group,BP001,1845.60,,18884.40
+2026-03-03,Supplier payment - Dulux Decorator Centre,BP002,612.48,,18271.92
+2026-03-03,Customer receipt - O'Connor Property Services,CR002,,1195.00,19466.92
+2026-03-04,AIB business account fee,BC001,18.00,,19448.92
+2026-03-04,Customer receipt - Kelly Plumbing & Heating,CR003,,845.50,20294.42
+2026-03-05,Supplier payment - CJ Sheeran Ltd,BP003,1324.77,,18969.65
+2026-03-05,Supplier payment - Wurth Ireland Ltd,BP004,489.32,,18480.33
+2026-03-06,Customer receipt - St. Brigid's GAA Club,CR004,,320.00,18800.33
+2026-03-06,Supplier payment - Electric Ireland,DD001,286.41,,18513.92
+2026-03-09,Customer receipt - Byrne Renovations,CR005,,1678.20,20192.12
+2026-03-09,Supplier payment - Glennon Brothers,BP005,954.15,,19237.97
+2026-03-10,Customer receipt - Northside Maintenance Ltd,CR006,,2360.00,21597.97
+2026-03-10,Supplier payment - Topline Burkes,BP006,775.89,,20822.08
+2026-03-11,Supplier payment - Irish Tar & Bitumen Suppliers,BP007,410.55,,20411.53
+2026-03-11,Customer receipt - Clontarf Community School,CR007,,560.00,20971.53
+2026-03-12,Supplier payment - Calor Ireland,DD002,198.76,,20772.77
+2026-03-12,Customer receipt - Sweeney Joinery Ltd,CR008,,980.40,21753.17
+2026-03-13,Bank card terminal charges,BC002,42.67,,21710.50
+2026-03-13,Customer receipt - Quinn Garden Services,CR009,,450.00,22160.50
+2026-03-16,Supplier payment - Brooks Timber & Building Supplies,BP008,2145.90,,20014.60
+2026-03-16,Customer receipt - Nolan Facilities Management,CR010,,3140.00,23154.60
+2026-03-17,Revenue VAT payment - Feb/Mar 2026,TAX001,4872.19,,18282.41
+2026-03-18,Customer receipt - Raheny Handyman Services,CR011,,690.00,18972.41
+2026-03-18,Supplier payment - Flogas Ireland,DD003,124.58,,18847.83
+2026-03-19,Customer receipt - Dublin Bay Construction Ltd,CR012,,2795.60,21643.43
+2026-03-19,Supplier payment - Screwfix Direct (Ireland) Ltd,BP009,368.24,,21275.19
+2026-03-20,Customer receipt - Ace Property Care,CR013,,515.00,21790.19
+2026-03-20,Supplier payment - Panda Recycling,DD004,91.20,,21698.99
+2026-03-23,Customer receipt - East Coast Developments,CR014,,4210.00,25908.99
+2026-03-23,Supplier payment - Waterford Stanley,BP010,742.15,,25166.84
+2026-03-24,Supplier payment - Irish Wire Products Ltd,BP011,1188.36,,23978.48
+2026-03-24,Customer receipt - McGrath Electrical Services,CR015,,1335.80,25314.28
+2026-03-25,AIB cash handling fee,BC003,27.50,,25286.78
+2026-03-25,Customer receipt - Fairview Residents Association,CR016,,275.00,25561.78
+2026-03-26,Supplier payment - Kilsaran Concrete,BP012,642.90,,24918.88
+2026-03-27,Customer receipt - Harbour View Apartments OMC,CR017,,1890.00,26808.88
+2026-03-27,Supplier payment - Certa Ireland,DD005,221.34,,26587.54
+2026-03-30,Customer receipt - Glasnevin Auto Repairs,CR018,,740.00,27327.54
+2026-03-31,AIB interest & charges,BC004,12.84,,27314.70

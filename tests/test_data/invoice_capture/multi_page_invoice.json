@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "document_id": "multi-001",
+      "supplier_name": "Northbridge Stationery",
+      "invoice_number": "INV-6001",
+      "invoice_date": "2026-03-07",
+      "po_number": "PO-7795",
+      "expected_po_number": "PO-7795",
+      "net_amount": 200.0,
+      "vat_amount": 40.0,
+      "gross_amount": 240.0,
+      "vat_category": "standard",
+      "vat_rate": 0.2,
+      "document_type": "invoice",
+      "page_count": 3,
+      "raw_text": "Page 1 of 3 Northbridge Stationery INV-6001",
+      "integration_mode": "success"
+    }
+  ]
+}

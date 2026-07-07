@@ -1,0 +1,3 @@
+employee_id,full_name,jurisdiction,tax_code,bank_account,hourly_rate,standard_hours,start_date,end_date,department
+E001,Ada Byrne,IE,IE_STD,IE-BANK-001,25.00,40,2026-03-01,,Finance
+E002,Ben O'Neil,UK,UK_STD,UK-BANK-002,18.00,40,2026-03-01,,Operations

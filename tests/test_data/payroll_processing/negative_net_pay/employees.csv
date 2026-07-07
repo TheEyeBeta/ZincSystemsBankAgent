@@ -1,0 +1,3 @@
+employee_id,full_name,jurisdiction,tax_code,bank_account,hourly_rate,standard_hours,start_date,end_date,department
+E801,Quinn Byrne,IE,IE_STD,IE-BANK-801,10.00,40,2026-01-01,,Warehouse
+E802,Ruth Kelly,UK,UK_STD,UK-BANK-802,20.00,40,2026-01-01,,Office

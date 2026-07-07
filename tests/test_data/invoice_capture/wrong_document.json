@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "document_id": "wrong-001",
+      "supplier_name": "Acme Office Supplies",
+      "invoice_number": "INV-7001",
+      "invoice_date": "2026-03-08",
+      "po_number": "PO-7796",
+      "expected_po_number": "PO-7796",
+      "net_amount": 60.0,
+      "vat_amount": 12.0,
+      "gross_amount": 72.0,
+      "vat_category": "standard",
+      "vat_rate": 0.2,
+      "document_type": "packing_slip",
+      "page_count": 1,
+      "raw_text": "Packing slip not invoice",
+      "integration_mode": "success"
+    }
+  ]
+}

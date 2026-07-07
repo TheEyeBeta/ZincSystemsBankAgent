@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "document_id": "missing-001",
+      "supplier_name": "Bennett Logistics",
+      "invoice_number": "",
+      "invoice_date": "2026-03-05",
+      "po_number": "PO-7793",
+      "expected_po_number": "PO-7793",
+      "net_amount": 120.0,
+      "vat_amount": 24.0,
+      "gross_amount": 144.0,
+      "vat_category": "standard",
+      "vat_rate": 0.2,
+      "document_type": "invoice",
+      "page_count": 1,
+      "raw_text": "Bennett Logistics without invoice number",
+      "integration_mode": "success"
+    }
+  ]
+}

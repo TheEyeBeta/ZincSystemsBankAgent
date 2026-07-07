@@ -1,0 +1,4 @@
+employee_id,work_date,regular_hours,overtime_hours,sick_leave_hours,unpaid_leave_hours,bonus,notes
+E601,2026-03-30,40,0,0,0,0,Repeated row
+E601,2026-03-30,40,0,0,0,0,Repeated row
+E602,2026-03-30,40,0,0,0,0,Valid row

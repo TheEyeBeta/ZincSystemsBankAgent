@@ -1,0 +1,2001 @@
+transaction_date,supplier_or_customer,vat_number,net_amount,vat_rate,vat_amount,gross_amount,return_period,status
+2026-03-23,Murphy Builders Supplies Ltd,IE6388047V,3337.58,,767.64,4105.22,2026-Q1,incomplete
+2026-13-04,Irish Coastal Developments Ltd,IE6913485F,1957.67,,450.26,2407.93,2026-Q1,invalid_date
+19/01/2026,,IE5831049E,7815.49,23%,1797.56,9613.05,2026-Q1,incomplete
+2026-02-22,Emerald Packaging Solutions Ltd,IE4729031N,1.2O0.00,EXEMPT,USD 0.00,"€1,537.50",2026-Q1,malformed
+2026-02-01,Emerald Packaging Solutions Ltd,123,6262.21,,1440.31,7702.52,2026-Q1,review
+2026-02-17,Liffey Office Interiors Ltd,IE6902154R,1697.84,,390.50,2088.34,2026-Q1,incomplete
+15 Jan 2026,Midlands Farm Hardware Ltd,IE4839201B,5707.66,EXEMPT,0.00,5707.66,2026-Q1,invalid_date
+2026-03-18,,IE5539087J,EUR 4987.52,0%,EUR 0.00,EUR 4987.52,2026-Q1,incomplete
+2026-03-05,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,23%,1667.01,"USD 1,163.33",2026-Q1,malformed
+,Dublin Timber & Panels Ltd,IE,2453.92,23%,564.40,3018.32,2026-Q1,review
+2026/31/03,Shannon Safety Equipment Ltd,IE5482190C,2295.43,,527.95,2823.38,2026-Q1,incomplete
+31-02-2026,Phoenix Commercial Fitout Ltd,IE6241578L,8329.92,23%,1915.88,10245.80,2026-Q1,invalid_date
+2026-03-30,,IE6913485F,6385.35,23%,1468.63,7853.98,2026-Q1,incomplete
+2026-01-07,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,23%,426.11,"USD 1,163.33",2026-Q1,malformed
+2026-01-19,Connacht Plumbing Distributors Ltd,VAT?,GBP 3319.79,23%,GBP 763.55,GBP 4083.34,2026-Q1,review
+2026-01-14,Murphy Builders Supplies Ltd,IE6388047V,3204.87,,0.00,3204.87,2026-Q1,incomplete
+31-02-2026,Midlands Farm Hardware Ltd,IE4839201B,GBP 3714.23,23%,GBP 854.27,GBP 4568.50,2026-Q1,invalid_date
+2026-01-09,,IE6241578L,USD 3413.00,0%,USD 0.00,USD 3413.00,2026-Q1,incomplete
+2026-03-01,Irish Coastal Developments Ltd,IE6913485F,USD 945.80,,206.53,,2026-Q1,malformed
+09/02/2026,Kilkenny Tool Hire Ltd,,6229.50,EXEMPT,0.00,6229.50,2026-Q1,review
+2026-01-16,Liffey Office Interiors Ltd,IE6902154R,541.92,,124.64,666.56,2026-Q1,incomplete
+31-02-2026,Liffey Office Interiors Ltd,IE6902154R,7555.44,23%,1737.75,9293.19,2026-Q1,invalid_date
+,,IE7103492Y,2718.91,23%,625.35,3344.26,2026-Q1,incomplete
+2026-13-05,Irish Coastal Developments Ltd,IE6913485F,USD 945.80,23%,857.37,,2026-Q1,malformed
+2026-01-25,Wicklow Garden Projects Ltd,,4738.60,,1089.88,5828.48,2026-Q1,review
+2026-03-18,O'Sullivan Electrical Wholesale Ltd,IE4738291K,5641.33,,1297.51,6938.84,2026-Q1,incomplete
+2026-13-04,Wicklow Garden Projects Ltd,IE7103492Y,EUR 4866.63,0%,EUR 0.00,EUR 4866.63,2026-Q1,invalid_date
+2026-03-08,,IE6241578L,USD 4843.22,0%,USD 0.00,USD 4843.22,2026-Q1,incomplete
+2026-02-17,Blackrock Property Maintenance Ltd,IE5539087J,,23%,403.16,"€1,537.50",2026-Q1,malformed
+,O'Sullivan Electrical Wholesale Ltd,VAT?,4702.46,23%,1081.57,5784.03,2026-Q1,review
+2026-13-23,Galway Steel Fixings Ltd,IE6204319A,596.53,,137.20,733.73,2026-Q1,incomplete
+31-02-2026,Irish Coastal Developments Ltd,IE6913485F,3631.61,23%,835.27,4466.88,2026-Q1,invalid_date
+2026-02-18,,IE6241578L,GBP 3085.03,23%,GBP 709.56,GBP 3794.59,2026-Q1,incomplete
+2026-01-03,Kilkenny Tool Hire Ltd,IE5831049E,,0%,0.00,"€1,537.50",2026-Q1,malformed
+2026/18/03,Leinster Industrial Fasteners Ltd,,8650.06,23%,1989.51,10639.57,2026-Q1,review
+2026-02-22,Emerald Packaging Solutions Ltd,IE4729031N,USD 1301.54,,USD 0.00,USD 1301.54,2026-Q1,incomplete
+2026/01/12,Connacht Plumbing Distributors Ltd,IE6159208M,8020.84,,0.00,8020.84,2026-Q1,invalid_date
+,,IE4729031N,3613.52,23%,831.11,4444.63,2026-Q1,incomplete
+2026-02-25,Liffey Office Interiors Ltd,IE6902154R,USD 945.80,,787.90,"€1,537.50",2026-Q1,malformed
+2026-03-25,Connacht Plumbing Distributors Ltd,123,USD 5813.70,23%,USD 1337.15,USD 7150.85,2026-Q1,review
+2026-13-18,Dublin Timber & Panels Ltd,IE5921043H,8418.64,,0.00,8418.64,2026-Q1,incomplete
+2026-13-04,Shannon Safety Equipment Ltd,IE5482190C,8008.21,23%,1841.89,9850.10,2026-Q1,invalid_date
+2026-02-25,,IE6652109D,EUR 7308.48,23%,EUR 1680.95,EUR 8989.43,2026-Q1,incomplete
+2026-01-20,Galway Steel Fixings Ltd,IE6204319A,USD 945.80,0%,0.00,bad_total,2026-Q1,malformed
+01-26-2026,Kilkenny Tool Hire Ltd,IE,3279.26,23%,754.23,4033.49,2026-Q1,review
+,Liffey Office Interiors Ltd,IE6902154R,1093.77,,251.57,1345.34,2026-Q1,incomplete
+2026-13-04,Shannon Safety Equipment Ltd,IE5482190C,6633.32,23%,1525.66,8158.98,2026-Q1,invalid_date
+,,IE6913485F,8872.34,0%,0.00,8872.34,2026-Q1,incomplete
+2026-01-28,Liffey Office Interiors Ltd,IE6902154R,1.2O0.00,,214.83,,2026-Q1,malformed
+29/01/2026,Cork Paint Merchants Ltd,123,7398.56,23%,1701.67,9100.23,2026-Q1,review
+2026-03-01,Irish Coastal Developments Ltd,IE6913485F,5079.44,,1168.27,6247.71,2026-Q1,incomplete
+2026/01/12,Phoenix Commercial Fitout Ltd,IE6241578L,6446.16,23%,1482.62,7928.78,2026-Q1,invalid_date
+2026-03-06,,IE6913485F,1994.79,,458.80,2453.59,2026-Q1,incomplete
+19/02/2026,Midlands Farm Hardware Ltd,IE4839201B,USD 945.80,23%,779.56,bad_total,2026-Q1,malformed
+2026-02-07,Liffey Office Interiors Ltd,,EUR 6882.48,23%,EUR 1582.97,EUR 8465.45,2026-Q1,review
+2026-02-06,Murphy Builders Supplies Ltd,IE6388047V,8963.53,,0.00,8963.53,2026-Q1,incomplete
+15 Jan 2026,Phoenix Commercial Fitout Ltd,IE6241578L,3956.16,,909.92,4866.08,2026-Q1,invalid_date
+2026-01-01,,IE7103492Y,2932.80,23%,674.54,3607.34,2026-Q1,incomplete
+2026-01-06,Connacht Plumbing Distributors Ltd,IE6159208M,1.2O0.00,23%,799.59,bad_total,2026-Q1,malformed
+2026-02-13,Connacht Plumbing Distributors Ltd,VAT?,1289.48,23%,296.58,1586.06,2026-Q1,review
+2026/22/01,O'Sullivan Electrical Wholesale Ltd,IE4738291K,7312.61,,1681.90,8994.51,2026-Q1,incomplete
+2026/01/12,Liffey Office Interiors Ltd,IE6902154R,6875.79,0%,0.00,6875.79,2026-Q1,invalid_date
+2026-03-11,,IE4701823W,GBP 2499.36,0%,GBP 0.00,GBP 2499.36,2026-Q1,incomplete
+2026-01-24,Galway Steel Fixings Ltd,IE6204319A,USD 945.80,23%,1723.78,bad_total,2026-Q1,malformed
+2026-02-10,Phoenix Commercial Fitout Ltd,VAT?,4847.89,,1115.01,5962.90,2026-Q1,review
+2026-01-06,Galway Steel Fixings Ltd,IE6204319A,401.89,,92.43,494.32,2026-Q1,incomplete
+2026/01/12,Shannon Safety Equipment Ltd,IE5482190C,7122.71,,1638.22,8760.93,2026-Q1,invalid_date
+2026-13-09,,IE6017428U,8804.48,23%,2025.03,10829.51,2026-Q1,incomplete
+03-17-2026,Cork Paint Merchants Ltd,IE7319045T,1.2O0.00,23%,1979.50,,2026-Q1,malformed
+2026-01-21,Atlantic Catering Supplies Ltd,IE,7313.92,EXEMPT,0.00,7313.92,2026-Q1,review
+2026-03-30,Dublin Timber & Panels Ltd,IE5921043H,4650.64,,1069.65,5720.29,2026-Q1,incomplete
+15 Jan 2026,Connacht Plumbing Distributors Ltd,IE6159208M,1629.11,23%,374.70,2003.81,2026-Q1,invalid_date
+2026-02-06,,IE6388047V,8963.53,0%,0.00,8963.53,2026-Q1,incomplete
+2026-01-28,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,23%,269.53,"€1,537.50",2026-Q1,malformed
+2026-03-07,Phoenix Commercial Fitout Ltd,123,EUR 2179.57,23%,EUR 501.30,EUR 2680.87,2026-Q1,review
+2026/30/01,Midlands Farm Hardware Ltd,IE4839201B,683.50,,0.00,683.50,2026-Q1,incomplete
+2026-13-04,Phoenix Commercial Fitout Ltd,IE6241578L,8673.00,,1994.79,10667.79,2026-Q1,invalid_date
+02-01-2026,,IE5831049E,4806.93,23%,1105.59,5912.52,2026-Q1,incomplete
+2026-03-06,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,,300.82,"€1,537.50",2026-Q1,malformed
+2026-01-27,Cork Paint Merchants Ltd,VAT?,1759.43,,404.67,2164.10,2026-Q1,review
+2026-03-01,Irish Coastal Developments Ltd,IE6913485F,897.96,,206.53,1104.49,2026-Q1,incomplete
+31-02-2026,Shannon Safety Equipment Ltd,IE5482190C,USD 8866.25,0%,USD 0.00,USD 8866.25,2026-Q1,invalid_date
+,,IE4738291K,6831.20,0%,0.00,6831.20,2026-Q1,incomplete
+12/02/2026,Connacht Plumbing Distributors Ltd,IE6159208M,,23%,2085.12,"USD 1,163.33",2026-Q1,malformed
+2026-02-15,Cork Paint Merchants Ltd,VAT?,8121.28,23%,1867.89,9989.17,2026-Q1,review
+2026-02-24,Emerald Packaging Solutions Ltd,IE4729031N,6413.83,,1475.18,7889.01,2026-Q1,incomplete
+15 Jan 2026,Shannon Safety Equipment Ltd,IE5482190C,GBP 1541.06,23%,GBP 354.44,GBP 1895.50,2026-Q1,invalid_date
+2026-01-01,,IE6241578L,8970.92,23%,2063.31,11034.23,2026-Q1,incomplete
+2026-01-15,Galway Steel Fixings Ltd,IE6204319A,"€1,250.00",23%,GBP 2118.15,,2026-Q1,malformed
+11/02/2026,Shannon Safety Equipment Ltd,IE,6910.03,23%,1589.31,8499.34,2026-Q1,review
+2026-01-17,Shannon Safety Equipment Ltd,IE5482190C,6633.32,,1525.66,8158.98,2026-Q1,incomplete
+15 Jan 2026,Cork Paint Merchants Ltd,IE7319045T,1033.99,EXEMPT,0.00,1033.99,2026-Q1,invalid_date
+2026-03-24,,IE4729031N,4008.35,,0.00,4008.35,2026-Q1,incomplete
+2026-03-29,Harbour Logistics Ireland Ltd,IE5312407Q,1.2O0.00,,807.78,,2026-Q1,malformed
+2026-01-03,Kilkenny Tool Hire Ltd,,7858.51,0%,0.00,7858.51,2026-Q1,review
+2026/01/02,O'Sullivan Electrical Wholesale Ltd,IE4738291K,4038.45,,0.00,4038.45,2026-Q1,incomplete
+31-02-2026,Northside Auto Workshop Ltd,IE4701823W,USD 1850.65,23%,USD 425.65,USD 2276.30,2026-Q1,invalid_date
+2026-03-18,,IE6241578L,2693.18,,619.43,3312.61,2026-Q1,incomplete
+2026-03-07,Galway Steel Fixings Ltd,IE6204319A,,23%,GBP 700.62,,2026-Q1,malformed
+2026/07/03,Atlantic Catering Supplies Ltd,IE,1714.62,23%,394.36,2108.98,2026-Q1,review
+2026-03-15,Atlantic Catering Supplies Ltd,IE6017428U,8131.26,,1870.19,10001.45,2026-Q1,incomplete
+2026/01/12,Atlantic Catering Supplies Ltd,IE6017428U,5623.79,,0.00,5623.79,2026-Q1,invalid_date
+2026-02-18,,IE5539087J,EUR 4100.84,EXEMPT,EUR 0.00,EUR 4100.84,2026-Q1,incomplete
+2026-02-24,Shannon Safety Equipment Ltd,IE5482190C,1.2O0.00,,2132.65,"€1,537.50",2026-Q1,malformed
+2026-02-08,Brennan Retail Customers Ltd,123,USD 4787.86,EXEMPT,USD 0.00,USD 4787.86,2026-Q1,review
+2026-02-21,Irish Coastal Developments Ltd,IE6913485F,4853.01,,0.00,4853.01,2026-Q1,incomplete
+31-02-2026,Shannon Safety Equipment Ltd,IE5482190C,6413.74,0%,0.00,6413.74,2026-Q1,invalid_date
+2026-01-04,,IE5831049E,1531.50,23%,352.25,1883.75,2026-Q1,incomplete
+28/02/2026,Harbour Logistics Ireland Ltd,IE5312407Q,1.2O0.00,0%,0.00,"€1,537.50",2026-Q1,malformed
+2026-03-19,Galway Steel Fixings Ltd,,5609.03,,0.00,5609.03,2026-Q1,review
+2026-03-02,Harbour Logistics Ireland Ltd,IE5312407Q,USD 7837.05,,USD 1802.52,USD 9639.57,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,USD 4394.97,23%,USD 1010.84,USD 5405.81,2026-Q1,invalid_date
+2026-02-16,,IE5482190C,4189.29,0%,0.00,4189.29,2026-Q1,incomplete
+2026/09/03,O'Sullivan Electrical Wholesale Ltd,IE4738291K,USD 945.80,0%,0.00,bad_total,2026-Q1,malformed
+2026-01-21,Connacht Plumbing Distributors Ltd,123,2133.66,0%,0.00,2133.66,2026-Q1,review
+,Dublin Timber & Panels Ltd,IE5921043H,9089.48,,2090.58,11180.06,2026-Q1,incomplete
+2026/01/12,Emerald Packaging Solutions Ltd,IE4729031N,EUR 359.16,23%,EUR 82.61,EUR 441.77,2026-Q1,invalid_date
+2026-01-08,,IE5539087J,8202.56,0%,0.00,8202.56,2026-Q1,incomplete
+2026-02-23,Emerald Packaging Solutions Ltd,IE4729031N,USD 945.80,23%,GBP 1925.81,bad_total,2026-Q1,malformed
+2026-03-21,Midlands Farm Hardware Ltd,VAT?,2833.69,,651.75,3485.44,2026-Q1,review
+2026-03-06,Northside Auto Workshop Ltd,IE4701823W,GBP 6654.10,,GBP 0.00,GBP 6654.10,2026-Q1,incomplete
+2026-13-04,Liffey Office Interiors Ltd,IE6902154R,7236.51,23%,1664.40,8900.91,2026-Q1,invalid_date
+03-21-2026,,IE6902154R,1262.79,23%,290.44,1553.23,2026-Q1,incomplete
+2026-02-09,Leinster Industrial Fasteners Ltd,IE4873102P,1.2O0.00,23%,1840.58,"€1,537.50",2026-Q1,malformed
+2026-01-20,Atlantic Catering Supplies Ltd,VAT?,8344.19,,1919.16,10263.35,2026-Q1,review
+2026-03-11,Liffey Office Interiors Ltd,IE6902154R,3185.86,,732.75,3918.61,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,GBP 1447.55,23%,GBP 332.94,GBP 1780.49,2026-Q1,invalid_date
+2026-01-05,,IE6241578L,1936.78,0%,0.00,1936.78,2026-Q1,incomplete
+2026-01-04,Blackrock Property Maintenance Ltd,IE5539087J,,,647.81,"€1,537.50",2026-Q1,malformed
+2026-02-09,Leinster Industrial Fasteners Ltd,,4477.78,,0.00,4477.78,2026-Q1,review
+2026-02-03,Irish Coastal Developments Ltd,IE6913485F,2722.40,,626.15,3348.55,2026-Q1,incomplete
+15 Jan 2026,Shannon Safety Equipment Ltd,IE5482190C,6437.33,,1480.59,7917.92,2026-Q1,invalid_date
+2026-01-18,,IE4873102P,6546.77,,1505.76,8052.53,2026-Q1,incomplete
+2026-03-10,Northside Auto Workshop Ltd,IE4701823W,"€1,250.00",,1462.90,"USD 1,163.33",2026-Q1,malformed
+2026-13-04,Northside Auto Workshop Ltd,,5640.17,23%,1297.24,6937.41,2026-Q1,review
+2026-03-16,Cork Paint Merchants Ltd,IE7319045T,7216.59,,0.00,7216.59,2026-Q1,incomplete
+31-02-2026,Harbour Logistics Ireland Ltd,IE5312407Q,3772.98,23%,867.79,4640.77,2026-Q1,invalid_date
+2026-02-06,,IE6241578L,7565.43,0%,0.00,7565.43,2026-Q1,incomplete
+2026-01-03,Liffey Office Interiors Ltd,IE6902154R,1.2O0.00,EXEMPT,EUR 0.00,bad_total,2026-Q1,malformed
+,O'Sullivan Electrical Wholesale Ltd,,4702.46,23%,1081.57,5784.03,2026-Q1,review
+2026-02-11,Brennan Retail Customers Ltd,IE6652109D,GBP 2546.43,,GBP 585.68,GBP 3132.11,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,EUR 5357.92,23%,EUR 1232.32,EUR 6590.24,2026-Q1,invalid_date
+2026-01-29,,IE4839201B,GBP 7273.15,23%,GBP 1672.82,GBP 8945.97,2026-Q1,incomplete
+2026-03-09,Brennan Retail Customers Ltd,IE6652109D,"€1,250.00",0%,EUR 0.00,"€1,537.50",2026-Q1,malformed
+2026-03-31,Blackrock Property Maintenance Ltd,IE,1656.96,,381.10,2038.06,2026-Q1,review
+2026/23/03,Brennan Retail Customers Ltd,IE6652109D,1961.97,,0.00,1961.97,2026-Q1,incomplete
+15 Jan 2026,Phoenix Commercial Fitout Ltd,IE6241578L,7103.58,23%,1633.82,8737.40,2026-Q1,invalid_date
+2026-01-16,,IE6652109D,734.63,,168.96,903.59,2026-Q1,incomplete
+2026-03-22,Atlantic Catering Supplies Ltd,IE6017428U,,23%,476.68,,2026-Q1,malformed
+2026-13-23,Northside Auto Workshop Ltd,IE,7857.09,23%,1807.13,9664.22,2026-Q1,review
+19/03/2026,Wicklow Garden Projects Ltd,IE7103492Y,7744.70,,1781.28,9525.98,2026-Q1,incomplete
+15 Jan 2026,Murphy Builders Supplies Ltd,IE6388047V,2904.13,0%,0.00,2904.13,2026-Q1,invalid_date
+2026-01-23,,IE7319045T,36.14,EXEMPT,0.00,36.14,2026-Q1,incomplete
+2026-02-26,Irish Coastal Developments Ltd,IE6913485F,USD 945.80,,260.92,"€1,537.50",2026-Q1,malformed
+2026-02-26,Irish Coastal Developments Ltd,123,1134.42,,260.92,1395.34,2026-Q1,review
+2026-01-26,Cork Paint Merchants Ltd,IE7319045T,419.49,,96.48,515.97,2026-Q1,incomplete
+15 Jan 2026,Connacht Plumbing Distributors Ltd,IE6159208M,385.11,23%,88.58,473.69,2026-Q1,invalid_date
+,,IE6241578L,2528.27,23%,581.50,3109.77,2026-Q1,incomplete
+2026-02-07,Cork Paint Merchants Ltd,IE7319045T,,,760.58,bad_total,2026-Q1,malformed
+2026-03-12,Northside Auto Workshop Ltd,,5491.22,0%,0.00,5491.22,2026-Q1,review
+2026-03-11,Harbour Logistics Ireland Ltd,IE5312407Q,GBP 7502.58,,GBP 1725.59,GBP 9228.17,2026-Q1,incomplete
+2026/01/12,Northside Auto Workshop Ltd,IE4701823W,758.67,EXEMPT,0.00,758.67,2026-Q1,invalid_date
+2026-01-15,,IE5921043H,6691.74,23%,1539.10,8230.84,2026-Q1,incomplete
+2026-03-21,Connacht Plumbing Distributors Ltd,IE6159208M,USD 945.80,23%,2012.17,"USD 1,163.33",2026-Q1,malformed
+03-06-2026,Leinster Industrial Fasteners Ltd,,3808.84,23%,876.03,4684.87,2026-Q1,review
+2026-03-03,Dublin Timber & Panels Ltd,IE5921043H,610.37,,140.39,750.76,2026-Q1,incomplete
+15 Jan 2026,Shannon Safety Equipment Ltd,IE5482190C,EUR 2357.27,23%,EUR 542.17,EUR 2899.44,2026-Q1,invalid_date
+2026-02-05,,IE6652109D,364.34,23%,83.80,448.14,2026-Q1,incomplete
+2026-01-01,Harbour Logistics Ireland Ltd,IE5312407Q,USD 945.80,,758.13,"€1,537.50",2026-Q1,malformed
+2026-02-10,Emerald Packaging Solutions Ltd,,1159.63,0%,0.00,1159.63,2026-Q1,review
+2026-03-16,Dublin Timber & Panels Ltd,IE5921043H,2423.91,,557.50,2981.41,2026-Q1,incomplete
+31-02-2026,Brennan Retail Customers Ltd,IE6652109D,GBP 6984.00,EXEMPT,GBP 0.00,GBP 6984.00,2026-Q1,invalid_date
+11/01/2026,,IE4738291K,1375.03,23%,316.26,1691.29,2026-Q1,incomplete
+2026-03-01,Shannon Safety Equipment Ltd,IE5482190C,,23%,549.57,bad_total,2026-Q1,malformed
+2026-02-05,Midlands Farm Hardware Ltd,123,2276.48,23%,523.59,2800.07,2026-Q1,review
+2026/02/03,Cork Paint Merchants Ltd,IE7319045T,2763.67,,0.00,2763.67,2026-Q1,incomplete
+15 Jan 2026,Midlands Farm Hardware Ltd,IE4839201B,368.12,23%,84.67,452.79,2026-Q1,invalid_date
+2026-01-14,,IE6913485F,GBP 1912.01,23%,GBP 439.76,GBP 2351.77,2026-Q1,incomplete
+2026-01-26,Wicklow Garden Projects Ltd,IE7103492Y,,,1143.48,"€1,537.50",2026-Q1,malformed
+2026-13-09,Emerald Packaging Solutions Ltd,123,3279.14,23%,754.20,4033.34,2026-Q1,review
+2026/21/03,Dublin Timber & Panels Ltd,IE5921043H,5680.50,,0.00,5680.50,2026-Q1,incomplete
+2026/01/12,O'Sullivan Electrical Wholesale Ltd,IE4738291K,5807.59,,1335.75,7143.34,2026-Q1,invalid_date
+2026-03-12,,IE5312407Q,EUR 2412.72,23%,EUR 554.93,EUR 2967.65,2026-Q1,incomplete
+2026-02-07,Atlantic Catering Supplies Ltd,IE6017428U,"€1,250.00",EXEMPT,USD 0.00,,2026-Q1,malformed
+2026-01-31,Atlantic Catering Supplies Ltd,123,3439.93,23%,791.18,4231.11,2026-Q1,review
+01-03-2026,Midlands Farm Hardware Ltd,IE4839201B,6806.79,,1565.56,8372.35,2026-Q1,incomplete
+2026/01/12,Emerald Packaging Solutions Ltd,IE4729031N,5677.77,,1305.89,6983.66,2026-Q1,invalid_date
+2026-01-01,,IE6652109D,USD 669.14,EXEMPT,USD 0.00,USD 669.14,2026-Q1,incomplete
+2026-03-08,Northside Auto Workshop Ltd,IE4701823W,"€1,250.00",23%,EUR 2130.42,,2026-Q1,malformed
+2026-13-23,Murphy Builders Supplies Ltd,VAT?,6832.00,23%,1571.36,8403.36,2026-Q1,review
+2026-03-16,Wicklow Garden Projects Ltd,IE7103492Y,9077.42,,2087.81,11165.23,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,5124.41,0%,0.00,5124.41,2026-Q1,invalid_date
+2026-01-28,,IE5539087J,5105.11,23%,1174.18,6279.29,2026-Q1,incomplete
+2026-03-11,Brennan Retail Customers Ltd,IE6652109D,,,1064.00,"USD 1,163.33",2026-Q1,malformed
+2026-03-02,Liffey Office Interiors Ltd,,9034.97,,2078.04,11113.01,2026-Q1,review
+2026-01-25,Leinster Industrial Fasteners Ltd,IE4873102P,3904.96,,0.00,3904.96,2026-Q1,incomplete
+2026/01/12,Liffey Office Interiors Ltd,IE6902154R,5362.48,23%,1233.37,6595.85,2026-Q1,invalid_date
+2026-01-20,,IE7319045T,EUR 1620.80,23%,EUR 372.78,EUR 1993.58,2026-Q1,incomplete
+2026-03-25,Galway Steel Fixings Ltd,IE6204319A,,23%,1177.61,,2026-Q1,malformed
+,Liffey Office Interiors Ltd,,5880.92,23%,1352.61,7233.53,2026-Q1,review
+2026-13-08,Atlantic Catering Supplies Ltd,IE6017428U,7065.15,,1624.98,8690.13,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,2626.66,23%,604.13,3230.79,2026-Q1,invalid_date
+03-21-2026,,IE4839201B,7743.06,0%,0.00,7743.06,2026-Q1,incomplete
+2026-03-20,Irish Coastal Developments Ltd,IE6913485F,1.2O0.00,23%,1778.70,bad_total,2026-Q1,malformed
+2026-03-14,Shannon Safety Equipment Ltd,123,GBP 7819.55,EXEMPT,GBP 0.00,GBP 7819.55,2026-Q1,review
+2026-01-15,Wicklow Garden Projects Ltd,IE7103492Y,EUR 2507.81,,EUR 576.80,EUR 3084.61,2026-Q1,incomplete
+31-02-2026,Northside Auto Workshop Ltd,IE4701823W,1594.59,23%,366.76,1961.35,2026-Q1,invalid_date
+2026-03-18,,IE6388047V,5637.76,0%,0.00,5637.76,2026-Q1,incomplete
+2026-13-28,Wicklow Garden Projects Ltd,IE7103492Y,1.2O0.00,23%,840.39,,2026-Q1,malformed
+03-04-2026,Wicklow Garden Projects Ltd,123,7750.75,0%,0.00,7750.75,2026-Q1,review
+2026-13-19,Murphy Builders Supplies Ltd,IE6388047V,834.84,,192.01,1026.85,2026-Q1,incomplete
+31-02-2026,Blackrock Property Maintenance Ltd,IE5539087J,928.73,,213.61,1142.34,2026-Q1,invalid_date
+2026-01-23,,IE5312407Q,6336.25,23%,1457.34,7793.59,2026-Q1,incomplete
+2026-01-10,Galway Steel Fixings Ltd,IE6204319A,1.2O0.00,0%,GBP 0.00,bad_total,2026-Q1,malformed
+2026-03-24,O'Sullivan Electrical Wholesale Ltd,VAT?,8243.08,23%,1895.91,10138.99,2026-Q1,review
+2026-03-28,Harbour Logistics Ireland Ltd,IE5312407Q,USD 4835.61,,USD 0.00,USD 4835.61,2026-Q1,incomplete
+15 Jan 2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,EUR 7130.53,23%,EUR 1640.02,EUR 8770.55,2026-Q1,invalid_date
+2026-01-30,,IE6017428U,6243.06,0%,0.00,6243.06,2026-Q1,incomplete
+03-12-2026,Brennan Retail Customers Ltd,IE6652109D,"€1,250.00",23%,799.67,"USD 1,163.33",2026-Q1,malformed
+2026-01-03,Galway Steel Fixings Ltd,IE,4394.76,0%,0.00,4394.76,2026-Q1,review
+2026/30/03,Connacht Plumbing Distributors Ltd,IE6159208M,842.10,,0.00,842.10,2026-Q1,incomplete
+2026/01/12,O'Sullivan Electrical Wholesale Ltd,IE4738291K,1705.24,0%,0.00,1705.24,2026-Q1,invalid_date
+2026-01-27,,IE7319045T,7811.74,23%,1796.70,9608.44,2026-Q1,incomplete
+2026-01-23,Blackrock Property Maintenance Ltd,IE5539087J,"€1,250.00",,1124.07,,2026-Q1,malformed
+2026-02-28,Emerald Packaging Solutions Ltd,,EUR 1521.18,0%,EUR 0.00,EUR 1521.18,2026-Q1,review
+2026-03-12,Cork Paint Merchants Ltd,IE7319045T,1360.75,,312.97,1673.72,2026-Q1,incomplete
+2026/01/12,Blackrock Property Maintenance Ltd,IE5539087J,7829.49,0%,0.00,7829.49,2026-Q1,invalid_date
+2026-03-27,,IE6017428U,950.43,23%,218.60,1169.03,2026-Q1,incomplete
+2026-02-06,Cork Paint Merchants Ltd,IE7319045T,USD 945.80,23%,1568.49,"USD 1,163.33",2026-Q1,malformed
+2026-01-27,O'Sullivan Electrical Wholesale Ltd,,USD 7218.66,0%,USD 0.00,USD 7218.66,2026-Q1,review
+2026-02-02,Northside Auto Workshop Ltd,IE4701823W,4064.76,,0.00,4064.76,2026-Q1,incomplete
+2026-13-04,Irish Coastal Developments Ltd,IE6913485F,5849.35,23%,1345.35,7194.70,2026-Q1,invalid_date
+2026-01-20,,IE6241578L,2525.30,23%,580.82,3106.12,2026-Q1,incomplete
+2026-01-03,Dublin Timber & Panels Ltd,IE5921043H,"€1,250.00",23%,USD 1548.32,,2026-Q1,malformed
+2026-02-06,Dublin Timber & Panels Ltd,123,EUR 5873.87,23%,EUR 1350.99,EUR 7224.86,2026-Q1,review
+2026-02-13,O'Sullivan Electrical Wholesale Ltd,IE4738291K,5807.59,,1335.75,7143.34,2026-Q1,incomplete
+2026/01/12,Northside Auto Workshop Ltd,IE4701823W,USD 1983.26,23%,USD 456.15,USD 2439.41,2026-Q1,invalid_date
+2026-01-20,,IE4839201B,2361.92,23%,543.24,2905.16,2026-Q1,incomplete
+2026-13-19,Brennan Retail Customers Ltd,IE6652109D,"€1,250.00",23%,2176.09,,2026-Q1,malformed
+2026-01-24,Blackrock Property Maintenance Ltd,123,GBP 7061.61,23%,GBP 1624.17,GBP 8685.78,2026-Q1,review
+2026-03-05,Harbour Logistics Ireland Ltd,IE5312407Q,7533.21,,1732.64,9265.85,2026-Q1,incomplete
+31-02-2026,Murphy Builders Supplies Ltd,IE6388047V,8239.66,,1895.12,10134.78,2026-Q1,invalid_date
+2026-01-26,,IE6241578L,EUR 4357.52,EXEMPT,EUR 0.00,EUR 4357.52,2026-Q1,incomplete
+2026-03-07,Leinster Industrial Fasteners Ltd,IE4873102P,USD 945.80,23%,USD 2123.68,"€1,537.50",2026-Q1,malformed
+2026-02-22,Connacht Plumbing Distributors Ltd,IE,3863.26,23%,888.55,4751.81,2026-Q1,review
+2026-01-11,Emerald Packaging Solutions Ltd,IE4729031N,USD 2342.79,,USD 538.84,USD 2881.63,2026-Q1,incomplete
+31-02-2026,Dublin Timber & Panels Ltd,IE5921043H,2321.45,0%,0.00,2321.45,2026-Q1,invalid_date
+2026-01-22,,IE6652109D,3840.28,,883.26,4723.54,2026-Q1,incomplete
+2026-03-18,Wicklow Garden Projects Ltd,IE7103492Y,,,2101.41,bad_total,2026-Q1,malformed
+2026-03-31,Brennan Retail Customers Ltd,VAT?,7477.43,23%,1719.81,9197.24,2026-Q1,review
+2026-02-27,Phoenix Commercial Fitout Ltd,IE6241578L,6321.25,,0.00,6321.25,2026-Q1,incomplete
+2026/01/12,Midlands Farm Hardware Ltd,IE4839201B,9190.29,,2113.77,11304.06,2026-Q1,invalid_date
+2026-03-02,,IE6388047V,6559.08,23%,1508.59,8067.67,2026-Q1,incomplete
+01-12-2026,Atlantic Catering Supplies Ltd,IE6017428U,"€1,250.00",23%,1981.65,"USD 1,163.33",2026-Q1,malformed
+2026-02-16,Irish Coastal Developments Ltd,123,USD 5538.12,0%,USD 0.00,USD 5538.12,2026-Q1,review
+2026-02-11,Galway Steel Fixings Ltd,IE6204319A,EUR 1259.98,,EUR 289.80,EUR 1549.78,2026-Q1,incomplete
+31-02-2026,Liffey Office Interiors Ltd,IE6902154R,3480.76,,800.57,4281.33,2026-Q1,invalid_date
+2026-03-13,,IE6241578L,9221.26,,2120.89,11342.15,2026-Q1,incomplete
+2026-13-22,Murphy Builders Supplies Ltd,IE6388047V,"€1,250.00",23%,553.19,,2026-Q1,malformed
+2026-13-20,Leinster Industrial Fasteners Ltd,123,4043.17,23%,929.93,4973.10,2026-Q1,review
+2026-02-05,Brennan Retail Customers Ltd,IE6652109D,2145.10,,493.37,2638.47,2026-Q1,incomplete
+2026-13-04,Dublin Timber & Panels Ltd,IE5921043H,2810.21,,646.35,3456.56,2026-Q1,invalid_date
+03/02/2026,,IE4701823W,1163.64,0%,0.00,1163.64,2026-Q1,incomplete
+2026-02-05,Liffey Office Interiors Ltd,IE6902154R,USD 945.80,0%,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-02-03,Cork Paint Merchants Ltd,,3325.96,0%,0.00,3325.96,2026-Q1,review
+2026-02-08,Phoenix Commercial Fitout Ltd,IE6241578L,778.77,,0.00,778.77,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,4586.80,,1054.96,5641.76,2026-Q1,invalid_date
+2026-01-10,,IE4839201B,GBP 6910.55,0%,GBP 0.00,GBP 6910.55,2026-Q1,incomplete
+2026-01-10,Shannon Safety Equipment Ltd,IE5482190C,1.2O0.00,23%,GBP 639.29,"€1,537.50",2026-Q1,malformed
+2026-01-30,Wicklow Garden Projects Ltd,VAT?,GBP 5492.79,0%,GBP 0.00,GBP 5492.79,2026-Q1,review
+01-29-2026,Atlantic Catering Supplies Ltd,IE6017428U,8968.88,,2062.84,11031.72,2026-Q1,incomplete
+2026-13-04,Connacht Plumbing Distributors Ltd,IE6159208M,7617.60,EXEMPT,0.00,7617.60,2026-Q1,invalid_date
+2026-01-17,,IE6388047V,USD 5299.38,23%,USD 1218.86,USD 6518.24,2026-Q1,incomplete
+2026-03-28,O'Sullivan Electrical Wholesale Ltd,IE4738291K,,,2079.59,,2026-Q1,malformed
+2026-13-11,Northside Auto Workshop Ltd,VAT?,1063.95,23%,244.71,1308.66,2026-Q1,review
+2026-03-24,Dublin Timber & Panels Ltd,IE5921043H,570.41,,131.19,701.60,2026-Q1,incomplete
+15 Jan 2026,Leinster Industrial Fasteners Ltd,IE4873102P,3895.63,,0.00,3895.63,2026-Q1,invalid_date
+2026-03-20,,IE4701823W,GBP 3925.38,EXEMPT,GBP 0.00,GBP 3925.38,2026-Q1,incomplete
+2026-02-20,Emerald Packaging Solutions Ltd,IE4729031N,USD 945.80,,950.73,bad_total,2026-Q1,malformed
+2026-02-13,Atlantic Catering Supplies Ltd,IE,8423.51,23%,1937.41,10360.92,2026-Q1,review
+2026-03-02,Murphy Builders Supplies Ltd,IE6388047V,1124.93,,258.73,1383.66,2026-Q1,incomplete
+15 Jan 2026,Cork Paint Merchants Ltd,IE7319045T,5040.30,,1159.27,6199.57,2026-Q1,invalid_date
+2026-02-18,,IE6159208M,6055.65,,0.00,6055.65,2026-Q1,incomplete
+2026-03-14,Brennan Retail Customers Ltd,IE6652109D,,0%,EUR 0.00,bad_total,2026-Q1,malformed
+2026-03-05,Blackrock Property Maintenance Ltd,123,4170.95,,959.32,5130.27,2026-Q1,review
+2026-03-08,Connacht Plumbing Distributors Ltd,IE6159208M,1449.45,,0.00,1449.45,2026-Q1,incomplete
+2026/01/12,Harbour Logistics Ireland Ltd,IE5312407Q,EUR 2322.92,23%,EUR 534.27,EUR 2857.19,2026-Q1,invalid_date
+,,IE5921043H,3632.60,23%,835.50,4468.10,2026-Q1,incomplete
+2026-03-24,Blackrock Property Maintenance Ltd,IE5539087J,,,0.00,"€1,537.50",2026-Q1,malformed
+2026/22/02,Harbour Logistics Ireland Ltd,IE,6649.41,23%,1529.36,8178.77,2026-Q1,review
+2026-01-15,Blackrock Property Maintenance Ltd,IE5539087J,4987.50,,1147.13,6134.63,2026-Q1,incomplete
+2026/01/12,Midlands Farm Hardware Ltd,IE4839201B,878.48,23%,202.05,1080.53,2026-Q1,invalid_date
+2026-01-29,,IE6388047V,USD 2346.63,23%,USD 539.72,USD 2886.35,2026-Q1,incomplete
+2026-03-16,Northside Auto Workshop Ltd,IE4701823W,"€1,250.00",23%,1208.19,,2026-Q1,malformed
+2026-01-13,Galway Steel Fixings Ltd,VAT?,8065.94,,1855.17,9921.11,2026-Q1,review
+2026-02-22,Atlantic Catering Supplies Ltd,IE6017428U,1401.46,,322.34,1723.80,2026-Q1,incomplete
+2026/01/12,Brennan Retail Customers Ltd,IE6652109D,820.89,23%,188.80,1009.69,2026-Q1,invalid_date
+2026-13-23,,IE6204319A,6372.20,23%,1465.61,7837.81,2026-Q1,incomplete
+2026-03-27,Emerald Packaging Solutions Ltd,IE4729031N,,0%,GBP 0.00,bad_total,2026-Q1,malformed
+01-10-2026,Cork Paint Merchants Ltd,VAT?,8733.16,EXEMPT,0.00,8733.16,2026-Q1,review
+2026-02-26,Northside Auto Workshop Ltd,IE4701823W,7779.55,,0.00,7779.55,2026-Q1,incomplete
+31-02-2026,Leinster Industrial Fasteners Ltd,IE4873102P,USD 4325.74,0%,USD 0.00,USD 4325.74,2026-Q1,invalid_date
+17/01/2026,,IE6913485F,9006.80,23%,2071.56,11078.36,2026-Q1,incomplete
+2026-03-20,Emerald Packaging Solutions Ltd,IE4729031N,"€1,250.00",23%,GBP 785.47,,2026-Q1,malformed
+,Cork Paint Merchants Ltd,,3659.36,0%,0.00,3659.36,2026-Q1,review
+2026-03-16,Brennan Retail Customers Ltd,IE6652109D,GBP 1717.41,,GBP 395.00,GBP 2112.41,2026-Q1,incomplete
+31-02-2026,Atlantic Catering Supplies Ltd,IE6017428U,2632.63,23%,605.50,3238.13,2026-Q1,invalid_date
+17/03/2026,,IE5312407Q,3548.76,23%,816.21,4364.97,2026-Q1,incomplete
+2026/01/03,Irish Coastal Developments Ltd,IE6913485F,1.2O0.00,EXEMPT,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-08,Wicklow Garden Projects Ltd,,1598.38,23%,367.63,1966.01,2026-Q1,review
+2026-01-10,Atlantic Catering Supplies Ltd,IE6017428U,USD 8786.03,,USD 2020.79,USD 10806.82,2026-Q1,incomplete
+15 Jan 2026,Galway Steel Fixings Ltd,IE6204319A,GBP 2748.34,23%,GBP 632.12,GBP 3380.46,2026-Q1,invalid_date
+03-23-2026,,IE6159208M,3617.76,23%,832.08,4449.84,2026-Q1,incomplete
+06/03/2026,Atlantic Catering Supplies Ltd,IE6017428U,USD 945.80,23%,1467.85,"USD 1,163.33",2026-Q1,malformed
+2026-03-27,Shannon Safety Equipment Ltd,VAT?,7869.08,,1809.89,9678.97,2026-Q1,review
+2026-01-16,Irish Coastal Developments Ltd,IE6913485F,6345.54,,1459.47,7805.01,2026-Q1,incomplete
+2026-13-04,Irish Coastal Developments Ltd,IE6913485F,USD 7342.44,23%,USD 1688.76,USD 9031.20,2026-Q1,invalid_date
+2026-02-22,,IE4873102P,2877.04,,661.72,3538.76,2026-Q1,incomplete
+2026-03-16,Shannon Safety Equipment Ltd,IE5482190C,USD 945.80,23%,GBP 681.16,bad_total,2026-Q1,malformed
+2026-03-05,Wicklow Garden Projects Ltd,,7244.04,,1666.13,8910.17,2026-Q1,review
+2026-02-25,Harbour Logistics Ireland Ltd,IE5312407Q,GBP 8120.44,,GBP 0.00,GBP 8120.44,2026-Q1,incomplete
+15 Jan 2026,Kilkenny Tool Hire Ltd,IE5831049E,8659.76,23%,1991.74,10651.50,2026-Q1,invalid_date
+26/03/2026,,IE5921043H,2321.45,0%,0.00,2321.45,2026-Q1,incomplete
+2026-02-15,Cork Paint Merchants Ltd,IE7319045T,USD 945.80,23%,GBP 2067.19,"USD 1,163.33",2026-Q1,malformed
+03-31-2026,Northside Auto Workshop Ltd,123,1022.41,23%,235.15,1257.56,2026-Q1,review
+2026-01-07,Kilkenny Tool Hire Ltd,IE5831049E,USD 6826.06,,USD 1569.99,USD 8396.05,2026-Q1,incomplete
+31-02-2026,Midlands Farm Hardware Ltd,IE4839201B,7447.59,,1712.95,9160.54,2026-Q1,invalid_date
+2026-03-04,,IE5921043H,GBP 6549.45,23%,GBP 1506.37,GBP 8055.82,2026-Q1,incomplete
+2026-03-30,Cork Paint Merchants Ltd,IE7319045T,"€1,250.00",0%,0.00,,2026-Q1,malformed
+2026-01-09,O'Sullivan Electrical Wholesale Ltd,VAT?,4754.08,,1093.44,5847.52,2026-Q1,review
+2026-02-21,Shannon Safety Equipment Ltd,IE5482190C,1789.66,,0.00,1789.66,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,4937.22,23%,1135.56,6072.78,2026-Q1,invalid_date
+2026-13-11,,IE4738291K,6408.65,23%,1473.99,7882.64,2026-Q1,incomplete
+2026-02-15,Dublin Timber & Panels Ltd,IE5921043H,"€1,250.00",,1263.22,bad_total,2026-Q1,malformed
+02-02-2026,Emerald Packaging Solutions Ltd,IE,2447.53,23%,562.93,3010.46,2026-Q1,review
+2026-03-07,Emerald Packaging Solutions Ltd,IE4729031N,342.71,,78.82,421.53,2026-Q1,incomplete
+31-02-2026,Galway Steel Fixings Ltd,IE6204319A,GBP 6439.51,23%,GBP 1481.09,GBP 7920.60,2026-Q1,invalid_date
+2026-03-08,,IE6204319A,GBP 2742.72,0%,GBP 0.00,GBP 2742.72,2026-Q1,incomplete
+2026-03-20,Midlands Farm Hardware Ltd,IE4839201B,"€1,250.00",EXEMPT,USD 0.00,bad_total,2026-Q1,malformed
+,O'Sullivan Electrical Wholesale Ltd,IE,7395.40,0%,0.00,7395.40,2026-Q1,review
+2026-03-28,Northside Auto Workshop Ltd,IE4701823W,2452.64,,0.00,2452.64,2026-Q1,incomplete
+2026/01/12,Northside Auto Workshop Ltd,IE4701823W,1369.99,23%,315.10,1685.09,2026-Q1,invalid_date
+2026-02-10,,IE6913485F,2340.97,,538.42,2879.39,2026-Q1,incomplete
+2026-03-20,Midlands Farm Hardware Ltd,IE4839201B,"€1,250.00",,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-02-03,Cork Paint Merchants Ltd,VAT?,6626.98,23%,1524.21,8151.19,2026-Q1,review
+2026-03-24,Connacht Plumbing Distributors Ltd,IE6159208M,8826.46,,2030.09,10856.55,2026-Q1,incomplete
+2026/01/12,Murphy Builders Supplies Ltd,IE6388047V,1328.51,23%,305.56,1634.07,2026-Q1,invalid_date
+2026/24/02,,IE4701823W,5347.91,23%,1230.02,6577.93,2026-Q1,incomplete
+2026-01-01,Blackrock Property Maintenance Ltd,IE5539087J,"€1,250.00",23%,EUR 1390.86,"USD 1,163.33",2026-Q1,malformed
+2026-02-11,Kilkenny Tool Hire Ltd,VAT?,6771.33,,0.00,6771.33,2026-Q1,review
+2026-02-11,Kilkenny Tool Hire Ltd,IE5831049E,6771.33,,0.00,6771.33,2026-Q1,incomplete
+15 Jan 2026,Murphy Builders Supplies Ltd,IE6388047V,2706.42,23%,622.48,3328.90,2026-Q1,invalid_date
+2026-01-25,,IE4729031N,7650.42,0%,0.00,7650.42,2026-Q1,incomplete
+2026-02-08,Irish Coastal Developments Ltd,IE6913485F,USD 945.80,,0.00,,2026-Q1,malformed
+2026-03-06,Leinster Industrial Fasteners Ltd,VAT?,USD 6085.27,23%,USD 1399.61,USD 7484.88,2026-Q1,review
+2026-03-20,Phoenix Commercial Fitout Ltd,IE6241578L,GBP 2458.79,,GBP 0.00,GBP 2458.79,2026-Q1,incomplete
+31-02-2026,Northside Auto Workshop Ltd,IE4701823W,USD 2924.77,23%,USD 672.70,USD 3597.47,2026-Q1,invalid_date
+03-21-2026,,IE4839201B,7743.06,0%,0.00,7743.06,2026-Q1,incomplete
+18/02/2026,Cork Paint Merchants Ltd,IE7319045T,,23%,2086.66,bad_total,2026-Q1,malformed
+2026-02-18,Atlantic Catering Supplies Ltd,VAT?,7299.88,,1678.97,8978.85,2026-Q1,review
+2026-02-18,Atlantic Catering Supplies Ltd,IE6017428U,GBP 989.29,,GBP 227.54,GBP 1216.83,2026-Q1,incomplete
+2026/01/12,Wicklow Garden Projects Ltd,IE7103492Y,5222.73,,0.00,5222.73,2026-Q1,invalid_date
+2026-03-04,,IE7319045T,6632.83,,1525.55,8158.38,2026-Q1,incomplete
+2026-03-11,Northside Auto Workshop Ltd,IE4701823W,USD 945.80,,887.53,bad_total,2026-Q1,malformed
+2026-01-02,Emerald Packaging Solutions Ltd,,2573.32,23%,591.86,3165.18,2026-Q1,review
+2026-01-21,Emerald Packaging Solutions Ltd,IE4729031N,6187.04,,1423.02,7610.06,2026-Q1,incomplete
+31-02-2026,Phoenix Commercial Fitout Ltd,IE6241578L,3471.11,,0.00,3471.11,2026-Q1,invalid_date
+2026-02-15,,IE6017428U,8159.27,23%,1876.63,10035.90,2026-Q1,incomplete
+2026-02-07,Kilkenny Tool Hire Ltd,IE5831049E,"€1,250.00",0%,GBP 0.00,"€1,537.50",2026-Q1,malformed
+2026-02-04,Liffey Office Interiors Ltd,IE,USD 3161.89,0%,USD 0.00,USD 3161.89,2026-Q1,review
+2026-02-22,Midlands Farm Hardware Ltd,IE4839201B,EUR 8404.54,,EUR 1933.04,EUR 10337.58,2026-Q1,incomplete
+15 Jan 2026,Irish Coastal Developments Ltd,IE6913485F,772.09,23%,177.58,949.67,2026-Q1,invalid_date
+2026-01-23,,IE6913485F,3548.95,EXEMPT,0.00,3548.95,2026-Q1,incomplete
+2026-02-27,Blackrock Property Maintenance Ltd,IE5539087J,,0%,0.00,,2026-Q1,malformed
+2026-01-12,Kilkenny Tool Hire Ltd,123,GBP 8005.59,0%,GBP 0.00,GBP 8005.59,2026-Q1,review
+2026-02-06,Midlands Farm Hardware Ltd,IE4839201B,9426.75,,0.00,9426.75,2026-Q1,incomplete
+31-02-2026,Atlantic Catering Supplies Ltd,IE6017428U,EUR 440.98,23%,EUR 101.43,EUR 542.41,2026-Q1,invalid_date
+2026-02-23,,IE6652109D,9023.88,,2075.49,11099.37,2026-Q1,incomplete
+2026-03-06,Irish Coastal Developments Ltd,IE6913485F,1.2O0.00,23%,EUR 1317.67,"USD 1,163.33",2026-Q1,malformed
+2026-02-03,Dublin Timber & Panels Ltd,VAT?,2346.41,,539.67,2886.08,2026-Q1,review
+2026-02-19,Emerald Packaging Solutions Ltd,IE4729031N,134.83,,31.01,165.84,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,3673.33,,844.87,4518.20,2026-Q1,invalid_date
+2026-03-05,,IE5921043H,EUR 6866.61,23%,EUR 1579.32,EUR 8445.93,2026-Q1,incomplete
+2026-02-09,Leinster Industrial Fasteners Ltd,IE4873102P,USD 945.80,23%,1706.96,bad_total,2026-Q1,malformed
+2026-03-18,Midlands Farm Hardware Ltd,VAT?,6841.22,,1573.48,8414.70,2026-Q1,review
+,Blackrock Property Maintenance Ltd,IE5539087J,6670.61,,1534.24,8204.85,2026-Q1,incomplete
+2026-13-04,Kilkenny Tool Hire Ltd,IE5831049E,9002.42,EXEMPT,0.00,9002.42,2026-Q1,invalid_date
+2026-02-08,,IE4701823W,5066.48,0%,0.00,5066.48,2026-Q1,incomplete
+2026-03-11,Cork Paint Merchants Ltd,IE7319045T,USD 945.80,23%,1349.50,bad_total,2026-Q1,malformed
+2026-03-11,Connacht Plumbing Distributors Ltd,VAT?,7839.80,23%,1803.15,9642.95,2026-Q1,review
+2026-03-19,Phoenix Commercial Fitout Ltd,IE6241578L,6825.88,,1569.95,8395.83,2026-Q1,incomplete
+15 Jan 2026,Midlands Farm Hardware Ltd,IE4839201B,1876.98,23%,431.71,2308.69,2026-Q1,invalid_date
+2026-03-22,,IE5921043H,EUR 4226.02,0%,EUR 0.00,EUR 4226.02,2026-Q1,incomplete
+2026-02-21,Kilkenny Tool Hire Ltd,IE5831049E,USD 945.80,,0.00,,2026-Q1,malformed
+2026-03-17,Connacht Plumbing Distributors Ltd,,GBP 2756.77,23%,GBP 634.06,GBP 3390.83,2026-Q1,review
+02-06-2026,Midlands Farm Hardware Ltd,IE4839201B,8988.92,,0.00,8988.92,2026-Q1,incomplete
+15 Jan 2026,Dublin Timber & Panels Ltd,IE5921043H,2125.21,23%,488.80,2614.01,2026-Q1,invalid_date
+2026-01-15,,IE6652109D,3614.44,23%,831.32,4445.76,2026-Q1,incomplete
+2026-03-26,Leinster Industrial Fasteners Ltd,IE4873102P,USD 945.80,,0.00,"€1,537.50",2026-Q1,malformed
+2026-03-05,Midlands Farm Hardware Ltd,IE,6765.49,0%,0.00,6765.49,2026-Q1,review
+02-12-2026,Harbour Logistics Ireland Ltd,IE5312407Q,2774.54,,638.14,3412.68,2026-Q1,incomplete
+31-02-2026,Midlands Farm Hardware Ltd,IE4839201B,9411.37,23%,2164.62,11575.99,2026-Q1,invalid_date
+2026-02-11,,IE6017428U,USD 9104.08,23%,USD 2093.94,USD 11198.02,2026-Q1,incomplete
+2026-02-10,Phoenix Commercial Fitout Ltd,IE6241578L,1.2O0.00,,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-03-27,Phoenix Commercial Fitout Ltd,123,GBP 4775.14,0%,GBP 0.00,GBP 4775.14,2026-Q1,review
+2026-03-08,Shannon Safety Equipment Ltd,IE5482190C,GBP 5258.44,,GBP 0.00,GBP 5258.44,2026-Q1,incomplete
+2026/01/12,Liffey Office Interiors Ltd,IE6902154R,8226.80,,1892.16,10118.96,2026-Q1,invalid_date
+2026-02-08,,IE5539087J,EUR 4165.60,23%,EUR 958.09,EUR 5123.69,2026-Q1,incomplete
+2026-03-08,O'Sullivan Electrical Wholesale Ltd,IE4738291K,USD 945.80,23%,GBP 234.31,"€1,537.50",2026-Q1,malformed
+2026-01-10,Wicklow Garden Projects Ltd,IE,8946.13,23%,2057.61,11003.74,2026-Q1,review
+,Cork Paint Merchants Ltd,IE7319045T,7853.48,,1806.30,9659.78,2026-Q1,incomplete
+31-02-2026,Cork Paint Merchants Ltd,IE7319045T,1847.92,23%,425.02,2272.94,2026-Q1,invalid_date
+2026-02-12,,IE7103492Y,USD 4053.22,23%,USD 932.24,USD 4985.46,2026-Q1,incomplete
+2026-01-12,Harbour Logistics Ireland Ltd,IE5312407Q,1.2O0.00,,0.00,,2026-Q1,malformed
+2026-13-10,Irish Coastal Developments Ltd,,3718.64,23%,855.29,4573.93,2026-Q1,review
+2026-03-31,Brennan Retail Customers Ltd,IE6652109D,7405.84,,1703.34,9109.18,2026-Q1,incomplete
+2026/01/12,Irish Coastal Developments Ltd,IE6913485F,8155.32,23%,1875.72,10031.04,2026-Q1,invalid_date
+2026-03-15,,IE6159208M,GBP 2752.84,23%,GBP 633.15,GBP 3385.99,2026-Q1,incomplete
+2026-01-27,Irish Coastal Developments Ltd,IE6913485F,,EXEMPT,EUR 0.00,"USD 1,163.33",2026-Q1,malformed
+2026-01-17,Connacht Plumbing Distributors Ltd,123,GBP 2542.98,23%,GBP 584.89,GBP 3127.87,2026-Q1,review
+2026-02-28,Cork Paint Merchants Ltd,IE7319045T,232.37,,0.00,232.37,2026-Q1,incomplete
+2026-13-04,Brennan Retail Customers Ltd,IE6652109D,4346.01,23%,999.58,5345.59,2026-Q1,invalid_date
+2026-02-20,,IE6388047V,3540.16,,0.00,3540.16,2026-Q1,incomplete
+2026-02-13,Brennan Retail Customers Ltd,IE6652109D,1.2O0.00,23%,1623.28,,2026-Q1,malformed
+2026-01-28,O'Sullivan Electrical Wholesale Ltd,VAT?,8078.58,,1858.07,9936.65,2026-Q1,review
+2026-13-09,Atlantic Catering Supplies Ltd,IE6017428U,1086.15,,0.00,1086.15,2026-Q1,incomplete
+31-02-2026,Atlantic Catering Supplies Ltd,IE6017428U,USD 6186.35,23%,USD 1422.86,USD 7609.21,2026-Q1,invalid_date
+2026-01-29,,IE6902154R,382.66,,88.01,470.67,2026-Q1,incomplete
+2026-01-10,Leinster Industrial Fasteners Ltd,IE4873102P,1.2O0.00,23%,336.26,"€1,537.50",2026-Q1,malformed
+2026-03-05,Wicklow Garden Projects Ltd,123,GBP 1050.52,23%,GBP 241.62,GBP 1292.14,2026-Q1,review
+13/02/2026,Galway Steel Fixings Ltd,IE6204319A,115.92,,26.66,142.58,2026-Q1,incomplete
+15 Jan 2026,Galway Steel Fixings Ltd,IE6204319A,1541.09,,354.45,1895.54,2026-Q1,invalid_date
+2026-03-27,,IE5482190C,USD 8435.07,23%,USD 1940.07,USD 10375.14,2026-Q1,incomplete
+2026-02-08,Murphy Builders Supplies Ltd,IE6388047V,"€1,250.00",23%,USD 1680.24,"€1,537.50",2026-Q1,malformed
+2026-02-04,O'Sullivan Electrical Wholesale Ltd,,3286.92,23%,755.99,4042.91,2026-Q1,review
+2026-02-05,Irish Coastal Developments Ltd,IE6913485F,8726.27,,2007.04,10733.31,2026-Q1,incomplete
+2026-13-04,Emerald Packaging Solutions Ltd,IE4729031N,3331.36,,766.21,4097.57,2026-Q1,invalid_date
+2026-03-27,,IE6388047V,3415.51,,785.57,4201.08,2026-Q1,incomplete
+2026-01-05,Dublin Timber & Panels Ltd,IE5921043H,USD 945.80,23%,GBP 1897.20,"USD 1,163.33",2026-Q1,malformed
+2026-02-23,Atlantic Catering Supplies Ltd,VAT?,289.48,,0.00,289.48,2026-Q1,review
+2026-01-29,Shannon Safety Equipment Ltd,IE5482190C,EUR 4947.63,,EUR 0.00,EUR 4947.63,2026-Q1,incomplete
+2026-13-04,Liffey Office Interiors Ltd,IE6902154R,GBP 8185.20,23%,GBP 1882.60,GBP 10067.80,2026-Q1,invalid_date
+2026-01-20,,IE5539087J,3200.29,,736.07,3936.36,2026-Q1,incomplete
+2026-13-13,Wicklow Garden Projects Ltd,IE7103492Y,USD 945.80,0%,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-02-03,Wicklow Garden Projects Ltd,VAT?,GBP 7600.16,23%,GBP 1748.04,GBP 9348.20,2026-Q1,review
+2026-02-21,Midlands Farm Hardware Ltd,IE4839201B,1746.31,,401.65,2147.96,2026-Q1,incomplete
+2026/01/12,Blackrock Property Maintenance Ltd,IE5539087J,8517.48,0%,0.00,8517.48,2026-Q1,invalid_date
+2026-13-14,,IE6388047V,5407.01,23%,1243.61,6650.62,2026-Q1,incomplete
+2026-01-11,Connacht Plumbing Distributors Ltd,IE6159208M,"€1,250.00",0%,0.00,,2026-Q1,malformed
+,Blackrock Property Maintenance Ltd,,8662.84,0%,0.00,8662.84,2026-Q1,review
+2026-03-03,Dublin Timber & Panels Ltd,IE5921043H,EUR 1842.21,,EUR 0.00,EUR 1842.21,2026-Q1,incomplete
+2026-13-04,Emerald Packaging Solutions Ltd,IE4729031N,7676.26,23%,1765.54,9441.80,2026-Q1,invalid_date
+2026-02-07,,IE5831049E,GBP 3881.18,23%,GBP 892.67,GBP 4773.85,2026-Q1,incomplete
+2026-02-03,Shannon Safety Equipment Ltd,IE5482190C,,23%,GBP 1371.57,"€1,537.50",2026-Q1,malformed
+2026-03-21,Shannon Safety Equipment Ltd,,3744.87,,861.32,4606.19,2026-Q1,review
+2026-01-26,O'Sullivan Electrical Wholesale Ltd,IE4738291K,8690.08,,1998.72,10688.80,2026-Q1,incomplete
+2026-13-04,Harbour Logistics Ireland Ltd,IE5312407Q,6340.07,23%,1458.22,7798.29,2026-Q1,invalid_date
+,,IE6388047V,3460.82,0%,0.00,3460.82,2026-Q1,incomplete
+06/01/2026,Northside Auto Workshop Ltd,IE4701823W,USD 945.80,EXEMPT,0.00,"€1,537.50",2026-Q1,malformed
+2026-13-16,Phoenix Commercial Fitout Ltd,VAT?,735.35,23%,169.13,904.48,2026-Q1,review
+2026-03-27,Midlands Farm Hardware Ltd,IE4839201B,1946.37,,447.67,2394.04,2026-Q1,incomplete
+2026/01/12,Blackrock Property Maintenance Ltd,IE5539087J,3196.20,23%,735.13,3931.33,2026-Q1,invalid_date
+2026-02-02,,IE6652109D,1469.59,,338.01,1807.60,2026-Q1,incomplete
+02-01-2026,Atlantic Catering Supplies Ltd,IE6017428U,"€1,250.00",EXEMPT,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-02-16,Kilkenny Tool Hire Ltd,,5281.11,23%,1214.66,6495.77,2026-Q1,review
+2026-01-06,Midlands Farm Hardware Ltd,IE4839201B,USD 6342.17,,USD 0.00,USD 6342.17,2026-Q1,incomplete
+2026/01/12,Harbour Logistics Ireland Ltd,IE5312407Q,7951.55,23%,1828.86,9780.41,2026-Q1,invalid_date
+2026-03-12,,IE7319045T,7061.62,23%,1624.17,8685.79,2026-Q1,incomplete
+2026-01-25,Harbour Logistics Ireland Ltd,IE5312407Q,"€1,250.00",0%,GBP 0.00,bad_total,2026-Q1,malformed
+17/01/2026,Leinster Industrial Fasteners Ltd,VAT?,6532.67,0%,0.00,6532.67,2026-Q1,review
+2026/21/01,Midlands Farm Hardware Ltd,IE4839201B,5998.96,,1379.76,7378.72,2026-Q1,incomplete
+2026-13-04,Emerald Packaging Solutions Ltd,IE4729031N,1733.00,,398.59,2131.59,2026-Q1,invalid_date
+2026-01-24,,IE7103492Y,3703.89,23%,851.89,4555.78,2026-Q1,incomplete
+,Phoenix Commercial Fitout Ltd,IE6241578L,1.2O0.00,23%,581.50,"USD 1,163.33",2026-Q1,malformed
+2026-02-05,Midlands Farm Hardware Ltd,VAT?,472.35,,108.64,580.99,2026-Q1,review
+2026-02-14,Blackrock Property Maintenance Ltd,IE5539087J,4396.02,,1011.08,5407.10,2026-Q1,incomplete
+2026/01/12,Atlantic Catering Supplies Ltd,IE6017428U,3466.19,23%,797.22,4263.41,2026-Q1,invalid_date
+2026/26/01,,IE5312407Q,3861.92,23%,888.24,4750.16,2026-Q1,incomplete
+2026-02-01,Phoenix Commercial Fitout Ltd,IE6241578L,"€1,250.00",23%,740.47,"€1,537.50",2026-Q1,malformed
+,Wicklow Garden Projects Ltd,123,7317.13,0%,0.00,7317.13,2026-Q1,review
+2026-03-23,Connacht Plumbing Distributors Ltd,IE6159208M,2294.94,,527.84,2822.78,2026-Q1,incomplete
+2026-13-04,Leinster Industrial Fasteners Ltd,IE4873102P,9410.30,23%,2164.37,11574.67,2026-Q1,invalid_date
+2026-01-26,,IE4839201B,EUR 5296.95,EXEMPT,EUR 0.00,EUR 5296.95,2026-Q1,incomplete
+2026-01-16,Wicklow Garden Projects Ltd,IE7103492Y,,23%,EUR 1453.06,bad_total,2026-Q1,malformed
+2026-01-25,Irish Coastal Developments Ltd,IE,USD 7342.44,23%,USD 1688.76,USD 9031.20,2026-Q1,review
+2026-01-23,Shannon Safety Equipment Ltd,IE5482190C,EUR 2324.29,,EUR 534.59,EUR 2858.88,2026-Q1,incomplete
+2026/01/12,Dublin Timber & Panels Ltd,IE5921043H,8102.33,23%,1863.54,9965.87,2026-Q1,invalid_date
+2026-01-17,,IE6241578L,7262.30,,1670.33,8932.63,2026-Q1,incomplete
+2026-02-02,Wicklow Garden Projects Ltd,IE7103492Y,"€1,250.00",,0.00,"USD 1,163.33",2026-Q1,malformed
+,Emerald Packaging Solutions Ltd,VAT?,334.26,23%,76.88,411.14,2026-Q1,review
+2026/19/03,Midlands Farm Hardware Ltd,IE4839201B,1396.37,,321.17,1717.54,2026-Q1,incomplete
+2026-13-04,Shannon Safety Equipment Ltd,IE5482190C,2438.02,,560.74,2998.76,2026-Q1,invalid_date
+2026-03-05,,IE6902154R,GBP 4320.52,23%,GBP 993.72,GBP 5314.24,2026-Q1,incomplete
+2026-01-04,Irish Coastal Developments Ltd,IE6913485F,"€1,250.00",23%,569.85,"USD 1,163.33",2026-Q1,malformed
+03-17-2026,Midlands Farm Hardware Ltd,IE,7780.42,EXEMPT,0.00,7780.42,2026-Q1,review
+2026-13-08,Atlantic Catering Supplies Ltd,IE6017428U,8441.24,,1941.49,10382.73,2026-Q1,incomplete
+15 Jan 2026,Connacht Plumbing Distributors Ltd,IE6159208M,3299.79,23%,758.95,4058.74,2026-Q1,invalid_date
+2026-01-20,,IE6204319A,8433.02,0%,0.00,8433.02,2026-Q1,incomplete
+2026-02-24,Connacht Plumbing Distributors Ltd,IE6159208M,,EXEMPT,USD 0.00,"€1,537.50",2026-Q1,malformed
+2026-03-07,Wicklow Garden Projects Ltd,VAT?,GBP 6119.54,0%,GBP 0.00,GBP 6119.54,2026-Q1,review
+2026-13-08,O'Sullivan Electrical Wholesale Ltd,IE4738291K,9371.91,,2155.54,11527.45,2026-Q1,incomplete
+15 Jan 2026,Leinster Industrial Fasteners Ltd,IE4873102P,3582.08,,823.88,4405.96,2026-Q1,invalid_date
+2026-01-23,,IE6159208M,3954.36,23%,909.50,4863.86,2026-Q1,incomplete
+05/02/2026,Phoenix Commercial Fitout Ltd,IE6241578L,1.2O0.00,23%,839.60,"USD 1,163.33",2026-Q1,malformed
+2026/14/03,Emerald Packaging Solutions Ltd,IE,5918.94,23%,1361.36,7280.30,2026-Q1,review
+2026-02-23,Cork Paint Merchants Ltd,IE7319045T,583.51,,134.21,717.72,2026-Q1,incomplete
+2026/01/12,Dublin Timber & Panels Ltd,IE5921043H,3761.11,,865.06,4626.17,2026-Q1,invalid_date
+2026-03-17,,IE6159208M,USD 9036.24,23%,USD 2078.34,USD 11114.58,2026-Q1,incomplete
+2026-02-27,O'Sullivan Electrical Wholesale Ltd,IE4738291K,1.2O0.00,23%,1634.26,"€1,537.50",2026-Q1,malformed
+2026-01-20,Phoenix Commercial Fitout Ltd,VAT?,USD 5477.71,23%,USD 1259.87,USD 6737.58,2026-Q1,review
+2026/04/01,Liffey Office Interiors Ltd,IE6902154R,8035.13,,1848.08,9883.21,2026-Q1,incomplete
+31-02-2026,Atlantic Catering Supplies Ltd,IE6017428U,USD 5297.91,23%,USD 1218.52,USD 6516.43,2026-Q1,invalid_date
+2026-01-12,,IE6204319A,GBP 7592.34,23%,GBP 1746.24,GBP 9338.58,2026-Q1,incomplete
+2026-02-10,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,,1946.07,"USD 1,163.33",2026-Q1,malformed
+2026-03-19,O'Sullivan Electrical Wholesale Ltd,VAT?,9074.48,,2087.13,11161.61,2026-Q1,review
+2026-01-12,Cork Paint Merchants Ltd,IE7319045T,EUR 1345.10,,EUR 309.37,EUR 1654.47,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,GBP 5305.11,0%,GBP 0.00,GBP 5305.11,2026-Q1,invalid_date
+2026-03-21,,IE5831049E,1504.75,,346.09,1850.84,2026-Q1,incomplete
+2026-03-03,Emerald Packaging Solutions Ltd,IE4729031N,,23%,804.14,,2026-Q1,malformed
+,Phoenix Commercial Fitout Ltd,IE,6771.80,23%,1557.51,8329.31,2026-Q1,review
+2026-02-25,Galway Steel Fixings Ltd,IE6204319A,GBP 7208.93,,GBP 0.00,GBP 7208.93,2026-Q1,incomplete
+2026/01/12,Blackrock Property Maintenance Ltd,IE5539087J,6551.89,,1506.93,8058.82,2026-Q1,invalid_date
+2026-01-06,,IE5482190C,USD 979.31,23%,USD 225.24,USD 1204.55,2026-Q1,incomplete
+02-10-2026,Murphy Builders Supplies Ltd,IE6388047V,1.2O0.00,0%,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-19,Northside Auto Workshop Ltd,IE,494.12,23%,113.65,607.77,2026-Q1,review
+2026-13-04,Murphy Builders Supplies Ltd,IE6388047V,3980.43,,915.50,4895.93,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,6266.21,,1441.23,7707.44,2026-Q1,invalid_date
+2026/28/01,,IE4738291K,7548.01,23%,1736.04,9284.05,2026-Q1,incomplete
+2026-03-21,Leinster Industrial Fasteners Ltd,IE4873102P,1.2O0.00,,2137.98,,2026-Q1,malformed
+2026-03-08,Atlantic Catering Supplies Ltd,IE,USD 5159.14,0%,USD 0.00,USD 5159.14,2026-Q1,review
+2026-13-13,Liffey Office Interiors Ltd,IE6902154R,2683.06,,617.10,3300.16,2026-Q1,incomplete
+31-02-2026,Leinster Industrial Fasteners Ltd,IE4873102P,EUR 1835.66,23%,EUR 422.20,EUR 2257.86,2026-Q1,invalid_date
+2026-02-17,,IE5312407Q,USD 7068.08,23%,USD 1625.66,USD 8693.74,2026-Q1,incomplete
+2026-03-30,Liffey Office Interiors Ltd,IE6902154R,USD 945.80,23%,EUR 70.38,"USD 1,163.33",2026-Q1,malformed
+2026-03-01,Dublin Timber & Panels Ltd,IE,GBP 783.95,23%,GBP 180.31,GBP 964.26,2026-Q1,review
+2026-02-15,Shannon Safety Equipment Ltd,IE5482190C,5955.32,,1369.72,7325.04,2026-Q1,incomplete
+2026/01/12,Midlands Farm Hardware Ltd,IE4839201B,7277.15,,1673.74,8950.89,2026-Q1,invalid_date
+2026/24/03,,IE5831049E,5331.35,23%,1226.21,6557.56,2026-Q1,incomplete
+2026-02-26,Emerald Packaging Solutions Ltd,IE4729031N,,,1696.88,,2026-Q1,malformed
+2026-03-30,Shannon Safety Equipment Ltd,,8034.70,,1847.98,9882.68,2026-Q1,review
+2026-03-24,Atlantic Catering Supplies Ltd,IE6017428U,7356.12,,1691.91,9048.03,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,EUR 216.36,23%,EUR 49.76,EUR 266.12,2026-Q1,invalid_date
+2026-03-23,,IE6388047V,GBP 7113.65,0%,GBP 0.00,GBP 7113.65,2026-Q1,incomplete
+2026-03-03,Cork Paint Merchants Ltd,IE7319045T,"€1,250.00",23%,EUR 1828.09,"USD 1,163.33",2026-Q1,malformed
+2026-02-27,Murphy Builders Supplies Ltd,VAT?,1843.82,,424.08,2267.90,2026-Q1,review
+03-30-2026,Leinster Industrial Fasteners Ltd,IE4873102P,198.95,,45.76,244.71,2026-Q1,incomplete
+31-02-2026,Midlands Farm Hardware Ltd,IE4839201B,7583.89,23%,1744.29,9328.18,2026-Q1,invalid_date
+2026-03-01,,IE6388047V,5044.03,,1160.13,6204.16,2026-Q1,incomplete
+2026/18/02,Leinster Industrial Fasteners Ltd,IE4873102P,USD 945.80,23%,140.88,bad_total,2026-Q1,malformed
+2026-03-01,Blackrock Property Maintenance Ltd,123,USD 8000.72,23%,USD 1840.17,USD 9840.89,2026-Q1,review
+2026-13-12,Harbour Logistics Ireland Ltd,IE5312407Q,8793.67,,2022.54,10816.21,2026-Q1,incomplete
+31-02-2026,Cork Paint Merchants Ltd,IE7319045T,7714.52,,0.00,7714.52,2026-Q1,invalid_date
+2026-01-10,,IE5831049E,5784.03,,1330.33,7114.36,2026-Q1,incomplete
+2026-02-03,Leinster Industrial Fasteners Ltd,IE4873102P,"€1,250.00",0%,GBP 0.00,"USD 1,163.33",2026-Q1,malformed
+2026-01-27,Irish Coastal Developments Ltd,VAT?,6009.54,23%,1382.19,7391.73,2026-Q1,review
+,Cork Paint Merchants Ltd,IE7319045T,7853.48,,1806.30,9659.78,2026-Q1,incomplete
+2026/01/12,Wicklow Garden Projects Ltd,IE7103492Y,GBP 6119.54,0%,GBP 0.00,GBP 6119.54,2026-Q1,invalid_date
+,,IE7319045T,5044.54,0%,0.00,5044.54,2026-Q1,incomplete
+2026-02-09,Emerald Packaging Solutions Ltd,IE4729031N,,,1708.70,,2026-Q1,malformed
+2026-01-11,Brennan Retail Customers Ltd,IE,1209.46,,278.18,1487.64,2026-Q1,review
+2026-02-04,Galway Steel Fixings Ltd,IE6204319A,5203.37,,1196.78,6400.15,2026-Q1,incomplete
+2026-13-04,Emerald Packaging Solutions Ltd,IE4729031N,USD 3186.33,0%,USD 0.00,USD 3186.33,2026-Q1,invalid_date
+2026-01-09,,IE4839201B,3113.64,,0.00,3113.64,2026-Q1,incomplete
+2026-03-10,Kilkenny Tool Hire Ltd,IE5831049E,,23%,505.16,,2026-Q1,malformed
+2026-01-05,Blackrock Property Maintenance Ltd,123,9266.38,23%,2131.27,11397.65,2026-Q1,review
+2026-02-18,Harbour Logistics Ireland Ltd,IE5312407Q,7577.57,,1742.84,9320.41,2026-Q1,incomplete
+15 Jan 2026,Leinster Industrial Fasteners Ltd,IE4873102P,GBP 2085.71,23%,GBP 479.71,GBP 2565.42,2026-Q1,invalid_date
+2026-01-14,,IE6902154R,GBP 6650.26,23%,GBP 1529.56,GBP 8179.82,2026-Q1,incomplete
+2026-03-24,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,23%,GBP 1440.66,,2026-Q1,malformed
+2026-13-21,Murphy Builders Supplies Ltd,,8909.44,EXEMPT,0.00,8909.44,2026-Q1,review
+2026-01-03,Connacht Plumbing Distributors Ltd,IE6159208M,3846.68,,884.74,4731.42,2026-Q1,incomplete
+2026-13-04,Harbour Logistics Ireland Ltd,IE5312407Q,8061.18,,1854.07,9915.25,2026-Q1,invalid_date
+,,IE6241578L,8945.34,EXEMPT,0.00,8945.34,2026-Q1,incomplete
+2026-01-08,Northside Auto Workshop Ltd,IE4701823W,1.2O0.00,23%,USD 759.21,"USD 1,163.33",2026-Q1,malformed
+03-09-2026,Blackrock Property Maintenance Ltd,,4413.49,23%,1015.10,5428.59,2026-Q1,review
+2026-03-28,Brennan Retail Customers Ltd,IE6652109D,6104.53,,1404.04,7508.57,2026-Q1,incomplete
+31-02-2026,Wicklow Garden Projects Ltd,IE7103492Y,6882.21,,0.00,6882.21,2026-Q1,invalid_date
+2026-01-22,,IE6902154R,USD 5037.46,0%,USD 0.00,USD 5037.46,2026-Q1,incomplete
+2026-02-12,Brennan Retail Customers Ltd,IE6652109D,1.2O0.00,,1162.70,"USD 1,163.33",2026-Q1,malformed
+2026-03-31,O'Sullivan Electrical Wholesale Ltd,VAT?,6085.38,23%,1399.64,7485.02,2026-Q1,review
+2026-13-23,Galway Steel Fixings Ltd,IE6204319A,1165.35,,268.03,1433.38,2026-Q1,incomplete
+31-02-2026,Connacht Plumbing Distributors Ltd,IE6159208M,4561.97,,1049.25,5611.22,2026-Q1,invalid_date
+2026-01-23,,IE5831049E,EUR 4887.11,23%,EUR 1124.04,EUR 6011.15,2026-Q1,incomplete
+2026-01-23,Kilkenny Tool Hire Ltd,IE5831049E,"€1,250.00",23%,EUR 1308.67,"€1,537.50",2026-Q1,malformed
+2026-03-13,Kilkenny Tool Hire Ltd,,232.91,23%,53.57,286.48,2026-Q1,review
+2026-03-15,Emerald Packaging Solutions Ltd,IE4729031N,GBP 7376.18,,GBP 1696.52,GBP 9072.70,2026-Q1,incomplete
+2026/01/12,Leinster Industrial Fasteners Ltd,IE4873102P,8926.83,23%,2053.17,10980.00,2026-Q1,invalid_date
+2026-02-21,,IE6913485F,665.18,23%,152.99,818.17,2026-Q1,incomplete
+2026-01-17,Connacht Plumbing Distributors Ltd,IE6159208M,USD 945.80,0%,USD 0.00,"€1,537.50",2026-Q1,malformed
+2026-01-23,Emerald Packaging Solutions Ltd,,7466.46,,1717.29,9183.75,2026-Q1,review
+2026-02-01,Liffey Office Interiors Ltd,IE6902154R,4677.67,,1075.86,5753.53,2026-Q1,incomplete
+31-02-2026,Kilkenny Tool Hire Ltd,IE5831049E,640.63,EXEMPT,0.00,640.63,2026-Q1,invalid_date
+2026-03-14,,IE5482190C,EUR 6811.36,EXEMPT,EUR 0.00,EUR 6811.36,2026-Q1,incomplete
+2026-01-20,Harbour Logistics Ireland Ltd,IE5312407Q,USD 945.80,23%,1535.45,,2026-Q1,malformed
+2026-02-26,Cork Paint Merchants Ltd,,GBP 2249.93,23%,GBP 517.48,GBP 2767.41,2026-Q1,review
+2026-02-09,Kilkenny Tool Hire Ltd,IE5831049E,1900.80,,437.18,2337.98,2026-Q1,incomplete
+2026-13-04,Cork Paint Merchants Ltd,IE7319045T,3539.49,,814.08,4353.57,2026-Q1,invalid_date
+2026-01-23,,IE5312407Q,6336.25,23%,1457.34,7793.59,2026-Q1,incomplete
+2026-02-27,Kilkenny Tool Hire Ltd,IE5831049E,1.2O0.00,23%,USD 865.50,"USD 1,163.33",2026-Q1,malformed
+09/03/2026,Shannon Safety Equipment Ltd,IE,6718.78,23%,1545.32,8264.10,2026-Q1,review
+2026-13-20,Kilkenny Tool Hire Ltd,IE5831049E,1987.49,,0.00,1987.49,2026-Q1,incomplete
+2026/01/12,Atlantic Catering Supplies Ltd,IE6017428U,USD 4929.72,23%,USD 1133.84,USD 6063.56,2026-Q1,invalid_date
+2026-03-21,,IE7103492Y,802.78,,0.00,802.78,2026-Q1,incomplete
+2026-01-23,Liffey Office Interiors Ltd,IE6902154R,USD 945.80,0%,GBP 0.00,"USD 1,163.33",2026-Q1,malformed
+2026-01-27,Wicklow Garden Projects Ltd,123,EUR 4425.01,EXEMPT,EUR 0.00,EUR 4425.01,2026-Q1,review
+2026-03-05,Harbour Logistics Ireland Ltd,IE5312407Q,8234.96,,1894.04,10129.00,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,1568.84,23%,360.83,1929.67,2026-Q1,invalid_date
+2026-03-07,,IE7103492Y,896.34,,206.16,1102.50,2026-Q1,incomplete
+2026-02-14,Cork Paint Merchants Ltd,IE7319045T,,,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-04,Connacht Plumbing Distributors Ltd,,3031.61,,697.27,3728.88,2026-Q1,review
+2026-02-17,Irish Coastal Developments Ltd,IE6913485F,3406.58,,783.51,4190.09,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,2811.55,0%,0.00,2811.55,2026-Q1,invalid_date
+2026-02-07,,IE4701823W,EUR 1806.19,23%,EUR 415.42,EUR 2221.61,2026-Q1,incomplete
+2026-02-01,Galway Steel Fixings Ltd,IE6204319A,"€1,250.00",,1896.73,,2026-Q1,malformed
+2026-01-30,Murphy Builders Supplies Ltd,123,USD 7233.40,0%,USD 0.00,USD 7233.40,2026-Q1,review
+2026-13-07,Northside Auto Workshop Ltd,IE4701823W,899.59,,206.91,1106.50,2026-Q1,incomplete
+2026/01/12,O'Sullivan Electrical Wholesale Ltd,IE4738291K,874.14,,201.05,1075.19,2026-Q1,invalid_date
+2026-03-23,,IE6159208M,3299.79,23%,758.95,4058.74,2026-Q1,incomplete
+2026-03-08,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,23%,USD 452.26,"€1,537.50",2026-Q1,malformed
+2026-03-16,Shannon Safety Equipment Ltd,VAT?,USD 2102.15,0%,USD 0.00,USD 2102.15,2026-Q1,review
+2026-03-12,O'Sullivan Electrical Wholesale Ltd,IE4738291K,8774.75,,0.00,8774.75,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,6393.57,23%,1470.52,7864.09,2026-Q1,invalid_date
+2026-03-31,,IE5312407Q,334.82,23%,77.01,411.83,2026-Q1,incomplete
+2026-02-08,Wicklow Garden Projects Ltd,IE7103492Y,USD 945.80,23%,GBP 2024.12,"€1,537.50",2026-Q1,malformed
+2026-02-22,Phoenix Commercial Fitout Ltd,IE,2570.14,23%,591.13,3161.27,2026-Q1,review
+,Murphy Builders Supplies Ltd,IE6388047V,3046.24,,700.64,3746.88,2026-Q1,incomplete
+2026-13-04,Harbour Logistics Ireland Ltd,IE5312407Q,7779.26,EXEMPT,0.00,7779.26,2026-Q1,invalid_date
+2026-01-18,,IE6159208M,USD 3522.16,23%,USD 810.10,USD 4332.26,2026-Q1,incomplete
+2026-01-06,O'Sullivan Electrical Wholesale Ltd,IE4738291K,"€1,250.00",,988.14,,2026-Q1,malformed
+2026-03-10,Blackrock Property Maintenance Ltd,123,8005.30,,1841.22,9846.52,2026-Q1,review
+2026-01-26,Northside Auto Workshop Ltd,IE4701823W,6827.87,,0.00,6827.87,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,USD 7446.96,23%,USD 1712.80,USD 9159.76,2026-Q1,invalid_date
+2026-03-11,,IE6159208M,7839.80,23%,1803.15,9642.95,2026-Q1,incomplete
+2026-03-10,O'Sullivan Electrical Wholesale Ltd,IE4738291K,USD 945.80,EXEMPT,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-01-29,Cork Paint Merchants Ltd,IE,403.00,23%,92.69,495.69,2026-Q1,review
+,Atlantic Catering Supplies Ltd,IE6017428U,1923.81,,442.48,2366.29,2026-Q1,incomplete
+31-02-2026,Connacht Plumbing Distributors Ltd,IE6159208M,2538.90,23%,583.95,3122.85,2026-Q1,invalid_date
+2026-03-08,,IE6241578L,4718.30,,1085.21,5803.51,2026-Q1,incomplete
+23/03/2026,Murphy Builders Supplies Ltd,IE6388047V,1.2O0.00,0%,0.00,,2026-Q1,malformed
+2026-03-30,Midlands Farm Hardware Ltd,,GBP 6633.54,0%,GBP 0.00,GBP 6633.54,2026-Q1,review
+2026-03-14,Harbour Logistics Ireland Ltd,IE5312407Q,3135.67,,721.20,3856.87,2026-Q1,incomplete
+2026-13-04,Northside Auto Workshop Ltd,IE4701823W,2395.08,23%,550.87,2945.95,2026-Q1,invalid_date
+2026-03-18,,IE5312407Q,7148.96,,1644.26,8793.22,2026-Q1,incomplete
+2026-03-11,Galway Steel Fixings Ltd,IE6204319A,USD 945.80,23%,EUR 1625.76,bad_total,2026-Q1,malformed
+2026-01-13,Dublin Timber & Panels Ltd,123,7575.79,,1742.43,9318.22,2026-Q1,review
+2026-01-21,Midlands Farm Hardware Ltd,IE4839201B,5245.89,,1206.55,6452.44,2026-Q1,incomplete
+2026-13-04,Connacht Plumbing Distributors Ltd,IE6159208M,2197.07,23%,505.33,2702.40,2026-Q1,invalid_date
+2026-03-08,,IE4839201B,GBP 4341.88,0%,GBP 0.00,GBP 4341.88,2026-Q1,incomplete
+01-19-2026,Connacht Plumbing Distributors Ltd,IE6159208M,USD 945.80,23%,141.08,"€1,537.50",2026-Q1,malformed
+2026-01-18,Wicklow Garden Projects Ltd,IE,3870.93,,890.31,4761.24,2026-Q1,review
+23/03/2026,Harbour Logistics Ireland Ltd,IE5312407Q,6702.14,,0.00,6702.14,2026-Q1,incomplete
+2026/01/12,Liffey Office Interiors Ltd,IE6902154R,9055.21,,0.00,9055.21,2026-Q1,invalid_date
+2026-03-24,,IE6159208M,GBP 4176.83,23%,GBP 960.67,GBP 5137.50,2026-Q1,incomplete
+2026-03-15,Shannon Safety Equipment Ltd,IE5482190C,"€1,250.00",EXEMPT,GBP 0.00,"€1,537.50",2026-Q1,malformed
+2026-02-26,Wicklow Garden Projects Ltd,IE,2988.93,,687.45,3676.38,2026-Q1,review
+2026-03-07,Wicklow Garden Projects Ltd,IE7103492Y,896.34,,206.16,1102.50,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,1853.51,23%,426.31,2279.82,2026-Q1,invalid_date
+2026-01-25,,IE5539087J,EUR 7270.85,0%,EUR 0.00,EUR 7270.85,2026-Q1,incomplete
+2026-03-23,Phoenix Commercial Fitout Ltd,IE6241578L,USD 945.80,,1359.10,"€1,537.50",2026-Q1,malformed
+2026-02-27,Atlantic Catering Supplies Ltd,,GBP 1245.95,23%,GBP 286.57,GBP 1532.52,2026-Q1,review
+2026-01-02,Connacht Plumbing Distributors Ltd,IE6159208M,8240.06,,0.00,8240.06,2026-Q1,incomplete
+2026-13-04,Wicklow Garden Projects Ltd,IE7103492Y,EUR 5181.22,23%,EUR 1191.68,EUR 6372.90,2026-Q1,invalid_date
+2026-03-23,,IE4839201B,6905.40,,0.00,6905.40,2026-Q1,incomplete
+2026-02-24,Connacht Plumbing Distributors Ltd,IE6159208M,"€1,250.00",23%,1436.92,,2026-Q1,malformed
+2026-03-23,Harbour Logistics Ireland Ltd,123,USD 2787.71,0%,USD 0.00,USD 2787.71,2026-Q1,review
+,Harbour Logistics Ireland Ltd,IE5312407Q,5932.91,,1364.57,7297.48,2026-Q1,incomplete
+15 Jan 2026,Brennan Retail Customers Ltd,IE6652109D,5108.77,23%,1175.02,6283.79,2026-Q1,invalid_date
+2026-02-09,,IE4729031N,GBP 418.60,23%,GBP 96.28,GBP 514.88,2026-Q1,incomplete
+2026-01-26,Dublin Timber & Panels Ltd,IE5921043H,USD 945.80,,629.79,,2026-Q1,malformed
+2026-02-24,O'Sullivan Electrical Wholesale Ltd,IE,2141.99,23%,492.66,2634.65,2026-Q1,review
+2026-03-13,Emerald Packaging Solutions Ltd,IE4729031N,EUR 555.03,,EUR 127.66,EUR 682.69,2026-Q1,incomplete
+2026/01/12,Liffey Office Interiors Ltd,IE6902154R,GBP 2349.21,23%,GBP 540.32,GBP 2889.53,2026-Q1,invalid_date
+2026-03-17,,IE6902154R,5064.51,,1164.84,6229.35,2026-Q1,incomplete
+2026-02-13,Cork Paint Merchants Ltd,IE7319045T,1.2O0.00,23%,USD 863.67,"€1,537.50",2026-Q1,malformed
+2026-03-09,Connacht Plumbing Distributors Ltd,,7874.71,,0.00,7874.71,2026-Q1,review
+2026-01-06,Midlands Farm Hardware Ltd,IE4839201B,7209.77,,1658.25,8868.02,2026-Q1,incomplete
+31-02-2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,56.96,23%,13.10,70.06,2026-Q1,invalid_date
+2026-02-12,,IE4839201B,2702.22,0%,0.00,2702.22,2026-Q1,incomplete
+2026-01-22,O'Sullivan Electrical Wholesale Ltd,IE4738291K,USD 945.80,23%,GBP 1236.28,bad_total,2026-Q1,malformed
+2026-03-09,Harbour Logistics Ireland Ltd,,9072.98,23%,2086.79,11159.77,2026-Q1,review
+14/02/2026,Brennan Retail Customers Ltd,IE6652109D,8013.27,,1843.05,9856.32,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,1754.09,23%,403.44,2157.53,2026-Q1,invalid_date
+2026-03-22,,IE4873102P,7913.48,,1820.10,9733.58,2026-Q1,incomplete
+2026-03-15,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,23%,EUR 730.81,"€1,537.50",2026-Q1,malformed
+2026-02-12,Dublin Timber & Panels Ltd,IE,EUR 6269.03,EXEMPT,EUR 0.00,EUR 6269.03,2026-Q1,review
+2026-01-03,Dublin Timber & Panels Ltd,IE5921043H,1289.89,,0.00,1289.89,2026-Q1,incomplete
+31-02-2026,Dublin Timber & Panels Ltd,IE5921043H,5085.81,23%,1169.74,6255.55,2026-Q1,invalid_date
+2026-01-21,,IE4738291K,2918.86,23%,671.34,3590.20,2026-Q1,incomplete
+2026-01-07,Brennan Retail Customers Ltd,IE6652109D,USD 945.80,23%,976.74,bad_total,2026-Q1,malformed
+2026-01-08,Midlands Farm Hardware Ltd,IE,4025.76,,925.92,4951.68,2026-Q1,review
+2026-03-22,Irish Coastal Developments Ltd,IE6913485F,GBP 3124.62,,GBP 718.66,GBP 3843.28,2026-Q1,incomplete
+31-02-2026,Harbour Logistics Ireland Ltd,IE5312407Q,EUR 3364.24,23%,EUR 773.78,EUR 4138.02,2026-Q1,invalid_date
+2026-03-29,,IE6652109D,4520.96,,0.00,4520.96,2026-Q1,incomplete
+2026-01-05,Midlands Farm Hardware Ltd,IE4839201B,USD 945.80,23%,GBP 183.09,"€1,537.50",2026-Q1,malformed
+2026-02-18,Leinster Industrial Fasteners Ltd,,4559.27,0%,0.00,4559.27,2026-Q1,review
+2026/20/02,Murphy Builders Supplies Ltd,IE6388047V,7754.16,,0.00,7754.16,2026-Q1,incomplete
+2026/01/12,Galway Steel Fixings Ltd,IE6204319A,USD 3270.05,0%,USD 0.00,USD 3270.05,2026-Q1,invalid_date
+2026-01-24,,IE6241578L,268.12,23%,61.67,329.79,2026-Q1,incomplete
+2026-13-07,Blackrock Property Maintenance Ltd,IE5539087J,USD 945.80,23%,849.66,"USD 1,163.33",2026-Q1,malformed
+2026-01-24,O'Sullivan Electrical Wholesale Ltd,,6428.53,,0.00,6428.53,2026-Q1,review
+2026-02-21,Wicklow Garden Projects Ltd,IE7103492Y,3294.64,,757.77,4052.41,2026-Q1,incomplete
+31-02-2026,Murphy Builders Supplies Ltd,IE6388047V,1983.86,23%,456.29,2440.15,2026-Q1,invalid_date
+2026-01-13,,IE5921043H,EUR 5451.60,23%,EUR 1253.87,EUR 6705.47,2026-Q1,incomplete
+02-19-2026,Emerald Packaging Solutions Ltd,IE4729031N,USD 945.80,23%,1446.88,,2026-Q1,malformed
+2026-01-15,Kilkenny Tool Hire Ltd,123,3507.06,,806.62,4313.68,2026-Q1,review
+2026-02-08,Leinster Industrial Fasteners Ltd,IE4873102P,GBP 4801.30,,GBP 1104.30,GBP 5905.60,2026-Q1,incomplete
+2026/01/12,Wicklow Garden Projects Ltd,IE7103492Y,2336.46,EXEMPT,0.00,2336.46,2026-Q1,invalid_date
+2026-02-17,,IE4839201B,8206.47,0%,0.00,8206.47,2026-Q1,incomplete
+2026-01-03,Shannon Safety Equipment Ltd,IE5482190C,"€1,250.00",23%,EUR 1139.01,"USD 1,163.33",2026-Q1,malformed
+2026-02-02,Wicklow Garden Projects Ltd,,EUR 1364.42,23%,EUR 313.82,EUR 1678.24,2026-Q1,review
+2026-01-17,Blackrock Property Maintenance Ltd,IE5539087J,2731.95,,0.00,2731.95,2026-Q1,incomplete
+15 Jan 2026,Kilkenny Tool Hire Ltd,IE5831049E,6761.96,,0.00,6761.96,2026-Q1,invalid_date
+2026-02-26,,IE6652109D,USD 1495.20,23%,USD 343.90,USD 1839.10,2026-Q1,incomplete
+2026-02-28,Leinster Industrial Fasteners Ltd,IE4873102P,"€1,250.00",23%,USD 1875.96,"€1,537.50",2026-Q1,malformed
+2026-02-05,Liffey Office Interiors Ltd,123,USD 6606.65,23%,USD 1519.53,USD 8126.18,2026-Q1,review
+17/03/2026,Kilkenny Tool Hire Ltd,IE5831049E,2610.57,,600.43,3211.00,2026-Q1,incomplete
+31-02-2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,GBP 3142.76,23%,GBP 722.83,GBP 3865.59,2026-Q1,invalid_date
+2026-01-25,,IE4701823W,8091.07,23%,1860.95,9952.02,2026-Q1,incomplete
+2026-02-15,Harbour Logistics Ireland Ltd,IE5312407Q,"€1,250.00",23%,775.67,,2026-Q1,malformed
+2026-02-26,Cork Paint Merchants Ltd,123,8630.91,,0.00,8630.91,2026-Q1,review
+2026-03-12,O'Sullivan Electrical Wholesale Ltd,IE4738291K,2225.73,,0.00,2225.73,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,7689.86,23%,1768.67,9458.53,2026-Q1,invalid_date
+2026-01-04,,IE6204319A,USD 2902.57,23%,USD 667.59,USD 3570.16,2026-Q1,incomplete
+2026-03-27,Dublin Timber & Panels Ltd,IE5921043H,"€1,250.00",23%,1016.18,bad_total,2026-Q1,malformed
+2026-03-10,O'Sullivan Electrical Wholesale Ltd,123,2864.08,,658.74,3522.82,2026-Q1,review
+01-05-2026,Shannon Safety Equipment Ltd,IE5482190C,4648.35,,0.00,4648.35,2026-Q1,incomplete
+2026-13-04,Emerald Packaging Solutions Ltd,IE4729031N,USD 2881.42,23%,USD 662.73,USD 3544.15,2026-Q1,invalid_date
+2026-03-21,,IE6241578L,235.60,,0.00,235.60,2026-Q1,incomplete
+,Kilkenny Tool Hire Ltd,IE5831049E,"€1,250.00",23%,1297.93,bad_total,2026-Q1,malformed
+2026-03-14,Emerald Packaging Solutions Ltd,,USD 1514.57,EXEMPT,USD 0.00,USD 1514.57,2026-Q1,review
+2026-03-16,Harbour Logistics Ireland Ltd,IE5312407Q,206.28,,0.00,206.28,2026-Q1,incomplete
+2026/01/12,Liffey Office Interiors Ltd,IE6902154R,4101.59,23%,943.37,5044.96,2026-Q1,invalid_date
+2026-03-30,,IE6017428U,6664.07,23%,1532.74,8196.81,2026-Q1,incomplete
+2026-01-26,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,23%,1851.72,"€1,537.50",2026-Q1,malformed
+2026-03-14,Emerald Packaging Solutions Ltd,,9287.38,,2136.10,11423.48,2026-Q1,review
+01-29-2026,Dublin Timber & Panels Ltd,IE5921043H,7534.44,,1732.92,9267.36,2026-Q1,incomplete
+31-02-2026,Cork Paint Merchants Ltd,IE7319045T,775.59,0%,0.00,775.59,2026-Q1,invalid_date
+2026-03-30,,IE5831049E,1229.61,23%,282.81,1512.42,2026-Q1,incomplete
+2026-03-20,Murphy Builders Supplies Ltd,IE6388047V,USD 945.80,23%,1677.29,"€1,537.50",2026-Q1,malformed
+2026-02-03,Northside Auto Workshop Ltd,VAT?,5818.72,,1338.31,7157.03,2026-Q1,review
+,Kilkenny Tool Hire Ltd,IE5831049E,1776.69,,408.64,2185.33,2026-Q1,incomplete
+2026-13-04,Harbour Logistics Ireland Ltd,IE5312407Q,7697.04,,1770.32,9467.36,2026-Q1,invalid_date
+2026-03-22,,IE6388047V,7737.19,23%,1779.55,9516.74,2026-Q1,incomplete
+03/01/2026,Dublin Timber & Panels Ltd,IE5921043H,"€1,250.00",23%,429.03,"USD 1,163.33",2026-Q1,malformed
+2026-03-13,Dublin Timber & Panels Ltd,,1133.08,,260.61,1393.69,2026-Q1,review
+2026-01-04,Galway Steel Fixings Ltd,IE6204319A,EUR 269.54,,EUR 61.99,EUR 331.53,2026-Q1,incomplete
+15 Jan 2026,Wicklow Garden Projects Ltd,IE7103492Y,1837.28,EXEMPT,0.00,1837.28,2026-Q1,invalid_date
+2026-02-06,,IE4729031N,1347.22,23%,309.86,1657.08,2026-Q1,incomplete
+2026-01-30,Connacht Plumbing Distributors Ltd,IE6159208M,"€1,250.00",23%,GBP 1610.49,,2026-Q1,malformed
+,Midlands Farm Hardware Ltd,VAT?,28.08,23%,6.46,34.54,2026-Q1,review
+2026-02-07,Emerald Packaging Solutions Ltd,IE4729031N,6717.60,,1545.05,8262.65,2026-Q1,incomplete
+15 Jan 2026,Wicklow Garden Projects Ltd,IE7103492Y,5849.66,,0.00,5849.66,2026-Q1,invalid_date
+2026-01-19,,IE6388047V,9462.11,,0.00,9462.11,2026-Q1,incomplete
+,Harbour Logistics Ireland Ltd,IE5312407Q,,EXEMPT,0.00,bad_total,2026-Q1,malformed
+09/01/2026,Brennan Retail Customers Ltd,IE,5008.21,23%,1151.89,6160.10,2026-Q1,review
+2026-01-02,Irish Coastal Developments Ltd,IE6913485F,USD 772.65,,USD 0.00,USD 772.65,2026-Q1,incomplete
+2026/01/12,Connacht Plumbing Distributors Ltd,IE6159208M,574.46,,132.13,706.59,2026-Q1,invalid_date
+2026-03-13,,IE5312407Q,2909.10,,0.00,2909.10,2026-Q1,incomplete
+2026-02-03,Blackrock Property Maintenance Ltd,IE5539087J,USD 945.80,23%,GBP 1525.67,"USD 1,163.33",2026-Q1,malformed
+04/01/2026,Emerald Packaging Solutions Ltd,,7328.81,23%,1685.63,9014.44,2026-Q1,review
+2026-03-19,Cork Paint Merchants Ltd,IE7319045T,GBP 4064.55,,GBP 934.85,GBP 4999.40,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,3073.89,,706.99,3780.88,2026-Q1,invalid_date
+01-03-2026,,IE6204319A,1626.59,23%,374.12,2000.71,2026-Q1,incomplete
+2026-02-12,Connacht Plumbing Distributors Ltd,IE6159208M,1.2O0.00,23%,706.86,"USD 1,163.33",2026-Q1,malformed
+2026-02-14,Murphy Builders Supplies Ltd,,1688.15,23%,388.27,2076.42,2026-Q1,review
+2026-02-26,Emerald Packaging Solutions Ltd,IE4729031N,569.60,,131.01,700.61,2026-Q1,incomplete
+15 Jan 2026,Dublin Timber & Panels Ltd,IE5921043H,919.44,,211.47,1130.91,2026-Q1,invalid_date
+2026-03-31,,IE6913485F,4579.71,,1053.33,5633.04,2026-Q1,incomplete
+2026-01-31,Connacht Plumbing Distributors Ltd,IE6159208M,,,146.25,bad_total,2026-Q1,malformed
+07/02/2026,Atlantic Catering Supplies Ltd,123,4059.42,0%,0.00,4059.42,2026-Q1,review
+2026-13-26,Shannon Safety Equipment Ltd,IE5482190C,7714.73,,1774.39,9489.12,2026-Q1,incomplete
+15 Jan 2026,Harbour Logistics Ireland Ltd,IE5312407Q,EUR 3364.24,23%,EUR 773.78,EUR 4138.02,2026-Q1,invalid_date
+2026/21/03,,IE6913485F,1145.58,23%,263.48,1409.06,2026-Q1,incomplete
+2026-01-04,Blackrock Property Maintenance Ltd,IE5539087J,"€1,250.00",,0.00,,2026-Q1,malformed
+2026-02-26,Brennan Retail Customers Ltd,VAT?,3634.56,23%,835.95,4470.51,2026-Q1,review
+2026-01-28,Atlantic Catering Supplies Ltd,IE6017428U,5727.98,,0.00,5727.98,2026-Q1,incomplete
+2026-13-04,Northside Auto Workshop Ltd,IE4701823W,EUR 4179.34,23%,EUR 961.25,EUR 5140.59,2026-Q1,invalid_date
+2026-02-15,,IE5921043H,3324.85,,0.00,3324.85,2026-Q1,incomplete
+2026-02-07,Murphy Builders Supplies Ltd,IE6388047V,"€1,250.00",,0.00,,2026-Q1,malformed
+2026-02-24,Connacht Plumbing Distributors Ltd,123,EUR 4503.99,23%,EUR 1035.92,EUR 5539.91,2026-Q1,review
+2026-03-10,Cork Paint Merchants Ltd,IE7319045T,USD 7957.10,,USD 1830.13,USD 9787.23,2026-Q1,incomplete
+15 Jan 2026,Leinster Industrial Fasteners Ltd,IE4873102P,5278.08,,1213.96,6492.04,2026-Q1,invalid_date
+2026/18/03,,IE4729031N,7122.19,23%,1638.10,8760.29,2026-Q1,incomplete
+2026-02-13,Northside Auto Workshop Ltd,IE4701823W,USD 945.80,0%,GBP 0.00,"€1,537.50",2026-Q1,malformed
+23/01/2026,Shannon Safety Equipment Ltd,123,949.29,0%,0.00,949.29,2026-Q1,review
+2026-01-24,Emerald Packaging Solutions Ltd,IE4729031N,7091.95,,0.00,7091.95,2026-Q1,incomplete
+15 Jan 2026,Kilkenny Tool Hire Ltd,IE5831049E,4421.15,23%,1016.86,5438.01,2026-Q1,invalid_date
+2026-01-16,,IE5482190C,4424.42,23%,1017.62,5442.04,2026-Q1,incomplete
+2026-01-01,Midlands Farm Hardware Ltd,IE4839201B,USD 945.80,,0.00,bad_total,2026-Q1,malformed
+2026-02-26,Brennan Retail Customers Ltd,IE,GBP 7466.84,23%,GBP 1717.37,GBP 9184.21,2026-Q1,review
+2026-01-29,Connacht Plumbing Distributors Ltd,IE6159208M,2995.45,,0.00,2995.45,2026-Q1,incomplete
+2026-13-04,Kilkenny Tool Hire Ltd,IE5831049E,7024.59,,1615.66,8640.25,2026-Q1,invalid_date
+2026-13-09,,IE6902154R,3634.85,23%,836.02,4470.87,2026-Q1,incomplete
+2026/15/03,Northside Auto Workshop Ltd,IE4701823W,USD 945.80,23%,1869.45,,2026-Q1,malformed
+2026-03-31,Kilkenny Tool Hire Ltd,VAT?,4133.14,23%,950.62,5083.76,2026-Q1,review
+2026-03-26,Brennan Retail Customers Ltd,IE6652109D,EUR 5002.07,,EUR 0.00,EUR 5002.07,2026-Q1,incomplete
+2026/01/12,Brennan Retail Customers Ltd,IE6652109D,EUR 2080.10,23%,EUR 478.42,EUR 2558.52,2026-Q1,invalid_date
+2026-03-17,,IE6159208M,1459.76,23%,335.74,1795.50,2026-Q1,incomplete
+2026-03-10,Shannon Safety Equipment Ltd,IE5482190C,1.2O0.00,23%,USD 411.36,bad_total,2026-Q1,malformed
+2026-03-02,Leinster Industrial Fasteners Ltd,IE,4555.20,23%,1047.70,5602.90,2026-Q1,review
+2026-03-07,Atlantic Catering Supplies Ltd,IE6017428U,GBP 8964.48,,GBP 0.00,GBP 8964.48,2026-Q1,incomplete
+15 Jan 2026,Blackrock Property Maintenance Ltd,IE5539087J,GBP 83.41,23%,GBP 19.18,GBP 102.59,2026-Q1,invalid_date
+2026-03-28,,IE4701823W,EUR 5412.97,23%,EUR 1244.98,EUR 6657.95,2026-Q1,incomplete
+2026-03-04,Liffey Office Interiors Ltd,IE6902154R,,23%,631.70,,2026-Q1,malformed
+2026-03-28,Shannon Safety Equipment Ltd,IE,2714.47,0%,0.00,2714.47,2026-Q1,review
+2026-03-03,Leinster Industrial Fasteners Ltd,IE4873102P,EUR 7001.57,,EUR 1610.36,EUR 8611.93,2026-Q1,incomplete
+2026-13-04,O'Sullivan Electrical Wholesale Ltd,IE4738291K,GBP 616.90,23%,GBP 141.89,GBP 758.79,2026-Q1,invalid_date
+2026/08/03,,IE5921043H,2477.93,23%,569.92,3047.85,2026-Q1,incomplete
+,Dublin Timber & Panels Ltd,IE5921043H,,23%,1115.60,"USD 1,163.33",2026-Q1,malformed
+2026-01-02,Connacht Plumbing Distributors Ltd,IE,4620.45,0%,0.00,4620.45,2026-Q1,review
+2026-01-07,Midlands Farm Hardware Ltd,IE4839201B,GBP 9359.24,,GBP 2152.63,GBP 11511.87,2026-Q1,incomplete
+15 Jan 2026,Shannon Safety Equipment Ltd,IE5482190C,1637.12,EXEMPT,0.00,1637.12,2026-Q1,invalid_date
+2026-13-11,,IE7319045T,3992.11,23%,918.19,4910.30,2026-Q1,incomplete
+2026-02-11,Connacht Plumbing Distributors Ltd,IE6159208M,USD 945.80,,1170.20,"€1,537.50",2026-Q1,malformed
+2026-01-05,Emerald Packaging Solutions Ltd,IE,6869.32,,1579.94,8449.26,2026-Q1,review
+2026-13-09,Brennan Retail Customers Ltd,IE6652109D,9076.99,,2087.71,11164.70,2026-Q1,incomplete
+2026-13-04,Cork Paint Merchants Ltd,IE7319045T,USD 2399.01,0%,USD 0.00,USD 2399.01,2026-Q1,invalid_date
+2026-02-17,,IE6241578L,EUR 8997.88,EXEMPT,EUR 0.00,EUR 8997.88,2026-Q1,incomplete
+2026-01-03,Shannon Safety Equipment Ltd,IE5482190C,,,440.18,,2026-Q1,malformed
+2026/25/03,Shannon Safety Equipment Ltd,,6460.19,23%,1485.84,7946.03,2026-Q1,review
+01-04-2026,Galway Steel Fixings Ltd,IE6204319A,4642.21,,1067.71,5709.92,2026-Q1,incomplete
+2026/01/12,Irish Coastal Developments Ltd,IE6913485F,7887.73,23%,1814.18,9701.91,2026-Q1,invalid_date
+2026-02-13,,IE5831049E,4816.10,,1107.70,5923.80,2026-Q1,incomplete
+2026-03-02,Phoenix Commercial Fitout Ltd,IE6241578L,"€1,250.00",EXEMPT,0.00,bad_total,2026-Q1,malformed
+2026-03-28,Blackrock Property Maintenance Ltd,IE,6204.01,,0.00,6204.01,2026-Q1,review
+2026-02-26,Wicklow Garden Projects Ltd,IE7103492Y,6819.68,,1568.53,8388.21,2026-Q1,incomplete
+15 Jan 2026,Emerald Packaging Solutions Ltd,IE4729031N,GBP 6361.01,0%,GBP 0.00,GBP 6361.01,2026-Q1,invalid_date
+2026-01-20,,IE6913485F,3979.86,,915.37,4895.23,2026-Q1,incomplete
+2026-01-17,Blackrock Property Maintenance Ltd,IE5539087J,"€1,250.00",EXEMPT,USD 0.00,"€1,537.50",2026-Q1,malformed
+2026-03-03,Phoenix Commercial Fitout Ltd,IE,EUR 8254.17,0%,EUR 0.00,EUR 8254.17,2026-Q1,review
+2026-01-05,Atlantic Catering Supplies Ltd,IE6017428U,5420.12,,1246.63,6666.75,2026-Q1,incomplete
+31-02-2026,Dublin Timber & Panels Ltd,IE5921043H,8324.09,23%,1914.54,10238.63,2026-Q1,invalid_date
+2026-03-14,,IE6652109D,USD 4638.13,0%,USD 0.00,USD 4638.13,2026-Q1,incomplete
+2026-02-19,O'Sullivan Electrical Wholesale Ltd,IE4738291K,1.2O0.00,23%,GBP 1326.28,"€1,537.50",2026-Q1,malformed
+2026-03-01,Cork Paint Merchants Ltd,VAT?,2469.18,23%,567.91,3037.09,2026-Q1,review
+2026-03-01,Dublin Timber & Panels Ltd,IE5921043H,GBP 2621.63,,GBP 602.97,GBP 3224.60,2026-Q1,incomplete
+15 Jan 2026,Midlands Farm Hardware Ltd,IE4839201B,9159.74,23%,2106.74,11266.48,2026-Q1,invalid_date
+2026-02-03,,IE6388047V,2216.14,,509.71,2725.85,2026-Q1,incomplete
+,Wicklow Garden Projects Ltd,IE7103492Y,"€1,250.00",23%,1741.04,,2026-Q1,malformed
+2026-03-07,Brennan Retail Customers Ltd,123,32.88,,0.00,32.88,2026-Q1,review
+2026-01-23,Wicklow Garden Projects Ltd,IE7103492Y,EUR 5779.54,,EUR 1329.29,EUR 7108.83,2026-Q1,incomplete
+2026-13-04,Cork Paint Merchants Ltd,IE7319045T,8131.62,0%,0.00,8131.62,2026-Q1,invalid_date
+2026-03-18,,IE5921043H,5920.47,,1361.71,7282.18,2026-Q1,incomplete
+2026-02-04,Galway Steel Fixings Ltd,IE6204319A,"€1,250.00",,948.75,"€1,537.50",2026-Q1,malformed
+2026-02-24,Harbour Logistics Ireland Ltd,,2612.61,,0.00,2612.61,2026-Q1,review
+2026-03-08,Northside Auto Workshop Ltd,IE4701823W,EUR 891.17,,EUR 0.00,EUR 891.17,2026-Q1,incomplete
+15 Jan 2026,Wicklow Garden Projects Ltd,IE7103492Y,1841.47,EXEMPT,0.00,1841.47,2026-Q1,invalid_date
+2026-01-06,,IE4701823W,9321.84,,2144.02,11465.86,2026-Q1,incomplete
+2026-03-20,Atlantic Catering Supplies Ltd,IE6017428U,"€1,250.00",0%,0.00,"€1,537.50",2026-Q1,malformed
+2026-02-22,Wicklow Garden Projects Ltd,,5268.90,,0.00,5268.90,2026-Q1,review
+2026-02-25,Harbour Logistics Ireland Ltd,IE5312407Q,4086.45,,939.88,5026.33,2026-Q1,incomplete
+2026-13-04,Shannon Safety Equipment Ltd,IE5482190C,1259.45,0%,0.00,1259.45,2026-Q1,invalid_date
+2026-02-23,,IE4873102P,4118.85,,947.34,5066.19,2026-Q1,incomplete
+2026-01-20,O'Sullivan Electrical Wholesale Ltd,IE4738291K,1.2O0.00,23%,1225.81,"€1,537.50",2026-Q1,malformed
+2026-01-29,Liffey Office Interiors Ltd,,USD 8049.20,0%,USD 0.00,USD 8049.20,2026-Q1,review
+2026-03-20,Emerald Packaging Solutions Ltd,IE4729031N,GBP 3415.08,,GBP 785.47,GBP 4200.55,2026-Q1,incomplete
+31-02-2026,Atlantic Catering Supplies Ltd,IE6017428U,3274.98,23%,753.25,4028.23,2026-Q1,invalid_date
+03-12-2026,,IE5539087J,154.70,0%,0.00,154.70,2026-Q1,incomplete
+2026-02-16,Emerald Packaging Solutions Ltd,IE4729031N,USD 945.80,,0.00,bad_total,2026-Q1,malformed
+02-19-2026,Wicklow Garden Projects Ltd,123,4217.91,23%,970.12,5188.03,2026-Q1,review
+2026-01-07,Cork Paint Merchants Ltd,IE7319045T,2905.18,,668.19,3573.37,2026-Q1,incomplete
+2026/01/12,Shannon Safety Equipment Ltd,IE5482190C,USD 2406.01,23%,USD 553.38,USD 2959.39,2026-Q1,invalid_date
+2026-03-27,,IE7319045T,7450.80,,0.00,7450.80,2026-Q1,incomplete
+2026-03-11,Irish Coastal Developments Ltd,IE6913485F,,23%,USD 1773.00,"€1,537.50",2026-Q1,malformed
+2026/12/02,Northside Auto Workshop Ltd,VAT?,7492.79,23%,1723.34,9216.13,2026-Q1,review
+2026-02-06,Brennan Retail Customers Ltd,IE6652109D,8550.98,,1966.73,10517.71,2026-Q1,incomplete
+2026/01/12,Phoenix Commercial Fitout Ltd,IE6241578L,GBP 3770.09,23%,GBP 867.12,GBP 4637.21,2026-Q1,invalid_date
+2026-02-04,,IE6902154R,EUR 7210.51,23%,EUR 1658.42,EUR 8868.93,2026-Q1,incomplete
+2026-02-19,Liffey Office Interiors Ltd,IE6902154R,"€1,250.00",,744.53,"USD 1,163.33",2026-Q1,malformed
+2026-02-09,O'Sullivan Electrical Wholesale Ltd,,GBP 6732.41,23%,GBP 1548.45,GBP 8280.86,2026-Q1,review
+2026-03-03,Liffey Office Interiors Ltd,IE6902154R,GBP 9205.89,,GBP 0.00,GBP 9205.89,2026-Q1,incomplete
+31-02-2026,Blackrock Property Maintenance Ltd,IE5539087J,7999.64,,1839.92,9839.56,2026-Q1,invalid_date
+2026-03-07,,IE7319045T,GBP 1769.70,23%,GBP 407.03,GBP 2176.73,2026-Q1,incomplete
+2026-02-16,Cork Paint Merchants Ltd,IE7319045T,1.2O0.00,0%,0.00,bad_total,2026-Q1,malformed
+2026-01-27,Galway Steel Fixings Ltd,IE,5341.87,EXEMPT,0.00,5341.87,2026-Q1,review
+2026-13-05,Liffey Office Interiors Ltd,IE6902154R,3054.37,,0.00,3054.37,2026-Q1,incomplete
+2026-13-04,O'Sullivan Electrical Wholesale Ltd,IE4738291K,EUR 6567.53,23%,EUR 1510.53,EUR 8078.06,2026-Q1,invalid_date
+03-11-2026,,IE4701823W,4266.39,23%,981.27,5247.66,2026-Q1,incomplete
+2026-02-01,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,,0.00,,2026-Q1,malformed
+02-15-2026,Connacht Plumbing Distributors Ltd,VAT?,3221.06,23%,740.84,3961.90,2026-Q1,review
+2026-03-30,O'Sullivan Electrical Wholesale Ltd,IE4738291K,2776.90,,638.69,3415.59,2026-Q1,incomplete
+2026/01/12,O'Sullivan Electrical Wholesale Ltd,IE4738291K,183.87,23%,42.29,226.16,2026-Q1,invalid_date
+2026-01-07,,IE5831049E,6100.82,,1403.19,7504.01,2026-Q1,incomplete
+2026-01-17,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,0%,GBP 0.00,bad_total,2026-Q1,malformed
+2026-03-03,Northside Auto Workshop Ltd,,USD 9463.29,23%,USD 2176.56,USD 11639.85,2026-Q1,review
+03-10-2026,Brennan Retail Customers Ltd,IE6652109D,6671.21,,0.00,6671.21,2026-Q1,incomplete
+31-02-2026,Emerald Packaging Solutions Ltd,IE4729031N,8888.94,23%,2044.46,10933.40,2026-Q1,invalid_date
+02-11-2026,,IE6017428U,8293.49,23%,1907.50,10200.99,2026-Q1,incomplete
+2026-01-20,Dublin Timber & Panels Ltd,IE5921043H,,,0.00,bad_total,2026-Q1,malformed
+11/02/2026,Connacht Plumbing Distributors Ltd,IE,6762.84,23%,1555.45,8318.29,2026-Q1,review
+21/02/2026,Irish Coastal Developments Ltd,IE6913485F,1488.22,,342.29,1830.51,2026-Q1,incomplete
+31-02-2026,Murphy Builders Supplies Ltd,IE6388047V,EUR 8603.90,23%,EUR 1978.90,EUR 10582.80,2026-Q1,invalid_date
+2026-02-16,,IE4839201B,6682.34,,1536.94,8219.28,2026-Q1,incomplete
+2026-01-09,Kilkenny Tool Hire Ltd,IE5831049E,,,0.00,bad_total,2026-Q1,malformed
+2026-13-11,Leinster Industrial Fasteners Ltd,VAT?,5435.67,23%,1250.20,6685.87,2026-Q1,review
+2026-03-07,Galway Steel Fixings Ltd,IE6204319A,6659.23,,1531.62,8190.85,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,GBP 8593.71,23%,GBP 1976.55,GBP 10570.26,2026-Q1,invalid_date
+2026-13-17,,IE4839201B,74.78,23%,17.20,91.98,2026-Q1,incomplete
+2026-03-31,Northside Auto Workshop Ltd,IE4701823W,USD 945.80,23%,823.62,bad_total,2026-Q1,malformed
+2026-03-27,O'Sullivan Electrical Wholesale Ltd,IE,2032.44,,0.00,2032.44,2026-Q1,review
+2026-01-06,Emerald Packaging Solutions Ltd,IE4729031N,GBP 5842.35,,GBP 1343.74,GBP 7186.09,2026-Q1,incomplete
+15 Jan 2026,Connacht Plumbing Distributors Ltd,IE6159208M,289.45,0%,0.00,289.45,2026-Q1,invalid_date
+2026/21/03,,IE4839201B,7429.67,0%,0.00,7429.67,2026-Q1,incomplete
+2026-01-12,Shannon Safety Equipment Ltd,IE5482190C,"€1,250.00",23%,25.50,bad_total,2026-Q1,malformed
+2026-13-01,Emerald Packaging Solutions Ltd,VAT?,62.47,0%,0.00,62.47,2026-Q1,review
+01-28-2026,Irish Coastal Developments Ltd,IE6913485F,2207.93,,507.82,2715.75,2026-Q1,incomplete
+2026/01/12,Murphy Builders Supplies Ltd,IE6388047V,730.32,23%,167.97,898.29,2026-Q1,invalid_date
+03-08-2026,,IE6652109D,7786.71,23%,1790.94,9577.65,2026-Q1,incomplete
+2026-01-08,Kilkenny Tool Hire Ltd,IE5831049E,,EXEMPT,GBP 0.00,bad_total,2026-Q1,malformed
+2026-13-28,Midlands Farm Hardware Ltd,VAT?,172.38,23%,39.65,212.03,2026-Q1,review
+2026-02-19,Murphy Builders Supplies Ltd,IE6388047V,USD 378.20,,USD 0.00,USD 378.20,2026-Q1,incomplete
+2026-13-04,Emerald Packaging Solutions Ltd,IE4729031N,42.89,23%,9.86,52.75,2026-Q1,invalid_date
+2026-02-02,,IE5482190C,9192.07,,2114.18,11306.25,2026-Q1,incomplete
+2026-01-23,Harbour Logistics Ireland Ltd,IE5312407Q,"€1,250.00",,712.02,,2026-Q1,malformed
+,Blackrock Property Maintenance Ltd,123,3653.25,0%,0.00,3653.25,2026-Q1,review
+,Galway Steel Fixings Ltd,IE6204319A,1423.91,,327.50,1751.41,2026-Q1,incomplete
+31-02-2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,USD 1522.41,23%,USD 350.15,USD 1872.56,2026-Q1,invalid_date
+02-19-2026,,IE6017428U,6739.11,0%,0.00,6739.11,2026-Q1,incomplete
+2026-03-03,O'Sullivan Electrical Wholesale Ltd,IE4738291K,,23%,GBP 1481.64,"USD 1,163.33",2026-Q1,malformed
+,Leinster Industrial Fasteners Ltd,,661.30,23%,152.10,813.40,2026-Q1,review
+2026-03-12,Liffey Office Interiors Ltd,IE6902154R,1641.71,,0.00,1641.71,2026-Q1,incomplete
+2026/01/12,Connacht Plumbing Distributors Ltd,IE6159208M,EUR 8259.41,0%,EUR 0.00,EUR 8259.41,2026-Q1,invalid_date
+2026-03-09,,IE6017428U,EUR 358.14,0%,EUR 0.00,EUR 358.14,2026-Q1,incomplete
+2026-03-24,Shannon Safety Equipment Ltd,IE5482190C,,,1323.83,bad_total,2026-Q1,malformed
+2026-03-08,Leinster Industrial Fasteners Ltd,,EUR 2167.71,0%,EUR 0.00,EUR 2167.71,2026-Q1,review
+,Midlands Farm Hardware Ltd,IE4839201B,9464.43,,2176.82,11641.25,2026-Q1,incomplete
+2026-13-04,Shannon Safety Equipment Ltd,IE5482190C,2295.43,23%,527.95,2823.38,2026-Q1,invalid_date
+2026-02-21,,IE5482190C,1213.30,,279.06,1492.36,2026-Q1,incomplete
+2026-01-27,Galway Steel Fixings Ltd,IE6204319A,1.2O0.00,,0.00,,2026-Q1,malformed
+2026-03-26,Shannon Safety Equipment Ltd,VAT?,6557.56,,0.00,6557.56,2026-Q1,review
+2026-01-15,Brennan Retail Customers Ltd,IE6652109D,781.14,,0.00,781.14,2026-Q1,incomplete
+15 Jan 2026,Shannon Safety Equipment Ltd,IE5482190C,1248.55,0%,0.00,1248.55,2026-Q1,invalid_date
+20/03/2026,,IE4738291K,3030.30,EXEMPT,0.00,3030.30,2026-Q1,incomplete
+2026-02-14,Leinster Industrial Fasteners Ltd,IE4873102P,1.2O0.00,23%,EUR 128.99,"USD 1,163.33",2026-Q1,malformed
+,Brennan Retail Customers Ltd,IE,6336.73,0%,0.00,6336.73,2026-Q1,review
+2026-02-11,Kilkenny Tool Hire Ltd,IE5831049E,8590.77,,1975.88,10566.65,2026-Q1,incomplete
+15 Jan 2026,Shannon Safety Equipment Ltd,IE5482190C,EUR 5299.22,23%,EUR 1218.82,EUR 6518.04,2026-Q1,invalid_date
+2026-02-11,,IE6204319A,6975.07,,1604.27,8579.34,2026-Q1,incomplete
+2026/27/01,Liffey Office Interiors Ltd,IE6902154R,"€1,250.00",23%,1155.03,"USD 1,163.33",2026-Q1,malformed
+,Dublin Timber & Panels Ltd,IE,3862.54,0%,0.00,3862.54,2026-Q1,review
+,Phoenix Commercial Fitout Ltd,IE6241578L,1795.91,,413.06,2208.97,2026-Q1,incomplete
+31-02-2026,Connacht Plumbing Distributors Ltd,IE6159208M,4821.40,23%,1108.92,5930.32,2026-Q1,invalid_date
+2026-02-02,,IE5539087J,USD 1998.74,23%,USD 459.71,USD 2458.45,2026-Q1,incomplete
+2026-13-17,Blackrock Property Maintenance Ltd,IE5539087J,,23%,1716.60,,2026-Q1,malformed
+22/02/2026,Cork Paint Merchants Ltd,VAT?,6422.72,23%,1477.23,7899.95,2026-Q1,review
+2026-03-01,O'Sullivan Electrical Wholesale Ltd,IE4738291K,2219.44,,510.47,2729.91,2026-Q1,incomplete
+2026/01/12,Cork Paint Merchants Ltd,IE7319045T,1254.01,23%,288.42,1542.43,2026-Q1,invalid_date
+2026/05/02,,IE7103492Y,7771.42,23%,1787.43,9558.85,2026-Q1,incomplete
+2026-01-27,Leinster Industrial Fasteners Ltd,IE4873102P,1.2O0.00,23%,572.21,bad_total,2026-Q1,malformed
+2026-03-09,Midlands Farm Hardware Ltd,123,250.22,23%,57.55,307.77,2026-Q1,review
+2026-02-26,Shannon Safety Equipment Ltd,IE5482190C,GBP 5049.56,,GBP 1161.40,GBP 6210.96,2026-Q1,incomplete
+31-02-2026,Cork Paint Merchants Ltd,IE7319045T,USD 6424.16,23%,USD 1477.56,USD 7901.72,2026-Q1,invalid_date
+2026-03-10,,IE5921043H,EUR 4162.97,0%,EUR 0.00,EUR 4162.97,2026-Q1,incomplete
+,Murphy Builders Supplies Ltd,IE6388047V,,0%,0.00,bad_total,2026-Q1,malformed
+2026/28/03,Dublin Timber & Panels Ltd,VAT?,2376.87,23%,546.68,2923.55,2026-Q1,review
+,Atlantic Catering Supplies Ltd,IE6017428U,4785.38,,1100.64,5886.02,2026-Q1,incomplete
+31-02-2026,Connacht Plumbing Distributors Ltd,IE6159208M,769.91,23%,177.08,946.99,2026-Q1,invalid_date
+03-08-2026,,IE5831049E,9053.16,23%,2082.23,11135.39,2026-Q1,incomplete
+2026-02-24,Brennan Retail Customers Ltd,IE6652109D,USD 945.80,,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-09,Phoenix Commercial Fitout Ltd,VAT?,GBP 1547.58,23%,GBP 355.94,GBP 1903.52,2026-Q1,review
+2026-03-06,Wicklow Garden Projects Ltd,IE7103492Y,USD 3563.40,,USD 819.58,USD 4382.98,2026-Q1,incomplete
+15 Jan 2026,Kilkenny Tool Hire Ltd,IE5831049E,GBP 1500.95,23%,GBP 345.22,GBP 1846.17,2026-Q1,invalid_date
+2026-01-29,,IE6159208M,3847.51,,884.93,4732.44,2026-Q1,incomplete
+2026-03-21,Liffey Office Interiors Ltd,IE6902154R,,,215.72,,2026-Q1,malformed
+2026-03-07,Blackrock Property Maintenance Ltd,,2398.64,23%,551.69,2950.33,2026-Q1,review
+2026-02-01,O'Sullivan Electrical Wholesale Ltd,IE4738291K,2270.78,,522.28,2793.06,2026-Q1,incomplete
+2026-13-04,Northside Auto Workshop Ltd,IE4701823W,61.12,0%,0.00,61.12,2026-Q1,invalid_date
+02-21-2026,,IE4701823W,9007.33,23%,2071.69,11079.02,2026-Q1,incomplete
+2026-03-22,Atlantic Catering Supplies Ltd,IE6017428U,"€1,250.00",23%,EUR 1885.11,"€1,537.50",2026-Q1,malformed
+2026-02-07,Leinster Industrial Fasteners Ltd,VAT?,USD 4411.25,23%,USD 1014.59,USD 5425.84,2026-Q1,review
+2026-03-19,O'Sullivan Electrical Wholesale Ltd,IE4738291K,USD 6810.03,,USD 1566.31,USD 8376.34,2026-Q1,incomplete
+31-02-2026,Dublin Timber & Panels Ltd,IE5921043H,9450.73,,2173.67,11624.40,2026-Q1,invalid_date
+2026-03-07,,IE6241578L,USD 2450.29,23%,USD 563.57,USD 3013.86,2026-Q1,incomplete
+2026-02-23,Midlands Farm Hardware Ltd,IE4839201B,1.2O0.00,,0.00,,2026-Q1,malformed
+2026-01-21,O'Sullivan Electrical Wholesale Ltd,IE,USD 2530.07,23%,USD 581.92,USD 3111.99,2026-Q1,review
+2026-01-06,Shannon Safety Equipment Ltd,IE5482190C,USD 8521.18,,USD 1959.87,USD 10481.05,2026-Q1,incomplete
+2026/01/12,Galway Steel Fixings Ltd,IE6204319A,172.73,,39.73,212.46,2026-Q1,invalid_date
+2026-03-03,,IE4738291K,4477.90,23%,1029.92,5507.82,2026-Q1,incomplete
+2026-01-05,Kilkenny Tool Hire Ltd,IE5831049E,,23%,EUR 1445.95,,2026-Q1,malformed
+2026-02-05,Emerald Packaging Solutions Ltd,IE,2965.59,23%,682.09,3647.68,2026-Q1,review
+2026-02-20,Brennan Retail Customers Ltd,IE6652109D,GBP 6396.13,,GBP 0.00,GBP 6396.13,2026-Q1,incomplete
+2026-13-04,Harbour Logistics Ireland Ltd,IE5312407Q,7020.06,23%,1614.61,8634.67,2026-Q1,invalid_date
+2026-01-24,,IE5831049E,7488.28,,1722.30,9210.58,2026-Q1,incomplete
+2026/22/03,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,0%,0.00,bad_total,2026-Q1,malformed
+22/03/2026,Atlantic Catering Supplies Ltd,,2922.30,23%,672.13,3594.43,2026-Q1,review
+2026-01-18,Wicklow Garden Projects Ltd,IE7103492Y,GBP 5592.26,,GBP 1286.22,GBP 6878.48,2026-Q1,incomplete
+31-02-2026,Midlands Farm Hardware Ltd,IE4839201B,EUR 8170.52,23%,EUR 1879.22,EUR 10049.74,2026-Q1,invalid_date
+2026-03-14,,IE5539087J,4984.46,,1146.43,6130.89,2026-Q1,incomplete
+2026-02-20,Murphy Builders Supplies Ltd,IE6388047V,"€1,250.00",23%,GBP 1768.85,"€1,537.50",2026-Q1,malformed
+2026-02-24,Galway Steel Fixings Ltd,,5243.49,,1206.00,6449.49,2026-Q1,review
+19/03/2026,Murphy Builders Supplies Ltd,IE6388047V,4210.14,,968.33,5178.47,2026-Q1,incomplete
+15 Jan 2026,Blackrock Property Maintenance Ltd,IE5539087J,254.51,,0.00,254.51,2026-Q1,invalid_date
+2026-01-22,,IE6388047V,598.74,23%,137.71,736.45,2026-Q1,incomplete
+2026-01-03,Dublin Timber & Panels Ltd,IE5921043H,"€1,250.00",23%,470.91,,2026-Q1,malformed
+2026-01-24,Liffey Office Interiors Ltd,VAT?,USD 5245.53,23%,USD 1206.47,USD 6452.00,2026-Q1,review
+17/03/2026,Shannon Safety Equipment Ltd,IE5482190C,7936.19,,0.00,7936.19,2026-Q1,incomplete
+31-02-2026,Emerald Packaging Solutions Ltd,IE4729031N,USD 445.33,23%,USD 102.43,USD 547.76,2026-Q1,invalid_date
+2026-03-13,,IE5831049E,4383.91,,1008.30,5392.21,2026-Q1,incomplete
+2026-01-04,Murphy Builders Supplies Ltd,IE6388047V,USD 945.80,,265.03,"€1,537.50",2026-Q1,malformed
+,Leinster Industrial Fasteners Ltd,IE,4682.43,23%,1076.96,5759.39,2026-Q1,review
+2026-03-03,Galway Steel Fixings Ltd,IE6204319A,1695.56,,389.98,2085.54,2026-Q1,incomplete
+2026-13-04,Harbour Logistics Ireland Ltd,IE5312407Q,3709.60,,853.21,4562.81,2026-Q1,invalid_date
+2026-02-22,,IE6241578L,GBP 5701.41,EXEMPT,GBP 0.00,GBP 5701.41,2026-Q1,incomplete
+2026-03-02,Leinster Industrial Fasteners Ltd,IE4873102P,1.2O0.00,0%,0.00,,2026-Q1,malformed
+2026-03-19,Murphy Builders Supplies Ltd,VAT?,526.92,,0.00,526.92,2026-Q1,review
+,Harbour Logistics Ireland Ltd,IE5312407Q,5377.81,,1236.90,6614.71,2026-Q1,incomplete
+15 Jan 2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,277.40,,63.80,341.20,2026-Q1,invalid_date
+,,IE6241578L,4772.94,23%,1097.78,5870.72,2026-Q1,incomplete
+2026-03-07,Cork Paint Merchants Ltd,IE7319045T,1.2O0.00,23%,GBP 2157.30,"€1,537.50",2026-Q1,malformed
+2026-01-06,Dublin Timber & Panels Ltd,IE,USD 8497.18,23%,USD 1954.35,USD 10451.53,2026-Q1,review
+2026/06/01,Cork Paint Merchants Ltd,IE7319045T,7109.62,,1635.21,8744.83,2026-Q1,incomplete
+2026-13-04,Leinster Industrial Fasteners Ltd,IE4873102P,GBP 820.25,0%,GBP 0.00,GBP 820.25,2026-Q1,invalid_date
+2026-03-10,,IE6017428U,1625.62,23%,373.89,1999.51,2026-Q1,incomplete
+2026-02-16,Galway Steel Fixings Ltd,IE6204319A,USD 945.80,0%,USD 0.00,,2026-Q1,malformed
+2026-01-05,Liffey Office Interiors Ltd,,EUR 6890.86,23%,EUR 1584.90,EUR 8475.76,2026-Q1,review
+2026-03-12,Brennan Retail Customers Ltd,IE6652109D,USD 3982.61,,USD 0.00,USD 3982.61,2026-Q1,incomplete
+31-02-2026,Wicklow Garden Projects Ltd,IE7103492Y,7835.19,EXEMPT,0.00,7835.19,2026-Q1,invalid_date
+2026-03-02,,IE5312407Q,USD 602.30,23%,USD 138.53,USD 740.83,2026-Q1,incomplete
+2026-03-18,Dublin Timber & Panels Ltd,IE5921043H,,23%,USD 407.19,"€1,537.50",2026-Q1,malformed
+2026-01-12,Harbour Logistics Ireland Ltd,123,4238.28,,0.00,4238.28,2026-Q1,review
+2026-02-23,Emerald Packaging Solutions Ltd,IE4729031N,1900.68,,0.00,1900.68,2026-Q1,incomplete
+2026-13-04,Galway Steel Fixings Ltd,IE6204319A,EUR 2390.71,23%,EUR 549.86,EUR 2940.57,2026-Q1,invalid_date
+2026-03-22,,IE6652109D,1093.86,,251.59,1345.45,2026-Q1,incomplete
+22/02/2026,Liffey Office Interiors Ltd,IE6902154R,1.2O0.00,0%,0.00,,2026-Q1,malformed
+2026-02-06,Irish Coastal Developments Ltd,123,672.77,,154.74,827.51,2026-Q1,review
+2026-03-03,Midlands Farm Hardware Ltd,IE4839201B,2077.58,,477.84,2555.42,2026-Q1,incomplete
+31-02-2026,Brennan Retail Customers Ltd,IE6652109D,6981.01,23%,1605.63,8586.64,2026-Q1,invalid_date
+2026-03-21,,IE6388047V,5049.05,23%,1161.28,6210.33,2026-Q1,incomplete
+2026-01-05,Emerald Packaging Solutions Ltd,IE4729031N,1.2O0.00,23%,142.10,"€1,537.50",2026-Q1,malformed
+2026-01-28,Galway Steel Fixings Ltd,IE,4169.67,,959.02,5128.69,2026-Q1,review
+2026-03-17,Dublin Timber & Panels Ltd,IE5921043H,8542.40,,1964.75,10507.15,2026-Q1,incomplete
+2026-13-04,Blackrock Property Maintenance Ltd,IE5539087J,EUR 2897.26,23%,EUR 666.37,EUR 3563.63,2026-Q1,invalid_date
+2026/24/02,,IE6902154R,4903.26,23%,1127.75,6031.01,2026-Q1,incomplete
+2026-01-17,Liffey Office Interiors Ltd,IE6902154R,,,1357.41,,2026-Q1,malformed
+2026-03-07,Cork Paint Merchants Ltd,,GBP 1769.70,23%,GBP 407.03,GBP 2176.73,2026-Q1,review
+2026-03-08,Liffey Office Interiors Ltd,IE6902154R,USD 5650.59,,USD 1299.64,USD 6950.23,2026-Q1,incomplete
+2026/01/12,Blackrock Property Maintenance Ltd,IE5539087J,5534.40,23%,1272.91,6807.31,2026-Q1,invalid_date
+2026-01-25,,IE4738291K,USD 2883.61,23%,USD 663.23,USD 3546.84,2026-Q1,incomplete
+2026-02-20,Wicklow Garden Projects Ltd,IE7103492Y,"€1,250.00",EXEMPT,0.00,,2026-Q1,malformed
+2026-03-13,Harbour Logistics Ireland Ltd,123,GBP 3584.33,23%,GBP 824.40,GBP 4408.73,2026-Q1,review
+2026-03-03,Phoenix Commercial Fitout Ltd,IE6241578L,5272.86,,0.00,5272.86,2026-Q1,incomplete
+15 Jan 2026,Blackrock Property Maintenance Ltd,IE5539087J,1103.76,23%,253.86,1357.62,2026-Q1,invalid_date
+2026-01-21,,IE7103492Y,713.41,,0.00,713.41,2026-Q1,incomplete
+01-02-2026,Midlands Farm Hardware Ltd,IE4839201B,USD 945.80,0%,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-01-20,Brennan Retail Customers Ltd,,GBP 1501.51,23%,GBP 345.35,GBP 1846.86,2026-Q1,review
+2026-02-02,Harbour Logistics Ireland Ltd,IE5312407Q,1718.93,,395.35,2114.28,2026-Q1,incomplete
+31-02-2026,Emerald Packaging Solutions Ltd,IE4729031N,GBP 5838.32,23%,GBP 1342.81,GBP 7181.13,2026-Q1,invalid_date
+01-13-2026,,IE7103492Y,6885.53,23%,1583.67,8469.20,2026-Q1,incomplete
+2026-01-08,Wicklow Garden Projects Ltd,IE7103492Y,"€1,250.00",23%,179.62,"USD 1,163.33",2026-Q1,malformed
+2026-01-18,Midlands Farm Hardware Ltd,123,9010.57,,0.00,9010.57,2026-Q1,review
+2026-13-23,Emerald Packaging Solutions Ltd,IE4729031N,5412.82,,0.00,5412.82,2026-Q1,incomplete
+15 Jan 2026,Murphy Builders Supplies Ltd,IE6388047V,1968.64,,452.79,2421.43,2026-Q1,invalid_date
+2026-03-04,,IE6388047V,4426.08,,0.00,4426.08,2026-Q1,incomplete
+2026-03-06,Phoenix Commercial Fitout Ltd,IE6241578L,,23%,EUR 900.78,"USD 1,163.33",2026-Q1,malformed
+2026-13-02,Dublin Timber & Panels Ltd,IE,7529.21,23%,1731.72,9260.93,2026-Q1,review
+2026-03-21,Phoenix Commercial Fitout Ltd,IE6241578L,676.77,,155.66,832.43,2026-Q1,incomplete
+15 Jan 2026,Cork Paint Merchants Ltd,IE7319045T,583.51,,134.21,717.72,2026-Q1,invalid_date
+2026-13-10,,IE7103492Y,4229.11,23%,972.70,5201.81,2026-Q1,incomplete
+2026-01-20,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,0%,0.00,"€1,537.50",2026-Q1,malformed
+2026-03-11,Irish Coastal Developments Ltd,VAT?,5458.31,23%,1255.41,6713.72,2026-Q1,review
+2026-03-27,Liffey Office Interiors Ltd,IE6902154R,EUR 4346.10,,EUR 999.60,EUR 5345.70,2026-Q1,incomplete
+15 Jan 2026,Connacht Plumbing Distributors Ltd,IE6159208M,8042.15,23%,1849.69,9891.84,2026-Q1,invalid_date
+2026-03-17,,IE4873102P,6991.60,23%,1608.07,8599.67,2026-Q1,incomplete
+02-19-2026,Galway Steel Fixings Ltd,IE6204319A,,EXEMPT,0.00,"€1,537.50",2026-Q1,malformed
+2026-03-30,Kilkenny Tool Hire Ltd,123,3990.50,,917.82,4908.32,2026-Q1,review
+2026/20/01,Emerald Packaging Solutions Ltd,IE4729031N,8301.64,,1909.38,10211.02,2026-Q1,incomplete
+2026/01/12,Midlands Farm Hardware Ltd,IE4839201B,4048.46,23%,931.15,4979.61,2026-Q1,invalid_date
+2026-01-19,,IE6913485F,EUR 5384.21,23%,EUR 1238.37,EUR 6622.58,2026-Q1,incomplete
+2026/02/02,Irish Coastal Developments Ltd,IE6913485F,,23%,1382.20,,2026-Q1,malformed
+02-09-2026,Liffey Office Interiors Ltd,IE,5774.93,23%,1328.23,7103.16,2026-Q1,review
+2026-01-17,Atlantic Catering Supplies Ltd,IE6017428U,8595.04,,1976.86,10571.90,2026-Q1,incomplete
+2026/01/12,Cork Paint Merchants Ltd,IE7319045T,7853.93,23%,1806.40,9660.33,2026-Q1,invalid_date
+2026-02-25,,IE6204319A,7852.20,0%,0.00,7852.20,2026-Q1,incomplete
+2026/18/02,Leinster Industrial Fasteners Ltd,IE4873102P,1.2O0.00,23%,140.88,"€1,537.50",2026-Q1,malformed
+2026-02-13,Brennan Retail Customers Ltd,123,EUR 9291.61,23%,EUR 2137.07,EUR 11428.68,2026-Q1,review
+2026-01-02,Brennan Retail Customers Ltd,IE6652109D,8139.96,,0.00,8139.96,2026-Q1,incomplete
+2026/01/12,Atlantic Catering Supplies Ltd,IE6017428U,5175.16,0%,0.00,5175.16,2026-Q1,invalid_date
+2026-03-09,,IE6913485F,7068.76,23%,1625.81,8694.57,2026-Q1,incomplete
+,Galway Steel Fixings Ltd,IE6204319A,USD 945.80,23%,1588.72,,2026-Q1,malformed
+2026-03-08,Connacht Plumbing Distributors Ltd,123,2538.90,23%,583.95,3122.85,2026-Q1,review
+25/01/2026,Kilkenny Tool Hire Ltd,IE5831049E,8030.58,,1847.03,9877.61,2026-Q1,incomplete
+2026-13-04,Northside Auto Workshop Ltd,IE4701823W,4509.74,23%,1037.24,5546.98,2026-Q1,invalid_date
+2026-02-27,,IE6204319A,7928.61,EXEMPT,0.00,7928.61,2026-Q1,incomplete
+02-06-2026,Blackrock Property Maintenance Ltd,IE5539087J,,23%,1934.39,,2026-Q1,malformed
+2026-02-24,Blackrock Property Maintenance Ltd,123,6197.61,23%,1425.45,7623.06,2026-Q1,review
+2026-03-25,Galway Steel Fixings Ltd,IE6204319A,1544.29,,0.00,1544.29,2026-Q1,incomplete
+2026-13-04,O'Sullivan Electrical Wholesale Ltd,IE4738291K,6285.67,23%,1445.70,7731.37,2026-Q1,invalid_date
+2026-01-17,,IE4873102P,7958.23,,1830.39,9788.62,2026-Q1,incomplete
+2026-01-20,Cork Paint Merchants Ltd,IE7319045T,1.2O0.00,EXEMPT,GBP 0.00,"€1,537.50",2026-Q1,malformed
+2026-03-01,Harbour Logistics Ireland Ltd,VAT?,GBP 8143.35,23%,GBP 1872.97,GBP 10016.32,2026-Q1,review
+2026-02-03,Dublin Timber & Panels Ltd,IE5921043H,USD 6004.67,,USD 1381.07,USD 7385.74,2026-Q1,incomplete
+31-02-2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,7577.46,0%,0.00,7577.46,2026-Q1,invalid_date
+2026-02-21,,IE5482190C,6618.36,,1522.22,8140.58,2026-Q1,incomplete
+01-22-2026,Liffey Office Interiors Ltd,IE6902154R,"€1,250.00",23%,1350.40,,2026-Q1,malformed
+2026-03-27,Phoenix Commercial Fitout Ltd,VAT?,2316.45,,532.78,2849.23,2026-Q1,review
+2026-01-15,Murphy Builders Supplies Ltd,IE6388047V,EUR 3733.43,,EUR 0.00,EUR 3733.43,2026-Q1,incomplete
+31-02-2026,Brennan Retail Customers Ltd,IE6652109D,2568.47,23%,590.75,3159.22,2026-Q1,invalid_date
+2026/02/02,,IE4738291K,378.57,23%,87.07,465.64,2026-Q1,incomplete
+2026-01-13,O'Sullivan Electrical Wholesale Ltd,IE4738291K,,23%,GBP 410.17,,2026-Q1,malformed
+2026-01-02,Murphy Builders Supplies Ltd,123,EUR 663.14,23%,EUR 152.52,EUR 815.66,2026-Q1,review
+,Connacht Plumbing Distributors Ltd,IE6159208M,2882.86,,663.06,3545.92,2026-Q1,incomplete
+2026/01/12,Brennan Retail Customers Ltd,IE6652109D,2485.11,23%,571.58,3056.69,2026-Q1,invalid_date
+2026-01-14,,IE4729031N,EUR 2776.90,23%,EUR 638.69,EUR 3415.59,2026-Q1,incomplete
+2026-02-13,Irish Coastal Developments Ltd,IE6913485F,USD 945.80,23%,GBP 136.58,"€1,537.50",2026-Q1,malformed
+2026-01-21,Emerald Packaging Solutions Ltd,,998.59,0%,0.00,998.59,2026-Q1,review
+2026-02-26,Connacht Plumbing Distributors Ltd,IE6159208M,5947.39,,1367.90,7315.29,2026-Q1,incomplete
+15 Jan 2026,Atlantic Catering Supplies Ltd,IE6017428U,630.07,23%,144.92,774.99,2026-Q1,invalid_date
+2026-02-06,,IE6913485F,GBP 9290.43,23%,GBP 2136.80,GBP 11427.23,2026-Q1,incomplete
+2026-01-01,Emerald Packaging Solutions Ltd,IE4729031N,USD 945.80,23%,EUR 231.05,"€1,537.50",2026-Q1,malformed
+2026-13-22,Murphy Builders Supplies Ltd,123,1196.61,23%,275.22,1471.83,2026-Q1,review
+2026-03-22,Northside Auto Workshop Ltd,IE4701823W,5260.14,,0.00,5260.14,2026-Q1,incomplete
+15 Jan 2026,Cork Paint Merchants Ltd,IE7319045T,3617.29,,831.98,4449.27,2026-Q1,invalid_date
+2026/26/03,,IE6388047V,3531.25,23%,812.19,4343.44,2026-Q1,incomplete
+2026-01-24,Blackrock Property Maintenance Ltd,IE5539087J,USD 945.80,23%,USD 1558.75,"USD 1,163.33",2026-Q1,malformed
+01-02-2026,Kilkenny Tool Hire Ltd,IE,8443.44,23%,1941.99,10385.43,2026-Q1,review
+2026-01-01,Leinster Industrial Fasteners Ltd,IE4873102P,2621.21,,602.88,3224.09,2026-Q1,incomplete
+31-02-2026,Wicklow Garden Projects Ltd,IE7103492Y,6789.36,23%,1561.55,8350.91,2026-Q1,invalid_date
+,,IE6017428U,4357.85,23%,1002.31,5360.16,2026-Q1,incomplete
+2026-03-03,Shannon Safety Equipment Ltd,IE5482190C,,,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-31,Harbour Logistics Ireland Ltd,VAT?,GBP 8737.30,23%,GBP 2009.58,GBP 10746.88,2026-Q1,review
+2026-02-10,Cork Paint Merchants Ltd,IE7319045T,EUR 2801.77,,EUR 0.00,EUR 2801.77,2026-Q1,incomplete
+2026-13-04,Connacht Plumbing Distributors Ltd,IE6159208M,4822.22,23%,1109.11,5931.33,2026-Q1,invalid_date
+2026-02-17,,IE6902154R,USD 6427.62,23%,USD 1478.35,USD 7905.97,2026-Q1,incomplete
+2026-03-29,Dublin Timber & Panels Ltd,IE5921043H,,23%,EUR 131.78,,2026-Q1,malformed
+2026-02-13,Murphy Builders Supplies Ltd,,627.91,,144.42,772.33,2026-Q1,review
+2026-01-01,Leinster Industrial Fasteners Ltd,IE4873102P,707.27,,0.00,707.27,2026-Q1,incomplete
+2026/01/12,Irish Coastal Developments Ltd,IE6913485F,4183.93,23%,962.30,5146.23,2026-Q1,invalid_date
+2026-03-14,,IE5831049E,GBP 2836.22,EXEMPT,GBP 0.00,GBP 2836.22,2026-Q1,incomplete
+2026-03-21,Leinster Industrial Fasteners Ltd,IE4873102P,"€1,250.00",23%,1808.61,,2026-Q1,malformed
+2026/31/01,Atlantic Catering Supplies Ltd,123,9249.24,23%,2127.33,11376.57,2026-Q1,review
+2026/02/01,Cork Paint Merchants Ltd,IE7319045T,3188.25,,733.30,3921.55,2026-Q1,incomplete
+31-02-2026,Irish Coastal Developments Ltd,IE6913485F,8050.93,23%,1851.71,9902.64,2026-Q1,invalid_date
+,,IE6388047V,8460.58,23%,1945.93,10406.51,2026-Q1,incomplete
+2026-02-06,Harbour Logistics Ireland Ltd,IE5312407Q,,,2013.72,,2026-Q1,malformed
+2026-02-25,Cork Paint Merchants Ltd,,USD 5293.47,23%,USD 1217.50,USD 6510.97,2026-Q1,review
+2026-02-20,Wicklow Garden Projects Ltd,IE7103492Y,8908.37,,0.00,8908.37,2026-Q1,incomplete
+2026-13-04,Brennan Retail Customers Ltd,IE6652109D,6113.07,,0.00,6113.07,2026-Q1,invalid_date
+2026-01-15,,IE6913485F,2745.50,0%,0.00,2745.50,2026-Q1,incomplete
+2026-01-03,Atlantic Catering Supplies Ltd,IE6017428U,"€1,250.00",23%,GBP 1516.50,bad_total,2026-Q1,malformed
+2026-01-03,Galway Steel Fixings Ltd,123,EUR 7311.58,23%,EUR 1681.66,EUR 8993.24,2026-Q1,review
+2026-02-05,Connacht Plumbing Distributors Ltd,IE6159208M,901.32,,207.30,1108.62,2026-Q1,incomplete
+15 Jan 2026,Dublin Timber & Panels Ltd,IE5921043H,3039.98,23%,699.20,3739.18,2026-Q1,invalid_date
+2026-03-02,,IE5482190C,7386.75,,1698.95,9085.70,2026-Q1,incomplete
+2026-13-02,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,23%,717.20,"USD 1,163.33",2026-Q1,malformed
+2026-01-16,Phoenix Commercial Fitout Ltd,IE,USD 5569.89,23%,USD 1281.07,USD 6850.96,2026-Q1,review
+2026-01-07,Brennan Retail Customers Ltd,IE6652109D,9197.00,,2115.31,11312.31,2026-Q1,incomplete
+2026-13-04,Murphy Builders Supplies Ltd,IE6388047V,7825.64,,0.00,7825.64,2026-Q1,invalid_date
+2026-03-01,,IE6017428U,EUR 6552.46,23%,EUR 1507.07,EUR 8059.53,2026-Q1,incomplete
+2026-02-27,Galway Steel Fixings Ltd,IE6204319A,1.2O0.00,0%,USD 0.00,bad_total,2026-Q1,malformed
+2026-02-16,Shannon Safety Equipment Ltd,,GBP 3537.13,23%,GBP 813.54,GBP 4350.67,2026-Q1,review
+2026-02-24,Shannon Safety Equipment Ltd,IE5482190C,6473.80,,1488.97,7962.77,2026-Q1,incomplete
+2026/01/12,Wicklow Garden Projects Ltd,IE7103492Y,2646.29,,608.65,3254.94,2026-Q1,invalid_date
+2026-13-08,,IE6913485F,8639.91,23%,1987.18,10627.09,2026-Q1,incomplete
+2026/07/02,Murphy Builders Supplies Ltd,IE6388047V,"€1,250.00",23%,96.32,"USD 1,163.33",2026-Q1,malformed
+04/01/2026,Emerald Packaging Solutions Ltd,IE,6076.71,23%,1397.64,7474.35,2026-Q1,review
+03-17-2026,Galway Steel Fixings Ltd,IE6204319A,7613.54,,0.00,7613.54,2026-Q1,incomplete
+2026/01/12,Blackrock Property Maintenance Ltd,IE5539087J,8606.68,0%,0.00,8606.68,2026-Q1,invalid_date
+2026-03-15,,IE4873102P,1571.39,,0.00,1571.39,2026-Q1,incomplete
+2026-13-08,Wicklow Garden Projects Ltd,IE7103492Y,,EXEMPT,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-14,Midlands Farm Hardware Ltd,123,EUR 3825.90,23%,EUR 879.96,EUR 4705.86,2026-Q1,review
+2026-02-19,Wicklow Garden Projects Ltd,IE7103492Y,USD 6876.89,,USD 0.00,USD 6876.89,2026-Q1,incomplete
+31-02-2026,Atlantic Catering Supplies Ltd,IE6017428U,USD 1691.07,23%,USD 388.95,USD 2080.02,2026-Q1,invalid_date
+2026-13-28,,IE5312407Q,2825.83,0%,0.00,2825.83,2026-Q1,incomplete
+2026-02-28,Atlantic Catering Supplies Ltd,IE6017428U,,23%,511.57,bad_total,2026-Q1,malformed
+2026-01-31,Atlantic Catering Supplies Ltd,123,EUR 1146.83,23%,EUR 263.77,EUR 1410.60,2026-Q1,review
+2026-03-18,Kilkenny Tool Hire Ltd,IE5831049E,1723.68,,396.45,2120.13,2026-Q1,incomplete
+31-02-2026,Blackrock Property Maintenance Ltd,IE5539087J,6387.14,23%,1469.04,7856.18,2026-Q1,invalid_date
+2026-03-24,,IE4701823W,GBP 6815.93,23%,GBP 1567.66,GBP 8383.59,2026-Q1,incomplete
+2026-03-11,Harbour Logistics Ireland Ltd,IE5312407Q,USD 945.80,0%,EUR 0.00,,2026-Q1,malformed
+2026-03-06,Galway Steel Fixings Ltd,123,7462.78,23%,1716.44,9179.22,2026-Q1,review
+2026-01-27,Murphy Builders Supplies Ltd,IE6388047V,5280.20,,0.00,5280.20,2026-Q1,incomplete
+31-02-2026,Emerald Packaging Solutions Ltd,IE4729031N,5273.93,23%,1213.00,6486.93,2026-Q1,invalid_date
+03-07-2026,,IE4839201B,7131.28,23%,1640.19,8771.47,2026-Q1,incomplete
+2026-01-06,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,EXEMPT,EUR 0.00,"USD 1,163.33",2026-Q1,malformed
+2026-03-24,Phoenix Commercial Fitout Ltd,123,USD 6967.24,23%,USD 1602.47,USD 8569.71,2026-Q1,review
+2026-01-15,Murphy Builders Supplies Ltd,IE6388047V,EUR 1727.33,,EUR 397.29,EUR 2124.62,2026-Q1,incomplete
+2026-13-04,O'Sullivan Electrical Wholesale Ltd,IE4738291K,3949.78,,908.45,4858.23,2026-Q1,invalid_date
+2026-01-07,,IE7103492Y,USD 6036.28,23%,USD 1388.34,USD 7424.62,2026-Q1,incomplete
+2026-02-10,Galway Steel Fixings Ltd,IE6204319A,1.2O0.00,23%,175.98,"€1,537.50",2026-Q1,malformed
+2026-02-16,Galway Steel Fixings Ltd,IE,2024.52,,465.64,2490.16,2026-Q1,review
+2026-03-06,Emerald Packaging Solutions Ltd,IE4729031N,EUR 3202.83,,EUR 736.65,EUR 3939.48,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,2812.19,23%,646.80,3458.99,2026-Q1,invalid_date
+2026-03-01,,IE4701823W,7007.14,,0.00,7007.14,2026-Q1,incomplete
+2026-03-03,Liffey Office Interiors Ltd,IE6902154R,1.2O0.00,23%,1124.52,,2026-Q1,malformed
+2026-01-29,O'Sullivan Electrical Wholesale Ltd,VAT?,2588.64,23%,595.39,3184.03,2026-Q1,review
+2026-03-21,O'Sullivan Electrical Wholesale Ltd,IE4738291K,90.15,,20.73,110.88,2026-Q1,incomplete
+15 Jan 2026,Wicklow Garden Projects Ltd,IE7103492Y,EUR 8875.64,23%,EUR 2041.40,EUR 10917.04,2026-Q1,invalid_date
+2026/05/03,,IE6388047V,4655.43,23%,1070.75,5726.18,2026-Q1,incomplete
+2026-13-21,Blackrock Property Maintenance Ltd,IE5539087J,"€1,250.00",23%,1893.63,,2026-Q1,malformed
+2026-03-22,Liffey Office Interiors Ltd,123,3609.35,0%,0.00,3609.35,2026-Q1,review
+2026-01-13,Connacht Plumbing Distributors Ltd,IE6159208M,EUR 279.62,,EUR 64.31,EUR 343.93,2026-Q1,incomplete
+15 Jan 2026,Irish Coastal Developments Ltd,IE6913485F,850.42,23%,195.60,1046.02,2026-Q1,invalid_date
+2026-02-01,,IE6159208M,157.93,,36.32,194.25,2026-Q1,incomplete
+2026-03-27,Cork Paint Merchants Ltd,IE7319045T,USD 945.80,,0.00,"€1,537.50",2026-Q1,malformed
+2026-02-20,Brennan Retail Customers Ltd,IE,EUR 8599.46,23%,EUR 1977.88,EUR 10577.34,2026-Q1,review
+2026-03-24,Murphy Builders Supplies Ltd,IE6388047V,5750.17,,1322.54,7072.71,2026-Q1,incomplete
+2026-13-04,Blackrock Property Maintenance Ltd,IE5539087J,2739.83,23%,630.16,3369.99,2026-Q1,invalid_date
+2026-02-19,,IE6913485F,1874.85,EXEMPT,0.00,1874.85,2026-Q1,incomplete
+2026-02-27,Northside Auto Workshop Ltd,IE4701823W,"€1,250.00",0%,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-03-14,Leinster Industrial Fasteners Ltd,123,8017.60,,1844.05,9861.65,2026-Q1,review
+2026-03-17,O'Sullivan Electrical Wholesale Ltd,IE4738291K,4704.02,,0.00,4704.02,2026-Q1,incomplete
+15 Jan 2026,Emerald Packaging Solutions Ltd,IE4729031N,1216.12,23%,279.71,1495.83,2026-Q1,invalid_date
+2026-03-15,,IE5539087J,EUR 3177.43,23%,EUR 730.81,EUR 3908.24,2026-Q1,incomplete
+2026-02-03,Blackrock Property Maintenance Ltd,IE5539087J,USD 945.80,23%,USD 1766.56,"USD 1,163.33",2026-Q1,malformed
+2026-02-06,Northside Auto Workshop Ltd,,USD 3549.26,0%,USD 0.00,USD 3549.26,2026-Q1,review
+2026-01-13,Connacht Plumbing Distributors Ltd,IE6159208M,713.30,,164.06,877.36,2026-Q1,incomplete
+2026/01/12,Murphy Builders Supplies Ltd,IE6388047V,4247.54,23%,976.93,5224.47,2026-Q1,invalid_date
+02/02/2026,,IE6388047V,3369.87,0%,0.00,3369.87,2026-Q1,incomplete
+2026-02-14,Phoenix Commercial Fitout Ltd,IE6241578L,USD 945.80,23%,1177.29,bad_total,2026-Q1,malformed
+2026/16/03,Leinster Industrial Fasteners Ltd,123,6267.84,23%,1441.60,7709.44,2026-Q1,review
+2026-13-27,Connacht Plumbing Distributors Ltd,IE6159208M,1144.15,,263.15,1407.30,2026-Q1,incomplete
+2026-13-04,Harbour Logistics Ireland Ltd,IE5312407Q,2531.12,,582.16,3113.28,2026-Q1,invalid_date
+2026-01-20,,IE6159208M,7048.22,,0.00,7048.22,2026-Q1,incomplete
+2026/23/03,Galway Steel Fixings Ltd,IE6204319A,,0%,0.00,bad_total,2026-Q1,malformed
+2026-02-07,Phoenix Commercial Fitout Ltd,IE,7189.79,,1653.65,8843.44,2026-Q1,review
+2026-01-12,Harbour Logistics Ireland Ltd,IE5312407Q,5239.65,,1205.12,6444.77,2026-Q1,incomplete
+31-02-2026,Liffey Office Interiors Ltd,IE6902154R,GBP 493.83,23%,GBP 113.58,GBP 607.41,2026-Q1,invalid_date
+2026-01-01,,IE4729031N,EUR 4543.99,23%,EUR 1045.12,EUR 5589.11,2026-Q1,incomplete
+2026-01-13,Leinster Industrial Fasteners Ltd,IE4873102P,"€1,250.00",23%,GBP 1919.05,"€1,537.50",2026-Q1,malformed
+2026-02-05,Emerald Packaging Solutions Ltd,,USD 1057.82,23%,USD 243.30,USD 1301.12,2026-Q1,review
+2026-02-03,Phoenix Commercial Fitout Ltd,IE6241578L,USD 3949.05,,USD 908.28,USD 4857.33,2026-Q1,incomplete
+2026/01/12,Shannon Safety Equipment Ltd,IE5482190C,EUR 746.82,23%,EUR 171.77,EUR 918.59,2026-Q1,invalid_date
+30/01/2026,,IE5831049E,4863.08,23%,1118.51,5981.59,2026-Q1,incomplete
+2026-02-08,Northside Auto Workshop Ltd,IE4701823W,1.2O0.00,0%,GBP 0.00,"€1,537.50",2026-Q1,malformed
+2026-02-08,Leinster Industrial Fasteners Ltd,IE,785.82,23%,180.74,966.56,2026-Q1,review
+2026-03-29,Galway Steel Fixings Ltd,IE6204319A,8232.89,,0.00,8232.89,2026-Q1,incomplete
+2026/01/12,Midlands Farm Hardware Ltd,IE4839201B,GBP 2048.93,0%,GBP 0.00,GBP 2048.93,2026-Q1,invalid_date
+2026-02-08,,IE4839201B,4358.60,0%,0.00,4358.60,2026-Q1,incomplete
+2026-02-13,Connacht Plumbing Distributors Ltd,IE6159208M,USD 945.80,EXEMPT,0.00,"€1,537.50",2026-Q1,malformed
+03-07-2026,Brennan Retail Customers Ltd,123,3917.27,23%,900.97,4818.24,2026-Q1,review
+2026-02-23,Kilkenny Tool Hire Ltd,IE5831049E,9382.62,,2158.00,11540.62,2026-Q1,incomplete
+15 Jan 2026,Dublin Timber & Panels Ltd,IE5921043H,2696.43,,0.00,2696.43,2026-Q1,invalid_date
+2026-03-11,,IE6241578L,646.69,,0.00,646.69,2026-Q1,incomplete
+02-27-2026,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,23%,83.29,,2026-Q1,malformed
+2026-03-05,Brennan Retail Customers Ltd,VAT?,5941.26,,1366.49,7307.75,2026-Q1,review
+2026-02-19,Cork Paint Merchants Ltd,IE7319045T,USD 5193.38,,USD 1194.48,USD 6387.86,2026-Q1,incomplete
+2026-13-04,Murphy Builders Supplies Ltd,IE6388047V,3080.35,,0.00,3080.35,2026-Q1,invalid_date
+2026-02-19,,IE5312407Q,6581.15,23%,1513.66,8094.81,2026-Q1,incomplete
+2026-01-22,Liffey Office Interiors Ltd,IE6902154R,USD 945.80,,0.00,,2026-Q1,malformed
+2026-02-05,Galway Steel Fixings Ltd,,3931.32,23%,904.20,4835.52,2026-Q1,review
+09/02/2026,Midlands Farm Hardware Ltd,IE4839201B,4787.45,,0.00,4787.45,2026-Q1,incomplete
+15 Jan 2026,Shannon Safety Equipment Ltd,IE5482190C,GBP 5033.04,23%,GBP 1157.60,GBP 6190.64,2026-Q1,invalid_date
+2026-01-06,,IE5921043H,USD 4320.99,23%,USD 993.83,USD 5314.82,2026-Q1,incomplete
+,Emerald Packaging Solutions Ltd,IE4729031N,,23%,1095.46,"USD 1,163.33",2026-Q1,malformed
+2026-02-23,Galway Steel Fixings Ltd,,8758.14,,2014.37,10772.51,2026-Q1,review
+2026-03-29,O'Sullivan Electrical Wholesale Ltd,IE4738291K,5599.23,,1287.82,6887.05,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,GBP 9313.57,23%,GBP 2142.12,GBP 11455.69,2026-Q1,invalid_date
+03-12-2026,,IE4729031N,4248.78,23%,977.22,5226.00,2026-Q1,incomplete
+2026-02-28,Harbour Logistics Ireland Ltd,IE5312407Q,"€1,250.00",,622.60,"€1,537.50",2026-Q1,malformed
+,Cork Paint Merchants Ltd,VAT?,4417.89,23%,1016.11,5434.00,2026-Q1,review
+2026-03-09,Emerald Packaging Solutions Ltd,IE4729031N,4097.61,,942.45,5040.06,2026-Q1,incomplete
+2026-13-04,Dublin Timber & Panels Ltd,IE5921043H,843.12,23%,193.92,1037.04,2026-Q1,invalid_date
+2026-01-26,,IE4873102P,USD 4943.22,23%,USD 1136.94,USD 6080.16,2026-Q1,incomplete
+2026-02-17,Shannon Safety Equipment Ltd,IE5482190C,1.2O0.00,,0.00,bad_total,2026-Q1,malformed
+2026-01-01,Wicklow Garden Projects Ltd,,7839.78,23%,1803.15,9642.93,2026-Q1,review
+,Wicklow Garden Projects Ltd,IE7103492Y,7641.01,,1757.43,9398.44,2026-Q1,incomplete
+2026/01/12,Murphy Builders Supplies Ltd,IE6388047V,8332.35,23%,1916.44,10248.79,2026-Q1,invalid_date
+2026-03-30,,IE6902154R,EUR 306.01,23%,EUR 70.38,EUR 376.39,2026-Q1,incomplete
+2026-01-02,Leinster Industrial Fasteners Ltd,IE4873102P,"€1,250.00",,2033.67,"€1,537.50",2026-Q1,malformed
+2026-01-05,Irish Coastal Developments Ltd,,4888.71,23%,1124.40,6013.11,2026-Q1,review
+2026-03-11,Harbour Logistics Ireland Ltd,IE5312407Q,8873.11,,2040.82,10913.93,2026-Q1,incomplete
+2026-13-04,Kilkenny Tool Hire Ltd,IE5831049E,8102.39,0%,0.00,8102.39,2026-Q1,invalid_date
+2026/27/02,,IE6913485F,4919.34,23%,1131.45,6050.79,2026-Q1,incomplete
+2026-02-19,Phoenix Commercial Fitout Ltd,IE6241578L,"€1,250.00",EXEMPT,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-25,Phoenix Commercial Fitout Ltd,,4886.49,,1123.89,6010.38,2026-Q1,review
+2026-03-13,Galway Steel Fixings Ltd,IE6204319A,USD 2529.21,,USD 0.00,USD 2529.21,2026-Q1,incomplete
+2026/01/12,Wicklow Garden Projects Ltd,IE7103492Y,6789.36,23%,1561.55,8350.91,2026-Q1,invalid_date
+,,IE7103492Y,3525.84,23%,810.94,4336.78,2026-Q1,incomplete
+2026-01-05,Northside Auto Workshop Ltd,IE4701823W,1.2O0.00,23%,EUR 1509.63,bad_total,2026-Q1,malformed
+2026-03-31,Midlands Farm Hardware Ltd,VAT?,6277.57,,1443.84,7721.41,2026-Q1,review
+2026-01-12,Blackrock Property Maintenance Ltd,IE5539087J,5499.30,,1264.84,6764.14,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,3502.86,,0.00,3502.86,2026-Q1,invalid_date
+2026-03-20,,IE4839201B,8420.48,,1936.71,10357.19,2026-Q1,incomplete
+2026-03-31,Harbour Logistics Ireland Ltd,IE5312407Q,"€1,250.00",0%,0.00,"€1,537.50",2026-Q1,malformed
+2026-03-20,Midlands Farm Hardware Ltd,,EUR 3328.79,23%,EUR 765.62,EUR 4094.41,2026-Q1,review
+2026-01-19,Irish Coastal Developments Ltd,IE6913485F,7798.54,,1793.66,9592.20,2026-Q1,incomplete
+2026-13-04,Cork Paint Merchants Ltd,IE7319045T,7450.80,,0.00,7450.80,2026-Q1,invalid_date
+,,IE4738291K,2390.64,0%,0.00,2390.64,2026-Q1,incomplete
+12/03/2026,Blackrock Property Maintenance Ltd,IE5539087J,,23%,1994.43,bad_total,2026-Q1,malformed
+2026/15/02,Galway Steel Fixings Ltd,IE,5068.73,23%,1165.81,6234.54,2026-Q1,review
+2026/26/03,Irish Coastal Developments Ltd,IE6913485F,6291.34,,1447.01,7738.35,2026-Q1,incomplete
+2026-13-04,Brennan Retail Customers Ltd,IE6652109D,9385.71,23%,2158.71,11544.42,2026-Q1,invalid_date
+2026-02-03,,IE6902154R,4672.11,23%,1074.59,5746.70,2026-Q1,incomplete
+03-17-2026,Harbour Logistics Ireland Ltd,IE5312407Q,"€1,250.00",0%,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-02-07,Leinster Industrial Fasteners Ltd,123,8932.07,,2054.38,10986.45,2026-Q1,review
+2026-13-07,Kilkenny Tool Hire Ltd,IE5831049E,2344.12,,539.15,2883.27,2026-Q1,incomplete
+2026/01/12,Irish Coastal Developments Ltd,IE6913485F,7679.57,23%,1766.30,9445.87,2026-Q1,invalid_date
+2026-01-15,,IE5921043H,6790.49,23%,1561.81,8352.30,2026-Q1,incomplete
+2026/01/03,Leinster Industrial Fasteners Ltd,IE4873102P,1.2O0.00,23%,2090.98,,2026-Q1,malformed
+2026-03-12,Atlantic Catering Supplies Ltd,VAT?,1792.66,,0.00,1792.66,2026-Q1,review
+2026-13-19,Phoenix Commercial Fitout Ltd,IE6241578L,4484.96,,1031.54,5516.50,2026-Q1,incomplete
+2026-13-04,Galway Steel Fixings Ltd,IE6204319A,3897.30,,896.38,4793.68,2026-Q1,invalid_date
+2026-01-16,,IE4738291K,973.44,,223.89,1197.33,2026-Q1,incomplete
+2026-01-17,Brennan Retail Customers Ltd,IE6652109D,1.2O0.00,23%,427.66,bad_total,2026-Q1,malformed
+2026-01-14,Cork Paint Merchants Ltd,,7754.49,23%,1783.53,9538.02,2026-Q1,review
+2026-02-18,Midlands Farm Hardware Ltd,IE4839201B,EUR 2038.67,,EUR 468.89,EUR 2507.56,2026-Q1,incomplete
+15 Jan 2026,Harbour Logistics Ireland Ltd,IE5312407Q,USD 1788.77,EXEMPT,USD 0.00,USD 1788.77,2026-Q1,invalid_date
+2026-01-03,,IE6388047V,7725.22,,0.00,7725.22,2026-Q1,incomplete
+2026-01-03,Wicklow Garden Projects Ltd,IE7103492Y,,23%,2096.78,"USD 1,163.33",2026-Q1,malformed
+2026-03-02,Wicklow Garden Projects Ltd,,9248.78,23%,2127.22,11376.00,2026-Q1,review
+21/03/2026,Wicklow Garden Projects Ltd,IE7103492Y,2457.95,,0.00,2457.95,2026-Q1,incomplete
+31-02-2026,Connacht Plumbing Distributors Ltd,IE6159208M,USD 7926.39,0%,USD 0.00,USD 7926.39,2026-Q1,invalid_date
+2026-01-04,,IE6159208M,5973.37,23%,1373.88,7347.25,2026-Q1,incomplete
+03-28-2026,Atlantic Catering Supplies Ltd,IE6017428U,USD 945.80,0%,0.00,,2026-Q1,malformed
+2026-02-19,O'Sullivan Electrical Wholesale Ltd,VAT?,EUR 1208.64,0%,EUR 0.00,EUR 1208.64,2026-Q1,review
+03-24-2026,Brennan Retail Customers Ltd,IE6652109D,1763.65,,405.64,2169.29,2026-Q1,incomplete
+31-02-2026,Leinster Industrial Fasteners Ltd,IE4873102P,8509.51,,0.00,8509.51,2026-Q1,invalid_date
+02-02-2026,,IE6913485F,2444.64,23%,562.27,3006.91,2026-Q1,incomplete
+2026-02-17,O'Sullivan Electrical Wholesale Ltd,IE4738291K,1.2O0.00,,645.32,,2026-Q1,malformed
+,Dublin Timber & Panels Ltd,,6010.91,23%,1382.51,7393.42,2026-Q1,review
+2026-01-19,Irish Coastal Developments Ltd,IE6913485F,5421.48,,1246.94,6668.42,2026-Q1,incomplete
+15 Jan 2026,Connacht Plumbing Distributors Ltd,IE6159208M,966.74,,0.00,966.74,2026-Q1,invalid_date
+2026-01-21,,IE6388047V,EUR 8473.37,23%,EUR 1948.88,EUR 10422.25,2026-Q1,incomplete
+03/01/2026,Blackrock Property Maintenance Ltd,IE5539087J,,23%,2142.06,"USD 1,163.33",2026-Q1,malformed
+2026-03-16,Murphy Builders Supplies Ltd,,8913.23,23%,2050.04,10963.27,2026-Q1,review
+2026-01-31,Irish Coastal Developments Ltd,IE6913485F,3994.47,,918.73,4913.20,2026-Q1,incomplete
+15 Jan 2026,Atlantic Catering Supplies Ltd,IE6017428U,5929.51,,1363.79,7293.30,2026-Q1,invalid_date
+2026-01-19,,IE4839201B,GBP 4259.13,23%,GBP 979.60,GBP 5238.73,2026-Q1,incomplete
+2026-01-16,Shannon Safety Equipment Ltd,IE5482190C,"€1,250.00",,369.66,"€1,537.50",2026-Q1,malformed
+2026-03-09,Blackrock Property Maintenance Ltd,123,3389.83,23%,779.66,4169.49,2026-Q1,review
+,Wicklow Garden Projects Ltd,IE7103492Y,1125.26,,258.81,1384.07,2026-Q1,incomplete
+31-02-2026,Blackrock Property Maintenance Ltd,IE5539087J,7457.89,0%,0.00,7457.89,2026-Q1,invalid_date
+20/01/2026,,IE6902154R,2314.88,EXEMPT,0.00,2314.88,2026-Q1,incomplete
+2026-01-22,Wicklow Garden Projects Ltd,IE7103492Y,USD 945.80,0%,0.00,bad_total,2026-Q1,malformed
+11/02/2026,Midlands Farm Hardware Ltd,123,3052.64,23%,702.11,3754.75,2026-Q1,review
+2026-01-17,Harbour Logistics Ireland Ltd,IE5312407Q,9480.95,,2180.62,11661.57,2026-Q1,incomplete
+31-02-2026,Wicklow Garden Projects Ltd,IE7103492Y,2789.05,23%,641.48,3430.53,2026-Q1,invalid_date
+2026-03-05,,IE4873102P,GBP 1294.34,23%,GBP 297.70,GBP 1592.04,2026-Q1,incomplete
+2026-01-15,Galway Steel Fixings Ltd,IE6204319A,1.2O0.00,23%,EUR 2060.84,bad_total,2026-Q1,malformed
+2026-03-28,Brennan Retail Customers Ltd,IE,5597.99,,1287.54,6885.53,2026-Q1,review
+2026-01-02,Emerald Packaging Solutions Ltd,IE4729031N,2573.32,,591.86,3165.18,2026-Q1,incomplete
+2026/01/12,Wicklow Garden Projects Ltd,IE7103492Y,7602.94,EXEMPT,0.00,7602.94,2026-Q1,invalid_date
+2026-02-06,,IE4839201B,GBP 6041.34,23%,GBP 1389.51,GBP 7430.85,2026-Q1,incomplete
+2026-02-07,Harbour Logistics Ireland Ltd,IE5312407Q,,,0.00,,2026-Q1,malformed
+2026-01-11,Harbour Logistics Ireland Ltd,,2587.15,EXEMPT,0.00,2587.15,2026-Q1,review
+2026-01-18,O'Sullivan Electrical Wholesale Ltd,IE4738291K,3052.50,,702.08,3754.58,2026-Q1,incomplete
+15 Jan 2026,Emerald Packaging Solutions Ltd,IE4729031N,5031.74,23%,1157.30,6189.04,2026-Q1,invalid_date
+2026-02-21,,IE4873102P,USD 5132.84,0%,USD 0.00,USD 5132.84,2026-Q1,incomplete
+2026-01-06,Midlands Farm Hardware Ltd,IE4839201B,"€1,250.00",,1601.30,bad_total,2026-Q1,malformed
+2026-01-07,Emerald Packaging Solutions Ltd,123,9184.01,,2112.32,11296.33,2026-Q1,review
+12/02/2026,Emerald Packaging Solutions Ltd,IE4729031N,3207.17,,0.00,3207.17,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,180.01,23%,41.40,221.41,2026-Q1,invalid_date
+16/02/2026,,IE6902154R,6019.09,23%,1384.39,7403.48,2026-Q1,incomplete
+2026-13-05,Shannon Safety Equipment Ltd,IE5482190C,1.2O0.00,23%,1278.25,"USD 1,163.33",2026-Q1,malformed
+,Liffey Office Interiors Ltd,VAT?,4523.16,23%,1040.33,5563.49,2026-Q1,review
+03-05-2026,Northside Auto Workshop Ltd,IE4701823W,2646.49,,608.69,3255.18,2026-Q1,incomplete
+31-02-2026,Harbour Logistics Ireland Ltd,IE5312407Q,2501.29,,575.30,3076.59,2026-Q1,invalid_date
+2026-02-05,,IE5312407Q,5035.93,23%,1158.26,6194.19,2026-Q1,incomplete
+2026/24/02,Murphy Builders Supplies Ltd,IE6388047V,"€1,250.00",23%,257.33,"€1,537.50",2026-Q1,malformed
+02-15-2026,Wicklow Garden Projects Ltd,,5516.26,23%,1268.74,6785.00,2026-Q1,review
+2026-03-04,Brennan Retail Customers Ltd,IE6652109D,2568.47,,590.75,3159.22,2026-Q1,incomplete
+15 Jan 2026,Blackrock Property Maintenance Ltd,IE5539087J,2662.75,,0.00,2662.75,2026-Q1,invalid_date
+2026-03-19,,IE4738291K,1396.12,,321.11,1717.23,2026-Q1,incomplete
+2026/29/01,Harbour Logistics Ireland Ltd,IE5312407Q,"€1,250.00",23%,582.96,,2026-Q1,malformed
+2026-03-31,Galway Steel Fixings Ltd,IE,6600.77,,1518.18,8118.95,2026-Q1,review
+2026-01-22,Midlands Farm Hardware Ltd,IE4839201B,8040.59,,1849.34,9889.93,2026-Q1,incomplete
+2026/01/12,Northside Auto Workshop Ltd,IE4701823W,4920.90,23%,1131.81,6052.71,2026-Q1,invalid_date
+11/01/2026,,IE6204319A,1036.98,23%,238.51,1275.49,2026-Q1,incomplete
+2026-03-30,O'Sullivan Electrical Wholesale Ltd,IE4738291K,,,888.76,"USD 1,163.33",2026-Q1,malformed
+2026-03-20,Murphy Builders Supplies Ltd,VAT?,3722.79,23%,856.24,4579.03,2026-Q1,review
+2026-03-15,Dublin Timber & Panels Ltd,IE5921043H,USD 2226.44,,USD 512.08,USD 2738.52,2026-Q1,incomplete
+15 Jan 2026,Dublin Timber & Panels Ltd,IE5921043H,4419.84,23%,1016.56,5436.40,2026-Q1,invalid_date
+01-02-2026,,IE6652109D,787.83,23%,181.20,969.03,2026-Q1,incomplete
+2026-03-06,Galway Steel Fixings Ltd,IE6204319A,"€1,250.00",23%,EUR 350.23,bad_total,2026-Q1,malformed
+2026-03-24,Midlands Farm Hardware Ltd,VAT?,USD 2381.18,23%,USD 547.67,USD 2928.85,2026-Q1,review
+2026-13-28,Emerald Packaging Solutions Ltd,IE4729031N,2777.26,,638.77,3416.03,2026-Q1,incomplete
+15 Jan 2026,Dublin Timber & Panels Ltd,IE5921043H,GBP 9099.81,23%,GBP 2092.96,GBP 11192.77,2026-Q1,invalid_date
+2026-02-12,,IE6388047V,1699.92,,390.98,2090.90,2026-Q1,incomplete
+2026-13-28,Connacht Plumbing Distributors Ltd,IE6159208M,USD 945.80,0%,0.00,,2026-Q1,malformed
+2026-03-24,Galway Steel Fixings Ltd,123,GBP 5837.15,EXEMPT,GBP 0.00,GBP 5837.15,2026-Q1,review
+2026-03-27,Murphy Builders Supplies Ltd,IE6388047V,USD 2003.64,,USD 0.00,USD 2003.64,2026-Q1,incomplete
+2026-13-04,Shannon Safety Equipment Ltd,IE5482190C,4704.81,23%,1082.11,5786.92,2026-Q1,invalid_date
+2026-01-20,,IE7319045T,7731.76,,1778.30,9510.06,2026-Q1,incomplete
+2026-03-18,Emerald Packaging Solutions Ltd,IE4729031N,USD 945.80,23%,1756.57,,2026-Q1,malformed
+01-09-2026,Midlands Farm Hardware Ltd,VAT?,731.59,23%,168.27,899.86,2026-Q1,review
+2026-01-25,Kilkenny Tool Hire Ltd,IE5831049E,GBP 7055.80,,GBP 1622.83,GBP 8678.63,2026-Q1,incomplete
+31-02-2026,Leinster Industrial Fasteners Ltd,IE4873102P,GBP 2222.52,EXEMPT,GBP 0.00,GBP 2222.52,2026-Q1,invalid_date
+2026-03-27,,IE6204319A,519.27,,0.00,519.27,2026-Q1,incomplete
+2026-13-18,Galway Steel Fixings Ltd,IE6204319A,1.2O0.00,23%,1666.53,"€1,537.50",2026-Q1,malformed
+2026-13-21,Shannon Safety Equipment Ltd,IE,1604.42,0%,0.00,1604.42,2026-Q1,review
+2026/10/02,Connacht Plumbing Distributors Ltd,IE6159208M,7764.50,,1785.84,9550.34,2026-Q1,incomplete
+15 Jan 2026,Kilkenny Tool Hire Ltd,IE5831049E,GBP 1198.42,23%,GBP 275.64,GBP 1474.06,2026-Q1,invalid_date
+2026-13-13,,IE6913485F,4960.45,EXEMPT,0.00,4960.45,2026-Q1,incomplete
+2026-03-12,Cork Paint Merchants Ltd,IE7319045T,1.2O0.00,23%,1624.17,,2026-Q1,malformed
+2026-02-11,Harbour Logistics Ireland Ltd,VAT?,EUR 345.87,23%,EUR 79.55,EUR 425.42,2026-Q1,review
+2026-02-20,Leinster Industrial Fasteners Ltd,IE4873102P,7288.07,,1676.26,8964.33,2026-Q1,incomplete
+2026/01/12,Northside Auto Workshop Ltd,IE4701823W,1196.47,23%,275.19,1471.66,2026-Q1,invalid_date
+2026-13-20,,IE5482190C,3468.10,EXEMPT,0.00,3468.10,2026-Q1,incomplete
+2026-02-10,Brennan Retail Customers Ltd,IE6652109D,USD 945.80,23%,135.45,"€1,537.50",2026-Q1,malformed
+2026-02-03,Leinster Industrial Fasteners Ltd,IE,USD 7272.78,23%,USD 1672.74,USD 8945.52,2026-Q1,review
+2026-01-17,Irish Coastal Developments Ltd,IE6913485F,808.31,,185.91,994.22,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,4485.31,,1031.62,5516.93,2026-Q1,invalid_date
+09/03/2026,,IE6388047V,6495.63,23%,1493.99,7989.62,2026-Q1,incomplete
+2026-03-08,Murphy Builders Supplies Ltd,IE6388047V,,,2184.17,bad_total,2026-Q1,malformed
+2026-01-27,Irish Coastal Developments Ltd,IE,4982.64,23%,1146.01,6128.65,2026-Q1,review
+28/03/2026,Wicklow Garden Projects Ltd,IE7103492Y,5977.82,,1374.90,7352.72,2026-Q1,incomplete
+31-02-2026,Liffey Office Interiors Ltd,IE6902154R,1691.92,,389.14,2081.06,2026-Q1,invalid_date
+2026-03-29,,IE4701823W,EUR 5768.70,0%,EUR 0.00,EUR 5768.70,2026-Q1,incomplete
+14/02/2026,Northside Auto Workshop Ltd,IE4701823W,,23%,596.67,"USD 1,163.33",2026-Q1,malformed
+2026-02-08,Midlands Farm Hardware Ltd,VAT?,991.03,23%,227.94,1218.97,2026-Q1,review
+2026/04/01,Galway Steel Fixings Ltd,IE6204319A,2155.31,,495.72,2651.03,2026-Q1,incomplete
+31-02-2026,Murphy Builders Supplies Ltd,IE6388047V,USD 3870.12,EXEMPT,USD 0.00,USD 3870.12,2026-Q1,invalid_date
+2026-03-14,,IE6241578L,4398.84,,1011.73,5410.57,2026-Q1,incomplete
+2026-01-31,Irish Coastal Developments Ltd,IE6913485F,,23%,USD 2143.53,"USD 1,163.33",2026-Q1,malformed
+03-01-2026,Murphy Builders Supplies Ltd,,6961.96,23%,1601.25,8563.21,2026-Q1,review
+2026-13-05,Atlantic Catering Supplies Ltd,IE6017428U,8024.44,,1845.62,9870.06,2026-Q1,incomplete
+2026/01/12,Leinster Industrial Fasteners Ltd,IE4873102P,5041.41,23%,1159.52,6200.93,2026-Q1,invalid_date
+2026-03-16,,IE6159208M,7661.66,23%,1762.18,9423.84,2026-Q1,incomplete
+2026-02-10,Galway Steel Fixings Ltd,IE6204319A,1.2O0.00,EXEMPT,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-02-13,Wicklow Garden Projects Ltd,IE,6075.87,,0.00,6075.87,2026-Q1,review
+2026-03-09,Wicklow Garden Projects Ltd,IE7103492Y,GBP 7382.90,,GBP 0.00,GBP 7382.90,2026-Q1,incomplete
+2026-13-04,Wicklow Garden Projects Ltd,IE7103492Y,3311.71,23%,761.69,4073.40,2026-Q1,invalid_date
+2026-01-28,,IE6017428U,7906.19,,1818.42,9724.61,2026-Q1,incomplete
+2026-02-14,Leinster Industrial Fasteners Ltd,IE4873102P,,,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-03-13,Cork Paint Merchants Ltd,,6991.13,23%,1607.96,8599.09,2026-Q1,review
+2026-01-25,Cork Paint Merchants Ltd,IE7319045T,4797.80,,0.00,4797.80,2026-Q1,incomplete
+31-02-2026,Phoenix Commercial Fitout Ltd,IE6241578L,7134.00,23%,1640.82,8774.82,2026-Q1,invalid_date
+2026-03-12,,IE4701823W,GBP 3086.80,23%,GBP 709.96,GBP 3796.76,2026-Q1,incomplete
+01-12-2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,1.2O0.00,23%,624.12,"€1,537.50",2026-Q1,malformed
+2026-01-17,Irish Coastal Developments Ltd,,GBP 4959.79,23%,GBP 1140.75,GBP 6100.54,2026-Q1,review
+2026-01-12,Murphy Builders Supplies Ltd,IE6388047V,GBP 8922.32,,GBP 2052.13,GBP 10974.45,2026-Q1,incomplete
+15 Jan 2026,Kilkenny Tool Hire Ltd,IE5831049E,9058.42,23%,2083.44,11141.86,2026-Q1,invalid_date
+2026-03-25,,IE4701823W,GBP 3727.37,23%,GBP 857.30,GBP 4584.67,2026-Q1,incomplete
+02-13-2026,Harbour Logistics Ireland Ltd,IE5312407Q,,23%,54.11,bad_total,2026-Q1,malformed
+2026-02-22,Kilkenny Tool Hire Ltd,,4771.16,23%,1097.37,5868.53,2026-Q1,review
+2026-03-29,Midlands Farm Hardware Ltd,IE4839201B,7104.70,,0.00,7104.70,2026-Q1,incomplete
+31-02-2026,Atlantic Catering Supplies Ltd,IE6017428U,1639.43,,377.07,2016.50,2026-Q1,invalid_date
+2026/15/02,,IE6902154R,6813.55,23%,1567.12,8380.67,2026-Q1,incomplete
+01-13-2026,Kilkenny Tool Hire Ltd,IE5831049E,1.2O0.00,0%,0.00,bad_total,2026-Q1,malformed
+2026-01-20,Northside Auto Workshop Ltd,,6212.89,EXEMPT,0.00,6212.89,2026-Q1,review
+02-24-2026,Brennan Retail Customers Ltd,IE6652109D,3349.37,,0.00,3349.37,2026-Q1,incomplete
+31-02-2026,Connacht Plumbing Distributors Ltd,IE6159208M,9233.93,23%,2123.80,11357.73,2026-Q1,invalid_date
+2026-13-19,,IE7103492Y,6115.86,EXEMPT,0.00,6115.86,2026-Q1,incomplete
+2026/07/01,Phoenix Commercial Fitout Ltd,IE6241578L,"€1,250.00",23%,326.48,"USD 1,163.33",2026-Q1,malformed
+2026/21/03,Dublin Timber & Panels Ltd,,8002.91,23%,1840.67,9843.58,2026-Q1,review
+2026-02-15,Dublin Timber & Panels Ltd,IE5921043H,469.45,,0.00,469.45,2026-Q1,incomplete
+31-02-2026,Atlantic Catering Supplies Ltd,IE6017428U,6678.28,,1536.00,8214.28,2026-Q1,invalid_date
+2026-02-10,,IE4729031N,3509.82,23%,807.26,4317.08,2026-Q1,incomplete
+2026-01-20,Phoenix Commercial Fitout Ltd,IE6241578L,USD 945.80,,1405.04,"USD 1,163.33",2026-Q1,malformed
+26/01/2026,Emerald Packaging Solutions Ltd,IE,4065.18,23%,934.99,5000.17,2026-Q1,review
+2026-02-07,Harbour Logistics Ireland Ltd,IE5312407Q,4113.36,,0.00,4113.36,2026-Q1,incomplete
+15 Jan 2026,Connacht Plumbing Distributors Ltd,IE6159208M,5230.47,EXEMPT,0.00,5230.47,2026-Q1,invalid_date
+2026-03-24,,IE4701823W,6103.00,23%,1403.69,7506.69,2026-Q1,incomplete
+2026-03-25,Brennan Retail Customers Ltd,IE6652109D,USD 945.80,,41.28,,2026-Q1,malformed
+2026-13-13,Liffey Office Interiors Ltd,123,1379.88,23%,317.37,1697.25,2026-Q1,review
+02-06-2026,Northside Auto Workshop Ltd,IE4701823W,1636.50,,0.00,1636.50,2026-Q1,incomplete
+31-02-2026,Northside Auto Workshop Ltd,IE4701823W,8129.55,23%,1869.80,9999.35,2026-Q1,invalid_date
+,,IE4839201B,1456.99,23%,335.11,1792.10,2026-Q1,incomplete
+2026-02-22,Cork Paint Merchants Ltd,IE7319045T,1.2O0.00,,0.00,bad_total,2026-Q1,malformed
+2026-03-17,Cork Paint Merchants Ltd,VAT?,5228.67,,1202.59,6431.26,2026-Q1,review
+2026-03-28,Connacht Plumbing Distributors Ltd,IE6159208M,5820.14,,0.00,5820.14,2026-Q1,incomplete
+31-02-2026,Irish Coastal Developments Ltd,IE6913485F,EUR 7817.69,23%,EUR 1798.07,EUR 9615.76,2026-Q1,invalid_date
+2026-01-12,,IE5312407Q,703.46,,161.80,865.26,2026-Q1,incomplete
+13/03/2026,Harbour Logistics Ireland Ltd,IE5312407Q,"€1,250.00",23%,1513.55,"USD 1,163.33",2026-Q1,malformed
+2026-02-07,Dublin Timber & Panels Ltd,VAT?,7240.21,,1665.25,8905.46,2026-Q1,review
+2026-13-12,Blackrock Property Maintenance Ltd,IE5539087J,7556.74,,1738.05,9294.79,2026-Q1,incomplete
+15 Jan 2026,Phoenix Commercial Fitout Ltd,IE6241578L,5997.03,23%,1379.32,7376.35,2026-Q1,invalid_date
+28/02/2026,,IE5539087J,9029.67,23%,2076.82,11106.49,2026-Q1,incomplete
+2026-01-24,Liffey Office Interiors Ltd,IE6902154R,1.2O0.00,23%,1142.94,,2026-Q1,malformed
+2026-01-05,Northside Auto Workshop Ltd,VAT?,EUR 5033.69,23%,EUR 1157.75,EUR 6191.44,2026-Q1,review
+2026-13-12,Murphy Builders Supplies Ltd,IE6388047V,3122.05,,718.07,3840.12,2026-Q1,incomplete
+31-02-2026,Galway Steel Fixings Ltd,IE6204319A,596.53,23%,137.20,733.73,2026-Q1,invalid_date
+2026-01-02,,IE4873102P,5117.97,,1177.13,6295.10,2026-Q1,incomplete
+2026-01-10,Brennan Retail Customers Ltd,IE6652109D,,23%,1923.47,bad_total,2026-Q1,malformed
+2026-01-02,Wicklow Garden Projects Ltd,VAT?,4526.84,,1041.17,5568.01,2026-Q1,review
+2026-03-01,Liffey Office Interiors Ltd,IE6902154R,3021.42,,694.93,3716.35,2026-Q1,incomplete
+15 Jan 2026,Blackrock Property Maintenance Ltd,IE5539087J,9212.75,,0.00,9212.75,2026-Q1,invalid_date
+2026/01/03,,IE4729031N,6848.03,23%,1575.05,8423.08,2026-Q1,incomplete
+2026-01-09,Dublin Timber & Panels Ltd,IE5921043H,,23%,GBP 868.92,,2026-Q1,malformed
+,Kilkenny Tool Hire Ltd,IE,4914.74,EXEMPT,0.00,4914.74,2026-Q1,review
+2026-13-08,Murphy Builders Supplies Ltd,IE6388047V,7396.09,,1701.10,9097.19,2026-Q1,incomplete
+31-02-2026,Harbour Logistics Ireland Ltd,IE5312407Q,EUR 3045.41,0%,EUR 0.00,EUR 3045.41,2026-Q1,invalid_date
+14/01/2026,,IE4738291K,1644.02,23%,378.12,2022.14,2026-Q1,incomplete
+,Dublin Timber & Panels Ltd,IE5921043H,"€1,250.00",23%,401.12,,2026-Q1,malformed
+2026-02-24,Murphy Builders Supplies Ltd,123,4920.78,23%,1131.78,6052.56,2026-Q1,review
+2026-03-28,Shannon Safety Equipment Ltd,IE5482190C,6911.40,,1589.62,8501.02,2026-Q1,incomplete
+15 Jan 2026,Kilkenny Tool Hire Ltd,IE5831049E,USD 8662.02,23%,USD 1992.26,USD 10654.28,2026-Q1,invalid_date
+2026-02-03,,IE6241578L,4092.64,,941.31,5033.95,2026-Q1,incomplete
+2026-02-09,O'Sullivan Electrical Wholesale Ltd,IE4738291K,1.2O0.00,,670.04,"€1,537.50",2026-Q1,malformed
+2026-01-20,Northside Auto Workshop Ltd,,USD 9212.42,23%,USD 2118.86,USD 11331.28,2026-Q1,review
+2026-03-01,Emerald Packaging Solutions Ltd,IE4729031N,EUR 2017.49,,EUR 0.00,EUR 2017.49,2026-Q1,incomplete
+2026/01/12,Connacht Plumbing Distributors Ltd,IE6159208M,8448.49,,1943.15,10391.64,2026-Q1,invalid_date
+2026-01-02,,IE5482190C,GBP 1383.42,23%,GBP 318.19,GBP 1701.61,2026-Q1,incomplete
+2026-02-18,Phoenix Commercial Fitout Ltd,IE6241578L,1.2O0.00,,0.00,"€1,537.50",2026-Q1,malformed
+19/02/2026,Leinster Industrial Fasteners Ltd,,7734.75,0%,0.00,7734.75,2026-Q1,review
+2026-01-18,Shannon Safety Equipment Ltd,IE5482190C,627.34,,144.29,771.63,2026-Q1,incomplete
+15 Jan 2026,Phoenix Commercial Fitout Ltd,IE6241578L,8108.90,EXEMPT,0.00,8108.90,2026-Q1,invalid_date
+2026-03-16,,IE5831049E,4910.34,,0.00,4910.34,2026-Q1,incomplete
+2026-01-08,Northside Auto Workshop Ltd,IE4701823W,"€1,250.00",23%,EUR 1992.81,"€1,537.50",2026-Q1,malformed
+2026-02-16,Phoenix Commercial Fitout Ltd,IE,5309.64,23%,1221.22,6530.86,2026-Q1,review
+03-30-2026,Dublin Timber & Panels Ltd,IE5921043H,8709.98,,0.00,8709.98,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,EUR 8588.99,0%,EUR 0.00,EUR 8588.99,2026-Q1,invalid_date
+2026-01-21,,IE5921043H,8177.36,23%,1880.79,10058.15,2026-Q1,incomplete
+2026-01-06,Blackrock Property Maintenance Ltd,IE5539087J,,0%,GBP 0.00,"€1,537.50",2026-Q1,malformed
+2026-01-10,Phoenix Commercial Fitout Ltd,123,1164.10,,267.74,1431.84,2026-Q1,review
+2026-02-17,Connacht Plumbing Distributors Ltd,IE6159208M,3004.84,,691.11,3695.95,2026-Q1,incomplete
+31-02-2026,Leinster Industrial Fasteners Ltd,IE4873102P,8796.80,23%,2023.26,10820.06,2026-Q1,invalid_date
+2026-03-28,,IE4839201B,3931.16,23%,904.17,4835.33,2026-Q1,incomplete
+2026-03-01,Northside Auto Workshop Ltd,IE4701823W,USD 945.80,,2167.06,"€1,537.50",2026-Q1,malformed
+2026-03-31,Brennan Retail Customers Ltd,123,GBP 6214.17,0%,GBP 0.00,GBP 6214.17,2026-Q1,review
+2026-03-03,Phoenix Commercial Fitout Ltd,IE6241578L,1696.03,,390.09,2086.12,2026-Q1,incomplete
+15 Jan 2026,Cork Paint Merchants Ltd,IE7319045T,4800.22,23%,1104.05,5904.27,2026-Q1,invalid_date
+2026-02-19,,IE4729031N,USD 3278.38,0%,USD 0.00,USD 3278.38,2026-Q1,incomplete
+2026-01-13,Northside Auto Workshop Ltd,IE4701823W,1.2O0.00,23%,USD 1019.04,"€1,537.50",2026-Q1,malformed
+2026-03-05,Brennan Retail Customers Ltd,VAT?,GBP 8880.61,23%,GBP 2042.54,GBP 10923.15,2026-Q1,review
+2026-01-21,Blackrock Property Maintenance Ltd,IE5539087J,7334.41,,0.00,7334.41,2026-Q1,incomplete
+15 Jan 2026,Blackrock Property Maintenance Ltd,IE5539087J,EUR 3795.72,23%,EUR 873.02,EUR 4668.74,2026-Q1,invalid_date
+,,IE6241578L,984.21,0%,0.00,984.21,2026-Q1,incomplete
+04/01/2026,Brennan Retail Customers Ltd,IE6652109D,,23%,2084.98,"€1,537.50",2026-Q1,malformed
+2026-03-12,Harbour Logistics Ireland Ltd,123,7776.66,23%,1788.63,9565.29,2026-Q1,review
+,Irish Coastal Developments Ltd,IE6913485F,7681.24,,1766.69,9447.93,2026-Q1,incomplete
+2026/01/12,Midlands Farm Hardware Ltd,IE4839201B,4085.86,,939.75,5025.61,2026-Q1,invalid_date
+03-07-2026,,IE6159208M,9304.46,23%,2140.03,11444.49,2026-Q1,incomplete
+2026-03-23,Phoenix Commercial Fitout Ltd,IE6241578L,,23%,GBP 18.01,bad_total,2026-Q1,malformed
+2026-02-23,Connacht Plumbing Distributors Ltd,,4466.18,23%,1027.22,5493.40,2026-Q1,review
+2026-03-13,Dublin Timber & Panels Ltd,IE5921043H,3514.42,,808.32,4322.74,2026-Q1,incomplete
+31-02-2026,Blackrock Property Maintenance Ltd,IE5539087J,EUR 5146.46,23%,EUR 1183.69,EUR 6330.15,2026-Q1,invalid_date
+2026/03/01,,IE6913485F,3605.45,0%,0.00,3605.45,2026-Q1,incomplete
+2026-01-30,Irish Coastal Developments Ltd,IE6913485F,,23%,912.18,"USD 1,163.33",2026-Q1,malformed
+2026-01-10,Emerald Packaging Solutions Ltd,IE,5428.91,23%,1248.65,6677.56,2026-Q1,review
+,Wicklow Garden Projects Ltd,IE7103492Y,7168.93,,1648.85,8817.78,2026-Q1,incomplete
+2026/01/12,Liffey Office Interiors Ltd,IE6902154R,EUR 3798.77,23%,EUR 873.72,EUR 4672.49,2026-Q1,invalid_date
+2026-02-03,,IE6913485F,4536.71,23%,1043.44,5580.15,2026-Q1,incomplete
+2026-01-24,Atlantic Catering Supplies Ltd,IE6017428U,"€1,250.00",23%,USD 1534.81,"USD 1,163.33",2026-Q1,malformed
+2026-02-10,Midlands Farm Hardware Ltd,123,EUR 7138.54,23%,EUR 1641.86,EUR 8780.40,2026-Q1,review
+2026-03-20,Leinster Industrial Fasteners Ltd,IE4873102P,USD 4460.07,,USD 1025.82,USD 5485.89,2026-Q1,incomplete
+2026/01/12,Midlands Farm Hardware Ltd,IE4839201B,1336.07,23%,307.30,1643.37,2026-Q1,invalid_date
+2026-03-02,,IE6388047V,9162.64,,2107.41,11270.05,2026-Q1,incomplete
+2026-01-26,Wicklow Garden Projects Ltd,IE7103492Y,,,1518.76,,2026-Q1,malformed
+2026-03-31,Emerald Packaging Solutions Ltd,VAT?,9321.66,0%,0.00,9321.66,2026-Q1,review
+2026-03-02,Cork Paint Merchants Ltd,IE7319045T,8940.64,,0.00,8940.64,2026-Q1,incomplete
+2026/01/12,Cork Paint Merchants Ltd,IE7319045T,3066.54,23%,705.30,3771.84,2026-Q1,invalid_date
+2026-02-13,,IE6913485F,EUR 6446.61,23%,EUR 1482.72,EUR 7929.33,2026-Q1,incomplete
+03-23-2026,Phoenix Commercial Fitout Ltd,IE6241578L,"€1,250.00",23%,871.74,"USD 1,163.33",2026-Q1,malformed
+2026-03-01,Emerald Packaging Solutions Ltd,123,5392.13,,1240.19,6632.32,2026-Q1,review
+2026-02-07,Shannon Safety Equipment Ltd,IE5482190C,9221.41,,0.00,9221.41,2026-Q1,incomplete
+15 Jan 2026,Atlantic Catering Supplies Ltd,IE6017428U,2585.15,,594.58,3179.73,2026-Q1,invalid_date
+2026-01-11,,IE4873102P,7997.13,,1839.34,9836.47,2026-Q1,incomplete
+2026-13-23,Kilkenny Tool Hire Ltd,IE5831049E,"€1,250.00",0%,0.00,"USD 1,163.33",2026-Q1,malformed
+,Galway Steel Fixings Ltd,VAT?,6836.21,23%,1572.33,8408.54,2026-Q1,review
+2026-02-14,Blackrock Property Maintenance Ltd,IE5539087J,USD 1785.86,,USD 410.75,USD 2196.61,2026-Q1,incomplete
+2026/01/12,Harbour Logistics Ireland Ltd,IE5312407Q,9118.59,,0.00,9118.59,2026-Q1,invalid_date
+2026-01-13,,IE7103492Y,4157.91,23%,956.32,5114.23,2026-Q1,incomplete
+2026/21/03,Midlands Farm Hardware Ltd,IE4839201B,,0%,0.00,,2026-Q1,malformed
+2026-02-14,Northside Auto Workshop Ltd,IE,1132.79,EXEMPT,0.00,1132.79,2026-Q1,review
+22/03/2026,Murphy Builders Supplies Ltd,IE6388047V,4657.77,,0.00,4657.77,2026-Q1,incomplete
+31-02-2026,Atlantic Catering Supplies Ltd,IE6017428U,GBP 8359.06,23%,GBP 1922.58,GBP 10281.64,2026-Q1,invalid_date
+,,IE7319045T,5308.19,23%,1220.88,6529.07,2026-Q1,incomplete
+20/02/2026,Dublin Timber & Panels Ltd,IE5921043H,USD 945.80,23%,807.42,bad_total,2026-Q1,malformed
+2026-01-16,O'Sullivan Electrical Wholesale Ltd,VAT?,EUR 7272.07,23%,EUR 1672.58,EUR 8944.65,2026-Q1,review
+,Galway Steel Fixings Ltd,IE6204319A,4267.87,,981.61,5249.48,2026-Q1,incomplete
+2026-13-04,O'Sullivan Electrical Wholesale Ltd,IE4738291K,7455.08,,1714.67,9169.75,2026-Q1,invalid_date
+2026-02-04,,IE6204319A,1131.16,,260.17,1391.33,2026-Q1,incomplete
+2026-02-17,Connacht Plumbing Distributors Ltd,IE6159208M,"€1,250.00",EXEMPT,0.00,bad_total,2026-Q1,malformed
+01-14-2026,Irish Coastal Developments Ltd,VAT?,5310.89,23%,1221.50,6532.39,2026-Q1,review
+2026-03-07,Murphy Builders Supplies Ltd,IE6388047V,1086.25,,0.00,1086.25,2026-Q1,incomplete
+31-02-2026,Blackrock Property Maintenance Ltd,IE5539087J,USD 4653.06,23%,USD 1070.20,USD 5723.26,2026-Q1,invalid_date
+2026-01-01,,IE6388047V,8205.30,,1887.22,10092.52,2026-Q1,incomplete
+2026-03-29,Murphy Builders Supplies Ltd,IE6388047V,,23%,USD 687.02,bad_total,2026-Q1,malformed
+2026-03-31,Galway Steel Fixings Ltd,123,GBP 5911.20,23%,GBP 1359.58,GBP 7270.78,2026-Q1,review
+2026-02-22,Atlantic Catering Supplies Ltd,IE6017428U,GBP 1335.13,,GBP 307.08,GBP 1642.21,2026-Q1,incomplete
+31-02-2026,Midlands Farm Hardware Ltd,IE4839201B,3003.43,23%,690.79,3694.22,2026-Q1,invalid_date
+2026-03-23,,IE6388047V,914.58,,210.35,1124.93,2026-Q1,incomplete
+2026-02-10,Emerald Packaging Solutions Ltd,IE4729031N,"€1,250.00",23%,GBP 1355.11,"€1,537.50",2026-Q1,malformed
+17/02/2026,Cork Paint Merchants Ltd,,4596.87,23%,1057.28,5654.15,2026-Q1,review
+2026-13-27,Irish Coastal Developments Ltd,IE6913485F,8554.60,,1967.56,10522.16,2026-Q1,incomplete
+2026-13-04,Kilkenny Tool Hire Ltd,IE5831049E,7857.04,23%,1807.12,9664.16,2026-Q1,invalid_date
+01-24-2026,,IE4729031N,9411.62,23%,2164.67,11576.29,2026-Q1,incomplete
+2026-01-18,Midlands Farm Hardware Ltd,IE4839201B,,EXEMPT,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-03-05,Leinster Industrial Fasteners Ltd,IE,3391.48,,780.04,4171.52,2026-Q1,review
+2026-03-20,Brennan Retail Customers Ltd,IE6652109D,1211.03,,278.54,1489.57,2026-Q1,incomplete
+2026/01/12,Cork Paint Merchants Ltd,IE7319045T,2990.80,,687.88,3678.68,2026-Q1,invalid_date
+2026-13-08,,IE6388047V,4364.60,23%,1003.86,5368.46,2026-Q1,incomplete
+2026-03-03,Leinster Industrial Fasteners Ltd,IE4873102P,USD 945.80,,2056.01,"USD 1,163.33",2026-Q1,malformed
+2026-01-05,Northside Auto Workshop Ltd,VAT?,USD 6775.90,23%,USD 1558.46,USD 8334.36,2026-Q1,review
+,Blackrock Property Maintenance Ltd,IE5539087J,7730.37,,0.00,7730.37,2026-Q1,incomplete
+15 Jan 2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,GBP 181.71,23%,GBP 41.79,GBP 223.50,2026-Q1,invalid_date
+2026-01-03,,IE6204319A,USD 5956.78,0%,USD 0.00,USD 5956.78,2026-Q1,incomplete
+2026-02-09,Emerald Packaging Solutions Ltd,IE4729031N,,,989.92,,2026-Q1,malformed
+2026-01-28,Connacht Plumbing Distributors Ltd,VAT?,7071.07,0%,0.00,7071.07,2026-Q1,review
+03-10-2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,5365.82,,0.00,5365.82,2026-Q1,incomplete
+31-02-2026,Phoenix Commercial Fitout Ltd,IE6241578L,4001.58,,920.36,4921.94,2026-Q1,invalid_date
+2026-02-14,,IE7103492Y,USD 3449.14,0%,USD 0.00,USD 3449.14,2026-Q1,incomplete
+2026-01-19,Wicklow Garden Projects Ltd,IE7103492Y,"€1,250.00",23%,GBP 688.11,"€1,537.50",2026-Q1,malformed
+2026-03-06,Leinster Industrial Fasteners Ltd,,7290.02,23%,1676.70,8966.72,2026-Q1,review
+2026-03-03,Kilkenny Tool Hire Ltd,IE5831049E,4695.02,,1079.85,5774.87,2026-Q1,incomplete
+2026-13-04,Dublin Timber & Panels Ltd,IE5921043H,1257.71,0%,0.00,1257.71,2026-Q1,invalid_date
+2026-01-03,,IE5312407Q,USD 7616.42,23%,USD 1751.78,USD 9368.20,2026-Q1,incomplete
+2026-03-15,Kilkenny Tool Hire Ltd,IE5831049E,USD 945.80,0%,0.00,"USD 1,163.33",2026-Q1,malformed
+12/01/2026,Emerald Packaging Solutions Ltd,123,9328.29,23%,2145.51,11473.80,2026-Q1,review
+2026-01-25,Connacht Plumbing Distributors Ltd,IE6159208M,3814.24,,0.00,3814.24,2026-Q1,incomplete
+15 Jan 2026,Liffey Office Interiors Ltd,IE6902154R,8776.56,,2018.61,10795.17,2026-Q1,invalid_date
+2026-03-16,,IE6204319A,6136.31,23%,1411.35,7547.66,2026-Q1,incomplete
+2026-02-28,Northside Auto Workshop Ltd,IE4701823W,USD 945.80,,1018.69,"€1,537.50",2026-Q1,malformed
+2026-03-31,Atlantic Catering Supplies Ltd,IE,9258.84,23%,2129.53,11388.37,2026-Q1,review
+,Leinster Industrial Fasteners Ltd,IE4873102P,326.21,,75.03,401.24,2026-Q1,incomplete
+31-02-2026,Kilkenny Tool Hire Ltd,IE5831049E,4309.76,23%,991.24,5301.00,2026-Q1,invalid_date
+2026-01-27,,IE4738291K,2701.51,,0.00,2701.51,2026-Q1,incomplete
+2026-03-25,Cork Paint Merchants Ltd,IE7319045T,,23%,1640.02,bad_total,2026-Q1,malformed
+2026/15/02,Harbour Logistics Ireland Ltd,123,5652.82,23%,1300.15,6952.97,2026-Q1,review
+2026-03-05,Kilkenny Tool Hire Ltd,IE5831049E,2311.27,,531.59,2842.86,2026-Q1,incomplete
+31-02-2026,Liffey Office Interiors Ltd,IE6902154R,7791.51,23%,1792.05,9583.56,2026-Q1,invalid_date
+2026-03-16,,IE4729031N,8758.61,,0.00,8758.61,2026-Q1,incomplete
+2026-02-02,Emerald Packaging Solutions Ltd,IE4729031N,USD 945.80,,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-01-19,Phoenix Commercial Fitout Ltd,,5081.74,,1168.80,6250.54,2026-Q1,review
+2026-03-29,Wicklow Garden Projects Ltd,IE7103492Y,1297.18,,298.35,1595.53,2026-Q1,incomplete
+2026-13-04,Blackrock Property Maintenance Ltd,IE5539087J,5333.86,23%,1226.79,6560.65,2026-Q1,invalid_date
+2026-01-02,,IE5831049E,4144.73,0%,0.00,4144.73,2026-Q1,incomplete
+2026-01-09,Irish Coastal Developments Ltd,IE6913485F,USD 945.80,,1352.72,"€1,537.50",2026-Q1,malformed
+2026-01-06,Northside Auto Workshop Ltd,IE,GBP 2376.05,23%,GBP 546.49,GBP 2922.54,2026-Q1,review
+2026-02-01,Kilkenny Tool Hire Ltd,IE5831049E,EUR 6924.56,,EUR 1592.65,EUR 8517.21,2026-Q1,incomplete
+15 Jan 2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,6522.79,23%,1500.24,8023.03,2026-Q1,invalid_date
+2026-01-01,,IE6902154R,EUR 1273.46,23%,EUR 292.90,EUR 1566.36,2026-Q1,incomplete
+2026-01-17,Shannon Safety Equipment Ltd,IE5482190C,"€1,250.00",EXEMPT,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-28,Irish Coastal Developments Ltd,IE,841.21,,193.48,1034.69,2026-Q1,review
+2026-01-30,Midlands Farm Hardware Ltd,IE4839201B,6744.12,,0.00,6744.12,2026-Q1,incomplete
+2026/01/12,O'Sullivan Electrical Wholesale Ltd,IE4738291K,6921.77,0%,0.00,6921.77,2026-Q1,invalid_date
+2026-02-28,,IE5539087J,USD 2097.59,23%,USD 482.45,USD 2580.04,2026-Q1,incomplete
+2026-01-18,Atlantic Catering Supplies Ltd,IE6017428U,,23%,GBP 1969.30,"€1,537.50",2026-Q1,malformed
+2026/15/03,Northside Auto Workshop Ltd,IE,7952.60,23%,1829.10,9781.70,2026-Q1,review
+2026-01-14,Leinster Industrial Fasteners Ltd,IE4873102P,2011.03,,0.00,2011.03,2026-Q1,incomplete
+15 Jan 2026,Atlantic Catering Supplies Ltd,IE6017428U,8742.17,23%,2010.70,10752.87,2026-Q1,invalid_date
+2026-02-09,,IE6204319A,EUR 573.94,23%,EUR 132.01,EUR 705.95,2026-Q1,incomplete
+2026-02-16,O'Sullivan Electrical Wholesale Ltd,IE4738291K,USD 945.80,,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-01-23,Kilkenny Tool Hire Ltd,,GBP 8257.12,23%,GBP 1899.14,GBP 10156.26,2026-Q1,review
+2026-02-07,Harbour Logistics Ireland Ltd,IE5312407Q,GBP 6340.52,,GBP 1458.32,GBP 7798.84,2026-Q1,incomplete
+2026/01/12,Galway Steel Fixings Ltd,IE6204319A,USD 6980.86,23%,USD 1605.60,USD 8586.46,2026-Q1,invalid_date
+2026-02-24,,IE5921043H,5108.39,,0.00,5108.39,2026-Q1,incomplete
+2026-02-05,Emerald Packaging Solutions Ltd,IE4729031N,USD 945.80,,0.00,,2026-Q1,malformed
+2026-01-30,Connacht Plumbing Distributors Ltd,,GBP 2881.07,23%,GBP 662.65,GBP 3543.72,2026-Q1,review
+2026-01-22,Galway Steel Fixings Ltd,IE6204319A,5048.58,,0.00,5048.58,2026-Q1,incomplete
+31-02-2026,Liffey Office Interiors Ltd,IE6902154R,USD 6248.40,0%,USD 0.00,USD 6248.40,2026-Q1,invalid_date
+2026-02-25,,IE5312407Q,GBP 2293.54,23%,GBP 527.51,GBP 2821.05,2026-Q1,incomplete
+31/01/2026,Wicklow Garden Projects Ltd,IE7103492Y,USD 945.80,23%,336.61,"€1,537.50",2026-Q1,malformed
+2026-02-23,Leinster Industrial Fasteners Ltd,VAT?,68.64,,15.79,84.43,2026-Q1,review
+2026-01-23,Kilkenny Tool Hire Ltd,IE5831049E,7551.41,,1736.82,9288.23,2026-Q1,incomplete
+2026-13-04,Liffey Office Interiors Ltd,IE6902154R,3659.85,,0.00,3659.85,2026-Q1,invalid_date
+2026-03-20,,IE6913485F,470.77,23%,108.28,579.05,2026-Q1,incomplete
+2026-01-13,Midlands Farm Hardware Ltd,IE4839201B,1.2O0.00,23%,152.01,"€1,537.50",2026-Q1,malformed
+2026-01-09,O'Sullivan Electrical Wholesale Ltd,,EUR 2817.62,23%,EUR 648.05,EUR 3465.67,2026-Q1,review
+2026-01-07,Phoenix Commercial Fitout Ltd,IE6241578L,3262.97,,0.00,3262.97,2026-Q1,incomplete
+2026-13-04,Dublin Timber & Panels Ltd,IE5921043H,9209.30,,2118.14,11327.44,2026-Q1,invalid_date
+06/02/2026,,IE6204319A,4258.14,23%,979.37,5237.51,2026-Q1,incomplete
+2026-03-09,Liffey Office Interiors Ltd,IE6902154R,USD 945.80,,0.00,bad_total,2026-Q1,malformed
+2026-13-14,Leinster Industrial Fasteners Ltd,VAT?,273.97,0%,0.00,273.97,2026-Q1,review
+2026-01-05,Connacht Plumbing Distributors Ltd,IE6159208M,7241.42,,1665.53,8906.95,2026-Q1,incomplete
+2026-13-04,Connacht Plumbing Distributors Ltd,IE6159208M,6983.66,23%,1606.24,8589.90,2026-Q1,invalid_date
+2026-02-14,,IE6017428U,6336.52,,1457.40,7793.92,2026-Q1,incomplete
+2026/22/02,Harbour Logistics Ireland Ltd,IE5312407Q,,23%,1687.72,"€1,537.50",2026-Q1,malformed
+2026-01-20,Murphy Builders Supplies Ltd,IE,EUR 4733.50,EXEMPT,EUR 0.00,EUR 4733.50,2026-Q1,review
+2026-01-03,Liffey Office Interiors Ltd,IE6902154R,USD 5101.70,,USD 1173.39,USD 6275.09,2026-Q1,incomplete
+2026/01/12,Irish Coastal Developments Ltd,IE6913485F,EUR 828.28,23%,EUR 190.50,EUR 1018.78,2026-Q1,invalid_date
+01/02/2026,,IE6902154R,5875.57,23%,1351.38,7226.95,2026-Q1,incomplete
+2026-03-03,Brennan Retail Customers Ltd,IE6652109D,,EXEMPT,USD 0.00,bad_total,2026-Q1,malformed
+2026-03-15,Kilkenny Tool Hire Ltd,VAT?,7617.38,23%,1752.00,9369.38,2026-Q1,review
+2026-01-13,Liffey Office Interiors Ltd,IE6902154R,6493.61,,1493.53,7987.14,2026-Q1,incomplete
+2026-13-04,Dublin Timber & Panels Ltd,IE5921043H,6254.24,0%,0.00,6254.24,2026-Q1,invalid_date
+2026-02-28,,IE7103492Y,EUR 4294.18,0%,EUR 0.00,EUR 4294.18,2026-Q1,incomplete
+2026-03-28,Leinster Industrial Fasteners Ltd,IE4873102P,,,1037.03,,2026-Q1,malformed
+2026-01-03,Kilkenny Tool Hire Ltd,VAT?,8119.71,,1867.53,9987.24,2026-Q1,review
+2026-01-19,O'Sullivan Electrical Wholesale Ltd,IE4738291K,EUR 4856.59,,EUR 1117.02,EUR 5973.61,2026-Q1,incomplete
+31-02-2026,Dublin Timber & Panels Ltd,IE5921043H,1171.55,23%,269.46,1441.01,2026-Q1,invalid_date
+2026-02-12,,IE5482190C,2879.80,23%,662.35,3542.15,2026-Q1,incomplete
+02-25-2026,Leinster Industrial Fasteners Ltd,IE4873102P,"€1,250.00",0%,0.00,"€1,537.50",2026-Q1,malformed
+2026-13-24,Wicklow Garden Projects Ltd,123,9008.13,23%,2071.87,11080.00,2026-Q1,review
+2026-03-29,Liffey Office Interiors Ltd,IE6902154R,3973.86,,913.99,4887.85,2026-Q1,incomplete
+2026-13-04,Emerald Packaging Solutions Ltd,IE4729031N,6055.36,0%,0.00,6055.36,2026-Q1,invalid_date
+2026-02-27,,IE6241578L,9010.54,EXEMPT,0.00,9010.54,2026-Q1,incomplete
+2026-03-07,Murphy Builders Supplies Ltd,IE6388047V,,23%,157.26,"€1,537.50",2026-Q1,malformed
+2026-02-12,Liffey Office Interiors Ltd,VAT?,6161.32,,0.00,6161.32,2026-Q1,review
+2026-03-31,Northside Auto Workshop Ltd,IE4701823W,4865.02,,0.00,4865.02,2026-Q1,incomplete
+15 Jan 2026,Harbour Logistics Ireland Ltd,IE5312407Q,7913.03,0%,0.00,7913.03,2026-Q1,invalid_date
+2026-03-30,,IE7103492Y,GBP 1382.41,23%,GBP 317.95,GBP 1700.36,2026-Q1,incomplete
+2026-02-16,Midlands Farm Hardware Ltd,IE4839201B,,23%,221.23,,2026-Q1,malformed
+2026-02-27,O'Sullivan Electrical Wholesale Ltd,123,977.27,EXEMPT,0.00,977.27,2026-Q1,review
+2026-01-17,Northside Auto Workshop Ltd,IE4701823W,7309.19,,1681.11,8990.30,2026-Q1,incomplete
+2026-13-04,Murphy Builders Supplies Ltd,IE6388047V,GBP 2757.90,23%,GBP 634.32,GBP 3392.22,2026-Q1,invalid_date
+,,IE4839201B,7785.91,23%,1790.76,9576.67,2026-Q1,incomplete
+2026-01-28,Wicklow Garden Projects Ltd,IE7103492Y,1.2O0.00,23%,1760.53,"€1,537.50",2026-Q1,malformed
+2026-01-08,Blackrock Property Maintenance Ltd,IE,6902.23,23%,1587.51,8489.74,2026-Q1,review
+,Atlantic Catering Supplies Ltd,IE6017428U,1525.71,,350.91,1876.62,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,GBP 1613.09,23%,GBP 371.01,GBP 1984.10,2026-Q1,invalid_date
+2026-03-16,,IE6017428U,2767.40,EXEMPT,0.00,2767.40,2026-Q1,incomplete
+,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,0%,0.00,"USD 1,163.33",2026-Q1,malformed
+2026/06/01,Northside Auto Workshop Ltd,VAT?,4450.72,0%,0.00,4450.72,2026-Q1,review
+2026-01-13,Northside Auto Workshop Ltd,IE4701823W,7610.59,,0.00,7610.59,2026-Q1,incomplete
+2026/01/12,Liffey Office Interiors Ltd,IE6902154R,9425.99,23%,2167.98,11593.97,2026-Q1,invalid_date
+24/03/2026,,IE6913485F,5252.38,0%,0.00,5252.38,2026-Q1,incomplete
+2026/24/02,Leinster Industrial Fasteners Ltd,IE4873102P,"€1,250.00",23%,269.24,"€1,537.50",2026-Q1,malformed
+2026-01-24,Connacht Plumbing Distributors Ltd,,4500.82,,1035.19,5536.01,2026-Q1,review
+2026-01-07,Liffey Office Interiors Ltd,IE6902154R,3984.27,,916.38,4900.65,2026-Q1,incomplete
+31-02-2026,Wicklow Garden Projects Ltd,IE7103492Y,GBP 6863.03,23%,GBP 1578.50,GBP 8441.53,2026-Q1,invalid_date
+2026-03-03,,IE7319045T,885.81,0%,0.00,885.81,2026-Q1,incomplete
+2026-01-01,Northside Auto Workshop Ltd,IE4701823W,"€1,250.00",23%,1013.74,"€1,537.50",2026-Q1,malformed
+2026-02-15,Emerald Packaging Solutions Ltd,,8487.51,23%,1952.13,10439.64,2026-Q1,review
+2026-03-05,Connacht Plumbing Distributors Ltd,IE6159208M,5262.81,,1210.45,6473.26,2026-Q1,incomplete
+31-02-2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,2399.93,EXEMPT,0.00,2399.93,2026-Q1,invalid_date
+2026-01-24,,IE6204319A,4155.01,23%,955.65,5110.66,2026-Q1,incomplete
+2026-03-17,Blackrock Property Maintenance Ltd,IE5539087J,"€1,250.00",23%,GBP 787.95,"€1,537.50",2026-Q1,malformed
+2026-01-29,Blackrock Property Maintenance Ltd,,EUR 5146.46,23%,EUR 1183.69,EUR 6330.15,2026-Q1,review
+2026-01-08,Phoenix Commercial Fitout Ltd,IE6241578L,3559.50,,818.69,4378.19,2026-Q1,incomplete
+31-02-2026,Midlands Farm Hardware Ltd,IE4839201B,5563.03,,0.00,5563.03,2026-Q1,invalid_date
+2026-03-15,,IE6017428U,EUR 1347.61,23%,EUR 309.95,EUR 1657.56,2026-Q1,incomplete
+2026-03-31,Dublin Timber & Panels Ltd,IE5921043H,,,1190.25,"USD 1,163.33",2026-Q1,malformed
+2026-01-27,Galway Steel Fixings Ltd,123,7997.66,23%,1839.46,9837.12,2026-Q1,review
+2026-03-29,Brennan Retail Customers Ltd,IE6652109D,8021.46,,1844.94,9866.40,2026-Q1,incomplete
+2026-13-04,Connacht Plumbing Distributors Ltd,IE6159208M,880.12,23%,202.43,1082.55,2026-Q1,invalid_date
+2026-03-14,,IE4729031N,GBP 3209.70,23%,GBP 738.23,GBP 3947.93,2026-Q1,incomplete
+06/03/2026,Phoenix Commercial Fitout Ltd,IE6241578L,1.2O0.00,23%,177.86,,2026-Q1,malformed
+2026-02-23,Connacht Plumbing Distributors Ltd,,358.40,,82.43,440.83,2026-Q1,review
+2026-03-03,Cork Paint Merchants Ltd,IE7319045T,8072.05,,1856.57,9928.62,2026-Q1,incomplete
+15 Jan 2026,Galway Steel Fixings Ltd,IE6204319A,GBP 3391.33,23%,GBP 780.01,GBP 4171.34,2026-Q1,invalid_date
+2026-01-12,,IE5831049E,GBP 8005.59,0%,GBP 0.00,GBP 8005.59,2026-Q1,incomplete
+2026-01-03,O'Sullivan Electrical Wholesale Ltd,IE4738291K,"€1,250.00",0%,EUR 0.00,bad_total,2026-Q1,malformed
+,Murphy Builders Supplies Ltd,VAT?,3460.82,0%,0.00,3460.82,2026-Q1,review
+2026-03-22,Murphy Builders Supplies Ltd,IE6388047V,3961.72,,911.20,4872.92,2026-Q1,incomplete
+2026-13-04,Kilkenny Tool Hire Ltd,IE5831049E,4284.97,,985.54,5270.51,2026-Q1,invalid_date
+2026-13-18,,IE5312407Q,779.78,23%,179.35,959.13,2026-Q1,incomplete
+2026-02-24,Liffey Office Interiors Ltd,IE6902154R,1.2O0.00,23%,GBP 399.84,"€1,537.50",2026-Q1,malformed
+2026-03-10,Leinster Industrial Fasteners Ltd,123,EUR 4477.32,23%,EUR 1029.78,EUR 5507.10,2026-Q1,review
+2026-03-20,Irish Coastal Developments Ltd,IE6913485F,4769.77,,1097.05,5866.82,2026-Q1,incomplete
+15 Jan 2026,Kilkenny Tool Hire Ltd,IE5831049E,2743.41,0%,0.00,2743.41,2026-Q1,invalid_date
+2026-02-18,,IE4839201B,EUR 8325.73,23%,EUR 1914.92,EUR 10240.65,2026-Q1,incomplete
+2026/23/03,Emerald Packaging Solutions Ltd,IE4729031N,USD 945.80,23%,766.95,bad_total,2026-Q1,malformed
+07/02/2026,O'Sullivan Electrical Wholesale Ltd,VAT?,315.63,0%,0.00,315.63,2026-Q1,review
+2026-03-19,Shannon Safety Equipment Ltd,IE5482190C,EUR 7717.65,,EUR 1775.06,EUR 9492.71,2026-Q1,incomplete
+2026-13-04,Dublin Timber & Panels Ltd,IE5921043H,3791.77,,872.11,4663.88,2026-Q1,invalid_date
+2026-03-20,,IE6017428U,4916.57,23%,1130.81,6047.38,2026-Q1,incomplete
+2026-02-13,Midlands Farm Hardware Ltd,IE4839201B,,23%,483.74,,2026-Q1,malformed
+2026-02-08,Emerald Packaging Solutions Ltd,IE,GBP 1917.86,23%,GBP 441.11,GBP 2358.97,2026-Q1,review
+2026-02-01,Cork Paint Merchants Ltd,IE7319045T,1882.67,,433.01,2315.68,2026-Q1,incomplete
+15 Jan 2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,2932.88,23%,674.56,3607.44,2026-Q1,invalid_date
+2026-02-06,,IE4873102P,9325.22,0%,0.00,9325.22,2026-Q1,incomplete
+2026-02-24,Kilkenny Tool Hire Ltd,IE5831049E,"€1,250.00",0%,USD 0.00,bad_total,2026-Q1,malformed
+2026-01-26,Dublin Timber & Panels Ltd,123,3311.85,,0.00,3311.85,2026-Q1,review
+2026-02-06,Atlantic Catering Supplies Ltd,IE6017428U,1997.34,,459.39,2456.73,2026-Q1,incomplete
+2026-13-04,Emerald Packaging Solutions Ltd,IE4729031N,1538.97,23%,353.96,1892.93,2026-Q1,invalid_date
+2026-13-19,,IE4738291K,7353.71,EXEMPT,0.00,7353.71,2026-Q1,incomplete
+2026-13-09,Harbour Logistics Ireland Ltd,IE5312407Q,1.2O0.00,23%,271.66,,2026-Q1,malformed
+2026-01-13,Brennan Retail Customers Ltd,IE,4925.10,23%,1132.77,6057.87,2026-Q1,review
+2026/19/02,Connacht Plumbing Distributors Ltd,IE6159208M,6986.45,,1606.88,8593.33,2026-Q1,incomplete
+31-02-2026,Northside Auto Workshop Ltd,IE4701823W,EUR 2852.26,23%,EUR 656.02,EUR 3508.28,2026-Q1,invalid_date
+2026-01-08,,IE5539087J,8708.39,EXEMPT,0.00,8708.39,2026-Q1,incomplete
+2026-03-11,Murphy Builders Supplies Ltd,IE6388047V,1.2O0.00,,2100.84,"€1,537.50",2026-Q1,malformed
+2026-01-09,O'Sullivan Electrical Wholesale Ltd,VAT?,9244.51,,2126.24,11370.75,2026-Q1,review
+2026-01-28,Cork Paint Merchants Ltd,IE7319045T,5252.55,,1208.09,6460.64,2026-Q1,incomplete
+2026-13-04,Cork Paint Merchants Ltd,IE7319045T,EUR 3325.20,0%,EUR 0.00,EUR 3325.20,2026-Q1,invalid_date
+2026-02-27,,IE4729031N,9406.83,,0.00,9406.83,2026-Q1,incomplete
+2026-02-09,Connacht Plumbing Distributors Ltd,IE6159208M,"€1,250.00",23%,2096.32,,2026-Q1,malformed
+,Irish Coastal Developments Ltd,VAT?,1724.47,EXEMPT,0.00,1724.47,2026-Q1,review
+2026-02-24,O'Sullivan Electrical Wholesale Ltd,IE4738291K,4012.21,,922.81,4935.02,2026-Q1,incomplete
+31-02-2026,Leinster Industrial Fasteners Ltd,IE4873102P,8818.66,23%,2028.29,10846.95,2026-Q1,invalid_date
+2026-03-28,,IE5921043H,EUR 7045.41,23%,EUR 1620.44,EUR 8665.85,2026-Q1,incomplete
+2026-01-10,Blackrock Property Maintenance Ltd,IE5539087J,"€1,250.00",23%,GBP 642.38,"€1,537.50",2026-Q1,malformed
+2026-03-12,Shannon Safety Equipment Ltd,IE,8040.33,23%,1849.28,9889.61,2026-Q1,review
+2026-02-05,O'Sullivan Electrical Wholesale Ltd,IE4738291K,GBP 8972.20,,GBP 0.00,GBP 8972.20,2026-Q1,incomplete
+31-02-2026,Blackrock Property Maintenance Ltd,IE5539087J,EUR 9378.72,23%,EUR 2157.11,EUR 11535.83,2026-Q1,invalid_date
+02/03/2026,,IE4729031N,8734.17,23%,2008.86,10743.03,2026-Q1,incomplete
+2026-01-12,Northside Auto Workshop Ltd,IE4701823W,,23%,EUR 1099.88,bad_total,2026-Q1,malformed
+2026-02-21,Phoenix Commercial Fitout Ltd,,4905.85,23%,1128.35,6034.20,2026-Q1,review
+2026-03-24,Irish Coastal Developments Ltd,IE6913485F,5102.87,,1173.66,6276.53,2026-Q1,incomplete
+2026-13-04,Connacht Plumbing Distributors Ltd,IE6159208M,3596.22,0%,0.00,3596.22,2026-Q1,invalid_date
+13/02/2026,,IE6204319A,809.46,EXEMPT,0.00,809.46,2026-Q1,incomplete
+2026-03-09,Northside Auto Workshop Ltd,IE4701823W,USD 945.80,23%,USD 334.52,"€1,537.50",2026-Q1,malformed
+2026-01-31,Northside Auto Workshop Ltd,IE,2111.60,23%,485.67,2597.27,2026-Q1,review
+2026-02-13,Wicklow Garden Projects Ltd,IE7103492Y,USD 1358.90,,USD 0.00,USD 1358.90,2026-Q1,incomplete
+2026/01/12,Wicklow Garden Projects Ltd,IE7103492Y,1713.88,23%,394.19,2108.07,2026-Q1,invalid_date
+2026-02-25,,IE6902154R,929.63,,213.81,1143.44,2026-Q1,incomplete
+2026-01-30,Wicklow Garden Projects Ltd,IE7103492Y,USD 945.80,0%,EUR 0.00,"USD 1,163.33",2026-Q1,malformed
+2026-13-09,Dublin Timber & Panels Ltd,,203.63,23%,46.83,250.46,2026-Q1,review
+2026-02-25,Murphy Builders Supplies Ltd,IE6388047V,7020.43,,1614.70,8635.13,2026-Q1,incomplete
+31-02-2026,Phoenix Commercial Fitout Ltd,IE6241578L,USD 1633.60,23%,USD 375.73,USD 2009.33,2026-Q1,invalid_date
+2026-01-11,,IE5539087J,4276.25,,983.54,5259.79,2026-Q1,incomplete
+2026-01-30,Liffey Office Interiors Ltd,IE6902154R,,0%,USD 0.00,"€1,537.50",2026-Q1,malformed
+2026-03-05,O'Sullivan Electrical Wholesale Ltd,VAT?,4057.64,23%,933.26,4990.90,2026-Q1,review
+2026-01-24,O'Sullivan Electrical Wholesale Ltd,IE4738291K,9410.09,,0.00,9410.09,2026-Q1,incomplete
+2026/01/12,Emerald Packaging Solutions Ltd,IE4729031N,2228.19,23%,512.48,2740.67,2026-Q1,invalid_date
+07/01/2026,,IE6204319A,5478.29,23%,1260.01,6738.30,2026-Q1,incomplete
+2026/31/03,Kilkenny Tool Hire Ltd,IE5831049E,USD 945.80,23%,1840.58,,2026-Q1,malformed
+2026-02-15,Northside Auto Workshop Ltd,,244.09,23%,56.14,300.23,2026-Q1,review
+,Harbour Logistics Ireland Ltd,IE5312407Q,5209.17,,1198.11,6407.28,2026-Q1,incomplete
+31-02-2026,Phoenix Commercial Fitout Ltd,IE6241578L,EUR 6241.38,23%,EUR 1435.52,EUR 7676.90,2026-Q1,invalid_date
+,,IE5539087J,9472.25,23%,2178.62,11650.87,2026-Q1,incomplete
+2026-01-06,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,EXEMPT,USD 0.00,"€1,537.50",2026-Q1,malformed
+02/02/2026,Murphy Builders Supplies Ltd,IE,7566.15,23%,1740.21,9306.36,2026-Q1,review
+2026-03-26,Shannon Safety Equipment Ltd,IE5482190C,4663.31,,1072.56,5735.87,2026-Q1,incomplete
+2026-13-04,Irish Coastal Developments Ltd,IE6913485F,USD 7849.45,23%,USD 1805.37,USD 9654.82,2026-Q1,invalid_date
+2026-02-20,,IE4873102P,2537.00,,583.51,3120.51,2026-Q1,incomplete
+2026-02-27,O'Sullivan Electrical Wholesale Ltd,IE4738291K,"€1,250.00",23%,1753.03,"€1,537.50",2026-Q1,malformed
+2026-02-19,Harbour Logistics Ireland Ltd,VAT?,USD 9318.02,23%,USD 2143.14,USD 11461.16,2026-Q1,review
+2026-03-14,Midlands Farm Hardware Ltd,IE4839201B,USD 3072.89,,USD 0.00,USD 3072.89,2026-Q1,incomplete
+2026/01/12,Shannon Safety Equipment Ltd,IE5482190C,8806.14,23%,2025.41,10831.55,2026-Q1,invalid_date
+2026-03-06,,IE4738291K,6185.24,23%,1422.61,7607.85,2026-Q1,incomplete
+2026-03-15,O'Sullivan Electrical Wholesale Ltd,IE4738291K,"€1,250.00",,755.44,"€1,537.50",2026-Q1,malformed
+2026-01-10,Murphy Builders Supplies Ltd,,8951.41,0%,0.00,8951.41,2026-Q1,review
+2026-01-24,Northside Auto Workshop Ltd,IE4701823W,GBP 7406.43,,GBP 0.00,GBP 7406.43,2026-Q1,incomplete
+31-02-2026,O'Sullivan Electrical Wholesale Ltd,IE4738291K,USD 2663.94,23%,USD 612.71,USD 3276.65,2026-Q1,invalid_date
+,,IE5312407Q,5546.99,0%,0.00,5546.99,2026-Q1,incomplete
+2026-02-06,Dublin Timber & Panels Ltd,IE5921043H,USD 945.80,,2139.24,,2026-Q1,malformed
+2026-01-16,Cork Paint Merchants Ltd,,6356.28,23%,1461.94,7818.22,2026-Q1,review
+,Shannon Safety Equipment Ltd,IE5482190C,6174.59,,0.00,6174.59,2026-Q1,incomplete
+31-02-2026,Dublin Timber & Panels Ltd,IE5921043H,USD 5762.84,23%,USD 1325.45,USD 7088.29,2026-Q1,invalid_date
+2026-02-17,,IE6204319A,GBP 2244.38,0%,GBP 0.00,GBP 2244.38,2026-Q1,incomplete
+2026-02-10,Blackrock Property Maintenance Ltd,IE5539087J,"€1,250.00",,0.00,,2026-Q1,malformed
+2026-03-18,Emerald Packaging Solutions Ltd,123,780.21,,0.00,780.21,2026-Q1,review
+01-08-2026,Emerald Packaging Solutions Ltd,IE4729031N,4168.09,,958.66,5126.75,2026-Q1,incomplete
+2026-13-04,Dublin Timber & Panels Ltd,IE5921043H,EUR 6116.49,23%,EUR 1406.79,EUR 7523.28,2026-Q1,invalid_date
+2026-03-21,,IE6241578L,5028.55,,1156.57,6185.12,2026-Q1,incomplete
+2026-01-28,Kilkenny Tool Hire Ltd,IE5831049E,USD 945.80,23%,947.85,"€1,537.50",2026-Q1,malformed
+2026-13-06,O'Sullivan Electrical Wholesale Ltd,,8277.81,0%,0.00,8277.81,2026-Q1,review
+2026-13-09,Midlands Farm Hardware Ltd,IE4839201B,6783.62,,1560.23,8343.85,2026-Q1,incomplete
+2026/01/12,Northside Auto Workshop Ltd,IE4701823W,5613.28,,1291.05,6904.33,2026-Q1,invalid_date
+2026/26/02,,IE4701823W,697.14,23%,160.34,857.48,2026-Q1,incomplete
+2026-02-22,Liffey Office Interiors Ltd,IE6902154R,"€1,250.00",23%,1203.85,"USD 1,163.33",2026-Q1,malformed
+2026-03-13,Connacht Plumbing Distributors Ltd,VAT?,3898.73,,0.00,3898.73,2026-Q1,review
+2026-01-23,Atlantic Catering Supplies Ltd,IE6017428U,EUR 4719.19,,EUR 1085.41,EUR 5804.60,2026-Q1,incomplete
+31-02-2026,Cork Paint Merchants Ltd,IE7319045T,371.49,0%,0.00,371.49,2026-Q1,invalid_date
+2026-01-27,,IE6204319A,USD 8573.24,23%,USD 1971.85,USD 10545.09,2026-Q1,incomplete
+2026/20/01,Wicklow Garden Projects Ltd,IE7103492Y,,0%,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-03-30,Shannon Safety Equipment Ltd,123,GBP 1541.06,23%,GBP 354.44,GBP 1895.50,2026-Q1,review
+2026/12/03,Northside Auto Workshop Ltd,IE4701823W,9068.77,,2085.82,11154.59,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,9193.76,23%,2114.56,11308.32,2026-Q1,invalid_date
+2026-01-18,,IE4729031N,702.60,EXEMPT,0.00,702.60,2026-Q1,incomplete
+2026-01-10,Harbour Logistics Ireland Ltd,IE5312407Q,,23%,EUR 1686.01,bad_total,2026-Q1,malformed
+2026-02-21,Wicklow Garden Projects Ltd,VAT?,494.14,,113.65,607.79,2026-Q1,review
+2026-13-07,Leinster Industrial Fasteners Ltd,IE4873102P,458.13,,0.00,458.13,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,8681.62,23%,1996.77,10678.39,2026-Q1,invalid_date
+2026-03-18,,IE4729031N,USD 2351.67,0%,USD 0.00,USD 2351.67,2026-Q1,incomplete
+,Wicklow Garden Projects Ltd,IE7103492Y,,0%,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-10,Brennan Retail Customers Ltd,IE,8793.61,23%,2022.53,10816.14,2026-Q1,review
+2026-02-11,Blackrock Property Maintenance Ltd,IE5539087J,8049.82,,1851.46,9901.28,2026-Q1,incomplete
+2026/01/12,Cork Paint Merchants Ltd,IE7319045T,6584.78,23%,1514.50,8099.28,2026-Q1,invalid_date
+2026-01-01,,IE6652109D,GBP 5190.15,23%,GBP 1193.73,GBP 6383.88,2026-Q1,incomplete
+2026-03-06,Leinster Industrial Fasteners Ltd,IE4873102P,"€1,250.00",23%,USD 1399.61,,2026-Q1,malformed
+2026-03-08,Dublin Timber & Panels Ltd,,USD 1966.33,23%,USD 452.26,USD 2418.59,2026-Q1,review
+2026-03-20,Galway Steel Fixings Ltd,IE6204319A,6888.18,,1584.28,8472.46,2026-Q1,incomplete
+15 Jan 2026,Shannon Safety Equipment Ltd,IE5482190C,3636.40,0%,0.00,3636.40,2026-Q1,invalid_date
+2026-13-21,,IE5539087J,3099.75,23%,712.94,3812.69,2026-Q1,incomplete
+2026-02-24,Connacht Plumbing Distributors Ltd,IE6159208M,,23%,USD 174.10,"USD 1,163.33",2026-Q1,malformed
+2026-03-26,Kilkenny Tool Hire Ltd,123,2170.79,23%,499.28,2670.07,2026-Q1,review
+2026-01-06,Connacht Plumbing Distributors Ltd,IE6159208M,7627.75,,1754.38,9382.13,2026-Q1,incomplete
+15 Jan 2026,Harbour Logistics Ireland Ltd,IE5312407Q,GBP 2670.70,23%,GBP 614.26,GBP 3284.96,2026-Q1,invalid_date
+2026-02-10,,IE6204319A,765.14,23%,175.98,941.12,2026-Q1,incomplete
+2026-13-25,Irish Coastal Developments Ltd,IE6913485F,,0%,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-02-05,Liffey Office Interiors Ltd,IE,369.67,0%,0.00,369.67,2026-Q1,review
+2026-01-20,Leinster Industrial Fasteners Ltd,IE4873102P,8198.85,,1885.74,10084.59,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,6345.72,23%,1459.52,7805.24,2026-Q1,invalid_date
+2026-02-25,,IE5921043H,8580.71,,1973.56,10554.27,2026-Q1,incomplete
+2026-01-06,Galway Steel Fixings Ltd,IE6204319A,USD 945.80,,0.00,,2026-Q1,malformed
+2026-01-18,Kilkenny Tool Hire Ltd,IE,2194.80,EXEMPT,0.00,2194.80,2026-Q1,review
+2026-01-29,Harbour Logistics Ireland Ltd,IE5312407Q,6666.21,,1533.23,8199.44,2026-Q1,incomplete
+15 Jan 2026,Northside Auto Workshop Ltd,IE4701823W,4087.97,23%,940.23,5028.20,2026-Q1,invalid_date
+2026/19/03,,IE5482190C,4500.99,23%,1035.23,5536.22,2026-Q1,incomplete
+2026/11/01,Brennan Retail Customers Ltd,IE6652109D,USD 945.80,0%,0.00,bad_total,2026-Q1,malformed
+2026-02-20,Northside Auto Workshop Ltd,VAT?,6760.47,,1554.91,8315.38,2026-Q1,review
+2026-01-06,Wicklow Garden Projects Ltd,IE7103492Y,8615.24,,1981.51,10596.75,2026-Q1,incomplete
+15 Jan 2026,Murphy Builders Supplies Ltd,IE6388047V,2792.22,23%,642.21,3434.43,2026-Q1,invalid_date
+2026-02-14,,IE4873102P,USD 6231.83,23%,USD 1433.32,USD 7665.15,2026-Q1,incomplete
+01-02-2026,Phoenix Commercial Fitout Ltd,IE6241578L,"€1,250.00",23%,2161.91,"USD 1,163.33",2026-Q1,malformed
+2026-01-10,Irish Coastal Developments Ltd,VAT?,EUR 1275.69,23%,EUR 293.41,EUR 1569.10,2026-Q1,review
+2026-01-14,Wicklow Garden Projects Ltd,IE7103492Y,3422.68,,787.22,4209.90,2026-Q1,incomplete
+2026/01/12,Dublin Timber & Panels Ltd,IE5921043H,USD 1768.19,EXEMPT,USD 0.00,USD 1768.19,2026-Q1,invalid_date
+2026-03-28,,IE5921043H,USD 6346.88,23%,USD 1459.78,USD 7806.66,2026-Q1,incomplete
+2026-01-13,Midlands Farm Hardware Ltd,IE4839201B,"€1,250.00",23%,USD 2053.62,"USD 1,163.33",2026-Q1,malformed
+,Brennan Retail Customers Ltd,IE,6336.73,0%,0.00,6336.73,2026-Q1,review
+2026-03-05,Phoenix Commercial Fitout Ltd,IE6241578L,GBP 9457.53,,GBP 2175.23,GBP 11632.76,2026-Q1,incomplete
+15 Jan 2026,Murphy Builders Supplies Ltd,IE6388047V,824.84,,189.71,1014.55,2026-Q1,invalid_date
+2026-02-19,,IE5482190C,USD 6172.66,0%,USD 0.00,USD 6172.66,2026-Q1,incomplete
+2026-01-03,Blackrock Property Maintenance Ltd,IE5539087J,1.2O0.00,0%,0.00,"€1,537.50",2026-Q1,malformed
+2026-03-26,Northside Auto Workshop Ltd,,6248.24,,1437.10,7685.34,2026-Q1,review
+2026-03-25,Brennan Retail Customers Ltd,IE6652109D,5087.08,,1170.03,6257.11,2026-Q1,incomplete
+2026-13-04,Galway Steel Fixings Ltd,IE6204319A,3802.22,,874.51,4676.73,2026-Q1,invalid_date
+2026-02-20,,IE4738291K,USD 5283.83,EXEMPT,USD 0.00,USD 5283.83,2026-Q1,incomplete
+2026-13-21,Dublin Timber & Panels Ltd,IE5921043H,USD 945.80,23%,1468.06,,2026-Q1,malformed
+2026-01-25,Wicklow Garden Projects Ltd,,1560.77,23%,358.98,1919.75,2026-Q1,review
+2026-01-01,Northside Auto Workshop Ltd,IE4701823W,EUR 9289.92,,EUR 2136.68,EUR 11426.60,2026-Q1,incomplete
+2026/01/12,Blackrock Property Maintenance Ltd,IE5539087J,USD 7013.01,23%,USD 1612.99,USD 8626.00,2026-Q1,invalid_date
+2026/03/02,,IE6017428U,4577.77,23%,1052.89,5630.66,2026-Q1,incomplete
+2026-02-28,Atlantic Catering Supplies Ltd,IE6017428U,"€1,250.00",23%,GBP 795.46,"USD 1,163.33",2026-Q1,malformed
+2026/06/01,Midlands Farm Hardware Ltd,VAT?,336.32,23%,77.35,413.67,2026-Q1,review
+04/03/2026,Phoenix Commercial Fitout Ltd,IE6241578L,132.25,,30.42,162.67,2026-Q1,incomplete
+2026-13-04,Connacht Plumbing Distributors Ltd,IE6159208M,GBP 1724.10,0%,GBP 0.00,GBP 1724.10,2026-Q1,invalid_date
+2026-03-25,,IE6652109D,1848.66,EXEMPT,0.00,1848.66,2026-Q1,incomplete
+2026-01-31,Brennan Retail Customers Ltd,IE6652109D,1.2O0.00,0%,0.00,,2026-Q1,malformed
+2026-01-08,Shannon Safety Equipment Ltd,,EUR 7490.41,EXEMPT,EUR 0.00,EUR 7490.41,2026-Q1,review
+2026-01-12,Galway Steel Fixings Ltd,IE6204319A,4897.45,,1126.41,6023.86,2026-Q1,incomplete
+2026-13-04,Blackrock Property Maintenance Ltd,IE5539087J,3242.19,0%,0.00,3242.19,2026-Q1,invalid_date
+2026-02-08,,IE6204319A,7815.24,23%,1797.51,9612.75,2026-Q1,incomplete
+2026-01-08,Atlantic Catering Supplies Ltd,IE6017428U,,23%,2157.23,"€1,537.50",2026-Q1,malformed
+2026-01-18,Wicklow Garden Projects Ltd,,7701.24,,1771.29,9472.53,2026-Q1,review
+2026-01-22,Phoenix Commercial Fitout Ltd,IE6241578L,EUR 8633.08,,EUR 1985.61,EUR 10618.69,2026-Q1,incomplete
+2026/01/12,Emerald Packaging Solutions Ltd,IE4729031N,4047.09,,0.00,4047.09,2026-Q1,invalid_date
+2026-01-18,,IE6017428U,9086.97,0%,0.00,9086.97,2026-Q1,incomplete
+2026-02-13,Shannon Safety Equipment Ltd,IE5482190C,1.2O0.00,,1310.42,bad_total,2026-Q1,malformed
+2026-03-24,Emerald Packaging Solutions Ltd,,9316.31,,2142.75,11459.06,2026-Q1,review
+2026-03-14,Irish Coastal Developments Ltd,IE6913485F,USD 8614.31,,USD 1981.29,USD 10595.60,2026-Q1,incomplete
+2026/01/12,Harbour Logistics Ireland Ltd,IE5312407Q,8640.16,23%,1987.24,10627.40,2026-Q1,invalid_date
+2026-01-30,,IE4839201B,USD 8412.28,23%,USD 1934.82,USD 10347.10,2026-Q1,incomplete
+2026-02-27,Phoenix Commercial Fitout Ltd,IE6241578L,,EXEMPT,0.00,bad_total,2026-Q1,malformed
+2026/12/01,Kilkenny Tool Hire Ltd,123,9255.29,23%,2128.72,11384.01,2026-Q1,review
+2026-02-16,Cork Paint Merchants Ltd,IE7319045T,4495.11,,1033.88,5528.99,2026-Q1,incomplete
+2026/01/12,Cork Paint Merchants Ltd,IE7319045T,4306.11,,990.41,5296.52,2026-Q1,invalid_date
+2026-02-28,,IE4873102P,4358.91,,0.00,4358.91,2026-Q1,incomplete
+2026-03-21,Phoenix Commercial Fitout Ltd,IE6241578L,"€1,250.00",,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-02-19,Irish Coastal Developments Ltd,IE,6024.62,23%,1385.66,7410.28,2026-Q1,review
+2026-01-12,Galway Steel Fixings Ltd,IE6204319A,1968.77,,452.82,2421.59,2026-Q1,incomplete
+2026/01/12,Galway Steel Fixings Ltd,IE6204319A,GBP 6528.49,23%,GBP 1501.55,GBP 8030.04,2026-Q1,invalid_date
+01-25-2026,,IE5312407Q,5178.41,23%,1191.03,6369.44,2026-Q1,incomplete
+,O'Sullivan Electrical Wholesale Ltd,IE4738291K,,EXEMPT,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-19,Connacht Plumbing Distributors Ltd,,8275.33,0%,0.00,8275.33,2026-Q1,review
+2026-02-10,Atlantic Catering Supplies Ltd,IE6017428U,456.98,,105.11,562.09,2026-Q1,incomplete
+31-02-2026,Leinster Industrial Fasteners Ltd,IE4873102P,5985.35,23%,1376.63,7361.98,2026-Q1,invalid_date
+2026-01-04,,IE4701823W,1227.26,23%,282.27,1509.53,2026-Q1,incomplete
+2026-03-04,Dublin Timber & Panels Ltd,IE5921043H,,23%,GBP 1506.37,"USD 1,163.33",2026-Q1,malformed
+2026-03-23,Cork Paint Merchants Ltd,VAT?,EUR 6837.65,23%,EUR 1572.66,EUR 8410.31,2026-Q1,review
+2026-03-18,Kilkenny Tool Hire Ltd,IE5831049E,6611.17,,1520.57,8131.74,2026-Q1,incomplete
+31-02-2026,Kilkenny Tool Hire Ltd,IE5831049E,277.29,23%,63.78,341.07,2026-Q1,invalid_date
+2026-01-16,,IE5831049E,9294.72,23%,2137.79,11432.51,2026-Q1,incomplete
+23/02/2026,Galway Steel Fixings Ltd,IE6204319A,USD 945.80,23%,150.25,,2026-Q1,malformed
+2026-01-18,Wicklow Garden Projects Ltd,IE,184.40,23%,42.41,226.81,2026-Q1,review
+2026-13-12,Shannon Safety Equipment Ltd,IE5482190C,6147.96,,0.00,6147.96,2026-Q1,incomplete
+2026-13-04,Leinster Industrial Fasteners Ltd,IE4873102P,2321.95,23%,534.05,2856.00,2026-Q1,invalid_date
+2026-02-09,,IE5921043H,2521.75,0%,0.00,2521.75,2026-Q1,incomplete
+18/01/2026,Harbour Logistics Ireland Ltd,IE5312407Q,"€1,250.00",23%,1458.22,"USD 1,163.33",2026-Q1,malformed
+2026-03-06,Emerald Packaging Solutions Ltd,123,6676.18,,0.00,6676.18,2026-Q1,review
+2026-01-30,Kilkenny Tool Hire Ltd,IE5831049E,6132.52,,0.00,6132.52,2026-Q1,incomplete
+2026/01/12,O'Sullivan Electrical Wholesale Ltd,IE4738291K,8768.13,23%,2016.67,10784.80,2026-Q1,invalid_date
+2026-02-28,,IE4738291K,2820.41,,0.00,2820.41,2026-Q1,incomplete
+2026/27/02,Shannon Safety Equipment Ltd,IE5482190C,1.2O0.00,23%,2094.88,"USD 1,163.33",2026-Q1,malformed
+2026-03-25,Irish Coastal Developments Ltd,IE,527.73,EXEMPT,0.00,527.73,2026-Q1,review
+2026-03-28,Northside Auto Workshop Ltd,IE4701823W,GBP 7428.89,,GBP 1708.64,GBP 9137.53,2026-Q1,incomplete
+2026-13-04,Atlantic Catering Supplies Ltd,IE6017428U,8636.78,23%,1986.46,10623.24,2026-Q1,invalid_date
+2026-03-13,,IE4873102P,8242.21,,1895.71,10137.92,2026-Q1,incomplete
+2026-01-25,Cork Paint Merchants Ltd,IE7319045T,1.2O0.00,23%,EUR 1901.87,bad_total,2026-Q1,malformed
+01-22-2026,Harbour Logistics Ireland Ltd,123,7423.11,23%,1707.32,9130.43,2026-Q1,review
+2026-03-13,Cork Paint Merchants Ltd,IE7319045T,EUR 4389.11,,EUR 1009.50,EUR 5398.61,2026-Q1,incomplete
+15 Jan 2026,Brennan Retail Customers Ltd,IE6652109D,5483.22,23%,1261.14,6744.36,2026-Q1,invalid_date
+2026-01-11,,IE6241578L,1269.08,,0.00,1269.08,2026-Q1,incomplete
+2026/07/01,Wicklow Garden Projects Ltd,IE7103492Y,"€1,250.00",23%,1710.92,"USD 1,163.33",2026-Q1,malformed
+2026-13-13,Midlands Farm Hardware Ltd,IE,2344.01,23%,539.12,2883.13,2026-Q1,review
+2026-02-03,Cork Paint Merchants Ltd,IE7319045T,7250.11,,1667.53,8917.64,2026-Q1,incomplete
+2026/01/12,Murphy Builders Supplies Ltd,IE6388047V,6348.62,23%,1460.18,7808.80,2026-Q1,invalid_date
+02-10-2026,,IE4873102P,3496.70,23%,804.24,4300.94,2026-Q1,incomplete
+2026-13-01,Connacht Plumbing Distributors Ltd,IE6159208M,,23%,1084.48,,2026-Q1,malformed
+2026-01-15,Harbour Logistics Ireland Ltd,VAT?,450.94,23%,103.72,554.66,2026-Q1,review
+2026-02-08,Cork Paint Merchants Ltd,IE7319045T,USD 9270.24,,USD 2132.16,USD 11402.40,2026-Q1,incomplete
+15 Jan 2026,Dublin Timber & Panels Ltd,IE5921043H,EUR 899.88,23%,EUR 206.97,EUR 1106.85,2026-Q1,invalid_date
+2026-01-27,,IE4729031N,2820.91,23%,648.81,3469.72,2026-Q1,incomplete
+18/02/2026,Irish Coastal Developments Ltd,IE6913485F,USD 945.80,EXEMPT,0.00,"USD 1,163.33",2026-Q1,malformed
+2026-03-08,Dublin Timber & Panels Ltd,VAT?,7352.91,,1691.17,9044.08,2026-Q1,review
+2026-03-08,Emerald Packaging Solutions Ltd,IE4729031N,3128.23,,719.49,3847.72,2026-Q1,incomplete
+15 Jan 2026,Northside Auto Workshop Ltd,IE4701823W,GBP 3363.71,23%,GBP 773.65,GBP 4137.36,2026-Q1,invalid_date
+2026-01-10,,IE4701823W,918.03,0%,0.00,918.03,2026-Q1,incomplete
+2026-03-01,Dublin Timber & Panels Ltd,IE5921043H,"€1,250.00",,1530.06,,2026-Q1,malformed
+02-16-2026,Brennan Retail Customers Ltd,VAT?,8461.31,0%,0.00,8461.31,2026-Q1,review
+2026-02-17,Dublin Timber & Panels Ltd,IE5921043H,GBP 8137.74,,GBP 1871.68,GBP 10009.42,2026-Q1,incomplete
+2026/01/12,Wicklow Garden Projects Ltd,IE7103492Y,5700.09,,1311.02,7011.11,2026-Q1,invalid_date
+04/02/2026,,IE5539087J,1434.61,23%,329.96,1764.57,2026-Q1,incomplete
+01-26-2026,Dublin Timber & Panels Ltd,IE5921043H,1.2O0.00,23%,1562.51,bad_total,2026-Q1,malformed
+2026-03-05,Harbour Logistics Ireland Ltd,,6345.22,,1459.40,7804.62,2026-Q1,review
+,O'Sullivan Electrical Wholesale Ltd,IE4738291K,6747.29,,1551.88,8299.17,2026-Q1,incomplete
+31-02-2026,Wicklow Garden Projects Ltd,IE7103492Y,3574.18,,0.00,3574.18,2026-Q1,invalid_date
+,,IE6204319A,8289.45,23%,1906.57,10196.02,2026-Q1,incomplete
+2026-02-09,Irish Coastal Developments Ltd,IE6913485F,"€1,250.00",0%,0.00,,2026-Q1,malformed
+2026-03-19,Wicklow Garden Projects Ltd,,EUR 8636.53,23%,EUR 1986.40,EUR 10622.93,2026-Q1,review
+2026-02-27,Galway Steel Fixings Ltd,IE6204319A,USD 7217.97,,USD 1660.13,USD 8878.10,2026-Q1,incomplete
+31-02-2026,Cork Paint Merchants Ltd,IE7319045T,6404.43,23%,1473.02,7877.45,2026-Q1,invalid_date
+2026-03-25,,IE4839201B,3951.68,,908.89,4860.57,2026-Q1,incomplete
+01-19-2026,Brennan Retail Customers Ltd,IE6652109D,1.2O0.00,0%,0.00,,2026-Q1,malformed
+2026-13-12,Shannon Safety Equipment Ltd,,6433.10,23%,1479.61,7912.71,2026-Q1,review
+2026-02-06,Blackrock Property Maintenance Ltd,IE5539087J,8964.92,,2061.93,11026.85,2026-Q1,incomplete
+2026-13-04,Brennan Retail Customers Ltd,IE6652109D,3135.82,23%,721.24,3857.06,2026-Q1,invalid_date
+2026-01-11,,IE4729031N,GBP 37.33,23%,GBP 8.59,GBP 45.92,2026-Q1,incomplete
+2026-03-20,Northside Auto Workshop Ltd,IE4701823W,1.2O0.00,,0.00,"€1,537.50",2026-Q1,malformed
+2026-01-27,Brennan Retail Customers Ltd,VAT?,1651.25,23%,379.79,2031.04,2026-Q1,review
+2026-03-04,Harbour Logistics Ireland Ltd,IE5312407Q,USD 2043.60,,USD 0.00,USD 2043.60,2026-Q1,incomplete
+2026-13-04,Midlands Farm Hardware Ltd,IE4839201B,5996.62,23%,1379.22,7375.84,2026-Q1,invalid_date
+2026-02-09,,IE6159208M,2363.08,,543.51,2906.59,2026-Q1,incomplete
+2026-02-28,Kilkenny Tool Hire Ltd,IE5831049E,"€1,250.00",23%,2179.68,"€1,537.50",2026-Q1,malformed
+2026-01-13,Galway Steel Fixings Ltd,VAT?,8050.02,,1851.50,9901.52,2026-Q1,review
+2026-03-28,Dublin Timber & Panels Ltd,IE5921043H,6148.91,,1414.25,7563.16,2026-Q1,incomplete
+31-02-2026,Emerald Packaging Solutions Ltd,IE4729031N,8449.74,0%,0.00,8449.74,2026-Q1,invalid_date
+2026-03-27,,IE5312407Q,4424.07,0%,0.00,4424.07,2026-Q1,incomplete
+03-20-2026,Liffey Office Interiors Ltd,IE6902154R,1.2O0.00,EXEMPT,0.00,"€1,537.50",2026-Q1,malformed
+2026-02-09,Northside Auto Workshop Ltd,IE,EUR 707.04,23%,EUR 162.62,EUR 869.66,2026-Q1,review
+,Emerald Packaging Solutions Ltd,IE4729031N,5921.34,,1361.91,7283.25,2026-Q1,incomplete
+2026/01/12,Liffey Office Interiors Ltd,IE6902154R,EUR 8466.87,23%,EUR 1947.38,EUR 10414.25,2026-Q1,invalid_date
+2026-02-04,,IE6913485F,8971.57,23%,2063.46,11035.03,2026-Q1,incomplete
+2026-03-16,Northside Auto Workshop Ltd,IE4701823W,"€1,250.00",,0.00,bad_total,2026-Q1,malformed
+2026-03-21,O'Sullivan Electrical Wholesale Ltd,123,5200.37,,1196.09,6396.46,2026-Q1,review
+2026-02-24,Galway Steel Fixings Ltd,IE6204319A,EUR 477.74,,EUR 0.00,EUR 477.74,2026-Q1,incomplete
+2026/01/12,Shannon Safety Equipment Ltd,IE5482190C,EUR 1775.49,0%,EUR 0.00,EUR 1775.49,2026-Q1,invalid_date
+2026/19/03,,IE6241578L,4668.75,23%,1073.81,5742.56,2026-Q1,incomplete
+2026-13-05,Irish Coastal Developments Ltd,IE6913485F,USD 945.80,23%,2091.50,"€1,537.50",2026-Q1,malformed
+2026/25/02,Irish Coastal Developments Ltd,VAT?,8059.03,23%,1853.58,9912.61,2026-Q1,review
+2026-02-04,Atlantic Catering Supplies Ltd,IE6017428U,3321.40,,763.92,4085.32,2026-Q1,incomplete
+15 Jan 2026,Atlantic Catering Supplies Ltd,IE6017428U,6350.46,23%,1460.61,7811.07,2026-Q1,invalid_date
+18/01/2026,,IE6204319A,5649.90,0%,0.00,5649.90,2026-Q1,incomplete
+2026-02-14,Emerald Packaging Solutions Ltd,IE4729031N,1.2O0.00,,208.10,,2026-Q1,malformed
+2026-02-06,Leinster Industrial Fasteners Ltd,123,GBP 8057.55,23%,GBP 1853.24,GBP 9910.79,2026-Q1,review

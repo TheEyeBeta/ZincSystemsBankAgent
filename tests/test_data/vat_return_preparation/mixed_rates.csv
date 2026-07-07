@@ -1,0 +1,12 @@
+record_type,control_key,control_value,transaction_id,date,description,net_amount,vat_code,vat_rate,vat_amount,gross_amount,sequence_no
+control,period_start,2026-03-01,,,,,,,,,
+control,period_end,2026-03-31,,,,,,,,,
+control,filing_due_date,2026-04-07,,,,,,,,,
+control,prepared_on,2026-03-20,,,,,,,,,
+control,expected_transaction_count,5,,,,,,,,,
+control,expected_transaction_ids,MR-001|MR-002|MR-003|MR-004|MR-005,,,,,,,,,
+transaction,,,MR-001,2026-03-02,Standard supplies,120.00,standard,0.23,27.60,147.60,1
+transaction,,,MR-002,2026-03-04,Zero rated export,80.00,zero,0.00,0.00,80.00,2
+transaction,,,MR-003,2026-03-06,Exempt service,60.00,exempt,0.00,0.00,60.00,3
+transaction,,,MR-004,2026-03-12,Standard supplies 2,40.00,standard,0.23,9.20,49.20,4
+transaction,,,MR-005,2026-03-18,Standard supplies 3,50.00,standard,0.23,11.50,61.50,5

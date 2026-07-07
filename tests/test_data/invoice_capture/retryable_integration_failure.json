@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "document_id": "retry-001",
+      "supplier_name": "Liffey Print Services",
+      "invoice_number": "INV-8001",
+      "invoice_date": "2026-03-09",
+      "po_number": "PO-7797",
+      "expected_po_number": "PO-7797",
+      "net_amount": 75.0,
+      "vat_amount": 15.0,
+      "gross_amount": 90.0,
+      "vat_category": "standard",
+      "vat_rate": 0.2,
+      "document_type": "invoice",
+      "page_count": 1,
+      "raw_text": "Liffey Print Services INV-8001",
+      "integration_mode": "retry_once"
+    }
+  ]
+}

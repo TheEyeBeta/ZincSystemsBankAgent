@@ -1,0 +1,3 @@
+employee_id,work_date,regular_hours,overtime_hours,sick_leave_hours,unpaid_leave_hours,bonus,notes
+E101,2026-03-20,24,0,0,0,0,First payroll after joining
+E102,2026-03-30,40,2,0,0,50,Existing employee with overtime

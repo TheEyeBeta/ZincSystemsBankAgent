@@ -1,0 +1,3 @@
+employee_id,full_name,jurisdiction,tax_code,bank_account,hourly_rate,standard_hours,start_date,end_date,department
+E101,Cara Kelly,IE,IE_STD,IE-BANK-101,22.00,40,2026-03-18,,Sales
+E102,Dan Hughes,UK,UK_STD,UK-BANK-102,19.50,40,2026-01-01,,Support

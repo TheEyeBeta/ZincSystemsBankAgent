@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "document_id": "ocr-001",
+      "supplier_name": "Acme Office",
+      "invoice_number": "inv-1oo2",
+      "invoice_date": "01/03/2026",
+      "po_number": "PO-7789",
+      "expected_po_number": "PO-7789",
+      "net_amount": 150.0,
+      "vat_amount": 30.0,
+      "gross_amount": 180.0,
+      "vat_category": "standard",
+      "vat_rate": 0.2,
+      "document_type": "invoice",
+      "page_count": 1,
+      "raw_text": "  Acme   Office   INV-1OO2   PO-7789  ",
+      "integration_mode": "success"
+    }
+  ]
+}
